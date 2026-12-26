@@ -34,9 +34,14 @@
       "isAnomalyLow": false,
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
         }
       ],
       "dataOrigin": "demo"

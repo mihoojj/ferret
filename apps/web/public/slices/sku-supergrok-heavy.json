@@ -35,24 +35,34 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
@@ -79,24 +89,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
@@ -123,24 +128,34 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
@@ -213,13 +228,13 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ]
@@ -247,9 +262,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
@@ -276,14 +301,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },

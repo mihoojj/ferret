@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 18.7,
       "usdtPrice": 2.8,
-      "stock": 8,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "质保30天",
@@ -35,24 +35,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
           "code": "renewable",
-          "label": "可原号续费",
-          "tone": "safe"
-        },
-        {
-          "code": "shared",
-          "label": "多人共享车",
-          "tone": "warn"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "label": "支持续费",
+          "tone": "neutral"
         }
       ]
     },
@@ -69,7 +69,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 107,
       "usdtPrice": 15.99,
-      "stock": 27,
+      "stock": 26,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -79,19 +79,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
           "code": "shared",
-          "label": "多人共享车",
+          "label": "拼车共享",
           "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -118,9 +123,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     }

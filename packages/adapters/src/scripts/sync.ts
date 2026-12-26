@@ -15,6 +15,7 @@ import type { RelayProvider, SkuItem, SubscriptionQuote, SyncMetaSlice } from "@
 import { fetchBigejiaQuotes } from "../adapters/bigejia.js";
 import { fetchDujiaoPublicQuotes } from "../adapters/dujiao.js";
 import { applyFxRatesToRegions, fetchLiveFxRates } from "../adapters/fx-rate.js";
+import { fetchJsonLdQuotes } from "../adapters/jsonld.js";
 import { fetchAndValidateOpenFeedUrl, openFeedReportToQuotes } from "../adapters/openfeed.js";
 import { fetchPublicCatalogQuotes } from "../adapters/public-catalog.js";
 import { probeRelayEndpoint } from "../adapters/relay-probe.js";
@@ -118,6 +119,11 @@ async function main() {
         note = res.note;
       } else if (entry.adapter === "public-catalog") {
         const res = await fetchPublicCatalogQuotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      } else if (entry.adapter === "jsonld") {
+        const res = await fetchJsonLdQuotes(entry, { fxUsdCny: fx.usdCny });
         quotes = res.quotes;
         ok = res.ok && quotes.length > 0;
         note = res.note;

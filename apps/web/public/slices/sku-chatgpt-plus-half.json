@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-68",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-67",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -35,19 +35,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-69",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-68",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -59,7 +59,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 65,
       "usdtPrice": 9.72,
-      "stock": 100,
+      "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保订阅·封号不保",
@@ -67,10 +67,21 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-46",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-45",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -82,7 +93,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 66.2,
       "usdtPrice": 9.9,
-      "stock": 64,
+      "stock": 61,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -92,9 +103,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
@@ -121,14 +142,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-71",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-70",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -150,9 +176,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
         }
       ]
     }

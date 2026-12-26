@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-team-43",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-team-42",
       "skuId": "chatgpt-team",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -35,14 +35,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-team-34",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-team-33",
       "skuId": "chatgpt-team",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -64,14 +69,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-team-33",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-team-32",
       "skuId": "chatgpt-team",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -93,8 +98,8 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]

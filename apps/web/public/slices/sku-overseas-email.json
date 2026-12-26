@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0,
       "usdtPrice": 0,
-      "stock": 127,
+      "stock": 22,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保2天",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-386",
+      "id": "live-cat-mengzeshop-16688-overseas-email-387",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-387",
+      "id": "live-cat-mengzeshop-16688-overseas-email-388",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-overseas-email-378",
+      "id": "live-cat-mengzeshop-liandong-overseas-email-379",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -140,7 +140,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 7.5,
       "usdtPrice": 1.12,
-      "stock": 644,
+      "stock": 638,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保首登(12小时)",
@@ -151,27 +151,38 @@
       "tags": []
     },
     {
-      "id": "live-cat-mengzeshop-liandong-overseas-email-383",
+      "id": "live-cat-mengzeshop-liandong-overseas-email-365",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
       "merchantPlatform": "链动小铺",
       "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/t1ry2k",
-      "title": "【手工iPhone创建】高质量全新 google号 -稳定适合自用谷歌账号gmail（必须手机登录一次后电脑才能登录）",
-      "rawPriceCny": 13.09,
+      "merchantUrl": "https://wzyp.cn/item/8f7b1j",
+      "title": "【高权重】美区gmail邮箱，带2FA,稳定抗封",
+      "rawPriceCny": 12.38,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 13.4,
-      "usdtPrice": 2,
-      "stock": 3,
+      "landedPriceCny": 12.6,
+      "usdtPrice": 1.88,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "保首登(24小时)",
+      "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ]
     },
     {
       "id": "live-dj-opengate-shop-overseas-email-39",
@@ -186,7 +197,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 22.2,
       "usdtPrice": 3.32,
-      "stock": 128,
+      "stock": 126,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -196,8 +207,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
           "tone": "neutral"
         }
       ]
@@ -225,14 +246,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "receipt",
-          "label": "带账单凭证",
-          "tone": "neutral"
-        },
-        {
           "code": "first_login_only",
           "label": "仅保首登",
           "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
         }
       ]
     },
@@ -259,8 +285,13 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
           "tone": "neutral"
         }
       ]

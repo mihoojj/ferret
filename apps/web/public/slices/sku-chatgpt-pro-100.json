@@ -35,9 +35,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -64,9 +74,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -93,9 +113,29 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
         }
       ]
     },
@@ -122,18 +162,28 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         },
         {
           "code": "receipt",
-          "label": "带账单凭证",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
@@ -161,8 +211,23 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
           "code": "receipt",
-          "label": "带账单凭证",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
@@ -190,13 +255,23 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
@@ -224,8 +299,57 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
           "code": "receipt",
-          "label": "带账单凭证",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-alipay-chatgpt-pro-100-5-0",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/chatgpt-pro-100?sku=12",
+      "title": "正规卡充 · ChatGPT Pro 100（100 美元档）个人账号月卡直充，含正规卡充、美区卡充与 iOS",
+      "rawPriceCny": 672,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 672,
+      "usdtPrice": 100.45,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
           "tone": "neutral"
         }
       ]
@@ -253,19 +377,52 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
           "code": "receipt",
-          "label": "带账单凭证",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-ld-oachong-chatgpt-pro-100-1-0",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "oachong",
+      "merchantName": "欧安AI充值",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4100,
+      "merchantUrl": "https://oachong.com/order/",
+      "title": "ChatGPT Pro 100 代充 1个月 · 开通到自己账号，支付宝/微信付款，开通不成功全额退款",
+      "rawPriceCny": 699,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 699,
+      "usdtPrice": 104.48,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     }
   ],
   "officialCny": 669,
-  "quotesCount": 8,
-  "inStockCount": 8,
+  "quotesCount": 10,
+  "inStockCount": 10,
   "minLandedCny": 630.4,
-  "medianLandedCny": 661,
-  "maxLandedCny": 673.2,
+  "medianLandedCny": 666.1,
+  "maxLandedCny": 699,
   "minSafeLandedCny": 630.4,
   "priceHistory30d": [
     {
@@ -446,7 +603,7 @@
       "date": "2026-12-26",
       "minCny": 630.4,
       "safeMinCny": 630.4,
-      "medianCny": 661
+      "medianCny": 666.1
     }
   ]
 }

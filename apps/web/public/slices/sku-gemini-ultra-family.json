@@ -35,14 +35,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
         },
         {
-          "code": "shared",
-          "label": "多人共享车",
-          "tone": "warn"
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         }
       ]
     }

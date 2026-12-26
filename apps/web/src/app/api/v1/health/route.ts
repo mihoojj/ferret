@@ -13,7 +13,7 @@ export async function GET() {
   return NextResponse.json({
     status: "ok",
     service: "ferret-web",
-    license: "MIT",
+    license: "AGPL-3.0",
     generatedAt: summary.generatedAt,
     fxUsdCny: summary.fxUsdCny,
     fxSource: syncMeta?.fxSource ?? "baseline",

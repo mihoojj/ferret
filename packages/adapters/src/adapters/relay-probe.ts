@@ -130,12 +130,179 @@ async function fetchNewApiPricing(
   }
 }
 
+interface Sub2ApiPlazaGroup {
+  name?: string;
+  platform?: string;
+  rate_multiplier?: number;
+  models?: Array<{ name?: string }>;
+}
+
+interface ProviderPricingModel {
+  model_name?: string;
+  input_price?: number;
+  output_price?: number;
+  enabled?: boolean;
+}
+
+interface MartLlmModel {
+  id?: string;
+  available?: boolean;
+  pricing?: {
+    list_input_usd?: number;
+    paid_input_usd?: number;
+  };
+}
+
 /**
- * Lightweight zero-key health, latency & New-API `/api/pricing` per-model probe.
+ * Probes Sub2API `/api/v1/model-plaza`, `provider/pricing`, or `MartLLM` public JSON endpoints.
+ */
+async function probeAlternateRelayProtocol(
+  entry: RelayRegistryEntry,
+  safeUrl: URL,
+  timeoutMs: number,
+  checkedAt: string,
+): Promise<RelayProbeOutcome> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  const start = performance.now();
+  try {
+    const res = await fetch(safeUrl.toString(), {
+      headers: {
+        Accept: "application/json",
+        "User-Agent": "FerretRelayProber/0.1 (+https://github.com/mihoojj/ferret; AGPL-3.0)",
+      },
+      signal: controller.signal,
+    });
+    const elapsed = Math.max(1, Math.round(performance.now() - start));
+    if (!res.ok) {
+      return { relayId: entry.id, ok: false, ttftMs: elapsed, statusCode: res.status, checkedAt, note: `HTTP ${res.status}` };
+    }
+    const json = (await res.json()) as Record<string, unknown>;
+
+    if (entry.protocol === "sub2api-plaza") {
+      const dataObj = (json.data ?? {}) as { groups?: Sub2ApiPlazaGroup[] };
+      const groups = Array.isArray(dataObj.groups) ? dataObj.groups : [];
+      const modelNames: string[] = [];
+      let gptMin: number | undefined;
+      let claudeMin: number | undefined;
+      let geminiMin: number | undefined;
+
+      for (const g of groups) {
+        const mult = Number(g.rate_multiplier ?? 0);
+        const plat = String(g.platform || "").toLowerCase();
+        const names = Array.isArray(g.models) ? g.models.map((m) => String(m.name || "")) : [];
+        modelNames.push(...names);
+        if (!Number.isFinite(mult) || mult <= 0) continue;
+        if (plat.includes("openai") || /gpt|codex/i.test(String(g.name || ""))) {
+          gptMin = gptMin === undefined ? mult : Math.min(gptMin, mult);
+        }
+        if (plat.includes("anthropic") || plat.includes("claude") || /claude/i.test(String(g.name || ""))) {
+          claudeMin = claudeMin === undefined ? mult : Math.min(claudeMin, mult);
+        }
+        if (plat.includes("gemini") || plat.includes("google") || /gemini/i.test(String(g.name || ""))) {
+          geminiMin = geminiMin === undefined ? mult : Math.min(geminiMin, mult);
+        }
+      }
+      const detectedModels = extractFlagshipModels(modelNames);
+      const mins = [gptMin, claudeMin, geminiMin].filter((v): v is number => v !== undefined);
+      const detectedCnyPerUsd = mins.length ? Math.max(0.02, round2(Math.min(...mins))) : entry.cnyPerOfficialUsd;
+      return {
+        relayId: entry.id,
+        ok: true,
+        ttftMs: elapsed,
+        statusCode: res.status,
+        checkedAt,
+        detectedModels: detectedModels.length ? detectedModels : entry.models,
+        detectedCnyPerUsd,
+        gptCnyPerUsd: gptMin !== undefined ? Math.max(0.02, round2(gptMin)) : undefined,
+        claudeCnyPerUsd: claudeMin !== undefined ? Math.max(0.02, round2(claudeMin)) : undefined,
+        geminiCnyPerUsd: geminiMin !== undefined ? Math.max(0.02, round2(geminiMin)) : undefined,
+        note: `HTTP 200 (${elapsed}ms) · ${groups.length} 分组公开实价`,
+      };
+    }
+
+    if (entry.protocol === "provider-pricing") {
+      const dataObj = (json.data ?? {}) as { models?: ProviderPricingModel[] };
+      const rows = Array.isArray(dataObj.models) ? dataObj.models.filter((m) => m.enabled !== false) : [];
+      const detectedModels = extractFlagshipModels(rows.map((r) => String(r.model_name || "")));
+      const computeMinRatio = (re: RegExp, refUsdPer1m: number): number | undefined => {
+        const prices = rows
+          .filter((r) => re.test(String(r.model_name || "")) && Number(r.input_price) > 0)
+          .map((r) => Number(r.input_price) / refUsdPer1m);
+        if (!prices.length) return undefined;
+        return Math.max(0.05, round2(Math.min(...prices)));
+      };
+      const gpt = computeMinRatio(/\bgpt[-_.\s]*(6|5)/i, 2.0);
+      const claude = computeMinRatio(/claude[-_.\s]*(sonnet|opus)/i, 3.0);
+      const gemini = computeMinRatio(/gemini[-_.\s]*(4|3|2\.5)/i, 2.5);
+      const mins = [gpt, claude, gemini].filter((v): v is number => v !== undefined);
+      return {
+        relayId: entry.id,
+        ok: true,
+        ttftMs: elapsed,
+        statusCode: res.status,
+        checkedAt,
+        detectedModels: detectedModels.length ? detectedModels : entry.models,
+        detectedCnyPerUsd: mins.length ? Math.min(...mins) : entry.cnyPerOfficialUsd,
+        gptCnyPerUsd: gpt,
+        claudeCnyPerUsd: claude,
+        geminiCnyPerUsd: gemini,
+        note: `HTTP 200 (${elapsed}ms) · ${rows.length} 模型公开人民币价`,
+      };
+    }
+
+    // martllm OpenRouter-like model list
+    const rows = Array.isArray(json.data) ? (json.data as MartLlmModel[]).filter((m) => m.available !== false) : [];
+    const detectedModels = extractFlagshipModels(rows.map((r) => String(r.id || "")));
+    const calcDiscountCny = (re: RegExp): number | undefined => {
+      const ratios: number[] = [];
+      for (const r of rows) {
+        if (!re.test(String(r.id || ""))) continue;
+        const paid = Number(r.pricing?.paid_input_usd ?? 0);
+        const list = Number(r.pricing?.list_input_usd ?? 0);
+        if (paid > 0 && list > 0) ratios.push((paid / list) * 6.7);
+      }
+      if (!ratios.length) return undefined;
+      ratios.sort((a, b) => a - b);
+      return Math.max(0.2, round2(ratios[Math.floor(ratios.length * 0.25)]!));
+    };
+    const gpt = calcDiscountCny(/openai\/gpt|gpt-/i);
+    const claude = calcDiscountCny(/anthropic\/claude|claude-/i);
+    const gemini = calcDiscountCny(/google\/gemini|gemini-/i);
+    const mins = [gpt, claude, gemini].filter((v): v is number => v !== undefined);
+    return {
+      relayId: entry.id,
+      ok: true,
+      ttftMs: elapsed,
+      statusCode: res.status,
+      checkedAt,
+      detectedModels: detectedModels.length ? detectedModels : entry.models,
+      detectedCnyPerUsd: mins.length ? Math.min(...mins) : entry.cnyPerOfficialUsd,
+      gptCnyPerUsd: gpt,
+      claudeCnyPerUsd: claude,
+      geminiCnyPerUsd: gemini,
+      note: `HTTP 200 (${elapsed}ms) · ${rows.length} 模型路由实时价`,
+    };
+  } catch (err) {
+    return {
+      relayId: entry.id,
+      ok: false,
+      ttftMs: Math.max(1, Math.round(performance.now() - start)),
+      statusCode: null,
+      checkedAt,
+      note: err instanceof Error ? err.message : "探活失败",
+    };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/**
+ * Lightweight zero-key health, latency & multi-protocol public pricing probe.
  */
 export async function probeRelayEndpoint(
   entry: RelayRegistryEntry,
-  timeoutMs = 5000,
+  timeoutMs = 6000,
 ): Promise<RelayProbeOutcome> {
   const checkedAt = new Date().toISOString();
   let safeUrl: URL;
@@ -150,6 +317,10 @@ export async function probeRelayEndpoint(
       checkedAt,
       note: err instanceof Error ? err.message : "Invalid probeUrl",
     };
+  }
+
+  if (entry.protocol && entry.protocol !== "new-api") {
+    return probeAlternateRelayProtocol(entry, safeUrl, timeoutMs, checkedAt);
   }
 
   const controller = new AbortController();

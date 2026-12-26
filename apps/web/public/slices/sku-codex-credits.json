@@ -35,19 +35,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-codex-credits-72",
+      "id": "live-cat-mengzeshop-16688-codex-credits-71",
       "skuId": "codex-credits",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -69,19 +69,29 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
@@ -108,14 +118,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
@@ -142,14 +152,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-codex-credits-30",
+      "id": "live-cat-mengzeshop-16688-codex-credits-29",
       "skuId": "codex-credits",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -171,14 +181,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-codex-credits-48",
+      "id": "live-cat-mengzeshop-liandong-codex-credits-47",
       "skuId": "codex-credits",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -200,9 +220,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     }

@@ -35,19 +35,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
@@ -74,9 +79,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         }
       ]
     },
@@ -103,9 +113,43 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-alipay-gemini-ai-ultra-5x-1-0",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/gemini-ultra-5x?sku=30",
+      "title": "正规充值 · Gemini Ultra 5X（20TB）本人号月卡及独享成品号。Gemini 与反重力各享最高",
+      "rawPriceCny": 695,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 695,
+      "usdtPrice": 103.89,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         }
       ]
     },
@@ -132,14 +176,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
@@ -166,18 +215,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
           "label": "独享",
-          "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单凭证",
           "tone": "neutral"
         }
       ]
@@ -205,8 +254,8 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         }
       ]
@@ -234,13 +283,13 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
@@ -268,18 +317,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
           "label": "独享",
-          "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单凭证",
           "tone": "neutral"
         }
       ]
@@ -307,21 +356,26 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     }
   ],
   "officialCny": 668.9,
-  "quotesCount": 9,
-  "inStockCount": 9,
+  "quotesCount": 10,
+  "inStockCount": 10,
   "minLandedCny": 151,
   "medianLandedCny": 722.9,
   "maxLandedCny": 1324,

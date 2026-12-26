@@ -2,10 +2,10 @@
   <img src="./assets/logo.jpg" width="96" height="96" alt="Ferret Logo" style="border-radius: 20px;" />
   <h1>Ferret (雪貂)</h1>
   <p><strong>Ferret out real AI prices &amp; hidden traps.</strong></p>
-  <p>100% MIT-licensed open-source workbench for AI subscription landed pricing, API relay probing, official regional benchmarks, and quota reset monitoring.</p>
+  <p>100% AGPL-3.0 open-source workbench for AI subscription landed pricing, API relay probing, official regional benchmarks, and quota reset monitoring.</p>
 
   <p>
-    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="MIT License" /></a>
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-10B981?style=flat-square" alt="AGPL-3.0 License" /></a>
     <img src="https://img.shields.io/badge/Next.js-15-09090B?style=flat-square&logo=nextdotjs" alt="Next.js 15" />
     <img src="https://img.shields.io/badge/Node.js-22_SQLite-09090B?style=flat-square&logo=nodedotjs" alt="Node 22 SQLite" />
     <img src="https://img.shields.io/badge/MCP-Zero--Key-10B981?style=flat-square" alt="MCP Zero-Key" />
@@ -50,4 +50,4 @@ claude mcp add ferret -- npx -y ferret-price-mcp
 
 ## License
 
-[MIT License](./LICENSE)
+[AGPL-3.0 License](./LICENSE) (Free for open-source & personal self-hosting; commercial license available for closed-source hosted services.)

@@ -35,14 +35,19 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
           "code": "no_password",
           "label": "免交密码",
           "tone": "safe"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
         }
       ]
     },
@@ -69,14 +74,19 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
           "code": "no_password",
           "label": "免交密码",
           "tone": "safe"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
         }
       ]
     },
@@ -132,8 +142,13 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
@@ -195,6 +210,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -224,6 +244,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -252,6 +277,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
         {
           "code": "exclusive",
           "label": "独享",

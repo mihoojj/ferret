@@ -2,10 +2,10 @@
   <img src="./assets/logo.jpg" width="96" height="96" alt="Ferret Logo" style="border-radius: 20px;" />
   <h1>雪貂 · Ferret</h1>
   <p><strong>Ferret out real AI prices &amp; hidden traps.</strong></p>
-  <p>100% MIT 开源的 AI 订阅发卡比价、API 中转实测、官方低价区汇率对照与额度重置监控工作台</p>
+  <p>100% AGPL-3.0 开源的 AI 订阅发卡比价、API 中转实测、官方低价区汇率对照与额度重置监控工作台</p>
 
   <p>
-    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="MIT License" /></a>
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-10B981?style=flat-square" alt="AGPL-3.0 License" /></a>
     <img src="https://img.shields.io/badge/Next.js-15-09090B?style=flat-square&logo=nextdotjs" alt="Next.js 15" />
     <img src="https://img.shields.io/badge/Node.js-22_SQLite-09090B?style=flat-square&logo=nodedotjs" alt="Node 22 SQLite" />
     <img src="https://img.shields.io/badge/MCP-Zero--Key-10B981?style=flat-square" alt="MCP Zero-Key" />
@@ -150,4 +150,4 @@ ferret/
 
 ## 开源协议
 
-本项目 100% 原创代码，基于 [MIT License](./LICENSE) 开源。
+本项目 100% 原创代码，基于 [AGPL-3.0 License](./LICENSE) 开源（个人学习与开源自托管完全免费；如需闭源商业托管，请通过 GitHub 联系获取商业授权）。

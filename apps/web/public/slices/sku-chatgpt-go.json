@@ -8,12 +8,12 @@
   "shortName": "Go 轻享月付",
   "subtitle": "OpenAI 推出的入门轻享订阅档位，适合日常对话与轻度生图",
   "officialUsd": 8,
-  "lowRegionNote": "印度区 INR 399",
+  "lowRegionNote": "埃及 EGP 193 (省 55%)",
   "resetPlatformRef": "codex",
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-49",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-48",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -35,14 +35,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-50",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-49",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -64,18 +69,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         },
         {
           "code": "receipt",
-          "label": "带账单凭证",
+          "label": "带账单",
           "tone": "neutral"
         }
       ]
@@ -103,13 +108,23 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
@@ -137,19 +152,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-go-41",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-go-40",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -171,19 +191,53 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-alipay-chatgpt-go-4-0",
+      "skuId": "chatgpt-go",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/chatgpt-go?sku=11",
+      "title": "正规卡充 · ChatGPT Go 个人账号正规卡充月卡，适合轻度问答与写作。支持支付宝、微信付款，订阅期内质",
+      "rawPriceCny": 38,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 38,
+      "usdtPrice": 5.68,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     }
   ],
   "officialCny": 53.5,
-  "quotesCount": 5,
-  "inStockCount": 5,
+  "quotesCount": 6,
+  "inStockCount": 6,
   "minLandedCny": 31.4,
-  "medianLandedCny": 34.2,
-  "maxLandedCny": 37.3,
+  "medianLandedCny": 34.7,
+  "maxLandedCny": 38,
   "minSafeLandedCny": 31.4,
   "priceHistory30d": [
     {
@@ -364,7 +418,7 @@
       "date": "2026-12-26",
       "minCny": 31.4,
       "safeMinCny": 31.4,
-      "medianCny": 34.2
+      "medianCny": 34.7
     }
   ]
 }

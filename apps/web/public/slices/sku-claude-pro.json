@@ -8,13 +8,13 @@
   "shortName": "Claude Pro 直充",
   "subtitle": "Sonnet / Opus 主力编码与写作，支持 Claude Code 基础额度",
   "officialUsd": 20,
-  "lowRegionNote": "土耳其区 ¥131.8",
+  "lowRegionNote": "巴基斯坦 PKR 4,900 (省 12%)",
   "resetPlatformRef": "claude",
   "billingCycle": "月付",
   "badge": "推荐",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-claude-pro-406",
+      "id": "live-cat-mengzeshop-16688-claude-pro-407",
       "skuId": "claude-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 19.9,
       "usdtPrice": 2.97,
-      "stock": 5,
+      "stock": 13,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保6小时",
@@ -36,14 +36,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "receipt",
-          "label": "带账单凭证",
-          "tone": "neutral"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
         }
       ]
     },
@@ -70,14 +70,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -104,9 +109,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -133,9 +148,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ]
     },
@@ -162,8 +187,8 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         }
       ]

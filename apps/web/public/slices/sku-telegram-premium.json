@@ -33,14 +33,14 @@
       "isAnomalyLow": false,
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
           "code": "no_password",
           "label": "免交密码",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         }
       ],
       "dataOrigin": "demo"

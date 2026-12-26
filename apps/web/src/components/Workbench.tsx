@@ -37,6 +37,8 @@ interface WorkbenchProps {
   skus: SkuItem[];
   relays: RelayProvider[];
   regions: OfficialRegionOffer[];
+  initialChannel?: TopChannelKey;
+  initialSkuId?: string;
 }
 
 function isBrandChannel(
@@ -52,16 +54,43 @@ function isBrandChannel(
   );
 }
 
-export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
+function channelToPath(ch: TopChannelKey): string {
+  if (ch === "relays") return "/relays";
+  if (ch === "regions") return "/official-prices";
+  if (ch === "resets") return "/resets";
+  return `/c/${ch}`;
+}
+
+export function Workbench({
+  summary,
+  skus,
+  relays,
+  regions,
+  initialChannel = "gpt",
+  initialSkuId,
+}: WorkbenchProps) {
+  const defaultSku =
+    (initialSkuId ? skus.find((s) => s.id === initialSkuId) : undefined) ??
+    (isBrandChannel(initialChannel)
+      ? skus.find((s) => s.categoryGroup === initialChannel)
+      : undefined) ??
+    skus[0]!;
+
   const [theme, setTheme] = useState<"dark" | "light">("dark");
-  const [channel, setChannel] = useState<TopChannelKey>("gpt");
-  const [activeSkuId, setActiveSkuId] = useState<string>(skus[0]?.id ?? "chatgpt-plus");
+  const [channel, setChannel] = useState<TopChannelKey>(initialChannel);
+  const [activeSkuId, setActiveSkuId] = useState<string>(defaultSku.id);
   const [resetPlatform, setResetPlatform] = useState<ResetPlatformKey>("codex");
   const [currency, setCurrency] = useState<"CNY" | "USDT">("CNY");
   const [compareItems, setCompareItems] = useState<PinnedCompareItem[]>([]);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [submitOpen, setSubmitOpen] = useState(false);
+
+  const pushPath = (nextPath: string) => {
+    if (typeof window !== "undefined" && window.location.pathname !== nextPath) {
+      window.history.pushState(null, "", nextPath);
+    }
+  };
 
   useEffect(() => {
     const saved = window.localStorage.getItem("ferret_theme");
@@ -70,6 +99,39 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
       document.documentElement.setAttribute("data-theme", saved);
     }
   }, []);
+
+  useEffect(() => {
+    const onPopState = () => {
+      const p = window.location.pathname;
+      if (p === "/relays") {
+        setChannel("relays");
+      } else if (p === "/official-prices") {
+        setChannel("regions");
+      } else if (p === "/resets") {
+        setChannel("resets");
+      } else if (p.startsWith("/c/")) {
+        const ch = p.slice(3) as TopChannelKey;
+        if (isBrandChannel(ch)) {
+          setChannel(ch);
+          const first = skus.find((s) => s.categoryGroup === ch);
+          if (first) setActiveSkuId(first.id);
+        }
+      } else if (p.startsWith("/sku/")) {
+        const id = p.slice(5);
+        const found = skus.find((s) => s.id === id);
+        if (found) {
+          const ch = found.categoryGroup === "creative" ? "infra" : found.categoryGroup;
+          setChannel(ch);
+          setActiveSkuId(found.id);
+        }
+      } else {
+        setChannel("gpt");
+        if (skus[0]) setActiveSkuId(skus[0].id);
+      }
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, [skus]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -96,6 +158,17 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
     if (isBrandChannel(next)) {
       const firstMatch = skus.find((s) => s.categoryGroup === next);
       if (firstMatch) setActiveSkuId(firstMatch.id);
+    }
+    pushPath(channelToPath(next));
+  };
+
+  const handleSelectSku = (skuId: string) => {
+    const target = skus.find((s) => s.id === skuId);
+    if (target) {
+      const ch = target.categoryGroup === "creative" ? "infra" : target.categoryGroup;
+      setChannel(ch);
+      setActiveSkuId(target.id);
+      pushPath(`/sku/${target.id}`);
     }
   };
 
@@ -131,12 +204,7 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
   };
 
   const jumpToSku = (skuId: string) => {
-    const target = skus.find((s) => s.id === skuId);
-    if (target) {
-      const ch = target.categoryGroup === "creative" ? "coding" : target.categoryGroup;
-      setChannel(ch);
-      setActiveSkuId(target.id);
-    }
+    handleSelectSku(skuId);
     const el = document.getElementById("workbench");
     el?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
@@ -144,6 +212,7 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
   const jumpToReset = (plat: ResetPlatformKey) => {
     setResetPlatform(plat);
     setChannel("resets");
+    pushPath("/resets");
     const el = document.getElementById("workbench");
     el?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
@@ -167,11 +236,11 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
         onOpenResets={() => jumpToReset("codex")}
       />
 
-      {/* Exact v3 Full-Width Workspace (1560px, NO duplicate channel strip!) */}
+      {/* Exact v3 Full-Width Workspace (1560px) */}
       <main id="workbench" className="mx-auto w-full max-w-[1560px] flex-1 px-4 pt-5 pb-10 sm:px-6 lg:px-8">
         {isBrandChannel(channel) ? (
           <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[232px_minmax(0,1fr)]">
-            {/* Exact v3 Left Sticky SKU Tree */}
+            {/* Left Sticky SKU Tree with SEO-crawlable <a> links + instant client switch */}
             <aside
               aria-label="当前品牌规格列表"
               className="no-scrollbar rounded-xl border px-2.5 py-3 lg:sticky lg:top-[106px] lg:max-h-[calc(100vh-124px)] lg:overflow-y-auto"
@@ -200,10 +269,13 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
                       {items.map((item) => {
                         const selected = item.id === activeSku.id;
                         return (
-                          <button
+                          <a
                             key={item.id}
-                            type="button"
-                            onClick={() => setActiveSkuId(item.id)}
+                            href={`/sku/${item.id}`}
+                            onClick={(e) => {
+                              e.preventDefault();
+                              handleSelectSku(item.id);
+                            }}
                             className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-[7px] border px-2.5 py-2 text-left text-[13.5px] transition-colors"
                             style={
                               selected
@@ -235,7 +307,7 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
                             >
                               ¥{item.minLandedCny.toFixed(1)}
                             </span>
-                          </button>
+                          </a>
                         );
                       })}
                     </div>
@@ -244,21 +316,28 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
               </div>
             </aside>
 
-            {/* Right Quote Pane */}
+            {/* Right Quote Pane + Bottom Decision Deck */}
             <QuoteTable
               sku={activeSku}
+              allSkus={skus}
+              regions={regions}
+              fxUsdCny={summary.fxUsdCny}
               currency={currency}
               onChangeCurrency={setCurrency}
               compareIds={compareIds}
               onToggleCompare={handleToggleCompare}
+              onSelectSku={jumpToSku}
               onJumpReset={jumpToReset}
+              onOpenRelays={() => handleSelectChannel("relays")}
               onOpenSubmit={() => setSubmitOpen(true)}
             />
           </div>
         ) : null}
 
         {channel === "relays" ? <RelayTable relays={relays} /> : null}
-        {channel === "regions" ? <OfficialRegions regions={regions} /> : null}
+        {channel === "regions" ? (
+          <OfficialRegions regions={regions} skus={skus} onSelectSku={jumpToSku} />
+        ) : null}
         {channel === "resets" ? <ResetMonitorPanel initialPlatform={resetPlatform} /> : null}
       </main>
 
@@ -284,7 +363,7 @@ export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
         skus={skus}
         relays={relays}
         onPickSku={jumpToSku}
-        onOpenRelays={() => setChannel("relays")}
+        onOpenRelays={() => handleSelectChannel("relays")}
         onOpenResets={() => jumpToReset("codex")}
       />
 

@@ -34,14 +34,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        },
-        {
           "code": "first_login_only",
           "label": "仅保首登",
           "tone": "warn"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
         }
       ]
     }

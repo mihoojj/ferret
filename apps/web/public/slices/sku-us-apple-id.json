@@ -34,13 +34,23 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "reg_us",
+          "label": "美区",
           "tone": "neutral"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ]

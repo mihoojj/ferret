@@ -8,7 +8,7 @@
   "shortName": "Pro 200 刀档",
   "subtitle": "深度推理、Codex 最高限额与无限常规对话",
   "officialUsd": 200,
-  "lowRegionNote": "美区直充 ¥1448",
+  "lowRegionNote": "菲区 PHP 8,920 (省 30%)",
   "resetPlatformRef": "codex",
   "billingCycle": "月付",
   "quotes": [
@@ -35,9 +35,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -54,7 +69,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1067.3,
       "usdtPrice": 159.54,
-      "stock": 289,
+      "stock": 285,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -64,53 +79,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
     },
     {
       "id": "live-cat-mengzeshop-16688-chatgpt-pro-25",
-      "skuId": "chatgpt-pro",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G16914267",
-      "title": "Pro 20x 200刀会员 官充 月卡【质保订阅30天】可开票",
-      "rawPriceCny": 1068,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1089.4,
-      "usdtPrice": 162.84,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单凭证",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-26",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -132,19 +113,107 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-42",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-26",
+      "skuId": "chatgpt-pro",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G62062728",
+      "title": "【官方正价卡充】Pro200 20X旗舰月卡/24H全自动直充个人号/质保30天/可开票",
+      "rawPriceCny": 1074,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1095.5,
+      "usdtPrice": 163.75,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-alipay-chatgpt-pro-6-0",
+      "skuId": "chatgpt-pro",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/chatgpt-pro-200?sku=15",
+      "title": "正规卡充 · ChatGPT Pro 200（200 美元档）个人账号月卡直充，含正规卡充、美区卡充与 iOS",
+      "rawPriceCny": 1150,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1150,
+      "usdtPrice": 171.9,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-41",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -166,9 +235,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -195,14 +274,29 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-47",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-46",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -224,19 +318,114 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-ld-oachong-chatgpt-pro-2-0",
+      "skuId": "chatgpt-pro",
+      "merchantId": "oachong",
+      "merchantName": "欧安AI充值",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4100,
+      "merchantUrl": "https://oachong.com/order/",
+      "title": "ChatGPT Pro 200 代充 1个月 · 开通到自己账号，支付宝/微信付款，开通不成功全额退款",
+      "rawPriceCny": 1499,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1499,
+      "usdtPrice": 224.07,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-ld-gpt-alipay-chatgpt-pro-7-0",
+      "skuId": "chatgpt-pro",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/chatgpt-pro-500?sku=18",
+      "title": "正规卡充 · ChatGPT Pro 500（500 美元顶配）个人账号月卡直充，含正规卡充、美区卡充与 iO",
+      "rawPriceCny": 3250,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 3250,
+      "usdtPrice": 485.8,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-oachong-chatgpt-pro-3-0",
+      "skuId": "chatgpt-pro",
+      "merchantId": "oachong",
+      "merchantName": "欧安AI充值",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4100,
+      "merchantUrl": "https://oachong.com/order/",
+      "title": "ChatGPT Pro 500 代充 1个月 · 开通到自己账号，支付宝/微信付款，开通不成功全额退款",
+      "rawPriceCny": 3799,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 3799,
+      "usdtPrice": 567.86,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 7,
-  "inStockCount": 7,
+  "quotesCount": 11,
+  "inStockCount": 11,
   "minLandedCny": 1038.4,
-  "medianLandedCny": 1095.5,
-  "maxLandedCny": 1296.7,
+  "medianLandedCny": 1275,
+  "maxLandedCny": 3799,
   "minSafeLandedCny": 1038.4,
   "priceHistory30d": [
     {
@@ -417,7 +606,7 @@
       "date": "2026-12-26",
       "minCny": 1038.4,
       "safeMinCny": 1038.4,
-      "medianCny": 1095.5
+      "medianCny": 1275
     }
   ]
 }

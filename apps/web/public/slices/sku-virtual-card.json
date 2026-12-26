@@ -31,7 +31,13 @@
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
-      "tags": [],
+      "tags": [
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
       "dataOrigin": "demo"
     }
   ],

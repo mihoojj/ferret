@@ -31,12 +31,18 @@
       "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-67",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-66",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -48,18 +54,39 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 59.7,
       "usdtPrice": 8.92,
-      "stock": 12,
+      "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保28天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_25d",
+          "label": "质保25天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-70",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-69",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -71,7 +98,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 70.1,
       "usdtPrice": 10.48,
-      "stock": 17,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保25天",
@@ -81,24 +108,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
+          "code": "dual_warranty",
           "label": "满月全保",
           "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单凭证",
-          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-37",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-36",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -120,24 +147,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单凭证",
-          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-39",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-38",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -159,30 +186,69 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-alipay-chatgpt-plus-account-3-0",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/chatgpt-plus?sku=6",
+      "title": "菲区卡充 · 月卡 · ChatGPT Plus 个人账号代充（菲区/美区/iOS 月卡、iOS 年卡）与独享成品号。支",
+      "rawPriceCny": 128,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 128,
+      "usdtPrice": 19.13,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ]
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 5,
-  "inStockCount": 5,
+  "quotesCount": 6,
+  "inStockCount": 6,
   "minLandedCny": 56.1,
-  "medianLandedCny": 70.1,
-  "maxLandedCny": 101,
-  "minSafeLandedCny": 56.1,
+  "medianLandedCny": 99.8,
+  "maxLandedCny": 128,
+  "minSafeLandedCny": 70.1,
   "priceHistory30d": [
     {
       "date": "2026-11-27",
@@ -361,8 +427,8 @@
     {
       "date": "2026-12-26",
       "minCny": 56.1,
-      "safeMinCny": 56.1,
-      "medianCny": 70.1
+      "safeMinCny": 70.1,
+      "medianCny": 99.8
     }
   ]
 }

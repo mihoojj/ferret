@@ -33,7 +33,7 @@
       "isAnomalyLow": false,
       "tags": [
         {
-          "code": "full_warranty",
+          "code": "dual_warranty",
           "label": "满月全保",
           "tone": "safe"
         },
@@ -43,9 +43,14 @@
           "tone": "safe"
         },
         {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
           "code": "renewable",
-          "label": "可原号续费",
-          "tone": "safe"
+          "label": "支持续费",
+          "tone": "neutral"
         }
       ],
       "dataOrigin": "demo"

@@ -8,7 +8,7 @@
   "shortName": "Plus 月付直充",
   "subtitle": "给你自己的账号充值 1 个月，聊天记录完整保留",
   "officialUsd": 20,
-  "lowRegionNote": "土耳其区 ¥101.4",
+  "lowRegionNote": "菲区 PHP 982 (省 23%)",
   "resetPlatformRef": "codex",
   "billingCycle": "月付",
   "badge": "最热",
@@ -36,9 +36,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -55,7 +70,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 117.9,
       "usdtPrice": 17.62,
-      "stock": 32,
+      "stock": 29,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -65,14 +80,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "renewable",
-          "label": "可原号续费",
-          "tone": "safe"
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
         }
       ]
     },
@@ -89,7 +109,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 118.4,
       "usdtPrice": 17.7,
-      "stock": 41,
+      "stock": 34,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -99,19 +119,29 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-73",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-72",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -123,7 +153,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 118.9,
       "usdtPrice": 17.77,
-      "stock": 53,
+      "stock": 47,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -133,9 +163,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
         }
       ]
     },
@@ -162,13 +197,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ]
@@ -196,14 +236,24 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-40",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-39",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -225,13 +275,28 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
           "code": "receipt",
-          "label": "带账单凭证",
+          "label": "带账单",
           "tone": "neutral"
         }
       ]
@@ -253,6 +318,35 @@
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-oachong-chatgpt-plus-0-0",
+      "skuId": "chatgpt-plus",
+      "merchantId": "oachong",
+      "merchantName": "欧安AI充值",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4100,
+      "merchantUrl": "https://oachong.com/order/",
+      "title": "ChatGPT Plus 代充 1个月 · 开通到自己账号，支付宝/微信付款，开通不成功全额退款",
+      "rawPriceCny": 139,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 139,
+      "usdtPrice": 20.78,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
@@ -282,23 +376,33 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
         }
       ]
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 9,
-  "inStockCount": 9,
+  "quotesCount": 10,
+  "inStockCount": 10,
   "minLandedCny": 115.3,
-  "medianLandedCny": 121.1,
+  "medianLandedCny": 128.5,
   "maxLandedCny": 1313.8,
   "minSafeLandedCny": 115.3,
   "priceHistory30d": [
@@ -480,7 +584,7 @@
       "date": "2026-12-26",
       "minCny": 115.3,
       "safeMinCny": 115.3,
-      "medianCny": 121.1
+      "medianCny": 128.5
     }
   ]
 }

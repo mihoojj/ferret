@@ -8,10 +8,39 @@
   "shortName": "AI Ultra / 反重力",
   "subtitle": "高配 Antigravity 额度、Veo 视频与最高推理配额",
   "officialUsd": 249.99,
-  "lowRegionNote": "美区直充 ¥1810",
+  "lowRegionNote": "玻利维亚 BOB 1,400 (省 40%)",
   "resetPlatformRef": "antigravity",
   "billingCycle": "月付",
   "quotes": [
+    {
+      "id": "live-ld-gpt-alipay-gemini-ai-ultra-2-0",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/gemini-ultra-20x?sku=32",
+      "title": "正规充值 · Gemini Ultra 20X（30TB）本人号月卡及独享成品号。Gemini 与反重力各享最",
+      "rawPriceCny": 1398,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1398,
+      "usdtPrice": 208.97,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ]
+    },
     {
       "id": "live-bgj-aisourceshop-gemini-ai-ultra-1000003",
       "skuId": "gemini-ai-ultra",
@@ -35,9 +64,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -54,7 +93,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1445.3,
       "usdtPrice": 216.04,
-      "stock": 4,
+      "stock": 14,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -64,8 +103,8 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         }
       ]
@@ -93,18 +132,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
           "label": "独享",
-          "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单凭证",
           "tone": "neutral"
         }
       ]
@@ -132,18 +171,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
           "label": "独享",
-          "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单凭证",
           "tone": "neutral"
         }
       ]
@@ -169,7 +208,18 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        }
+      ]
     },
     {
       "id": "live-cat-mengzeshop-16688-gemini-ai-ultra-197",
@@ -194,9 +244,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -221,16 +276,27 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ]
     }
   ],
   "officialCny": 1672.4,
-  "quotesCount": 7,
-  "inStockCount": 7,
-  "minLandedCny": 1415.8,
+  "quotesCount": 8,
+  "inStockCount": 8,
+  "minLandedCny": 1398,
   "medianLandedCny": 1499.4,
   "maxLandedCny": 1522.9,
-  "minSafeLandedCny": 1415.8,
+  "minSafeLandedCny": 1398,
   "priceHistory30d": [
     {
       "date": "2026-11-27",
@@ -408,8 +474,8 @@
     },
     {
       "date": "2026-12-26",
-      "minCny": 1415.8,
-      "safeMinCny": 1415.8,
+      "minCny": 1398,
+      "safeMinCny": 1398,
       "medianCny": 1499.4
     }
   ]

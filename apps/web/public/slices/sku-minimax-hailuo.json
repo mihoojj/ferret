@@ -30,13 +30,18 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
         }
       ]
     },
@@ -61,7 +66,18 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ]
     },
     {
       "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-2",
@@ -84,7 +100,18 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ]
     }
   ],
   "officialCny": 66.9,
@@ -93,7 +120,7 @@
   "minLandedCny": 26.5,
   "medianLandedCny": 38.8,
   "maxLandedCny": 63.2,
-  "minSafeLandedCny": 38.8,
+  "minSafeLandedCny": 26.5,
   "priceHistory30d": [
     {
       "date": "2026-11-27",
@@ -272,7 +299,7 @@
     {
       "date": "2026-12-26",
       "minCny": 26.5,
-      "safeMinCny": 38.8,
+      "safeMinCny": 26.5,
       "medianCny": 38.8
     }
   ]

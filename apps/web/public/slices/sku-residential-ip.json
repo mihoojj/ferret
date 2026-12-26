@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1.6,
       "usdtPrice": 0.24,
-      "stock": 36,
+      "stock": 34,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保3小时",
@@ -34,14 +34,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
         }
       ]
     },

@@ -12,7 +12,7 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-312",
+      "id": "live-cat-mengzeshop-16688-muse-account-311",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 1063,
+      "stock": 1053,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "售后见详情",
@@ -34,14 +34,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
@@ -58,7 +58,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.2,
       "usdtPrice": 0.03,
-      "stock": 3787,
+      "stock": 3661,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(1小时)",
@@ -68,14 +68,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
         }
       ]
     },
@@ -92,7 +92,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.3,
       "usdtPrice": 0.04,
-      "stock": 2649,
+      "stock": 1983,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -102,14 +102,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
         }
       ]
     },
@@ -126,7 +126,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.3,
       "usdtPrice": 0.04,
-      "stock": 5829,
+      "stock": 5824,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -136,14 +136,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
         }
       ]
     },
@@ -177,7 +177,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-284",
+      "id": "live-cat-mengzeshop-liandong-muse-account-283",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -189,7 +189,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.9,
       "usdtPrice": 0.13,
-      "stock": 161,
+      "stock": 160,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -228,9 +228,9 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
@@ -257,9 +257,9 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     }

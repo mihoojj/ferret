@@ -12,7 +12,7 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-439",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-441",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 947,
+      "stock": 931,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -53,7 +53,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.6,
       "usdtPrice": 0.09,
-      "stock": 638,
+      "stock": 636,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -63,14 +63,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
@@ -87,7 +87,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.6,
       "usdtPrice": 0.09,
-      "stock": 968,
+      "stock": 963,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-438",
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-440",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -126,14 +126,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
@@ -150,7 +150,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 2.8,
       "usdtPrice": 0.42,
-      "stock": 31,
+      "stock": 30,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -206,9 +206,9 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ]
     },
@@ -235,13 +235,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "auto_deliver",
+          "label": "自动发货",
           "tone": "neutral"
         },
         {
-          "code": "receipt",
-          "label": "带账单凭证",
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ]

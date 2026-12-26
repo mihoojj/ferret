@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T16:10:20.304Z",
+  "generatedAt": "2026-12-26T16:55:33.910Z",
   "fxUsdCny": 6.69,
-  "merchantCount": 8,
+  "merchantCount": 10,
   "skuCount": 62,
-  "relayCount": 6,
+  "relayCount": 10,
   "verifiedMinutesAgo": 2,
   "marquee": [
     {
@@ -84,7 +84,7 @@
       "label": "Antigravity Ultra",
       "sublabel": "Google",
       "targetSkuId": "gemini-ai-ultra",
-      "minPriceCny": 1415.8
+      "minPriceCny": 1398
     }
   ],
   "skus": [
@@ -98,15 +98,15 @@
       "shortName": "Plus 月付直充",
       "subtitle": "给你自己的账号充值 1 个月，聊天记录完整保留",
       "officialUsd": 20,
-      "lowRegionNote": "土耳其区 ¥101.4",
+      "lowRegionNote": "菲区 PHP 982 (省 23%)",
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "badge": "最热",
       "officialCny": 133.8,
-      "quotesCount": 9,
-      "inStockCount": 9,
+      "quotesCount": 10,
+      "inStockCount": 10,
       "minLandedCny": 115.3,
-      "medianLandedCny": 121.1,
+      "medianLandedCny": 128.5,
       "maxLandedCny": 1313.8,
       "minSafeLandedCny": 115.3,
       "priceHistory30d": [
@@ -288,7 +288,7 @@
           "date": "2026-12-26",
           "minCny": 115.3,
           "safeMinCny": 115.3,
-          "medianCny": 121.1
+          "medianCny": 128.5
         }
       ]
     },
@@ -302,15 +302,15 @@
       "shortName": "Pro 200 刀档",
       "subtitle": "深度推理、Codex 最高限额与无限常规对话",
       "officialUsd": 200,
-      "lowRegionNote": "美区直充 ¥1448",
+      "lowRegionNote": "菲区 PHP 8,920 (省 30%)",
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 1338,
-      "quotesCount": 7,
-      "inStockCount": 7,
+      "quotesCount": 11,
+      "inStockCount": 11,
       "minLandedCny": 1038.4,
-      "medianLandedCny": 1095.5,
-      "maxLandedCny": 1296.7,
+      "medianLandedCny": 1275,
+      "maxLandedCny": 3799,
       "minSafeLandedCny": 1038.4,
       "priceHistory30d": [
         {
@@ -491,7 +491,7 @@
           "date": "2026-12-26",
           "minCny": 1038.4,
           "safeMinCny": 1038.4,
-          "medianCny": 1095.5
+          "medianCny": 1275
         }
       ]
     },
@@ -708,7 +708,7 @@
       "shortName": "Claude Pro 直充",
       "subtitle": "Sonnet / Opus 主力编码与写作，支持 Claude Code 基础额度",
       "officialUsd": 20,
-      "lowRegionNote": "土耳其区 ¥131.8",
+      "lowRegionNote": "巴基斯坦 PKR 4,900 (省 12%)",
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "badge": "推荐",
@@ -912,15 +912,15 @@
       "shortName": "Max 5x ($100)",
       "subtitle": "重度开发者首选，5 倍 Claude Code 与长上下文限额",
       "officialUsd": 100,
-      "lowRegionNote": "美区直充 ¥724",
+      "lowRegionNote": "新西兰 NZD 174 (省 2%)",
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "badge": "开发者",
       "officialCny": 669,
-      "quotesCount": 5,
-      "inStockCount": 5,
+      "quotesCount": 6,
+      "inStockCount": 6,
       "minLandedCny": 375.4,
-      "medianLandedCny": 836.1,
+      "medianLandedCny": 920,
       "maxLandedCny": 1056.7,
       "minSafeLandedCny": 773.2,
       "priceHistory30d": [
@@ -1102,7 +1102,7 @@
           "date": "2026-12-26",
           "minCny": 375.4,
           "safeMinCny": 773.2,
-          "medianCny": 836.1
+          "medianCny": 920
         }
       ]
     },
@@ -1116,12 +1116,12 @@
       "shortName": "Max 20x ($200)",
       "subtitle": "全天候高频 Claude Code / Opus 并发工作流",
       "officialUsd": 200,
-      "lowRegionNote": "美区直充 ¥1448",
+      "lowRegionNote": "新西兰 NZD 348 (省 2%)",
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "officialCny": 1338,
-      "quotesCount": 6,
-      "inStockCount": 6,
+      "quotesCount": 7,
+      "inStockCount": 7,
       "minLandedCny": 1497.4,
       "medianLandedCny": 1849.6,
       "maxLandedCny": 2368.4,
@@ -1319,7 +1319,7 @@
       "shortName": "AI Pro 个人/家庭",
       "subtitle": "含 Gemini 2.5 Pro、NotebookLM Plus 与 2TB 云盘",
       "officialUsd": 19.99,
-      "lowRegionNote": "印尼区 ¥138.2",
+      "lowRegionNote": "玻利维亚 BOB 140 (省 40%)",
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.7,
@@ -1522,16 +1522,16 @@
       "shortName": "AI Ultra / 反重力",
       "subtitle": "高配 Antigravity 额度、Veo 视频与最高推理配额",
       "officialUsd": 249.99,
-      "lowRegionNote": "美区直充 ¥1810",
+      "lowRegionNote": "玻利维亚 BOB 1,400 (省 40%)",
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 1672.4,
-      "quotesCount": 7,
-      "inStockCount": 7,
-      "minLandedCny": 1415.8,
+      "quotesCount": 8,
+      "inStockCount": 8,
+      "minLandedCny": 1398,
       "medianLandedCny": 1499.4,
       "maxLandedCny": 1522.9,
-      "minSafeLandedCny": 1415.8,
+      "minSafeLandedCny": 1398,
       "priceHistory30d": [
         {
           "date": "2026-11-27",
@@ -1709,8 +1709,8 @@
         },
         {
           "date": "2026-12-26",
-          "minCny": 1415.8,
-          "safeMinCny": 1415.8,
+          "minCny": 1398,
+          "safeMinCny": 1398,
           "medianCny": 1499.4
         }
       ]
@@ -2332,7 +2332,7 @@
       "shortName": "SuperGrok 月付",
       "subtitle": "完整 Grok 深度思考、实时 X 检索与图像生成",
       "officialUsd": 30,
-      "lowRegionNote": "巴西区 ¥184.5",
+      "lowRegionNote": "美区官方 $30/月",
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 200.7,
@@ -2939,15 +2939,15 @@
       "shortName": "Go 轻享月付",
       "subtitle": "OpenAI 推出的入门轻享订阅档位，适合日常对话与轻度生图",
       "officialUsd": 8,
-      "lowRegionNote": "印度区 INR 399",
+      "lowRegionNote": "埃及 EGP 193 (省 55%)",
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 53.5,
-      "quotesCount": 5,
-      "inStockCount": 5,
+      "quotesCount": 6,
+      "inStockCount": 6,
       "minLandedCny": 31.4,
-      "medianLandedCny": 34.2,
-      "maxLandedCny": 37.3,
+      "medianLandedCny": 34.7,
+      "maxLandedCny": 38,
       "minSafeLandedCny": 31.4,
       "priceHistory30d": [
         {
@@ -3128,7 +3128,7 @@
           "date": "2026-12-26",
           "minCny": 31.4,
           "safeMinCny": 31.4,
-          "medianCny": 34.2
+          "medianCny": 34.7
         }
       ]
     },
@@ -4562,12 +4562,12 @@
       "lowRegionNote": "官方年付 $8/月",
       "billingCycle": "月付",
       "officialCny": 66.9,
-      "quotesCount": 2,
-      "inStockCount": 2,
-      "minLandedCny": 110.2,
-      "medianLandedCny": 202,
+      "quotesCount": 3,
+      "inStockCount": 3,
+      "minLandedCny": 69.4,
+      "medianLandedCny": 110.2,
       "maxLandedCny": 202,
-      "minSafeLandedCny": 202,
+      "minSafeLandedCny": 110.2,
       "priceHistory30d": [
         {
           "date": "2026-11-27",
@@ -4745,9 +4745,9 @@
         },
         {
           "date": "2026-12-26",
-          "minCny": 110.2,
-          "safeMinCny": 202,
-          "medianCny": 202
+          "minCny": 69.4,
+          "safeMinCny": 110.2,
+          "medianCny": 110.2
         }
       ]
     },
@@ -5372,12 +5372,12 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 5,
-      "inStockCount": 5,
+      "quotesCount": 6,
+      "inStockCount": 6,
       "minLandedCny": 56.1,
-      "medianLandedCny": 70.1,
-      "maxLandedCny": 101,
-      "minSafeLandedCny": 56.1,
+      "medianLandedCny": 99.8,
+      "maxLandedCny": 128,
+      "minSafeLandedCny": 70.1,
       "priceHistory30d": [
         {
           "date": "2026-11-27",
@@ -5556,8 +5556,8 @@
         {
           "date": "2026-12-26",
           "minCny": 56.1,
-          "safeMinCny": 56.1,
-          "medianCny": 70.1
+          "safeMinCny": 70.1,
+          "medianCny": 99.8
         }
       ]
     },
@@ -5981,11 +5981,11 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 669,
-      "quotesCount": 8,
-      "inStockCount": 8,
+      "quotesCount": 10,
+      "inStockCount": 10,
       "minLandedCny": 630.4,
-      "medianLandedCny": 661,
-      "maxLandedCny": 673.2,
+      "medianLandedCny": 666.1,
+      "maxLandedCny": 699,
       "minSafeLandedCny": 630.4,
       "priceHistory30d": [
         {
@@ -6166,7 +6166,7 @@
           "date": "2026-12-26",
           "minCny": 630.4,
           "safeMinCny": 630.4,
-          "medianCny": 661
+          "medianCny": 666.1
         }
       ]
     },
@@ -6995,8 +6995,8 @@
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 6,
-      "inStockCount": 6,
+      "quotesCount": 7,
+      "inStockCount": 7,
       "minLandedCny": 2.2,
       "medianLandedCny": 5.1,
       "maxLandedCny": 285.6,
@@ -8010,10 +8010,10 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.7,
-      "quotesCount": 2,
-      "inStockCount": 2,
+      "quotesCount": 3,
+      "inStockCount": 3,
       "minLandedCny": 107,
-      "medianLandedCny": 140.3,
+      "medianLandedCny": 128,
       "maxLandedCny": 140.3,
       "minSafeLandedCny": 107,
       "priceHistory30d": [
@@ -8195,7 +8195,7 @@
           "date": "2026-12-26",
           "minCny": 107,
           "safeMinCny": 107,
-          "medianCny": 140.3
+          "medianCny": 128
         }
       ]
     },
@@ -8213,8 +8213,8 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 668.9,
-      "quotesCount": 9,
-      "inStockCount": 9,
+      "quotesCount": 10,
+      "inStockCount": 10,
       "minLandedCny": 151,
       "medianLandedCny": 722.9,
       "maxLandedCny": 1324,
@@ -10848,7 +10848,7 @@
       "minLandedCny": 26.5,
       "medianLandedCny": 38.8,
       "maxLandedCny": 63.2,
-      "minSafeLandedCny": 38.8,
+      "minSafeLandedCny": 26.5,
       "priceHistory30d": [
         {
           "date": "2026-11-27",
@@ -11027,7 +11027,7 @@
         {
           "date": "2026-12-26",
           "minCny": 26.5,
-          "safeMinCny": 38.8,
+          "safeMinCny": 26.5,
           "medianCny": 38.8
         }
       ]

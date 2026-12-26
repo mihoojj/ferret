@@ -40,43 +40,79 @@ export function analyzeQuotePitfalls(params: {
   const tags: PitfallTag[] = [];
   const lower = title.toLowerCase();
 
-  const firstLoginOnly = /仅保首登|首登质保|临时通道|不保售后|首登即止|不质保封号|不包封号/.test(title);
+  const firstLoginOnly = /仅保首登|首登质保|临时通道|不保售后|首登即止/.test(title);
+  const noBanWarranty = /不质保封号|不包封号|封号不保/.test(title);
+  const existingSubOnly = /限老号续费|订阅期间续费|当前是free不行|仅限老号|老号专充/.test(title);
   const requiresPassword = /需交密码|需发邮箱密码|人工代登|提供密码|上号代充|协助充值/.test(title);
   const isShared = /共享|合租|拼车|车位|4人车|5人车|家庭组|可能中途掉车/.test(title);
-  const fullMonth = /满月全保|全月质保|翻车包补|官方直充|官方充值|官方代充|正规礼品卡|翻车按天退|质保30天|保30天|双质保|质保订阅/.test(title);
-  const noPassword = /免交密码|免登自助|卡密|激活码|链接直充|无需密码|cdk|自助充值/i.test(title);
-  const renewable = /可原号续费|原号续费|老号续费|直冲自己账号|直充自己账号|可原家庭组续期/.test(title);
+
+  const dualWarranty = /双质保|保订阅.{0,3}保封号|全保|满月全保|全月质保|30天全保/.test(title);
+  const warranty30 = /质保30天|保30天|质保订阅30天|质保一个月|30天订阅保|质保订阅/.test(title);
+  const warranty25 = /质保25天|25天质保|质保28天/.test(title);
+  const selfAccount = /充自己号|直冲自己账号|直充自己账号|本人号|本人账号|官方直充|官方充值|官方代充/.test(title);
+  const noPassword = /免交密码|免登自助|无需密码/.test(title);
+  const cardKey = /卡密|cdk|激活码|兑换码|自助充值|自助卡充/i.test(title);
+  const bankCard = /银行卡充|卡充|卡付|正规卡|美卡/.test(title);
+  const iosIap = /ios|苹果内购|app\s*store/i.test(lower);
+  const autoDeliver = /自动发货|自动秒发|秒发|24h|全自动/i.test(lower);
+  const renewable = /可原号续费|原号续费|老号续费|可原家庭组续期/.test(title);
+  const stockable = /可囤卡|可屯/.test(title);
   const exclusive = /独享|独立账号|个人独享|个人号独享|成品号/.test(title);
-  const has2fa = /2fa|带账单|带发票|可开票|可开发票/i.test(lower);
+  const invoice = /可开票|可开发票|带发票/.test(title);
+  const receipt = /带账单|官方账单|带凭证/.test(title);
+  const has2fa = /2fa/i.test(lower);
 
-  const isAnomalyLow = medianLandedCny > 0 && landedPriceCny < medianLandedCny * 0.72;
+  const regionChecks: Array<[string, string, RegExp]> = [
+    ["reg_ph", "菲区", /菲区|菲律宾/],
+    ["reg_us", "美区", /美区|美国/],
+    ["reg_jp", "日区", /日区|日本/],
+    ["reg_cl", "智利区", /智利/],
+    ["reg_eg", "埃及区", /埃及/],
+    ["reg_tr", "土区", /土区|土耳其/],
+    ["reg_br", "巴西区", /巴西/],
+  ];
 
-  if (fullMonth && !firstLoginOnly) {
-    tags.push({ code: "full_warranty", label: "满月全保", tone: "safe" });
+  const isAnomalyLow = medianLandedCny > 0 && landedPriceCny < medianLandedCny * 0.65;
+
+  // Risk & warning tags first (always highlighted)
+  if (isAnomalyLow) tags.push({ code: "anomaly_low", label: "异常低价预警", tone: "risk" });
+  if (firstLoginOnly) tags.push({ code: "first_login_only", label: "仅保首登", tone: "warn" });
+  if (noBanWarranty) tags.push({ code: "no_ban_warranty", label: "封号不保", tone: "warn" });
+  if (existingSubOnly) tags.push({ code: "existing_sub_only", label: "限老号续费", tone: "warn" });
+  if (requiresPassword) tags.push({ code: "requires_password", label: "需交密码", tone: "warn" });
+  if (isShared) tags.push({ code: "shared", label: "拼车共享", tone: "warn" });
+
+  // Core positive guarantees
+  if (dualWarranty && !firstLoginOnly) {
+    tags.push({ code: "dual_warranty", label: "满月全保", tone: "safe" });
+  } else if (warranty30 && !firstLoginOnly) {
+    tags.push({ code: "warranty_30d", label: "质保30天", tone: "safe" });
+  } else if (warranty25 && !firstLoginOnly) {
+    tags.push({ code: "warranty_25d", label: "质保25天", tone: "safe" });
   }
   if (noPassword && !requiresPassword) {
     tags.push({ code: "no_password", label: "免交密码", tone: "safe" });
   }
-  if (renewable) {
-    tags.push({ code: "renewable", label: "可原号续费", tone: "safe" });
+
+  // Informational attributes (rendered cleanly with dot separators in QuoteTable)
+  if (selfAccount) tags.push({ code: "self_account", label: "充自己号", tone: "neutral" });
+  for (const [code, label, re] of regionChecks) {
+    if (re.test(title)) {
+      tags.push({ code, label, tone: "neutral" });
+      break;
+    }
   }
-  if (exclusive && !isShared) {
+  if (cardKey) tags.push({ code: "card_key", label: "卡密兑换", tone: "neutral" });
+  if (iosIap) tags.push({ code: "ios_iap", label: "iOS内购", tone: "neutral" });
+  else if (bankCard) tags.push({ code: "bank_card", label: "银行卡充", tone: "neutral" });
+  if (autoDeliver) tags.push({ code: "auto_deliver", label: "自动发货", tone: "neutral" });
+  if (renewable) tags.push({ code: "renewable", label: "支持续费", tone: "neutral" });
+  if (receipt) tags.push({ code: "receipt", label: "带账单", tone: "neutral" });
+  if (invoice) tags.push({ code: "invoice", label: "可开发票", tone: "neutral" });
+  if (stockable) tags.push({ code: "stockable", label: "可囤卡", tone: "neutral" });
+  if (has2fa) tags.push({ code: "has_2fa", label: "含2FA", tone: "neutral" });
+  if (exclusive && !isShared && !selfAccount) {
     tags.push({ code: "exclusive", label: "独享", tone: "neutral" });
-  }
-  if (has2fa) {
-    tags.push({ code: "receipt", label: "带账单凭证", tone: "neutral" });
-  }
-  if (isShared) {
-    tags.push({ code: "shared", label: "多人共享车", tone: "warn" });
-  }
-  if (requiresPassword) {
-    tags.push({ code: "requires_password", label: "需交密码", tone: "warn" });
-  }
-  if (firstLoginOnly) {
-    tags.push({ code: "first_login_only", label: "仅保首登", tone: "warn" });
-  }
-  if (isAnomalyLow) {
-    tags.push({ code: "anomaly_low", label: "异常低价预警", tone: "risk" });
   }
 
   for (const t of extraTags) {
@@ -89,7 +125,7 @@ export function analyzeQuotePitfalls(params: {
     requiresPassword,
     firstLoginOnly,
     isAnomalyLow,
-    tags,
+    tags: tags.slice(0, 8),
   };
 }
 
@@ -127,7 +163,7 @@ export type MerchantFeedPayload = z.infer<typeof MerchantFeedSchema>;
 export const MerchantRegistryEntrySchema = z.object({
   id: z.string().min(2).max(64).regex(/^[a-z0-9-]+$/),
   name: z.string().min(1).max(64),
-  adapter: z.enum(["openfeed", "dujiao", "bigejia", "public-catalog"]),
+  adapter: z.enum(["openfeed", "dujiao", "bigejia", "public-catalog", "jsonld"]),
   enabled: z.boolean().default(true),
   siteUrl: z.string().url(),
   feedUrl: z.string().url(),
@@ -146,6 +182,7 @@ export const RelayRegistryEntrySchema = z.object({
   id: z.string().min(2).max(64).regex(/^[a-z0-9-]+$/),
   name: z.string().min(1).max(64),
   enabled: z.boolean().default(true),
+  protocol: z.enum(["new-api", "sub2api-plaza", "provider-pricing", "martllm"]).default("new-api"),
   siteUrl: z.string().url(),
   probeUrl: z.string().url(),
   pricingUrl: z.string().url().optional(),

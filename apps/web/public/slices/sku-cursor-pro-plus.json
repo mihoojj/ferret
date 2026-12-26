@@ -33,7 +33,7 @@
       "isAnomalyLow": false,
       "tags": [
         {
-          "code": "full_warranty",
+          "code": "dual_warranty",
           "label": "满月全保",
           "tone": "safe"
         },
@@ -43,13 +43,18 @@
           "tone": "safe"
         },
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         },
         {
           "code": "receipt",
-          "label": "带账单凭证",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ],

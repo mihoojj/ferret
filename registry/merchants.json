@@ -24,6 +24,28 @@
       "note": "商家主动公开的标准 bigejia.v1 JSON 接口，支持支付宝（2%）与 0% 手续费 USDT 自动秒发。"
     },
     {
+      "id": "oachong",
+      "name": "欧安AI充值",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://oachong.com",
+      "feedUrl": "https://oachong.com/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 4100,
+      "note": "独立站，已按 Schema.org JSON-LD 公开规范提供 ChatGPT Plus / Pro 本人号直充报价。"
+    },
+    {
+      "id": "gpt-alipay",
+      "name": "GPT·ALI·PAY",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://gpt-alipay.com",
+      "feedUrl": "https://gpt-alipay.com/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 6800,
+      "note": "独立第三方商店，支持支付宝直充与独享成品号，已开放公开 JSON-LD 商品结构。"
+    },
+    {
       "id": "opengate-shop",
       "name": "OpenGate 数字卡网",
       "adapter": "dujiao",

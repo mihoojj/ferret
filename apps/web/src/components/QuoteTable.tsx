@@ -3,26 +3,30 @@
 import { useMemo, useState } from "react";
 import NumberFlow from "@number-flow/react";
 import { ArrowUpRight, Check, Scale, ShieldAlert } from "lucide-react";
-import type { PitfallTone, ResetPlatformKey, SkuItem, SubscriptionQuote } from "@ferret/core";
+import {
+  SKU_QUOTA_REFERENCES,
+  type OfficialRegionOffer,
+  type ResetPlatformKey,
+  type SkuItem,
+  type SubscriptionQuote,
+} from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
-import { PriceSparkline } from "./PriceSparkline";
+import { SkuDecisionDeck } from "./SkuDecisionDeck";
 
 interface QuoteTableProps {
   sku: SkuItem;
+  allSkus: SkuItem[];
+  regions: OfficialRegionOffer[];
+  fxUsdCny: number;
   currency: "CNY" | "USDT";
   onChangeCurrency: (next: "CNY" | "USDT") => void;
   compareIds: string[];
   onToggleCompare: (quote: SubscriptionQuote, skuName: string) => void;
+  onSelectSku: (skuId: string) => void;
   onJumpReset: (platform: ResetPlatformKey) => void;
+  onOpenRelays: () => void;
   onOpenSubmit: () => void;
 }
-
-const TONE_CLASS: Record<PitfallTone, string> = {
-  safe: "qt-tag-safe",
-  warn: "qt-tag-warn",
-  risk: "qt-tag-risk",
-  neutral: "qt-tag-neutral",
-};
 
 const RESET_BANNER_COPY: Record<ResetPlatformKey, string> = {
   codex: "OpenAI Codex 近 90 天已记录多次官方额度重置与重置卡发放",
@@ -33,17 +37,23 @@ const RESET_BANNER_COPY: Record<ResetPlatformKey, string> = {
 
 export function QuoteTable({
   sku,
+  allSkus,
+  regions,
+  fxUsdCny,
   currency,
   onChangeCurrency,
   compareIds,
   onToggleCompare,
+  onSelectSku,
   onJumpReset,
+  onOpenRelays,
   onOpenSubmit,
 }: QuoteTableProps) {
   const [onlyInStock, setOnlyInStock] = useState(true);
   const [excludeFirstLogin, setExcludeFirstLogin] = useState(false);
   const [excludePassword, setExcludePassword] = useState(false);
   const [selectedTag, setSelectedTag] = useState<string>("all");
+  const [showAllTags, setShowAllTags] = useState(false);
 
   const availableTags = useMemo(() => {
     const counts = new Map<string, number>();
@@ -52,8 +62,11 @@ export function QuoteTable({
         counts.set(t.label, (counts.get(t.label) ?? 0) + 1);
       }
     }
-    return Array.from(counts.entries());
+    return Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
   }, [sku]);
+
+  const visibleTags = showAllTags ? availableTags : availableTags.slice(0, 9);
+  const hiddenTagCount = Math.max(0, availableTags.length - 9);
 
   const filteredQuotes = useMemo(() => {
     return sku.quotes.filter((q) => {
@@ -72,16 +85,18 @@ export function QuoteTable({
         : filteredQuotes[0]!.usdtPrice
       : 0;
 
+  const quotaRef = SKU_QUOTA_REFERENCES[sku.id];
+
   return (
     <div className="flex min-w-0 flex-col gap-3.5">
       {/* 1. Top SKU KPI Header Card — Ant Design / Geist 14px base scale */}
       <div className="surface-card rounded-xl px-5 py-4.5">
         <div className="mb-3.5 flex flex-wrap items-start justify-between gap-3">
           <div>
-            <h2 className="flex flex-wrap items-center gap-2 text-[17px] font-semibold text-[var(--ink-primary)]">
+            <h1 className="flex flex-wrap items-center gap-2 text-[17px] font-semibold text-[var(--ink-primary)]">
               <BrandIcon brand={sku.brand} className="h-[18px] w-[18px] text-[var(--ink-secondary)]" />
               <span>{sku.name}</span>
-            </h2>
+            </h1>
             <p className="mt-1 text-[13px] text-[var(--ink-muted)]">{sku.subtitle}</p>
           </div>
 
@@ -171,17 +186,44 @@ export function QuoteTable({
           </div>
 
           <div>
-            <div className="text-xs text-[var(--ink-muted)]">有货店铺</div>
+            <div className="text-xs text-[var(--ink-muted)]">有货报价</div>
             <div className="font-mono-num mt-1 text-[16px] leading-tight font-medium text-[var(--ink-primary)]">
               {sku.inStockCount}{" "}
               <span className="text-xs font-normal text-[var(--ink-muted)]">
-                / {sku.quotesCount} 家
+                / {sku.quotesCount} 条
               </span>
             </div>
           </div>
         </div>
 
-        <PriceSparkline history={sku.priceHistory30d} currency={currency} />
+        {/* Restrained 1-line Official Quota Reference (for key subscription tiers) */}
+        {quotaRef ? (
+          <div
+            className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t pt-3 text-xs"
+            style={{ borderColor: "var(--border-subtle)" }}
+          >
+            <div className="flex flex-wrap items-center gap-1.5 text-[var(--ink-secondary)]">
+              <span className="text-[var(--ink-muted)]">官方额度参考</span>
+              {quotaRef.pills.map((pill) => (
+                <span
+                  key={pill}
+                  className="qt-tag-neutral font-mono-num inline-flex h-[22px] items-center rounded-[5px] px-2 text-xs"
+                >
+                  {pill}
+                </span>
+              ))}
+              <span className="hidden text-[var(--ink-muted)] xl:inline">{quotaRef.note}</span>
+            </div>
+            <button
+              type="button"
+              onClick={onOpenRelays}
+              className="text-xs font-medium hover:underline"
+              style={{ color: "var(--brand-glow)" }}
+            >
+              对比中转 API ›
+            </button>
+          </div>
+        ) : null}
       </div>
 
       {/* 2. Contextual Reset Monitor Strip */}
@@ -270,68 +312,92 @@ export function QuoteTable({
         </div>
       </div>
 
-      {/* 4. Quote Table — Ant Design 5 / Vercel Geist 14px Base Standard */}
+      {/* 4. Quote Table — Rich 26-Tag Taxonomy + Clean Dot-Separated Row Metadata */}
       <div className="quote-table-scope overflow-hidden rounded-xl">
         <div
-          className="flex flex-wrap items-center justify-between gap-2.5 border-b px-4 py-3 text-[12.5px] sm:px-5"
+          className="flex flex-col gap-2.5 border-b px-4 py-3 text-[12.5px] sm:px-5"
           style={{
             borderColor: "var(--qt-border)",
             backgroundColor: "var(--qt-header-bg)",
           }}
         >
-          <div className="flex flex-wrap items-center gap-1.5">
-            <span className="font-mono-num mr-1.5 text-[13px] font-medium text-[var(--ink-primary)]">
-              {filteredQuotes.length} 家报价
-            </span>
-            <FilterChip active={onlyInStock} onClick={() => setOnlyInStock((v) => !v)}>
-              只看有货
-            </FilterChip>
-            <FilterChip active={excludeFirstLogin} onClick={() => setExcludeFirstLogin((v) => !v)}>
-              排除仅保首登
-            </FilterChip>
-            <FilterChip active={excludePassword} onClick={() => setExcludePassword((v) => !v)}>
-              排除需交密码
-            </FilterChip>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="font-mono-num mr-1.5 text-[13px] font-medium text-[var(--ink-primary)]">
+                {filteredQuotes.length} 条报价
+              </span>
+              <FilterChip active={onlyInStock} onClick={() => setOnlyInStock((v) => !v)}>
+                只看有货
+              </FilterChip>
+              <FilterChip active={excludeFirstLogin} onClick={() => setExcludeFirstLogin((v) => !v)}>
+                排除仅保首登
+              </FilterChip>
+              <FilterChip active={excludePassword} onClick={() => setExcludePassword((v) => !v)}>
+                排除需交密码
+              </FilterChip>
+            </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-1">
-            <button
-              type="button"
-              onClick={() => setSelectedTag("all")}
-              className="rounded-md px-2.5 py-1 text-xs transition-colors"
-              style={
-                selectedTag === "all"
-                  ? {
-                      backgroundColor: "var(--qt-accent-soft)",
-                      color: "var(--qt-accent-ink)",
-                      fontWeight: 500,
-                    }
-                  : { color: "var(--ink-muted)" }
-              }
-            >
-              全部
-            </button>
-
-            {availableTags.map(([label, count]) => (
+          {/* Rich attribute tag filter strip (collapsible cleanly like shuita.xyz) */}
+          {availableTags.length > 0 ? (
+            <div className="flex flex-wrap items-center gap-1.5">
               <button
-                key={label}
                 type="button"
-                onClick={() => setSelectedTag((cur) => (cur === label ? "all" : label))}
-                className="rounded-md px-2.5 py-1 text-xs transition-colors hover:text-[var(--ink-primary)]"
+                onClick={() => setSelectedTag("all")}
+                className="rounded-md border px-2.5 py-1 text-xs transition-colors"
                 style={
-                  selectedTag === label
+                  selectedTag === "all"
                     ? {
+                        borderColor: "var(--qt-accent-border)",
                         backgroundColor: "var(--qt-accent-soft)",
                         color: "var(--qt-accent-ink)",
                         fontWeight: 500,
                       }
-                    : { color: "var(--ink-muted)" }
+                    : {
+                        borderColor: "var(--qt-border)",
+                        color: "var(--ink-muted)",
+                      }
                 }
               >
-                {label} <span className="font-mono-num text-[11px] opacity-70">{count}</span>
+                全部标签
               </button>
-            ))}
-          </div>
+
+              {visibleTags.map(([label, count]) => (
+                <button
+                  key={label}
+                  type="button"
+                  onClick={() => setSelectedTag((cur) => (cur === label ? "all" : label))}
+                  className="rounded-md border px-2.5 py-1 text-xs transition-colors hover:text-[var(--ink-primary)]"
+                  style={
+                    selectedTag === label
+                      ? {
+                          borderColor: "var(--qt-accent-border)",
+                          backgroundColor: "var(--qt-accent-soft)",
+                          color: "var(--qt-accent-ink)",
+                          fontWeight: 500,
+                        }
+                      : {
+                          borderColor: "var(--qt-border)",
+                          backgroundColor: "var(--qt-bg)",
+                          color: "var(--ink-secondary)",
+                        }
+                  }
+                >
+                  {label} <span className="font-mono-num ml-0.5 text-[11px] opacity-65">{count}</span>
+                </button>
+              ))}
+
+              {hiddenTagCount > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => setShowAllTags((v) => !v)}
+                  className="rounded-md px-2 py-1 text-xs text-[var(--ink-muted)] hover:text-[var(--ink-primary)]"
+                >
+                  {showAllTags ? "收起 ▴" : `更多 +${hiddenTagCount}`}
+                </button>
+              ) : null}
+            </div>
+          ) : null}
         </div>
 
         <div
@@ -363,6 +429,9 @@ export function QuoteTable({
               const isPinned = compareIds.includes(q.id);
               const feePct = Math.round(q.paymentFeeRate * 100);
               const displayPrice = currency === "CNY" ? q.landedPriceCny : q.usdtPrice;
+
+              const alertTags = q.tags.filter((t) => t.tone === "risk" || t.tone === "warn");
+              const infoTags = q.tags.filter((t) => t.tone === "safe" || t.tone === "neutral");
 
               return (
                 <div
@@ -398,32 +467,54 @@ export function QuoteTable({
                         <span
                           className="shrink-0 rounded px-1.5 py-0.5 text-[11px] text-[var(--ink-muted)]"
                           style={{ backgroundColor: "var(--bg-surface-2)" }}
-                          title="暂无实时商家报价，当前展示参考样例，欢迎商家免费提交收录"
+                          title="暂无实时商家报价，欢迎商家免费提交收录"
                         >
                           待认领
                         </span>
                       ) : null}
                     </div>
                     <div className="font-mono-num mt-0.5 text-xs text-[var(--ink-muted)]">
-                      销量{" "}
-                      {q.merchantSales >= 10000
-                        ? `${(q.merchantSales / 10000).toFixed(1)}万`
-                        : q.merchantSales.toLocaleString()}{" "}
-                      · {q.merchantPlatform}
+                      {q.merchantSales > 0
+                        ? `销量 ${
+                            q.merchantSales >= 10000
+                              ? `${(q.merchantSales / 10000).toFixed(1)}万`
+                              : q.merchantSales.toLocaleString()
+                          } · `
+                        : ""}
+                      {q.merchantPlatform}
                     </div>
                   </div>
 
+                  {/* Clean row title + restrained dot-separated info tags + highlighted risk badges */}
                   <div className="min-w-0">
                     <div className="text-sm leading-snug font-normal text-[var(--ink-primary)]">
                       {q.title}
                     </div>
-                    <div className="mt-2 flex flex-wrap gap-1.5">
-                      {q.tags.map((tag) => (
+                    <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+                      {alertTags.map((tag) => (
                         <span
                           key={tag.code}
-                          className={`inline-flex h-[22px] items-center rounded-[5px] px-2 text-xs font-medium ${TONE_CLASS[tag.tone]}`}
+                          className={`inline-flex h-[21px] items-center rounded-[5px] px-2 text-xs font-medium ${
+                            tag.tone === "risk" ? "qt-tag-risk" : "qt-tag-warn"
+                          }`}
                         >
                           {tag.label}
+                        </span>
+                      ))}
+                      {infoTags.map((tag, i) => (
+                        <span key={tag.code} className="inline-flex items-center gap-1.5">
+                          {i > 0 ? <span className="text-[var(--ink-muted)] opacity-45">·</span> : null}
+                          <span
+                            style={{
+                              color:
+                                tag.tone === "safe"
+                                  ? "var(--qt-tag-safe-ink)"
+                                  : "var(--ink-muted)",
+                              fontWeight: tag.tone === "safe" ? 500 : 400,
+                            }}
+                          >
+                            {tag.label}
+                          </span>
                         </span>
                       ))}
                     </div>
@@ -527,6 +618,16 @@ export function QuoteTable({
           </div>
         )}
       </div>
+
+      {/* 5. Bottom Decision Deck: 30d Chart + Snapshot + Embedded Official Regions + Spec Buying Guide */}
+      <SkuDecisionDeck
+        sku={sku}
+        allSkus={allSkus}
+        regions={regions}
+        currency={currency}
+        fxUsdCny={fxUsdCny}
+        onSelectSku={onSelectSku}
+      />
     </div>
   );
 }

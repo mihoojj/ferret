@@ -170,6 +170,7 @@ export function SiteHeader({
           {BRAND_TABS.map((tab) => (
             <SubnavTab
               key={tab.key}
+              href={`/c/${tab.key}`}
               active={activeChannel === tab.key}
               onClick={() => onSelectChannel(tab.key)}
             >
@@ -184,6 +185,7 @@ export function SiteHeader({
           />
 
           <SubnavTab
+            href="/relays"
             active={activeChannel === "relays"}
             onClick={() => onSelectChannel("relays")}
           >
@@ -192,6 +194,7 @@ export function SiteHeader({
           </SubnavTab>
 
           <SubnavTab
+            href="/official-prices"
             active={activeChannel === "regions"}
             onClick={() => onSelectChannel("regions")}
           >
@@ -200,6 +203,7 @@ export function SiteHeader({
           </SubnavTab>
 
           <SubnavTab
+            href="/resets"
             active={activeChannel === "resets"}
             onClick={() => onSelectChannel("resets")}
           >
@@ -217,18 +221,23 @@ export function SiteHeader({
 }
 
 function SubnavTab({
+  href,
   active,
   onClick,
   children,
 }: {
+  href: string;
   active: boolean;
   onClick: () => void;
   children: React.ReactNode;
 }) {
   return (
-    <button
-      type="button"
-      onClick={onClick}
+    <a
+      href={href}
+      onClick={(e) => {
+        e.preventDefault();
+        onClick();
+      }}
       className="relative inline-flex h-full shrink-0 items-center gap-1.5 px-3 text-[13px] whitespace-nowrap transition-colors"
       style={{
         color: active ? "var(--ink-primary)" : "var(--ink-secondary)",
@@ -242,6 +251,6 @@ function SubnavTab({
           style={{ backgroundColor: "var(--brand-primary)" }}
         />
       ) : null}
-    </button>
+    </a>
   );
 }

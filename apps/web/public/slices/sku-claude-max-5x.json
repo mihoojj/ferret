@@ -8,7 +8,7 @@
   "shortName": "Max 5x ($100)",
   "subtitle": "重度开发者首选，5 倍 Claude Code 与长上下文限额",
   "officialUsd": 100,
-  "lowRegionNote": "美区直充 ¥724",
+  "lowRegionNote": "新西兰 NZD 174 (省 2%)",
   "resetPlatformRef": "claude",
   "billingCycle": "月付",
   "badge": "开发者",
@@ -39,6 +39,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
         }
       ]
     },
@@ -65,14 +70,19 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
-          "tone": "safe"
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         },
         {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -99,9 +109,43 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-alipay-claude-max-5x-9-0",
+      "skuId": "claude-max-5x",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/claude-max-5x-monthly?sku=23",
+      "title": "正规充值 · Claude Max（5X）个人账号月卡直充与独享成品号，适配高频 Claude Code 开发",
+      "rawPriceCny": 920,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 920,
+      "usdtPrice": 137.52,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
         }
       ]
     },
@@ -128,9 +172,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ]
     },
@@ -157,18 +206,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "full_warranty",
-          "label": "满月全保",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         }
       ]
     }
   ],
   "officialCny": 669,
-  "quotesCount": 5,
-  "inStockCount": 5,
+  "quotesCount": 6,
+  "inStockCount": 6,
   "minLandedCny": 375.4,
-  "medianLandedCny": 836.1,
+  "medianLandedCny": 920,
   "maxLandedCny": 1056.7,
   "minSafeLandedCny": 773.2,
   "priceHistory30d": [
@@ -350,7 +399,7 @@
       "date": "2026-12-26",
       "minCny": 375.4,
       "safeMinCny": 773.2,
-      "medianCny": 836.1
+      "medianCny": 920
     }
   ]
 }

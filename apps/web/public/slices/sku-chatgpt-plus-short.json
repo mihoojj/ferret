@@ -94,7 +94,7 @@
       "tags": []
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-short-79",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-short-78",
       "skuId": "chatgpt-plus-short",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -114,7 +114,18 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
     }
   ],
   "officialCny": 33.5,
