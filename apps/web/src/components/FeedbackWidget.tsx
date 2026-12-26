@@ -1,6 +1,15 @@
 "use client";
 
-import { ArrowUpRight, Check, Copy, MessageSquarePlus, X } from "lucide-react";
+import {
+  AlertCircle,
+  Check,
+  CheckCircle2,
+  Copy,
+  Loader2,
+  MessageSquarePlus,
+  Send,
+  X,
+} from "lucide-react";
 import { useEffect, useState } from "react";
 
 type FeedbackType = "price" | "sku" | "pitfall" | "feature";
@@ -28,6 +37,13 @@ const FEEDBACK_TYPES: Array<{ key: FeedbackType; label: string; placeholder: str
   },
 ];
 
+interface InboxResponse {
+  ok: boolean;
+  receiptId?: string;
+  issueNumber?: number | null;
+  error?: string;
+}
+
 export function FeedbackWidget({
   offsetUp = false,
   externalOpen,
@@ -40,15 +56,21 @@ export function FeedbackWidget({
   const [internalOpen, setInternalOpen] = useState(false);
   const open = externalOpen !== undefined ? externalOpen || internalOpen : internalOpen;
 
+  const [type, setType] = useState<FeedbackType>("price");
+  const [content, setContent] = useState("");
+  const [contact, setContact] = useState("");
+  const [websiteHp, setWebsiteHp] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [receipt, setReceipt] = useState<{ receiptId: string; issueNumber?: number | null } | null>(
+    null,
+  );
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
+
   const close = () => {
     setInternalOpen(false);
     onExternalClose?.();
   };
-
-  const [type, setType] = useState<FeedbackType>("price");
-  const [content, setContent] = useState("");
-  const [contact, setContact] = useState("");
-  const [copied, setCopied] = useState(false);
 
   useEffect(() => {
     if (!open) return;
@@ -61,37 +83,44 @@ export function FeedbackWidget({
 
   const currentType = FEEDBACK_TYPES.find((t) => t.key === type) ?? FEEDBACK_TYPES[0];
 
-  const buildPayload = () => {
-    const pageUrl = typeof window !== "undefined" ? window.location.href : "https://ferret-nine.vercel.app";
-    const title = `[${currentType.label}] ${content.trim().slice(0, 42) || "站点反馈建议"}`;
-    const body = [
-      `### 反馈类型`,
-      currentType.label,
-      "",
-      `### 页面路径`,
-      pageUrl,
-      "",
-      `### 详细说明`,
-      content.trim() || "（未填写）",
-      "",
-      `### 联系方式（可选）`,
-      contact.trim() || "未留",
-    ].join("\n");
-    return { title, body };
-  };
-
-  const handleSubmitGithub = () => {
-    const { title, body } = buildPayload();
-    const url =
-      `https://github.com/mihoojj/ferret/issues/new?title=${encodeURIComponent(title)}` +
-      `&body=${encodeURIComponent(body)}`;
-    window.open(url, "_blank", "noopener,noreferrer");
+  const handleSubmit = async () => {
+    if (!content.trim() || submitting) return;
+    setSubmitting(true);
+    setErrorMsg(null);
+    try {
+      const res = await fetch("/api/v1/inbox", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          kind: "feedback",
+          feedbackType: currentType.label,
+          content: content.trim(),
+          contact: contact.trim(),
+          pageUrl: typeof window !== "undefined" ? window.location.href : "",
+          websiteHp,
+        }),
+      });
+      const json = (await res.json()) as InboxResponse;
+      if (!res.ok || !json.ok) {
+        setErrorMsg(json.error || "提交失败，请稍后重试。");
+        return;
+      }
+      setReceipt({ receiptId: json.receiptId || "FR-OK", issueNumber: json.issueNumber });
+      setContent("");
+      setContact("");
+    } catch {
+      setErrorMsg("网络异常，请检查网络或点右侧复制。");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const handleCopy = async () => {
-    const { body } = buildPayload();
+    const pageUrl =
+      typeof window !== "undefined" ? window.location.href : "https://ferret-nine.vercel.app";
+    const text = `【${currentType.label}】\n页面：${pageUrl}\n内容：${content.trim()}\n联系：${contact.trim() || "未留"}`;
     try {
-      await navigator.clipboard.writeText(body);
+      await navigator.clipboard.writeText(text);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -109,7 +138,11 @@ export function FeedbackWidget({
       >
         <button
           type="button"
-          onClick={() => setInternalOpen(true)}
+          onClick={() => {
+            setReceipt(null);
+            setErrorMsg(null);
+            setInternalOpen(true);
+          }}
           className="inline-flex h-9 items-center gap-1.5 rounded-full border px-3.5 text-xs font-medium text-[var(--ink-secondary)] shadow-lg backdrop-blur-md transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
           style={{
             borderColor: "var(--border-subtle)",
@@ -143,7 +176,7 @@ export function FeedbackWidget({
               <div>
                 <h3 className="text-[15px] font-semibold text-[var(--ink-primary)]">反馈与建议</h3>
                 <p className="mt-0.5 text-xs text-[var(--ink-muted)]">
-                  纠错、补录商品或功能建议，我们会第一时间处理
+                  无需登录，站内直接提交，我们会尽快核查处理
                 </p>
               </div>
               <button
@@ -157,98 +190,164 @@ export function FeedbackWidget({
               </button>
             </div>
 
-            <div className="space-y-4 p-5">
-              <div>
-                <label className="mb-2 block text-xs font-medium text-[var(--ink-secondary)]">
-                  反馈类型
-                </label>
-                <div className="grid grid-cols-2 gap-2">
-                  {FEEDBACK_TYPES.map((item) => (
-                    <button
-                      key={item.key}
-                      type="button"
-                      onClick={() => setType(item.key)}
-                      className="rounded-lg border px-3 py-2 text-left text-xs font-medium transition-colors"
-                      style={
-                        type === item.key
-                          ? {
-                              borderColor: "var(--qt-accent-border)",
-                              backgroundColor: "var(--qt-accent-soft)",
-                              color: "var(--qt-accent-ink)",
-                            }
-                          : {
-                              borderColor: "var(--border-subtle)",
-                              backgroundColor: "var(--bg-canvas)",
-                              color: "var(--ink-secondary)",
-                            }
-                      }
-                    >
-                      {item.label}
-                    </button>
-                  ))}
+            {receipt ? (
+              <div className="space-y-4 p-6 text-center">
+                <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-emerald-500/10 text-[var(--qt-accent-ink)]">
+                  <CheckCircle2 className="h-6 w-6" />
+                </div>
+                <div>
+                  <div className="text-base font-semibold text-[var(--ink-primary)]">
+                    已收到你的反馈
+                  </div>
+                  <p className="mt-1 text-xs text-[var(--ink-secondary)]">
+                    回执编号{" "}
+                    <span className="font-mono-num font-semibold text-[var(--ink-primary)]">
+                      {receipt.receiptId}
+                    </span>
+                    {receipt.issueNumber ? `（工单 #${receipt.issueNumber}）` : ""}
+                    ，感谢你一起把雪貂做得更准。
+                  </p>
+                </div>
+                <div className="flex justify-center gap-2 pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setReceipt(null)}
+                    className="rounded-lg border px-4 py-2 text-xs text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                    style={{ borderColor: "var(--border-subtle)" }}
+                  >
+                    再提一条
+                  </button>
+                  <button
+                    type="button"
+                    onClick={close}
+                    className="cta-primary rounded-lg px-5 py-2 text-xs font-semibold"
+                  >
+                    完成
+                  </button>
                 </div>
               </div>
-
-              <div>
-                <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                  具体内容 <span className="text-[var(--status-danger)]">*</span>
-                </label>
-                <textarea
-                  rows={4}
-                  value={content}
-                  onChange={(e) => setContent(e.target.value)}
-                  placeholder={currentType.placeholder}
-                  className="w-full rounded-lg border px-3 py-2.5 text-xs leading-relaxed text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
-                  style={{
-                    borderColor: "var(--border-subtle)",
-                    backgroundColor: "var(--bg-canvas)",
-                  }}
-                />
-              </div>
-
-              <div>
-                <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                  联系方式（可选）
-                </label>
+            ) : (
+              <div className="space-y-4 p-5">
+                {/* Honeypot */}
                 <input
                   type="text"
-                  value={contact}
-                  onChange={(e) => setContact(e.target.value)}
-                  placeholder="Telegram / QQ / 邮箱（如需回复进度）"
-                  className="h-9 w-full rounded-lg border px-3 text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
-                  style={{
-                    borderColor: "var(--border-subtle)",
-                    backgroundColor: "var(--bg-canvas)",
-                  }}
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={websiteHp}
+                  onChange={(e) => setWebsiteHp(e.target.value)}
+                  className="hidden"
+                  aria-hidden="true"
                 />
-              </div>
 
-              <div className="flex items-center gap-2 pt-1">
-                <button
-                  type="button"
-                  onClick={handleSubmitGithub}
-                  disabled={!content.trim()}
-                  className="cta-primary inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-lg text-xs font-semibold disabled:opacity-45"
-                >
-                  <span>提交反馈（GitHub）</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => void handleCopy()}
-                  disabled={!content.trim()}
-                  className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border px-3 text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] disabled:opacity-45"
-                  style={{ borderColor: "var(--border-subtle)" }}
-                >
-                  {copied ? (
-                    <Check className="h-3.5 w-3.5 text-[var(--status-ok)]" />
-                  ) : (
-                    <Copy className="h-3.5 w-3.5" />
-                  )}
-                  <span>{copied ? "已复制" : "复制"}</span>
-                </button>
+                <div>
+                  <label className="mb-2 block text-xs font-medium text-[var(--ink-secondary)]">
+                    反馈类型
+                  </label>
+                  <div className="grid grid-cols-2 gap-2">
+                    {FEEDBACK_TYPES.map((item) => (
+                      <button
+                        key={item.key}
+                        type="button"
+                        onClick={() => setType(item.key)}
+                        className="rounded-lg border px-3 py-2 text-left text-xs font-medium transition-colors"
+                        style={
+                          type === item.key
+                            ? {
+                                borderColor: "var(--qt-accent-border)",
+                                backgroundColor: "var(--qt-accent-soft)",
+                                color: "var(--qt-accent-ink)",
+                              }
+                            : {
+                                borderColor: "var(--border-subtle)",
+                                backgroundColor: "var(--bg-canvas)",
+                                color: "var(--ink-secondary)",
+                              }
+                        }
+                      >
+                        {item.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                <div>
+                  <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
+                    具体内容 <span className="text-[var(--status-danger)]">*</span>
+                  </label>
+                  <textarea
+                    rows={4}
+                    value={content}
+                    onChange={(e) => setContent(e.target.value)}
+                    placeholder={currentType.placeholder}
+                    className="w-full rounded-lg border px-3 py-2.5 text-xs leading-relaxed text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
+                    style={{
+                      borderColor: "var(--border-subtle)",
+                      backgroundColor: "var(--bg-canvas)",
+                    }}
+                  />
+                </div>
+
+                <div>
+                  <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
+                    联系方式（可选）
+                  </label>
+                  <input
+                    type="text"
+                    value={contact}
+                    onChange={(e) => setContact(e.target.value)}
+                    placeholder="Telegram / QQ / 邮箱（如需回复进度）"
+                    className="h-9 w-full rounded-lg border px-3 text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
+                    style={{
+                      borderColor: "var(--border-subtle)",
+                      backgroundColor: "var(--bg-canvas)",
+                    }}
+                  />
+                </div>
+
+                {errorMsg ? (
+                  <div
+                    className="flex items-start gap-2 rounded-lg border px-3 py-2 text-xs text-[var(--status-danger)]"
+                    style={{
+                      borderColor: "var(--qt-tag-risk-border)",
+                      backgroundColor: "var(--qt-tag-risk-bg)",
+                    }}
+                  >
+                    <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                    <span>{errorMsg}</span>
+                  </div>
+                ) : null}
+
+                <div className="flex items-center gap-2 pt-1">
+                  <button
+                    type="button"
+                    onClick={() => void handleSubmit()}
+                    disabled={!content.trim() || submitting}
+                    className="cta-primary inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-lg text-xs font-semibold disabled:opacity-45"
+                  >
+                    {submitting ? (
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                    ) : (
+                      <Send className="h-3.5 w-3.5" />
+                    )}
+                    <span>{submitting ? "提交中…" : "直接提交反馈"}</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void handleCopy()}
+                    disabled={!content.trim()}
+                    className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border px-3 text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] disabled:opacity-45"
+                    style={{ borderColor: "var(--border-subtle)" }}
+                  >
+                    {copied ? (
+                      <Check className="h-3.5 w-3.5 text-[var(--status-ok)]" />
+                    ) : (
+                      <Copy className="h-3.5 w-3.5" />
+                    )}
+                    <span>{copied ? "已复制" : "复制"}</span>
+                  </button>
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
       ) : null}

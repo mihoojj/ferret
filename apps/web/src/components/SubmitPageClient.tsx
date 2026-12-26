@@ -11,6 +11,7 @@ import {
   Github,
   Handshake,
   Loader2,
+  Send,
   ShieldCheck,
   Store,
   Waypoints,
@@ -73,9 +74,17 @@ interface ValidationResult {
   error?: string;
 }
 
+interface InboxResponse {
+  ok: boolean;
+  receiptId?: string;
+  issueNumber?: number | null;
+  error?: string;
+}
+
 export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageTab }) {
   const [pageTab, setPageTab] = useState<PageTab>(initialTab);
   const [kind, setKind] = useState<MerchantKind>("shop");
+  const [websiteHp, setWebsiteHp] = useState("");
 
   // Onboarding form state
   const [name, setName] = useState("");
@@ -84,6 +93,12 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
   const [contact, setContact] = useState("");
   const [advantage, setAdvantage] = useState("");
   const [confirmed, setConfirmed] = useState(true);
+  const [submittingShop, setSubmittingShop] = useState(false);
+  const [shopReceipt, setShopReceipt] = useState<{
+    receiptId: string;
+    issueNumber?: number | null;
+  } | null>(null);
+  const [shopError, setShopError] = useState<string | null>(null);
   const [copiedSubmit, setCopiedSubmit] = useState(false);
 
   // Business form state
@@ -91,6 +106,12 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
   const [bizBrand, setBizBrand] = useState("");
   const [bizContact, setBizContact] = useState("");
   const [bizNote, setBizNote] = useState("");
+  const [submittingBiz, setSubmittingBiz] = useState(false);
+  const [bizReceipt, setBizReceipt] = useState<{
+    receiptId: string;
+    issueNumber?: number | null;
+  } | null>(null);
+  const [bizError, setBizError] = useState<string | null>(null);
   const [copiedBiz, setCopiedBiz] = useState(false);
 
   // Optional developer OpenFeed validator
@@ -116,45 +137,54 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
     contact.trim().length > 0 &&
     confirmed;
 
-  const buildOnboardingBody = () => {
-    const kindLabel = kind === "shop" ? "卡网店铺" : "API 中转站";
-    const title = `[收录申请 · ${kindLabel}] ${name.trim()}`;
-    const body = [
-      `### 接入类型`,
-      kindLabel,
-      "",
-      `### 店铺 / 站点名称`,
-      name.trim(),
-      "",
-      `### 入口网址`,
-      siteUrl.trim(),
-      "",
-      `### 主营品类`,
-      selectedCats.join("、"),
-      "",
-      `### 联系方式（仅审核联系）`,
-      contact.trim(),
-      "",
-      `### 主打商品与价格优势`,
-      advantage.trim() || "无补充",
-    ].join("\n");
-    return { title, body };
-  };
-
-  const handleOpenOnboardingIssue = () => {
-    if (!canSubmitOnboarding) return;
-    const { title, body } = buildOnboardingBody();
-    const url =
-      `https://github.com/mihoojj/ferret/issues/new?title=${encodeURIComponent(title)}` +
-      `&body=${encodeURIComponent(body)}`;
-    window.open(url, "_blank", "noopener,noreferrer");
+  const handleSubmitOnboarding = async () => {
+    if (!canSubmitOnboarding || submittingShop) return;
+    setSubmittingShop(true);
+    setShopError(null);
+    try {
+      const res = await fetch("/api/v1/inbox", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          kind,
+          name: name.trim(),
+          siteUrl: siteUrl.trim(),
+          categories: selectedCats,
+          contact: contact.trim(),
+          advantage: advantage.trim(),
+          websiteHp,
+        }),
+      });
+      const json = (await res.json()) as InboxResponse;
+      if (!res.ok || !json.ok) {
+        setShopError(json.error || "提交失败，请稍后重试或点击右侧复制。");
+        return;
+      }
+      setShopReceipt({ receiptId: json.receiptId || "FR-OK", issueNumber: json.issueNumber });
+      setName("");
+      setSiteUrl("");
+      setContact("");
+      setAdvantage("");
+    } catch {
+      setShopError("网络异常，请稍后重试或点击右侧复制。");
+    } finally {
+      setSubmittingShop(false);
+    }
   };
 
   const handleCopyOnboarding = async () => {
     if (!canSubmitOnboarding) return;
-    const { body } = buildOnboardingBody();
+    const kindLabel = kind === "shop" ? "卡网店铺" : "API 中转站";
+    const text = [
+      `【雪貂收录申请 · ${kindLabel}】`,
+      `名称：${name.trim()}`,
+      `网址：${siteUrl.trim()}`,
+      `品类：${selectedCats.join("、")}`,
+      `联系：${contact.trim()}`,
+      `优势：${advantage.trim() || "无"}`,
+    ].join("\n");
     try {
-      await navigator.clipboard.writeText(body);
+      await navigator.clipboard.writeText(text);
       setCopiedSubmit(true);
       setTimeout(() => setCopiedSubmit(false), 2000);
     } catch {
@@ -162,39 +192,51 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
     }
   };
 
-  const buildBizBody = () => {
-    const picked = BIZ_TYPES.find((b) => b.key === bizChoice)?.title ?? "商务合作";
-    const title = `[商务合作 · ${picked}] ${bizBrand.trim() || "品牌合作咨询"}`;
-    const body = [
-      `### 合作意向`,
-      picked,
-      "",
-      `### 品牌 / 店铺名称`,
-      bizBrand.trim() || "未填写",
-      "",
-      `### 联系方式`,
-      bizContact.trim() || "未填写",
-      "",
-      `### 合作需求与周期`,
-      bizNote.trim() || "未填写",
-    ].join("\n");
-    return { title, body };
-  };
-
-  const handleOpenBizIssue = () => {
-    if (!bizBrand.trim() || !bizContact.trim()) return;
-    const { title, body } = buildBizBody();
-    const url =
-      `https://github.com/mihoojj/ferret/issues/new?title=${encodeURIComponent(title)}` +
-      `&body=${encodeURIComponent(body)}`;
-    window.open(url, "_blank", "noopener,noreferrer");
+  const handleSubmitBiz = async () => {
+    if (!bizBrand.trim() || !bizContact.trim() || submittingBiz) return;
+    setSubmittingBiz(true);
+    setBizError(null);
+    const bizTypeTitle = BIZ_TYPES.find((b) => b.key === bizChoice)?.title ?? "商务合作";
+    try {
+      const res = await fetch("/api/v1/inbox", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          kind: "business",
+          bizType: bizTypeTitle,
+          bizBrand: bizBrand.trim(),
+          bizContact: bizContact.trim(),
+          bizNote: bizNote.trim(),
+          websiteHp,
+        }),
+      });
+      const json = (await res.json()) as InboxResponse;
+      if (!res.ok || !json.ok) {
+        setBizError(json.error || "提交失败，请稍后重试。");
+        return;
+      }
+      setBizReceipt({ receiptId: json.receiptId || "FR-OK", issueNumber: json.issueNumber });
+      setBizBrand("");
+      setBizContact("");
+      setBizNote("");
+    } catch {
+      setBizError("网络异常，请稍后重试或点击右侧复制。");
+    } finally {
+      setSubmittingBiz(false);
+    }
   };
 
   const handleCopyBiz = async () => {
     if (!bizBrand.trim() || !bizContact.trim()) return;
-    const { body } = buildBizBody();
+    const picked = BIZ_TYPES.find((b) => b.key === bizChoice)?.title ?? "商务合作";
+    const text = [
+      `【雪貂商务合作 · ${picked}】`,
+      `品牌：${bizBrand.trim()}`,
+      `联系：${bizContact.trim()}`,
+      `说明：${bizNote.trim() || "无"}`,
+    ].join("\n");
     try {
-      await navigator.clipboard.writeText(body);
+      await navigator.clipboard.writeText(text);
       setCopiedBiz(true);
       setTimeout(() => setCopiedBiz(false), 2000);
     } catch {
@@ -246,9 +288,7 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
               </span>
             </a>
             <span className="text-[var(--ink-muted)] opacity-40">/</span>
-            <span className="text-xs font-medium text-[var(--ink-secondary)]">
-              收录与商务合作
-            </span>
+            <span className="text-xs font-medium text-[var(--ink-secondary)]">收录与商务合作</span>
           </div>
 
           <div className="flex items-center gap-2">
@@ -275,15 +315,29 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
       </header>
 
       <main className="mx-auto max-w-[1160px] px-4 py-8 sm:px-6 sm:py-10">
+        {/* Hidden Honeypot */}
+        <input
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          value={websiteHp}
+          onChange={(e) => setWebsiteHp(e.target.value)}
+          className="hidden"
+          aria-hidden="true"
+        />
+
         {/* Hero Title & Mode Switch */}
-        <div className="flex flex-col justify-between gap-4 border-b pb-6 sm:flex-row sm:items-end" style={{ borderColor: "var(--border-subtle)" }}>
+        <div
+          className="flex flex-col justify-between gap-4 border-b pb-6 sm:flex-row sm:items-end"
+          style={{ borderColor: "var(--border-subtle)" }}
+        >
           <div>
             <h1 className="text-2xl font-bold tracking-tight text-[var(--ink-primary)]">
               {pageTab === "submit" ? "申请免费收录" : "商务合作与透明赞助"}
             </h1>
             <p className="mt-1.5 text-sm text-[var(--ink-secondary)]">
               {pageTab === "submit"
-                ? "自然比价排序 0 抽成、绝不售卖排名；兼容主流发卡平台与公开 API 中转接口，审核通过 24–48h 自动上线。"
+                ? "无需登录账号、站内直接提交；自然比价排序 0 抽成、绝不售卖排名，审核通过 24–48h 自动上线。"
                 : "清晰隔离商业展示与自然比价，支持独立赞助位、老店认证、生态联运与 AGPL-3.0 商业闭源授权。"}
             </p>
           </div>
@@ -338,16 +392,18 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
                   >
                     1
                   </span>
-                  <h2 className="text-[15px] font-semibold text-[var(--ink-primary)]">选择接入类型</h2>
+                  <h2 className="text-[15px] font-semibold text-[var(--ink-primary)]">
+                    选择接入类型
+                  </h2>
                 </div>
 
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                  {/* Card 1: Card Shop */}
                   <button
                     type="button"
                     onClick={() => {
                       setKind("shop");
                       setSelectedCats(["ChatGPT / Codex"]);
+                      setShopReceipt(null);
                     }}
                     className="flex flex-col justify-between rounded-xl border p-4 text-left transition-colors"
                     style={
@@ -390,12 +446,12 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
                     </div>
                   </button>
 
-                  {/* Card 2: API Relay */}
                   <button
                     type="button"
                     onClick={() => {
                       setKind("relay");
                       setSelectedCats(["ChatGPT / Codex", "Claude"]);
+                      setShopReceipt(null);
                     }}
                     className="flex flex-col justify-between rounded-xl border p-4 text-left transition-colors"
                     style={
@@ -457,24 +513,143 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
                   </h2>
                 </div>
 
-                <div
-                  className="space-y-4 rounded-xl border p-5"
-                  style={{
-                    borderColor: "var(--border-subtle)",
-                    backgroundColor: "var(--bg-surface-1)",
-                  }}
-                >
-                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {shopReceipt ? (
+                  <div
+                    className="rounded-xl border p-6"
+                    style={{
+                      borderColor: "var(--qt-accent-border)",
+                      backgroundColor: "var(--qt-row-best-bg)",
+                    }}
+                  >
+                    <div className="flex items-start gap-3">
+                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[var(--qt-accent-ink)]" />
+                      <div className="space-y-1.5">
+                        <div className="text-base font-semibold text-[var(--ink-primary)]">
+                          收录申请已提交，等待审核接入
+                        </div>
+                        <p className="text-xs leading-relaxed text-[var(--ink-secondary)]">
+                          你的申请编号为{" "}
+                          <strong className="font-mono-num text-[var(--ink-primary)]">
+                            {shopReceipt.receiptId}
+                          </strong>
+                          {shopReceipt.issueNumber ? `（工单 #${shopReceipt.issueNumber}）` : ""}
+                          。我们会在 24–48 小时内完成自动采集兼容校验，并通过你留下的联系方式同步进度。
+                        </p>
+                        <div className="pt-2">
+                          <button
+                            type="button"
+                            onClick={() => setShopReceipt(null)}
+                            className="rounded-lg border px-3.5 py-1.5 text-xs font-medium text-[var(--ink-primary)] hover:border-[var(--border-strong)]"
+                            style={{
+                              borderColor: "var(--border-subtle)",
+                              backgroundColor: "var(--bg-surface-1)",
+                            }}
+                          >
+                            继续提交其他站点
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ) : (
+                  <div
+                    className="space-y-4 rounded-xl border p-5"
+                    style={{
+                      borderColor: "var(--border-subtle)",
+                      backgroundColor: "var(--bg-surface-1)",
+                    }}
+                  >
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                      <div>
+                        <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
+                          {kind === "shop" ? "店铺名称" : "中转站名称"}{" "}
+                          <span className="text-[var(--status-danger)]">*</span>
+                        </label>
+                        <input
+                          type="text"
+                          value={name}
+                          onChange={(e) => setName(e.target.value)}
+                          placeholder={
+                            kind === "shop" ? "例如：梦泽AI / XX源头铺" : "例如：OpenGate API"
+                          }
+                          className="h-10 w-full rounded-lg border px-3 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
+                          style={{
+                            borderColor: "var(--border-subtle)",
+                            backgroundColor: "var(--bg-canvas)",
+                          }}
+                        />
+                      </div>
+
+                      <div>
+                        <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
+                          {kind === "shop" ? "店铺入口网址" : "API 站点网址"}{" "}
+                          <span className="text-[var(--status-danger)]">*</span>
+                        </label>
+                        <input
+                          type="url"
+                          value={siteUrl}
+                          onChange={(e) => setSiteUrl(e.target.value)}
+                          placeholder={
+                            kind === "shop"
+                              ? "https://pay.ldxp.cn/shop/xxxx 或独立站域名"
+                              : "https://api.example.com"
+                          }
+                          className="font-mono-num h-10 w-full rounded-lg border px-3 text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
+                          style={{
+                            borderColor: "var(--border-subtle)",
+                            backgroundColor: "var(--bg-canvas)",
+                          }}
+                        />
+                      </div>
+                    </div>
+
+                    <div>
+                      <label className="mb-2 block text-xs font-medium text-[var(--ink-secondary)]">
+                        经营品类 <span className="text-[var(--status-danger)]">*</span>{" "}
+                        <span className="font-normal text-[var(--ink-muted)]">（可多选）</span>
+                      </label>
+                      <div className="flex flex-wrap gap-2">
+                        {catOptions.map((cat) => {
+                          const active = selectedCats.includes(cat);
+                          return (
+                            <button
+                              key={cat}
+                              type="button"
+                              onClick={() => toggleCat(cat)}
+                              className="rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors"
+                              style={
+                                active
+                                  ? {
+                                      borderColor: "var(--qt-accent-border)",
+                                      backgroundColor: "var(--qt-accent-soft)",
+                                      color: "var(--qt-accent-ink)",
+                                    }
+                                  : {
+                                      borderColor: "var(--border-subtle)",
+                                      backgroundColor: "var(--bg-canvas)",
+                                      color: "var(--ink-secondary)",
+                                    }
+                              }
+                            >
+                              {cat}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </div>
+
                     <div>
                       <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                        {kind === "shop" ? "店铺名称" : "中转站名称"}{" "}
-                        <span className="text-[var(--status-danger)]">*</span>
+                        联系方式 <span className="text-[var(--status-danger)]">*</span>{" "}
+                        <span className="font-normal text-[var(--ink-muted)]">
+                          （仅审核沟通，私有加密保存，绝不公开）
+                        </span>
                       </label>
                       <input
                         type="text"
-                        value={name}
-                        onChange={(e) => setName(e.target.value)}
-                        placeholder={kind === "shop" ? "例如：梦泽AI / XX源头铺" : "例如：OpenGate API"}
+                        value={contact}
+                        onChange={(e) => setContact(e.target.value)}
+                        placeholder="Telegram @username / QQ / 微信 / 邮箱，任填一种"
                         className="h-10 w-full rounded-lg border px-3 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
                         style={{
                           borderColor: "var(--border-subtle)",
@@ -485,143 +660,83 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
 
                     <div>
                       <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                        {kind === "shop" ? "店铺入口网址" : "API 站点网址"}{" "}
-                        <span className="text-[var(--status-danger)]">*</span>
+                        主打商品与价格/质保优势{" "}
+                        <span className="font-normal text-[var(--ink-muted)]">（可选）</span>
                       </label>
-                      <input
-                        type="url"
-                        value={siteUrl}
-                        onChange={(e) => setSiteUrl(e.target.value)}
+                      <textarea
+                        rows={3}
+                        value={advantage}
+                        onChange={(e) => setAdvantage(e.target.value)}
                         placeholder={
                           kind === "shop"
-                            ? "https://pay.ldxp.cn/shop/xxxx 或独立站域名"
-                            : "https://api.example.com"
+                            ? "例如：ChatGPT Plus 菲区卡充 ¥108 带账单、支持自动发货与 30 天订阅质保…"
+                            : "例如：1:1 人民币计费、公开 /api/pricing、满血 Claude 官转分组与稳定 Codex 专线…"
                         }
-                        className="font-mono-num h-10 w-full rounded-lg border px-3 text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
+                        className="w-full rounded-lg border px-3 py-2.5 text-sm leading-relaxed text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
                         style={{
                           borderColor: "var(--border-subtle)",
                           backgroundColor: "var(--bg-canvas)",
                         }}
                       />
                     </div>
-                  </div>
 
-                  <div>
-                    <label className="mb-2 block text-xs font-medium text-[var(--ink-secondary)]">
-                      经营品类 <span className="text-[var(--status-danger)]">*</span>{" "}
-                      <span className="font-normal text-[var(--ink-muted)]">（可多选）</span>
-                    </label>
-                    <div className="flex flex-wrap gap-2">
-                      {catOptions.map((cat) => {
-                        const active = selectedCats.includes(cat);
-                        return (
-                          <button
-                            key={cat}
-                            type="button"
-                            onClick={() => toggleCat(cat)}
-                            className="rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors"
-                            style={
-                              active
-                                ? {
-                                    borderColor: "var(--qt-accent-border)",
-                                    backgroundColor: "var(--qt-accent-soft)",
-                                    color: "var(--qt-accent-ink)",
-                                  }
-                                : {
-                                    borderColor: "var(--border-subtle)",
-                                    backgroundColor: "var(--bg-canvas)",
-                                    color: "var(--ink-secondary)",
-                                  }
-                            }
-                          >
-                            {cat}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-
-                  <div>
-                    <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                      联系方式 <span className="text-[var(--status-danger)]">*</span>{" "}
-                      <span className="font-normal text-[var(--ink-muted)]">
-                        （仅审核沟通，不公开展示）
+                    <label className="flex cursor-pointer items-center gap-2 text-xs text-[var(--ink-secondary)]">
+                      <input
+                        type="checkbox"
+                        checked={confirmed}
+                        onChange={(e) => setConfirmed(e.target.checked)}
+                        className="h-4 w-4 rounded accent-emerald-500"
+                      />
+                      <span>
+                        已确认站点正常运营、明码标价，并知悉雪貂自然排行按实测数据排序、不经手任何交易资金
                       </span>
                     </label>
-                    <input
-                      type="text"
-                      value={contact}
-                      onChange={(e) => setContact(e.target.value)}
-                      placeholder="Telegram @username / QQ / 微信 / 邮箱，任填一种"
-                      className="h-10 w-full rounded-lg border px-3 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
-                      style={{
-                        borderColor: "var(--border-subtle)",
-                        backgroundColor: "var(--bg-canvas)",
-                      }}
-                    />
+
+                    {shopError ? (
+                      <div
+                        className="flex items-start gap-2 rounded-lg border px-3 py-2.5 text-xs text-[var(--status-danger)]"
+                        style={{
+                          borderColor: "var(--qt-tag-risk-border)",
+                          backgroundColor: "var(--qt-tag-risk-bg)",
+                        }}
+                      >
+                        <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                        <span>{shopError}</span>
+                      </div>
+                    ) : null}
+
+                    <div className="flex flex-wrap items-center gap-2.5 pt-1">
+                      <button
+                        type="button"
+                        onClick={() => void handleSubmitOnboarding()}
+                        disabled={!canSubmitOnboarding || submittingShop}
+                        className="cta-primary inline-flex h-10 items-center justify-center gap-1.5 rounded-lg px-5 text-xs font-semibold disabled:opacity-45"
+                      >
+                        {submittingShop ? (
+                          <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                        ) : (
+                          <Send className="h-3.5 w-3.5" />
+                        )}
+                        <span>{submittingShop ? "提交中…" : "提交免费收录申请"}</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => void handleCopyOnboarding()}
+                        disabled={!canSubmitOnboarding}
+                        className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg border px-4 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] disabled:opacity-45"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        {copiedSubmit ? (
+                          <Check className="h-3.5 w-3.5 text-[var(--status-ok)]" />
+                        ) : (
+                          <Copy className="h-3.5 w-3.5" />
+                        )}
+                        <span>{copiedSubmit ? "已复制申请单" : "复制申请单"}</span>
+                      </button>
+                    </div>
                   </div>
-
-                  <div>
-                    <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                      主打商品与价格/质保优势{" "}
-                      <span className="font-normal text-[var(--ink-muted)]">（可选）</span>
-                    </label>
-                    <textarea
-                      rows={3}
-                      value={advantage}
-                      onChange={(e) => setAdvantage(e.target.value)}
-                      placeholder={
-                        kind === "shop"
-                          ? "例如：ChatGPT Plus 菲区卡充 ¥108 带账单、支持自动发货与 30 天订阅质保…"
-                          : "例如：1:1 人民币计费、公开 /api/pricing、满血 Claude 官转分组与稳定 Codex 专线…"
-                      }
-                      className="w-full rounded-lg border px-3 py-2.5 text-sm leading-relaxed text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--border-strong)] focus:outline-none"
-                      style={{
-                        borderColor: "var(--border-subtle)",
-                        backgroundColor: "var(--bg-canvas)",
-                      }}
-                    />
-                  </div>
-
-                  <label className="flex cursor-pointer items-center gap-2 text-xs text-[var(--ink-secondary)]">
-                    <input
-                      type="checkbox"
-                      checked={confirmed}
-                      onChange={(e) => setConfirmed(e.target.checked)}
-                      className="h-4 w-4 rounded accent-emerald-500"
-                    />
-                    <span>
-                      已确认站点正常运营、明码标价，并知悉雪貂自然排行按实测数据排序、不经手任何交易资金
-                    </span>
-                  </label>
-
-                  <div className="flex flex-wrap items-center gap-2.5 pt-1">
-                    <button
-                      type="button"
-                      onClick={handleOpenOnboardingIssue}
-                      disabled={!canSubmitOnboarding}
-                      className="cta-primary inline-flex h-10 items-center justify-center gap-1.5 rounded-lg px-5 text-xs font-semibold disabled:opacity-45"
-                    >
-                      <span>提交免费收录申请</span>
-                      <ArrowUpRight className="h-3.5 w-3.5" />
-                    </button>
-
-                    <button
-                      type="button"
-                      onClick={() => void handleCopyOnboarding()}
-                      disabled={!canSubmitOnboarding}
-                      className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg border px-4 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] disabled:opacity-45"
-                      style={{ borderColor: "var(--border-subtle)" }}
-                    >
-                      {copiedSubmit ? (
-                        <Check className="h-3.5 w-3.5 text-[var(--status-ok)]" />
-                      ) : (
-                        <Copy className="h-3.5 w-3.5" />
-                      )}
-                      <span>{copiedSubmit ? "已复制申请单" : "复制申请单"}</span>
-                    </button>
-                  </div>
-                </div>
+                )}
               </section>
 
               {/* Collapsible Developer OpenFeed Validator */}
@@ -700,7 +815,7 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
               </details>
             </div>
 
-            {/* Right Sidebar: Review Process & Commercial Overview */}
+            {/* Right Sidebar */}
             <aside className="space-y-4">
               <div
                 className="rounded-xl border p-5"
@@ -716,9 +831,9 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
                       1
                     </span>
                     <div>
-                      <div className="font-medium text-[var(--ink-primary)]">提交站点入口</div>
+                      <div className="font-medium text-[var(--ink-primary)]">免登录提交入口</div>
                       <p className="mt-0.5 text-[var(--ink-muted)]">
-                        填写店名、网址与主营品类，无需提供后台账号或敏感密钥。
+                        站内直接提交店名、网址与主营品类，无需注册账号，联系方式私有保存。
                       </p>
                     </div>
                   </li>
@@ -727,7 +842,9 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
                       2
                     </span>
                     <div>
-                      <div className="font-medium text-[var(--ink-primary)]">自动采集适配（24–48h）</div>
+                      <div className="font-medium text-[var(--ink-primary)]">
+                        自动采集适配（24–48h）
+                      </div>
                       <p className="mt-0.5 text-[var(--ink-muted)]">
                         核对页面公开价格、库存、手续费率及质保口径，接入定时同步脚本。
                       </p>
@@ -759,7 +876,7 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
                   <span>透明中立原则</span>
                 </div>
                 <p className="mt-2 text-xs leading-relaxed text-[var(--ink-muted)]">
-                  雪貂 · Ferret 是 100% 开源（AGPL-3.0）的独立比价雷达：自然比价排序 0 抽成、不售卖自然名次；如需品牌曝光、独立赞助位或商业定制，请切换至「商务 / 赞助合作」查看方案。
+                  雪貂 · Ferret 是 100% 开源（AGPL-3.0）的独立比价雷达：自然比价排序 0 抽成、不售卖自然名次；如需品牌曝光、独立赞助位或商业定制，请切换至「商务 / 赞助合作」。
                 </p>
                 <button
                   type="button"
@@ -783,7 +900,10 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
                     <button
                       key={item.key}
                       type="button"
-                      onClick={() => setBizChoice(item.key)}
+                      onClick={() => {
+                        setBizChoice(item.key);
+                        setBizReceipt(null);
+                      }}
                       className="rounded-xl border p-4 text-left transition-colors"
                       style={
                         active
@@ -827,97 +947,153 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
               </div>
             </div>
 
-            <div
-              className="space-y-4 rounded-xl border p-5"
-              style={{
-                borderColor: "var(--border-subtle)",
-                backgroundColor: "var(--bg-surface-1)",
-              }}
-            >
-              <div>
-                <h2 className="text-[15px] font-semibold text-[var(--ink-primary)]">发起商务咨询</h2>
-                <p className="mt-1 text-xs text-[var(--ink-muted)]">
-                  当前已选：{BIZ_TYPES.find((b) => b.key === bizChoice)?.title}
-                </p>
+            {bizReceipt ? (
+              <div
+                className="rounded-xl border p-6"
+                style={{
+                  borderColor: "var(--qt-accent-border)",
+                  backgroundColor: "var(--qt-row-best-bg)",
+                }}
+              >
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[var(--qt-accent-ink)]" />
+                  <div className="space-y-2">
+                    <div className="text-base font-semibold text-[var(--ink-primary)]">
+                      合作意向已收到
+                    </div>
+                    <p className="text-xs leading-relaxed text-[var(--ink-secondary)]">
+                      咨询编号{" "}
+                      <strong className="font-mono-num text-[var(--ink-primary)]">
+                        {bizReceipt.receiptId}
+                      </strong>
+                      ，你的联系方式已私密保存，我们会尽快与你对接方案。
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setBizReceipt(null)}
+                      className="rounded-lg border px-3.5 py-1.5 text-xs font-medium text-[var(--ink-primary)]"
+                      style={{
+                        borderColor: "var(--border-subtle)",
+                        backgroundColor: "var(--bg-surface-1)",
+                      }}
+                    >
+                      再发一条咨询
+                    </button>
+                  </div>
+                </div>
               </div>
+            ) : (
+              <div
+                className="space-y-4 rounded-xl border p-5"
+                style={{
+                  borderColor: "var(--border-subtle)",
+                  backgroundColor: "var(--bg-surface-1)",
+                }}
+              >
+                <div>
+                  <h2 className="text-[15px] font-semibold text-[var(--ink-primary)]">
+                    发起商务咨询
+                  </h2>
+                  <p className="mt-1 text-xs text-[var(--ink-muted)]">
+                    当前已选：{BIZ_TYPES.find((b) => b.key === bizChoice)?.title}
+                  </p>
+                </div>
 
-              <div>
-                <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                  品牌 / 店铺名称 <span className="text-[var(--status-danger)]">*</span>
-                </label>
-                <input
-                  type="text"
-                  value={bizBrand}
-                  onChange={(e) => setBizBrand(e.target.value)}
-                  placeholder="请输入品牌或平台名称"
-                  className="h-9 w-full rounded-lg border px-3 text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none"
-                  style={{
-                    borderColor: "var(--border-subtle)",
-                    backgroundColor: "var(--bg-canvas)",
-                  }}
-                />
-              </div>
+                <div>
+                  <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
+                    品牌 / 店铺名称 <span className="text-[var(--status-danger)]">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    value={bizBrand}
+                    onChange={(e) => setBizBrand(e.target.value)}
+                    placeholder="请输入品牌或平台名称"
+                    className="h-9 w-full rounded-lg border px-3 text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none"
+                    style={{
+                      borderColor: "var(--border-subtle)",
+                      backgroundColor: "var(--bg-canvas)",
+                    }}
+                  />
+                </div>
 
-              <div>
-                <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                  联系方式 <span className="text-[var(--status-danger)]">*</span>
-                </label>
-                <input
-                  type="text"
-                  value={bizContact}
-                  onChange={(e) => setBizContact(e.target.value)}
-                  placeholder="Telegram / 微信 / 邮箱"
-                  className="h-9 w-full rounded-lg border px-3 text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none"
-                  style={{
-                    borderColor: "var(--border-subtle)",
-                    backgroundColor: "var(--bg-canvas)",
-                  }}
-                />
-              </div>
+                <div>
+                  <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
+                    联系方式 <span className="text-[var(--status-danger)]">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    value={bizContact}
+                    onChange={(e) => setBizContact(e.target.value)}
+                    placeholder="Telegram / 微信 / 邮箱（私密保存）"
+                    className="h-9 w-full rounded-lg border px-3 text-xs text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none"
+                    style={{
+                      borderColor: "var(--border-subtle)",
+                      backgroundColor: "var(--bg-canvas)",
+                    }}
+                  />
+                </div>
 
-              <div>
-                <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
-                  合作需求与投放周期（可选）
-                </label>
-                <textarea
-                  rows={3}
-                  value={bizNote}
-                  onChange={(e) => setBizNote(e.target.value)}
-                  placeholder="例如：期望了解 ChatGPT Plus 单品顶部赞助位或商业授权报价…"
-                  className="w-full rounded-lg border px-3 py-2 text-xs leading-relaxed text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none"
-                  style={{
-                    borderColor: "var(--border-subtle)",
-                    backgroundColor: "var(--bg-canvas)",
-                  }}
-                />
-              </div>
+                <div>
+                  <label className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]">
+                    合作需求与投放周期（可选）
+                  </label>
+                  <textarea
+                    rows={3}
+                    value={bizNote}
+                    onChange={(e) => setBizNote(e.target.value)}
+                    placeholder="例如：期望了解 ChatGPT Plus 单品顶部赞助位或商业授权报价…"
+                    className="w-full rounded-lg border px-3 py-2 text-xs leading-relaxed text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none"
+                    style={{
+                      borderColor: "var(--border-subtle)",
+                      backgroundColor: "var(--bg-canvas)",
+                    }}
+                  />
+                </div>
 
-              <div className="flex items-center gap-2 pt-1">
-                <button
-                  type="button"
-                  onClick={handleOpenBizIssue}
-                  disabled={!bizBrand.trim() || !bizContact.trim()}
-                  className="cta-primary inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-lg text-xs font-semibold disabled:opacity-45"
-                >
-                  <span>发送合作意向</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => void handleCopyBiz()}
-                  disabled={!bizBrand.trim() || !bizContact.trim()}
-                  className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border px-3 text-xs text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] disabled:opacity-45"
-                  style={{ borderColor: "var(--border-subtle)" }}
-                >
-                  {copiedBiz ? (
-                    <Check className="h-3.5 w-3.5 text-[var(--status-ok)]" />
-                  ) : (
-                    <Copy className="h-3.5 w-3.5" />
-                  )}
-                  <span>{copiedBiz ? "已复制" : "复制"}</span>
-                </button>
+                {bizError ? (
+                  <div
+                    className="flex items-start gap-2 rounded-lg border px-3 py-2 text-xs text-[var(--status-danger)]"
+                    style={{
+                      borderColor: "var(--qt-tag-risk-border)",
+                      backgroundColor: "var(--qt-tag-risk-bg)",
+                    }}
+                  >
+                    <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                    <span>{bizError}</span>
+                  </div>
+                ) : null}
+
+                <div className="flex items-center gap-2 pt-1">
+                  <button
+                    type="button"
+                    onClick={() => void handleSubmitBiz()}
+                    disabled={!bizBrand.trim() || !bizContact.trim() || submittingBiz}
+                    className="cta-primary inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-lg text-xs font-semibold disabled:opacity-45"
+                  >
+                    {submittingBiz ? (
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                    ) : (
+                      <Send className="h-3.5 w-3.5" />
+                    )}
+                    <span>{submittingBiz ? "发送中…" : "直接发送合作意向"}</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void handleCopyBiz()}
+                    disabled={!bizBrand.trim() || !bizContact.trim()}
+                    className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border px-3 text-xs text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] disabled:opacity-45"
+                    style={{ borderColor: "var(--border-subtle)" }}
+                  >
+                    {copiedBiz ? (
+                      <Check className="h-3.5 w-3.5 text-[var(--status-ok)]" />
+                    ) : (
+                      <Copy className="h-3.5 w-3.5" />
+                    )}
+                    <span>{copiedBiz ? "已复制" : "复制"}</span>
+                  </button>
+                </div>
               </div>
-            </div>
+            )}
           </div>
         )}
       </main>
