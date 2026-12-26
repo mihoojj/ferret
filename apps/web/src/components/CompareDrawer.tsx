@@ -1,7 +1,7 @@
 "use client";
 
-import { ArrowUpRight, Check, Copy, Scale, Trash2, X } from "lucide-react";
-import { useState } from "react";
+import { ArrowUpRight, Check, Copy, Plus, Scale, Trash2, X } from "lucide-react";
+import { useEffect, useState } from "react";
 import type { SubscriptionQuote } from "@ferret/core";
 
 export interface PinnedCompareItem {
@@ -18,6 +18,12 @@ interface CompareDrawerProps {
   onClear: () => void;
 }
 
+function formatSales(n: number): string {
+  if (n >= 10000) return `${(n / 10000).toFixed(1)}w`;
+  if (n >= 1000) return `${(n / 1000).toFixed(1)}k`;
+  return String(n);
+}
+
 export function CompareDrawer({
   items,
   open,
@@ -28,9 +34,19 @@ export function CompareDrawer({
 }: CompareDrawerProps) {
   const [copiedAiBrief, setCopiedAiBrief] = useState(false);
 
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open, onClose]);
+
   if (items.length === 0) return null;
 
   const minLanded = Math.min(...items.map((i) => i.quote.landedPriceCny));
+  const canAddMore = items.length < 3;
 
   const copyForAiAdvisor = async () => {
     const lines = [
@@ -57,184 +73,458 @@ export function CompareDrawer({
 
   return (
     <>
-      {/* Subtle bottom-right floating pill (non-intrusive) */}
+      {/* Subtle bottom-right floating dock */}
       {!open ? (
         <div className="fixed right-5 bottom-5 z-40">
           <div
-            className="flex items-center gap-2 rounded-full border py-1.5 pr-2 pl-3.5 shadow-xl backdrop-blur-md"
+            className="flex items-center gap-2.5 rounded-full border py-1.5 pr-1.5 pl-3.5 shadow-xl backdrop-blur-md"
             style={{
               borderColor: "var(--border-strong)",
               backgroundColor: "color-mix(in srgb, var(--bg-surface-2) 94%, transparent)",
               boxShadow: "var(--shadow-float)",
             }}
           >
-            <Scale className="h-3.5 w-3.5 text-[var(--brand-glow)]" />
-            <span className="font-mono-num text-xs font-medium text-[var(--ink-primary)]">
-              对比 {items.length}/3
-            </span>
+            <Scale className="h-3.5 w-3.5 shrink-0 text-[var(--brand-glow)]" />
+            <div className="flex items-center gap-2 text-xs">
+              <span className="font-mono-num font-medium text-[var(--ink-primary)]">
+                已选 {items.length}/3
+              </span>
+              <span className="hidden text-[var(--ink-muted)] sm:inline">
+                低至 <strong className="font-mono-num font-semibold text-[var(--qt-accent-ink)]">¥{minLanded.toFixed(1)}</strong>
+              </span>
+            </div>
             <button
               type="button"
               onClick={onClear}
-              className="rounded-full px-2 py-0.5 text-[11px] text-[var(--ink-muted)] hover:text-[var(--ink-primary)]"
+              className="rounded-full px-2 py-1 text-xs text-[var(--ink-muted)] transition-colors hover:text-[var(--ink-primary)]"
             >
               清空
             </button>
             <button
               type="button"
               onClick={onOpen}
-              className="cta-primary rounded-full px-3 py-1 text-xs font-semibold"
+              className="cta-primary rounded-full px-3.5 py-1.5 text-xs font-semibold"
             >
-              打开抽屉
+              开始对比
             </button>
           </div>
         </div>
       ) : null}
 
-      {/* Right slide-over PK drawer */}
+      {/* Centered Comparison Matrix Modal */}
       {open ? (
-        <div className="fixed inset-0 z-50 flex justify-end bg-black/55 backdrop-blur-xs">
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-xs"
+          onClick={onClose}
+        >
           <div
-            className="flex h-full w-full max-w-2xl flex-col border-l shadow-2xl"
+            className="flex max-h-[86vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border shadow-2xl"
             style={{
-              borderColor: "var(--border-subtle)",
-              backgroundColor: "var(--bg-canvas)",
+              borderColor: "var(--border-strong)",
+              backgroundColor: "var(--bg-surface-1)",
             }}
+            onClick={(e) => e.stopPropagation()}
           >
+            {/* Header */}
             <div
-              className="flex items-center justify-between border-b px-5 py-4"
+              className="flex flex-wrap items-center justify-between gap-3 border-b px-5 py-3.5"
               style={{ borderColor: "var(--border-subtle)" }}
             >
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2.5">
                 <Scale className="h-4 w-4 text-[var(--brand-glow)]" />
                 <h3 className="text-sm font-semibold text-[var(--ink-primary)]">
-                  横向比价 PK 抽屉（已选 {items.length}/3）
+                  报价横向对比
                 </h3>
+                <span className="font-mono-num rounded bg-[var(--bg-surface-2)] px-1.5 py-0.5 text-xs text-[var(--ink-muted)]">
+                  {items.length} / 3
+                </span>
               </div>
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => void copyForAiAdvisor()}
-                  className="inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                  className="inline-flex h-8 items-center gap-1.5 rounded-lg border px-3 text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
                   style={{ borderColor: "var(--border-subtle)" }}
                 >
                   {copiedAiBrief ? (
-                    <Check className="h-3 w-3 text-[var(--status-ok)]" />
+                    <Check className="h-3.5 w-3.5 text-[var(--status-ok)]" />
                   ) : (
-                    <Copy className="h-3 w-3" />
+                    <Copy className="h-3.5 w-3.5" />
                   )}
-                  <span>{copiedAiBrief ? "已复制提示词" : "复制给 AI 导购"}</span>
+                  <span>{copiedAiBrief ? "已复制对比表" : "复制给 AI 帮选"}</span>
                 </button>
                 <button
                   type="button"
                   onClick={onClear}
-                  className="inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
+                  className="inline-flex h-8 items-center gap-1.5 rounded-lg border px-3 text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
                   style={{ borderColor: "var(--border-subtle)" }}
                 >
-                  <Trash2 className="h-3 w-3" />
-                  清空
+                  <Trash2 className="h-3.5 w-3.5" />
+                  <span>清空</span>
                 </button>
                 <button
                   type="button"
                   onClick={onClose}
-                  className="flex h-8 w-8 items-center justify-center rounded-lg border text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
+                  className="flex h-8 w-8 items-center justify-center rounded-lg border text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
                   style={{ borderColor: "var(--border-subtle)" }}
-                  aria-label="关闭抽屉"
+                  aria-label="关闭对比"
                 >
                   <X className="h-4 w-4" />
                 </button>
               </div>
             </div>
 
-            <div className="flex-1 overflow-y-auto p-5">
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {items.map(({ skuName, quote }) => {
-                  const isLowest = quote.landedPriceCny === minLanded;
-                  return (
-                    <div
-                      key={quote.id}
-                      className="surface-card flex flex-col justify-between rounded-xl p-4"
-                      style={isLowest ? { borderColor: "var(--border-strong)" } : undefined}
-                    >
-                      <div>
-                        <div className="flex items-start justify-between gap-2">
-                          <div>
-                            <div className="text-[11px] text-[var(--ink-muted)]">{skuName}</div>
-                            <div className="text-sm font-semibold text-[var(--ink-primary)]">
-                              {quote.merchantName}
+            {/* Matrix Table Body */}
+            <div className="overflow-x-auto overflow-y-auto">
+              <table className="w-full border-collapse text-left text-sm">
+                <thead>
+                  <tr
+                    className="border-b"
+                    style={{
+                      borderColor: "var(--border-subtle)",
+                      backgroundColor: "var(--qt-header-bg)",
+                    }}
+                  >
+                    <th className="w-28 px-5 py-3.5 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                      对比项
+                    </th>
+                    {items.map(({ skuName, quote }) => {
+                      const isLowest = items.length > 1 && quote.landedPriceCny === minLanded;
+                      return (
+                        <th
+                          key={quote.id}
+                          className="min-w-[220px] border-l px-5 py-3.5 align-top font-normal"
+                          style={{ borderColor: "var(--border-subtle)" }}
+                        >
+                          <div className="flex items-start justify-between gap-2">
+                            <div className="min-w-0">
+                              <div className="flex items-center gap-1.5">
+                                <span className="truncate text-sm font-semibold text-[var(--ink-primary)]">
+                                  {quote.merchantName}
+                                </span>
+                                {isLowest ? (
+                                  <span className="qt-tag-safe shrink-0 rounded px-1.5 py-0.5 text-[11px] font-medium">
+                                    最低价
+                                  </span>
+                                ) : null}
+                              </div>
+                              <div className="mt-0.5 truncate text-xs text-[var(--ink-muted)]">
+                                {skuName}
+                              </div>
                             </div>
-                          </div>
-                          <button
-                            type="button"
-                            onClick={() => onRemove(quote.id)}
-                            className="text-[var(--ink-muted)] hover:text-[var(--ink-primary)]"
-                            aria-label="移出对比"
-                          >
-                            <X className="h-3.5 w-3.5" />
-                          </button>
-                        </div>
-
-                        <div className="mt-3 border-y py-3" style={{ borderColor: "var(--border-subtle)" }}>
-                          <div className="text-[11px] text-[var(--ink-muted)]">真实到手价</div>
-                          <div className="mt-0.5 font-mono-num text-2xl font-bold text-[var(--ink-primary)]">
-                            ¥{quote.landedPriceCny.toFixed(1)}
-                          </div>
-                          <div className="font-mono-num text-[11px] text-[var(--ink-muted)]">
-                            标价 ¥{quote.rawPriceCny} · 手续费 {Math.round(quote.paymentFeeRate * 100)}% · ${quote.usdtPrice.toFixed(2)} USDT
-                          </div>
-                        </div>
-
-                        <dl className="mt-3 space-y-2 text-xs">
-                          <div className="flex justify-between">
-                            <dt className="text-[var(--ink-muted)]">质保政策</dt>
-                            <dd
-                              className="font-medium"
-                              style={{
-                                color: quote.firstLoginOnly ? "var(--status-warn)" : "var(--status-ok)",
-                              }}
+                            <button
+                              type="button"
+                              onClick={() => onRemove(quote.id)}
+                              className="shrink-0 rounded p-1 text-[var(--ink-muted)] transition-colors hover:bg-[var(--bg-surface-2)] hover:text-[var(--ink-primary)]"
+                              aria-label="移出对比"
                             >
-                              {quote.warrantyLabel}
-                            </dd>
+                              <X className="h-3.5 w-3.5" />
+                            </button>
                           </div>
-                          <div className="flex justify-between">
-                            <dt className="text-[var(--ink-muted)]">账号密码</dt>
-                            <dd
-                              style={{
-                                color: quote.requiresPassword ? "var(--status-warn)" : "var(--ink-primary)",
-                              }}
-                            >
-                              {quote.requiresPassword ? "需交密码" : "免交密码"}
-                            </dd>
-                          </div>
-                          <div className="flex justify-between">
-                            <dt className="text-[var(--ink-muted)]">当前库存</dt>
-                            <dd className="font-mono-num text-[var(--ink-primary)]">{quote.stock}</dd>
-                          </div>
-                          <div className="flex justify-between">
-                            <dt className="text-[var(--ink-muted)]">异常低价</dt>
-                            <dd
-                              style={{
-                                color: quote.isAnomalyLow ? "var(--status-danger)" : "var(--status-ok)",
-                              }}
-                            >
-                              {quote.isAnomalyLow ? "高风险预警" : "价格正常"}
-                            </dd>
-                          </div>
-                        </dl>
-                      </div>
-
-                      <a
-                        href={quote.merchantUrl}
-                        target="_blank"
-                        rel="noreferrer noopener"
-                        className="cta-primary mt-4 inline-flex h-8 w-full items-center justify-center gap-1 rounded-lg text-xs font-semibold"
+                        </th>
+                      );
+                    })}
+                    {canAddMore ? (
+                      <th
+                        className="min-w-[180px] border-l px-5 py-3.5 align-middle font-normal"
+                        style={{ borderColor: "var(--border-subtle)" }}
                       >
-                        <span>前往店铺核验</span>
-                        <ArrowUpRight className="h-3.5 w-3.5" />
-                      </a>
-                    </div>
-                  );
-                })}
-              </div>
+                        <button
+                          type="button"
+                          onClick={onClose}
+                          className="flex w-full items-center justify-center gap-1.5 rounded-lg border border-dashed py-2.5 text-xs text-[var(--ink-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                          style={{ borderColor: "var(--border-subtle)" }}
+                        >
+                          <Plus className="h-3.5 w-3.5" />
+                          <span>再选 {3 - items.length} 家报价对比</span>
+                        </button>
+                      </th>
+                    ) : null}
+                  </tr>
+                </thead>
+
+                <tbody className="divide-y" style={{ borderColor: "var(--border-subtle)" }}>
+                  {/* Landed Price */}
+                  <tr style={{ borderColor: "var(--border-subtle)" }}>
+                    <td className="px-5 py-4 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                      真实到手价
+                    </td>
+                    {items.map(({ quote }) => {
+                      const diff = quote.landedPriceCny - minLanded;
+                      const isLowest = quote.landedPriceCny === minLanded;
+                      return (
+                        <td
+                          key={quote.id}
+                          className="border-l px-5 py-4 align-top"
+                          style={{
+                            borderColor: "var(--border-subtle)",
+                            backgroundColor: isLowest && items.length > 1 ? "var(--qt-row-best-bg)" : undefined,
+                          }}
+                        >
+                          <div className="flex items-baseline gap-2">
+                            <span
+                              className="font-mono-num text-2xl font-bold tracking-tight"
+                              style={{
+                                color: isLowest ? "var(--qt-accent-ink)" : "var(--ink-primary)",
+                              }}
+                            >
+                              ¥{quote.landedPriceCny.toFixed(1)}
+                            </span>
+                            {items.length > 1 ? (
+                              diff > 0.05 ? (
+                                <span className="font-mono-num text-xs text-[var(--ink-muted)]">
+                                  +¥{diff.toFixed(1)}
+                                </span>
+                              ) : (
+                                <span className="text-xs font-medium text-[var(--qt-accent-ink)]">
+                                  最划算
+                                </span>
+                              )
+                            ) : null}
+                          </div>
+                          <div className="font-mono-num mt-1 text-xs text-[var(--ink-muted)]">
+                            标价 ¥{quote.rawPriceCny} · 费率 {Math.round(quote.paymentFeeRate * 100)}% · ${quote.usdtPrice.toFixed(2)}
+                          </div>
+                        </td>
+                      );
+                    })}
+                    {canAddMore ? (
+                      <td
+                        className="border-l px-5 py-4 text-xs text-[var(--ink-muted)]"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        —
+                      </td>
+                    ) : null}
+                  </tr>
+
+                  {/* Product Title */}
+                  <tr style={{ borderColor: "var(--border-subtle)" }}>
+                    <td className="px-5 py-3.5 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                      商品描述
+                    </td>
+                    {items.map(({ quote }) => (
+                      <td
+                        key={quote.id}
+                        className="border-l px-5 py-3.5 align-top text-xs leading-relaxed text-[var(--ink-secondary)]"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        <div className="line-clamp-2" title={quote.title}>
+                          {quote.title}
+                        </div>
+                      </td>
+                    ))}
+                    {canAddMore ? (
+                      <td
+                        className="border-l px-5 py-3.5 text-xs text-[var(--ink-muted)]"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        —
+                      </td>
+                    ) : null}
+                  </tr>
+
+                  {/* Tags / Region & Channel */}
+                  <tr style={{ borderColor: "var(--border-subtle)" }}>
+                    <td className="px-5 py-3.5 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                      货源标签
+                    </td>
+                    {items.map(({ quote }) => (
+                      <td
+                        key={quote.id}
+                        className="border-l px-5 py-3.5 align-top text-xs"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        {quote.tags.length > 0 ? (
+                          <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+                            {quote.tags
+                              .filter((t) => t.tone === "risk" || t.tone === "warn")
+                              .map((tag) => (
+                                <span
+                                  key={tag.code}
+                                  className={`rounded px-1.5 py-0.5 text-[11px] font-medium ${
+                                    tag.tone === "risk" ? "qt-tag-risk" : "qt-tag-warn"
+                                  }`}
+                                >
+                                  {tag.label}
+                                </span>
+                              ))}
+                            {quote.tags
+                              .filter((t) => t.tone !== "risk" && t.tone !== "warn")
+                              .map((tag, idx) => (
+                                <span key={tag.code} className="text-[var(--ink-secondary)]">
+                                  {idx > 0 ? (
+                                    <span className="mr-1.5 text-[var(--ink-muted)] opacity-50">·</span>
+                                  ) : null}
+                                  {tag.label}
+                                </span>
+                              ))}
+                          </div>
+                        ) : (
+                          <span className="text-[var(--ink-muted)]">—</span>
+                        )}
+                      </td>
+                    ))}
+                    {canAddMore ? (
+                      <td
+                        className="border-l px-5 py-3.5 text-xs text-[var(--ink-muted)]"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        —
+                      </td>
+                    ) : null}
+                  </tr>
+
+                  {/* Warranty */}
+                  <tr style={{ borderColor: "var(--border-subtle)" }}>
+                    <td className="px-5 py-3.5 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                      质保政策
+                    </td>
+                    {items.map(({ quote }) => (
+                      <td
+                        key={quote.id}
+                        className="border-l px-5 py-3.5 align-top text-xs font-medium"
+                        style={{
+                          borderColor: "var(--border-subtle)",
+                          color: quote.firstLoginOnly ? "var(--status-warn)" : "var(--qt-accent-ink)",
+                        }}
+                      >
+                        {quote.warrantyLabel}
+                      </td>
+                    ))}
+                    {canAddMore ? (
+                      <td
+                        className="border-l px-5 py-3.5 text-xs text-[var(--ink-muted)]"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        —
+                      </td>
+                    ) : null}
+                  </tr>
+
+                  {/* Security & Risk */}
+                  <tr style={{ borderColor: "var(--border-subtle)" }}>
+                    <td className="px-5 py-3.5 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                      安全与风控
+                    </td>
+                    {items.map(({ quote }) => (
+                      <td
+                        key={quote.id}
+                        className="border-l px-5 py-3.5 align-top text-xs"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span
+                            style={{
+                              color: quote.requiresPassword ? "var(--status-warn)" : "var(--ink-primary)",
+                            }}
+                          >
+                            {quote.requiresPassword ? "需交密码" : "免交密码"}
+                          </span>
+                          <span className="text-[var(--ink-muted)] opacity-50">·</span>
+                          <span
+                            style={{
+                              color: quote.isAnomalyLow ? "var(--status-danger)" : "var(--qt-accent-ink)",
+                            }}
+                          >
+                            {quote.isAnomalyLow ? "异常低价预警" : "价格区间正常"}
+                          </span>
+                        </div>
+                      </td>
+                    ))}
+                    {canAddMore ? (
+                      <td
+                        className="border-l px-5 py-3.5 text-xs text-[var(--ink-muted)]"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        —
+                      </td>
+                    ) : null}
+                  </tr>
+
+                  {/* Stock & Store Info */}
+                  <tr style={{ borderColor: "var(--border-subtle)" }}>
+                    <td className="px-5 py-3.5 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                      库存与渠道
+                    </td>
+                    {items.map(({ quote }) => (
+                      <td
+                        key={quote.id}
+                        className="border-l px-5 py-3.5 align-top text-xs text-[var(--ink-secondary)]"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        <span className="font-mono-num text-[var(--ink-primary)]">
+                          库存 {quote.stock}
+                        </span>
+                        <span className="mx-1.5 text-[var(--ink-muted)] opacity-50">·</span>
+                        <span>{quote.merchantPlatform}</span>
+                        {quote.merchantSales > 0 ? (
+                          <>
+                            <span className="mx-1.5 text-[var(--ink-muted)] opacity-50">·</span>
+                            <span className="font-mono-num">
+                              月销 {formatSales(quote.merchantSales)}
+                            </span>
+                          </>
+                        ) : null}
+                      </td>
+                    ))}
+                    {canAddMore ? (
+                      <td
+                        className="border-l px-5 py-3.5 text-xs text-[var(--ink-muted)]"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        —
+                      </td>
+                    ) : null}
+                  </tr>
+
+                  {/* CTA Row */}
+                  <tr style={{ borderColor: "var(--border-subtle)" }}>
+                    <td className="px-5 py-4 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                      直达链接
+                    </td>
+                    {items.map(({ quote }) => {
+                      const isPrimary = quote.landedPriceCny === minLanded;
+                      return (
+                        <td
+                          key={quote.id}
+                          className="border-l px-5 py-4 align-middle"
+                          style={{ borderColor: "var(--border-subtle)" }}
+                        >
+                          <a
+                            href={quote.merchantUrl}
+                            target="_blank"
+                            rel="noreferrer noopener"
+                            className={`inline-flex h-9 w-full items-center justify-center gap-1.5 rounded-lg text-xs font-semibold transition-colors ${
+                              isPrimary
+                                ? "cta-primary"
+                                : "border border-[var(--border-strong)] bg-[var(--bg-surface-2)] text-[var(--ink-primary)] hover:bg-[var(--bg-surface-3)]"
+                            }`}
+                          >
+                            <span>前往店铺核验</span>
+                            <ArrowUpRight className="h-3.5 w-3.5" />
+                          </a>
+                        </td>
+                      );
+                    })}
+                    {canAddMore ? (
+                      <td
+                        className="border-l px-5 py-4 align-middle"
+                        style={{ borderColor: "var(--border-subtle)" }}
+                      >
+                        <button
+                          type="button"
+                          onClick={onClose}
+                          className="inline-flex h-9 w-full items-center justify-center gap-1 rounded-lg border border-dashed text-xs text-[var(--ink-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                          style={{ borderColor: "var(--border-subtle)" }}
+                        >
+                          <span>继续挑选</span>
+                        </button>
+                      </td>
+                    ) : null}
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
