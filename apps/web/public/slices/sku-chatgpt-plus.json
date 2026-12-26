@@ -109,7 +109,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 118.4,
       "usdtPrice": 17.7,
-      "stock": 34,
+      "stock": 230,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -153,7 +153,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 118.9,
       "usdtPrice": 17.77,
-      "stock": 47,
+      "stock": 42,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -352,58 +352,14 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": []
-    },
-    {
-      "id": "live-bgj-aisourceshop-chatgpt-plus-1000081",
-      "skuId": "chatgpt-plus",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000081",
-      "title": "ChatGPT Plus 年卡（12个月）全区 iOS 官方直充（保前30天订阅 · 秒发 CDK）",
-      "rawPriceCny": 1288,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1313.8,
-      "usdtPrice": 196.38,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "官方通道质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ]
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 10,
-  "inStockCount": 10,
+  "quotesCount": 9,
+  "inStockCount": 9,
   "minLandedCny": 115.3,
-  "medianLandedCny": 128.5,
-  "maxLandedCny": 1313.8,
+  "medianLandedCny": 121.1,
+  "maxLandedCny": 139,
   "minSafeLandedCny": 115.3,
   "priceHistory30d": [
     {
@@ -584,7 +540,7 @@
       "date": "2026-12-26",
       "minCny": 115.3,
       "safeMinCny": 115.3,
-      "medianCny": 128.5
+      "medianCny": 121.1
     }
   ]
 }

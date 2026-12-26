@@ -312,6 +312,31 @@ body {
   border: 1px solid var(--qt-tag-neutral-border);
 }
 
+/* Signature Half-Cropped Monumental Footer Watermark */
+.ferret-watermark {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.04) 68%,
+    rgba(255, 255, 255, 0.008) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+[data-theme="light"] .ferret-watermark {
+  background: linear-gradient(
+    180deg,
+    rgba(9, 9, 11, 0.1) 0%,
+    rgba(9, 9, 11, 0.03) 68%,
+    rgba(9, 9, 11, 0.005) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
   .pulse-ok,

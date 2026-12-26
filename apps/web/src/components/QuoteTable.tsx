@@ -25,7 +25,6 @@ interface QuoteTableProps {
   onSelectSku: (skuId: string) => void;
   onJumpReset: (platform: ResetPlatformKey) => void;
   onOpenRelays: () => void;
-  onOpenSubmit: () => void;
 }
 
 const RESET_BANNER_COPY: Record<ResetPlatformKey, string> = {
@@ -47,7 +46,6 @@ export function QuoteTable({
   onSelectSku,
   onJumpReset,
   onOpenRelays,
-  onOpenSubmit,
 }: QuoteTableProps) {
   const [onlyInStock, setOnlyInStock] = useState(true);
   const [excludeFirstLogin, setExcludeFirstLogin] = useState(false);
@@ -257,62 +255,7 @@ export function QuoteTable({
         </div>
       ) : null}
 
-      {/* 3. Isolated Sponsor Slot */}
-      <div
-        className="overflow-hidden rounded-[11px] border"
-        style={{
-          backgroundColor: "var(--bg-surface-1)",
-          borderColor: "var(--border-subtle)",
-        }}
-      >
-        <div
-          className="flex items-center justify-between border-b px-4 py-1.5 text-xs text-[var(--ink-muted)]"
-          style={{
-            backgroundColor: "var(--bg-surface-2)",
-            borderColor: "var(--border-subtle)",
-          }}
-        >
-          <span>赞助位 · 商业化预留（与下方自然排序严格隔离）</span>
-          <button
-            type="button"
-            onClick={onOpenSubmit}
-            className="hover:text-[var(--ink-primary)]"
-          >
-            自助投放 ↗
-          </button>
-        </div>
-        <div className="grid grid-cols-[24px_124px_minmax(0,1fr)_auto_auto] items-center gap-3 px-4 py-2.5 text-[13px]">
-          <span
-            className="inline-flex h-6 w-6 items-center justify-center rounded text-[11px] font-semibold"
-            style={{
-              backgroundColor: "var(--brand-tint)",
-              color: "var(--brand-glow)",
-            }}
-          >
-            荐
-          </span>
-          <span className="truncate font-medium text-[var(--ink-primary)]">南山家宽 ISP</span>
-          <span className="hidden truncate text-[12.5px] text-[var(--ink-secondary)] md:block">
-            真实住宅独享纯净节点 · AI 不降智不封号 · 适合主力订阅环境
-          </span>
-          <span className="font-mono-num text-right text-[13.5px] font-semibold text-[var(--ink-primary)]">
-            ¥88.0<span className="text-[11px] font-normal text-[var(--ink-muted)]"> / 月</span>
-          </span>
-          <button
-            type="button"
-            onClick={onOpenSubmit}
-            className="h-7 rounded-[6px] border px-2.5 text-xs font-medium text-[var(--ink-primary)] transition-colors hover:border-[var(--border-strong)]"
-            style={{
-              backgroundColor: "var(--bg-surface-2)",
-              borderColor: "var(--border-subtle)",
-            }}
-          >
-            了解详情 ↗
-          </button>
-        </div>
-      </div>
-
-      {/* 4. Quote Table — Rich 26-Tag Taxonomy + Clean Dot-Separated Row Metadata */}
+      {/* 3. Quote Table — Rich 26-Tag Taxonomy + Clean Dot-Separated Row Metadata */}
       <div className="quote-table-scope overflow-hidden rounded-xl">
         <div
           className="flex flex-col gap-2.5 border-b px-4 py-3 text-[12.5px] sm:px-5"

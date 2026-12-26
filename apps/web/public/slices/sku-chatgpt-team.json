@@ -13,105 +13,86 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-team-42",
-      "skuId": "chatgpt-team",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/39awpx",
-      "title": "【官方充值】 business母号双标准席位代充（质保30天）",
-      "rawPriceCny": 363,
+      "id": "q-team-1",
+      "merchantId": "m-polaris",
+      "merchantName": "北极星发卡",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 12400,
+      "merchantUrl": "https://example.com/polaris-team",
+      "title": "ChatGPT Team 邮箱邀请独享席位 · 免交密码 · 满月全保",
+      "rawPriceCny": 42,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 370.3,
-      "usdtPrice": 55.35,
-      "stock": 2,
-      "verifiedMinutesAgo": 1,
+      "stock": 68,
+      "verifiedMinutesAgo": 7,
       "deliveryType": "team_invite",
-      "warrantyLabel": "质保30天",
+      "warrantyLabel": "满月全保",
+      "skuId": "chatgpt-team",
+      "landedPriceCny": 42.8,
+      "usdtPrice": 6.4,
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
-      "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
+          "code": "dual_warranty",
+          "label": "满月全保",
           "tone": "safe"
         },
         {
-          "code": "self_account",
-          "label": "充自己号",
+          "code": "no_password",
+          "label": "免交密码",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
-      ]
+      ],
+      "dataOrigin": "demo"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-team-33",
-      "skuId": "chatgpt-team",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/4hma98",
-      "title": "【自营】team business母号 双标准席位 官方正价直冲,指纹家宽，人工手动充值（可开票）",
-      "rawPriceCny": 370.6,
+      "id": "q-team-2",
+      "merchantId": "m-aurora",
+      "merchantName": "极光数字铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5420,
+      "merchantUrl": "https://example.com/aurora-team",
+      "title": "GPT Team 独立空间邀请 · 可原号续费 · 满月全保",
+      "rawPriceCny": 48,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 378,
-      "usdtPrice": 56.5,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
+      "stock": 25,
+      "verifiedMinutesAgo": 15,
       "deliveryType": "team_invite",
-      "warrantyLabel": "质保订阅",
+      "warrantyLabel": "满月全保",
+      "skuId": "chatgpt-team",
+      "landedPriceCny": 49,
+      "usdtPrice": 7.32,
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
-      "dataOrigin": "live",
       "tags": [
         {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-team-32",
-      "skuId": "chatgpt-team",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/uvvaot",
-      "title": "【自营】team business母号 1个5x席位+1标准席位 官方正价直冲,指纹家宽，人工手动充值（可开票）",
-      "rawPriceCny": 1177.2,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1200.7,
-      "usdtPrice": 179.48,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "质保订阅",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
         {
-          "code": "invoice",
-          "label": "可开发票",
+          "code": "renewable",
+          "label": "支持续费",
           "tone": "neutral"
         }
-      ]
+      ],
+      "dataOrigin": "demo"
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 3,
-  "inStockCount": 3,
-  "minLandedCny": 370.3,
-  "medianLandedCny": 378,
-  "maxLandedCny": 1200.7,
-  "minSafeLandedCny": 370.3,
+  "quotesCount": 2,
+  "inStockCount": 2,
+  "minLandedCny": 42.8,
+  "medianLandedCny": 49,
+  "maxLandedCny": 49,
+  "minSafeLandedCny": 42.8,
   "priceHistory30d": [
     {
       "date": "2026-11-27",
@@ -289,9 +270,9 @@
     },
     {
       "date": "2026-12-26",
-      "minCny": 370.3,
-      "safeMinCny": 370.3,
-      "medianCny": 378
+      "minCny": 42.8,
+      "safeMinCny": 42.8,
+      "medianCny": 49
     }
   ]
 }

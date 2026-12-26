@@ -12,7 +12,7 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-362",
+      "id": "live-cat-mengzeshop-16688-overseas-email-363",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -41,7 +41,59 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-387",
+      "id": "live-cat-mengzeshop-liandong-overseas-email-362",
+      "skuId": "overseas-email",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/ts4aab",
+      "title": "icloud隐私邮箱30天质保30天",
+      "rawPriceCny": 0.13,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.1,
+      "usdtPrice": 0.01,
+      "stock": 2195,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-overseas-email-364",
+      "skuId": "overseas-email",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/bxxxzl",
+      "title": "icloud隐私邮箱30天质保7天",
+      "rawPriceCny": 0.1,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.1,
+      "usdtPrice": 0.01,
+      "stock": 1800,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保7天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-overseas-email-388",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -59,18 +111,12 @@
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ]
+      "tags": []
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-388",
+      "id": "live-cat-mengzeshop-16688-overseas-email-389",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -88,15 +134,9 @@
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ]
+      "tags": []
     },
     {
       "id": "live-cat-mengzeshop-liandong-overseas-email-247",
@@ -117,72 +157,9 @@
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-overseas-email-379",
-      "skuId": "overseas-email",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/9m16py",
-      "title": "随机地区谷歌邮箱 1-2年老邮箱 有痕迹",
-      "rawPriceCny": 7.34,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 7.5,
-      "usdtPrice": 1.12,
-      "stock": 638,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保首登(12小时)",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": []
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-overseas-email-365",
-      "skuId": "overseas-email",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/8f7b1j",
-      "title": "【高权重】美区gmail邮箱，带2FA,稳定抗封",
-      "rawPriceCny": 12.38,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 12.6,
-      "usdtPrice": 1.88,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ]
     },
     {
       "id": "live-dj-opengate-shop-overseas-email-39",
@@ -301,9 +278,9 @@
   "quotesCount": 9,
   "inStockCount": 9,
   "minLandedCny": 0,
-  "medianLandedCny": 7.5,
+  "medianLandedCny": 0.1,
   "maxLandedCny": 24.3,
-  "minSafeLandedCny": 7.5,
+  "minSafeLandedCny": 0.1,
   "priceHistory30d": [
     {
       "date": "2026-11-27",
@@ -482,8 +459,8 @@
     {
       "date": "2026-12-26",
       "minCny": 0,
-      "safeMinCny": 7.5,
-      "medianCny": 7.5
+      "safeMinCny": 0.1,
+      "medianCny": 0.1
     }
   ]
 }

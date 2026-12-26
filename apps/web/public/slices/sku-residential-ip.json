@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1.6,
       "usdtPrice": 0.24,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保3小时",
@@ -38,6 +38,40 @@
           "label": "异常低价预警",
           "tone": "risk"
         },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-residential-ip-316",
+      "skuId": "residential-ip",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/fm6bqh",
+      "title": "Muse成品号自带10亿 纯美区住宅ip 每日现做独立注册，手搓巨稳定,基本没有封号",
+      "rawPriceCny": 6.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 6.6,
+      "usdtPrice": 0.99,
+      "stock": 146,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "保首登(1小时)",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
           "code": "reg_us",
           "label": "美区",
@@ -98,12 +132,12 @@
     }
   ],
   "officialCny": 33.5,
-  "quotesCount": 3,
-  "inStockCount": 3,
+  "quotesCount": 4,
+  "inStockCount": 4,
   "minLandedCny": 1.6,
   "medianLandedCny": 7.7,
   "maxLandedCny": 50.3,
-  "minSafeLandedCny": 7.7,
+  "minSafeLandedCny": 6.6,
   "priceHistory30d": [
     {
       "date": "2026-11-27",
@@ -282,7 +316,7 @@
     {
       "date": "2026-12-26",
       "minCny": 1.6,
-      "safeMinCny": 7.7,
+      "safeMinCny": 6.6,
       "medianCny": 7.7
     }
   ]

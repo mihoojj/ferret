@@ -126,7 +126,11 @@ export function matchSubscriptionSku(
   if (/cursor\s*pro\+/i.test(title)) {
     return "cursor-pro-plus";
   }
-  if (/\bcursor\b/i.test(title) && !/三合一|grok|gr0k/i.test(title)) {
+  if (
+    /\bcursor\b/i.test(title) &&
+    !/三合一|grok|gr0k|free|白号|普号|日卡|周卡|天卡|体验|次卡/i.test(title) &&
+    (price === 0 || price >= 45)
+  ) {
     return "cursor-pro";
   }
 
@@ -187,6 +191,9 @@ export function matchSubscriptionSku(
       if (isShort || /拼车|车位|10x车|5x车/i.test(title) || (price > 0 && price < 38)) {
         return "chatgpt-team-short";
       }
+      if (/年卡|年付|整车|5席|母号/i.test(title) || price > 500) {
+        return null;
+      }
       return "chatgpt-team";
     }
     if (/\bgo\b/i.test(plan) || /chatgpt\s*go|gpt\s*go/i.test(title)) {
@@ -197,6 +204,9 @@ export function matchSubscriptionSku(
     }
     if (isShort || (price > 0 && price < 45)) {
       return "chatgpt-plus-short";
+    }
+    if (/年卡|年付|12个月|包年|半年|季度/i.test(title) || price > 320) {
+      return null;
     }
     if (isAccount) {
       return "chatgpt-plus-account";

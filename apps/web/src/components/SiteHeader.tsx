@@ -21,7 +21,6 @@ interface SiteHeaderProps {
   onSelectChannel: (ch: TopChannelKey) => void;
   onToggleTheme: () => void;
   onOpenSearch: () => void;
-  onOpenSubmit: () => void;
   merchantCount: number;
   verifiedMinutesAgo: number;
 }
@@ -41,7 +40,6 @@ export function SiteHeader({
   onSelectChannel,
   onToggleTheme,
   onOpenSearch,
-  onOpenSubmit,
   merchantCount,
   verifiedMinutesAgo,
 }: SiteHeaderProps) {
@@ -146,13 +144,12 @@ export function SiteHeader({
               <span>GitHub</span>
             </a>
 
-            <button
-              type="button"
-              onClick={onOpenSubmit}
+            <a
+              href="/submit"
               className="cta-primary inline-flex h-8.5 items-center rounded-[7px] px-3.5 text-[13px] font-semibold"
             >
               申请收录
-            </button>
+            </a>
           </div>
         </div>
       </header>

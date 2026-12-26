@@ -25,21 +25,15 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 56.1,
       "usdtPrice": 8.39,
-      "stock": 90,
+      "stock": 89,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ]
+      "tags": []
     },
     {
       "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-66",
@@ -54,20 +48,15 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 59.7,
       "usdtPrice": 8.92,
-      "stock": 20,
+      "stock": 19,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保28天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "warranty_25d",
           "label": "质保25天",
@@ -98,7 +87,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 70.1,
       "usdtPrice": 10.48,
-      "stock": 15,
+      "stock": 36,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保25天",
@@ -201,54 +190,15 @@
           "tone": "neutral"
         }
       ]
-    },
-    {
-      "id": "live-ld-gpt-alipay-chatgpt-plus-account-3-0",
-      "skuId": "chatgpt-plus-account",
-      "merchantId": "gpt-alipay",
-      "merchantName": "GPT·ALI·PAY",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://gpt-alipay.com/products/chatgpt-plus?sku=6",
-      "title": "菲区卡充 · 月卡 · ChatGPT Plus 个人账号代充（菲区/美区/iOS 月卡、iOS 年卡）与独享成品号。支",
-      "rawPriceCny": 128,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 128,
-      "usdtPrice": 19.13,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 6,
-  "inStockCount": 6,
+  "quotesCount": 5,
+  "inStockCount": 5,
   "minLandedCny": 56.1,
-  "medianLandedCny": 99.8,
-  "maxLandedCny": 128,
-  "minSafeLandedCny": 70.1,
+  "medianLandedCny": 70.1,
+  "maxLandedCny": 101,
+  "minSafeLandedCny": 56.1,
   "priceHistory30d": [
     {
       "date": "2026-11-27",
@@ -427,8 +377,8 @@
     {
       "date": "2026-12-26",
       "minCny": 56.1,
-      "safeMinCny": 70.1,
-      "medianCny": 99.8
+      "safeMinCny": 56.1,
+      "medianCny": 70.1
     }
   ]
 }

@@ -12,13 +12,13 @@ import type {
 import { CommandSearch } from "./CommandSearch";
 import { CompactHero } from "./CompactHero";
 import { CompareDrawer, type PinnedCompareItem } from "./CompareDrawer";
+import { FeedbackWidget } from "./FeedbackWidget";
 import { OfficialRegions } from "./OfficialRegions";
 import { QuoteTable } from "./QuoteTable";
 import { RelayTable } from "./RelayTable";
 import { ResetMonitorPanel } from "./ResetMonitorPanel";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader, type TopChannelKey } from "./SiteHeader";
-import { SubmitMerchantModal } from "./SubmitMerchantModal";
 
 const CHANNEL_SIDEBAR_TITLE: Record<
   "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra",
@@ -84,7 +84,7 @@ export function Workbench({
   const [compareItems, setCompareItems] = useState<PinnedCompareItem[]>([]);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [submitOpen, setSubmitOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
 
   const pushPath = (nextPath: string) => {
     if (typeof window !== "undefined" && window.location.pathname !== nextPath) {
@@ -225,7 +225,6 @@ export function Workbench({
         onSelectChannel={handleSelectChannel}
         onToggleTheme={toggleTheme}
         onOpenSearch={() => setSearchOpen(true)}
-        onOpenSubmit={() => setSubmitOpen(true)}
         merchantCount={summary.merchantCount}
         verifiedMinutesAgo={summary.verifiedMinutesAgo}
       />
@@ -329,19 +328,20 @@ export function Workbench({
               onSelectSku={jumpToSku}
               onJumpReset={jumpToReset}
               onOpenRelays={() => handleSelectChannel("relays")}
-              onOpenSubmit={() => setSubmitOpen(true)}
             />
           </div>
         ) : null}
 
-        {channel === "relays" ? <RelayTable relays={relays} /> : null}
+        {channel === "relays" ? (
+          <RelayTable relays={relays} fxUsdCny={summary.fxUsdCny} />
+        ) : null}
         {channel === "regions" ? (
           <OfficialRegions regions={regions} skus={skus} onSelectSku={jumpToSku} />
         ) : null}
         {channel === "resets" ? <ResetMonitorPanel initialPlatform={resetPlatform} /> : null}
       </main>
 
-      <SiteFooter onOpenSubmit={() => setSubmitOpen(true)} />
+      <SiteFooter onOpenFeedback={() => setFeedbackOpen(true)} />
 
       <CompareDrawer
         items={compareItems}
@@ -357,6 +357,12 @@ export function Workbench({
         }}
       />
 
+      <FeedbackWidget
+        offsetUp={compareItems.length > 0 && !drawerOpen}
+        externalOpen={feedbackOpen}
+        onExternalClose={() => setFeedbackOpen(false)}
+      />
+
       <CommandSearch
         open={searchOpen}
         onClose={() => setSearchOpen(false)}
@@ -366,8 +372,6 @@ export function Workbench({
         onOpenRelays={() => handleSelectChannel("relays")}
         onOpenResets={() => jumpToReset("codex")}
       />
-
-      <SubmitMerchantModal open={submitOpen} onClose={() => setSubmitOpen(false)} />
     </div>
   );
 }
