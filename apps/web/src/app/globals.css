@@ -1,0 +1,305 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  /* Pure Neutral Dark (Zinc) — Zero purple/violet/indigo/blue-slate */
+  --bg-canvas: #09090b;
+  --bg-canvas-deep: #060608;
+  --bg-surface-1: #111113;
+  --bg-surface-2: #18181b;
+  --bg-surface-3: #222226;
+  --bg-surface-hover: #1a1a1e;
+
+  --header-bg: rgba(9, 9, 11, 0.88);
+  --subnav-bg: rgba(9, 9, 11, 0.94);
+
+  --ink-primary: #f4f4f5;
+  --ink-secondary: #a1a1aa;
+  --ink-muted: #71717a;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-top-highlight: rgba(255, 255, 255, 0.055);
+
+  /* High-Contrast Vercel/Linear White CTA */
+  --cta-bg: #f4f4f5;
+  --cta-hover: #ffffff;
+  --cta-ink: #09090b;
+
+  /* Restrained Emerald Brand Accent (echoes A2 Ferret Logo) */
+  --brand-primary: #10b981;
+  --brand-hover: #34d399;
+  --brand-glow: #34d399;
+  --brand-tint: rgba(16, 185, 129, 0.08);
+  --brand-border: rgba(16, 185, 129, 0.26);
+
+  /* Semantic Status */
+  --status-ok: #10b981;
+  --status-warn: #f59e0b;
+  --status-danger: #f43f5e;
+  --status-link: #d4d4d8;
+
+  /* Hero Neutral Radar Atmosphere */
+  --hero-radial: rgba(16, 185, 129, 0.055);
+  --hero-grid: rgba(255, 255, 255, 0.026);
+  --hero-vignette: #09090b;
+  --ghost-bg: rgba(17, 17, 19, 0.78);
+  --ghost-opacity: 0.24;
+
+  --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.62);
+  --watermark-ink: rgba(255, 255, 255, 0.032);
+
+  /* Quote Table — Neutral Zinc + Restrained Emerald / Amber / Rose */
+  --qt-bg: #111113;
+  --qt-header-bg: #151518;
+  --qt-row-hover: #18181c;
+  --qt-row-best-bg: rgba(16, 185, 129, 0.045);
+  --qt-border: rgba(255, 255, 255, 0.08);
+  --qt-accent: #10b981;
+  --qt-accent-ink: #34d399;
+  --qt-accent-soft: rgba(16, 185, 129, 0.1);
+  --qt-accent-border: rgba(16, 185, 129, 0.24);
+
+  --qt-tag-safe-ink: #34d399;
+  --qt-tag-safe-bg: rgba(16, 185, 129, 0.1);
+  --qt-tag-safe-border: rgba(16, 185, 129, 0.2);
+
+  --qt-tag-warn-ink: #fbbf24;
+  --qt-tag-warn-bg: rgba(245, 158, 11, 0.1);
+  --qt-tag-warn-border: rgba(245, 158, 11, 0.2);
+
+  --qt-tag-risk-ink: #fb7185;
+  --qt-tag-risk-bg: rgba(244, 63, 94, 0.1);
+  --qt-tag-risk-border: rgba(244, 63, 94, 0.22);
+
+  --qt-tag-neutral-ink: #d4d4d8;
+  --qt-tag-neutral-bg: rgba(39, 39, 42, 0.8);
+  --qt-tag-neutral-border: transparent;
+
+  --qt-stock-ink: #d4d4d8;
+  --qt-stock-low-ink: #a1a1aa;
+  --qt-stock-dot-ok: #10b981;
+  --qt-stock-dot-low: #f59e0b;
+  --qt-stock-dot-out: #f43f5e;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #fafafa;
+  --bg-canvas-deep: #f4f4f5;
+  --bg-surface-1: #ffffff;
+  --bg-surface-2: #f4f4f5;
+  --bg-surface-3: #e4e4e7;
+  --bg-surface-hover: #f7f7f8;
+
+  --header-bg: rgba(250, 250, 250, 0.9);
+  --subnav-bg: rgba(255, 255, 255, 0.94);
+
+  --ink-primary: #09090b;
+  --ink-secondary: #52525b;
+  --ink-muted: #71717a;
+
+  --border-subtle: rgba(9, 9, 11, 0.085);
+  --border-strong: rgba(9, 9, 11, 0.18);
+  --border-top-highlight: rgba(255, 255, 255, 0.9);
+
+  --cta-bg: #18181b;
+  --cta-hover: #09090b;
+  --cta-ink: #ffffff;
+
+  --brand-primary: #059669;
+  --brand-hover: #047857;
+  --brand-glow: #059669;
+  --brand-tint: rgba(5, 150, 105, 0.08);
+  --brand-border: rgba(5, 150, 105, 0.28);
+
+  --status-ok: #059669;
+  --status-warn: #d97706;
+  --status-danger: #e11d48;
+  --status-link: #3f3f46;
+
+  --hero-radial: rgba(5, 150, 105, 0.06);
+  --hero-grid: rgba(9, 9, 11, 0.032);
+  --hero-vignette: #fafafa;
+  --ghost-bg: rgba(255, 255, 255, 0.85);
+  --ghost-opacity: 0.45;
+
+  --shadow-float: 0 12px 28px rgba(9, 9, 11, 0.14);
+  --watermark-ink: rgba(9, 9, 11, 0.045);
+
+  --qt-bg: #ffffff;
+  --qt-header-bg: #fafafa;
+  --qt-row-hover: #f4f4f5;
+  --qt-row-best-bg: rgba(5, 150, 105, 0.05);
+  --qt-border: rgba(9, 9, 11, 0.085);
+  --qt-accent: #059669;
+  --qt-accent-ink: #047857;
+  --qt-accent-soft: rgba(5, 150, 105, 0.09);
+  --qt-accent-border: rgba(5, 150, 105, 0.25);
+
+  --qt-tag-safe-ink: #047857;
+  --qt-tag-safe-bg: rgba(5, 150, 105, 0.09);
+  --qt-tag-safe-border: rgba(5, 150, 105, 0.2);
+
+  --qt-tag-warn-ink: #b45309;
+  --qt-tag-warn-bg: rgba(217, 119, 6, 0.09);
+  --qt-tag-warn-border: rgba(217, 119, 6, 0.2);
+
+  --qt-tag-risk-ink: #be123c;
+  --qt-tag-risk-bg: rgba(225, 29, 72, 0.09);
+  --qt-tag-risk-border: rgba(225, 29, 72, 0.2);
+
+  --qt-tag-neutral-ink: #3f3f46;
+  --qt-tag-neutral-bg: #f4f4f5;
+  --qt-tag-neutral-border: transparent;
+
+  --qt-stock-ink: #27272a;
+  --qt-stock-low-ink: #71717a;
+  --qt-stock-dot-ok: #059669;
+  --qt-stock-dot-low: #d97706;
+  --qt-stock-dot-out: #e11d48;
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: "Inter", "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background: var(--bg-surface-1);
+  border: 1px solid var(--border-subtle);
+  box-shadow: inset 0 1px 0 var(--border-top-highlight);
+}
+
+.cta-primary {
+  background-color: var(--cta-bg);
+  color: var(--cta-ink);
+  transition: background-color 140ms ease, opacity 140ms ease;
+}
+.cta-primary:hover {
+  background-color: var(--cta-hover);
+}
+
+/* Compact Neutral Radar Banner */
+.f-radar-banner {
+  position: relative;
+  padding: 26px 0 22px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 52% 110% at 50% 0%, var(--hero-radial), transparent 70%),
+    linear-gradient(to right, var(--hero-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--hero-grid) 1px, transparent 1px),
+    var(--bg-canvas);
+  background-size: 100% 100%, 40px 40px, 40px 40px, 100% 100%;
+}
+
+.f-hero-vignette::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 46% 90% at 50% 50%, transparent 18%, var(--hero-vignette) 96%);
+  pointer-events: none;
+}
+
+@keyframes f-float-l {
+  0%, 100% { transform: rotate(-3.5deg) translateY(0); }
+  50% { transform: rotate(-3.5deg) translateY(-5px); }
+}
+
+@keyframes f-float-r {
+  0%, 100% { transform: rotate(3.2deg) translateY(0); }
+  50% { transform: rotate(3.2deg) translateY(-5px); }
+}
+
+.f-ghost-l { animation: f-float-l 13s ease-in-out infinite; }
+.f-ghost-r { animation: f-float-r 12s ease-in-out infinite; }
+
+/* Single-Row Product Marquee (pauses on hover) */
+@keyframes ferret-marquee {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  gap: 10px;
+  padding-right: 10px;
+  animation: ferret-marquee 38s linear infinite;
+  will-change: transform;
+}
+
+.marquee-viewport:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+}
+
+@keyframes status-breathe {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(1.22); }
+}
+
+.pulse-ok {
+  animation: status-breathe 2.4s ease-in-out infinite;
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Quote Table Scope */
+.quote-table-scope {
+  background: var(--qt-bg);
+  border: 1px solid var(--qt-border);
+}
+
+.qt-tag-safe {
+  color: var(--qt-tag-safe-ink);
+  background: var(--qt-tag-safe-bg);
+  border: 1px solid var(--qt-tag-safe-border);
+}
+
+.qt-tag-warn {
+  color: var(--qt-tag-warn-ink);
+  background: var(--qt-tag-warn-bg);
+  border: 1px solid var(--qt-tag-warn-border);
+}
+
+.qt-tag-risk {
+  color: var(--qt-tag-risk-ink);
+  background: var(--qt-tag-risk-bg);
+  border: 1px solid var(--qt-tag-risk-border);
+}
+
+.qt-tag-neutral {
+  color: var(--qt-tag-neutral-ink);
+  background: var(--qt-tag-neutral-bg);
+  border: 1px solid var(--qt-tag-neutral-border);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .pulse-ok,
+  .f-ghost-l,
+  .f-ghost-r {
+    animation: none;
+  }
+}

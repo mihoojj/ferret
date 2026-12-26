@@ -1,0 +1,46 @@
+{
+  "name": "ferret-price-mcp",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Zero-key MCP server for AI subscription & API relay real-time price comparison and quota reset monitoring (Ferret)",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-pricing",
+    "chatgpt-plus",
+    "claude-pro",
+    "cursor",
+    "api-relay",
+    "ferret"
+  ],
+  "homepage": "https://github.com/mihoojj/ferret#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mihoojj/ferret.git",
+    "directory": "packages/mcp"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "bin": {
+    "ferret-price-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@ferret/core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.7.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}

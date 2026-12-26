@@ -1,0 +1,20 @@
+{
+  "name": "ferret-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "雪貂 · Ferret — Open-source AI subscription, API relay price comparison & quota reset monitor",
+  "packageManager": "pnpm@9.0.6",
+  "scripts": {
+    "dev": "pnpm --filter @ferret/web dev",
+    "build": "pnpm --filter @ferret/core build && pnpm --filter @ferret/adapters build && pnpm --filter ferret-price-mcp build && pnpm --filter @ferret/web build",
+    "start": "pnpm --filter @ferret/web start",
+    "typecheck": "pnpm -r typecheck",
+    "slices:build": "pnpm --filter @ferret/core slices:build",
+    "sync": "pnpm --filter @ferret/core build && pnpm --filter @ferret/adapters sync",
+    "registry:validate": "pnpm --filter @ferret/core build && pnpm --filter @ferret/adapters validate"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

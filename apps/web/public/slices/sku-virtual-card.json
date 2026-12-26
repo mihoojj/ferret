@@ -1,0 +1,227 @@
+{
+  "id": "virtual-card",
+  "brand": "infra",
+  "brandName": "虚拟支付卡",
+  "categoryGroup": "infra",
+  "subGroup": "账号基建配套",
+  "name": "海外试用验证虚拟卡",
+  "shortName": "试用验证虚拟卡",
+  "subtitle": "用于绑定 Cursor / AWS / Claude / OpenAI 试用验证的一次性或可充虚拟卡",
+  "officialUsd": 2,
+  "lowRegionNote": "小额试用绑卡专用",
+  "billingCycle": "额度包",
+  "quotes": [
+    {
+      "id": "q-ref-vcard",
+      "merchantId": "m-ferret-ref",
+      "merchantName": "社区参考价",
+      "merchantPlatform": "待认领",
+      "merchantSales": 0,
+      "merchantUrl": "https://github.com/mihoojj/ferret/issues/new?template=merchant-onboarding.yml",
+      "title": "海外 AI 试用验证虚拟卡 · 自动发货",
+      "rawPriceCny": 8.8,
+      "paymentFeeRate": 0,
+      "stock": 10,
+      "verifiedMinutesAgo": 30,
+      "deliveryType": "card_key",
+      "warrantyLabel": "一次有效",
+      "skuId": "virtual-card",
+      "landedPriceCny": 8.8,
+      "usdtPrice": 1.32,
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "tags": [],
+      "dataOrigin": "demo"
+    }
+  ],
+  "officialCny": 13.4,
+  "quotesCount": 1,
+  "inStockCount": 1,
+  "minLandedCny": 8.8,
+  "medianLandedCny": 8.8,
+  "maxLandedCny": 8.8,
+  "minSafeLandedCny": 8.8,
+  "priceHistory30d": [
+    {
+      "date": "2026-11-27",
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-11-28",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-11-29",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-11-30",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-01",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-02",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-03",
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-04",
+      "minCny": 9,
+      "safeMinCny": 9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-05",
+      "minCny": 9.1,
+      "safeMinCny": 9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-06",
+      "minCny": 9.1,
+      "safeMinCny": 9,
+      "medianCny": 9
+    },
+    {
+      "date": "2026-12-07",
+      "minCny": 9.1,
+      "safeMinCny": 9,
+      "medianCny": 9
+    },
+    {
+      "date": "2026-12-08",
+      "minCny": 9,
+      "safeMinCny": 9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 8.9,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 8.7,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 8.7,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 8.7,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-18",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-19",
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 9,
+      "safeMinCny": 9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 9,
+      "safeMinCny": 9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 8.9,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    },
+    {
+      "date": "2026-12-26",
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
+    }
+  ]
+}

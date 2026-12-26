@@ -1,0 +1,48 @@
+name: Scheduled Price Sync
+
+on:
+  schedule:
+    # Run every 6 hours to refresh FX rates, enabled merchant feeds, and relay probes
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-slices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9.0.6
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: Validate registry & run sync
+        run: |
+          pnpm registry:validate
+          pnpm sync
+
+      - name: Commit updated static slices if changed
+        run: |
+          git config user.name "ferret-bot[bot]"
+          git config user.email "ferret-bot[bot]@users.noreply.github.com"
+          git add apps/web/public/slices/
+          if git diff --cached --quiet; then
+            echo "No slice changes to commit."
+          else
+            git commit -m "chore(slices): refresh synced prices, FX rates, and 30d history"
+            git push
+          fi

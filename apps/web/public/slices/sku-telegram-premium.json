@@ -1,0 +1,238 @@
+{
+  "id": "telegram-premium",
+  "brand": "infra",
+  "brandName": "Telegram",
+  "categoryGroup": "infra",
+  "subGroup": "账号基建配套",
+  "name": "Telegram Premium 会员代开",
+  "shortName": "TG Premium",
+  "subtitle": "电报大会员正规礼品直充（3个月 / 1年），免交密码",
+  "officialUsd": 5,
+  "lowRegionNote": "支持 Fragment 链上直充",
+  "billingCycle": "季付",
+  "quotes": [
+    {
+      "id": "q-ref-tg",
+      "merchantId": "m-ferret-ref",
+      "merchantName": "社区参考价",
+      "merchantPlatform": "待认领",
+      "merchantSales": 0,
+      "merchantUrl": "https://github.com/mihoojj/ferret/issues/new?template=merchant-onboarding.yml",
+      "title": "Telegram Premium 3个月官方直充 · 免交密码",
+      "rawPriceCny": 88,
+      "paymentFeeRate": 0,
+      "stock": 10,
+      "verifiedMinutesAgo": 30,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方直充",
+      "skuId": "telegram-premium",
+      "landedPriceCny": 88,
+      "usdtPrice": 13.15,
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "tags": [
+        {
+          "code": "full_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "no_password",
+          "label": "免交密码",
+          "tone": "safe"
+        }
+      ],
+      "dataOrigin": "demo"
+    }
+  ],
+  "officialCny": 33.5,
+  "quotesCount": 1,
+  "inStockCount": 1,
+  "minLandedCny": 88,
+  "medianLandedCny": 88,
+  "maxLandedCny": 88,
+  "minSafeLandedCny": 88,
+  "priceHistory30d": [
+    {
+      "date": "2026-11-27",
+      "minCny": 91.2,
+      "safeMinCny": 90.5,
+      "medianCny": 89.9
+    },
+    {
+      "date": "2026-11-28",
+      "minCny": 91.3,
+      "safeMinCny": 90.5,
+      "medianCny": 89.9
+    },
+    {
+      "date": "2026-11-29",
+      "minCny": 91.1,
+      "safeMinCny": 90.4,
+      "medianCny": 89.8
+    },
+    {
+      "date": "2026-11-30",
+      "minCny": 90.7,
+      "safeMinCny": 90.1,
+      "medianCny": 89.6
+    },
+    {
+      "date": "2026-12-01",
+      "minCny": 90.2,
+      "safeMinCny": 89.7,
+      "medianCny": 89.3
+    },
+    {
+      "date": "2026-12-02",
+      "minCny": 89.5,
+      "safeMinCny": 89.2,
+      "medianCny": 88.9
+    },
+    {
+      "date": "2026-12-03",
+      "minCny": 88.9,
+      "safeMinCny": 88.8,
+      "medianCny": 88.6
+    },
+    {
+      "date": "2026-12-04",
+      "minCny": 88.5,
+      "safeMinCny": 88.5,
+      "medianCny": 88.3
+    },
+    {
+      "date": "2026-12-05",
+      "minCny": 88.3,
+      "safeMinCny": 88.3,
+      "medianCny": 88.2
+    },
+    {
+      "date": "2026-12-06",
+      "minCny": 88.3,
+      "safeMinCny": 88.3,
+      "medianCny": 88.2
+    },
+    {
+      "date": "2026-12-07",
+      "minCny": 88.6,
+      "safeMinCny": 88.5,
+      "medianCny": 88.4
+    },
+    {
+      "date": "2026-12-08",
+      "minCny": 89,
+      "safeMinCny": 88.8,
+      "medianCny": 88.6
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 89.5,
+      "safeMinCny": 89.2,
+      "medianCny": 88.9
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 90,
+      "safeMinCny": 89.5,
+      "medianCny": 89.2
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 90.4,
+      "safeMinCny": 89.8,
+      "medianCny": 89.4
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 90.5,
+      "safeMinCny": 89.8,
+      "medianCny": 89.4
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 90.3,
+      "safeMinCny": 89.7,
+      "medianCny": 89.3
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 89.9,
+      "safeMinCny": 89.4,
+      "medianCny": 89.1
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 89.2,
+      "safeMinCny": 88.9,
+      "medianCny": 88.7
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 88.5,
+      "safeMinCny": 88.4,
+      "medianCny": 88.3
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 87.7,
+      "safeMinCny": 87.9,
+      "medianCny": 87.9
+    },
+    {
+      "date": "2026-12-18",
+      "minCny": 87.1,
+      "safeMinCny": 87.5,
+      "medianCny": 87.6
+    },
+    {
+      "date": "2026-12-19",
+      "minCny": 86.8,
+      "safeMinCny": 87.2,
+      "medianCny": 87.4
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 86.8,
+      "safeMinCny": 87.2,
+      "medianCny": 87.3
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 87.1,
+      "safeMinCny": 87.4,
+      "medianCny": 87.5
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 87.6,
+      "safeMinCny": 87.7,
+      "medianCny": 87.8
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 88.3,
+      "safeMinCny": 88.2,
+      "medianCny": 88.2
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 89,
+      "safeMinCny": 88.7,
+      "medianCny": 88.6
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 89.6,
+      "safeMinCny": 89.1,
+      "medianCny": 88.9
+    },
+    {
+      "date": "2026-12-26",
+      "minCny": 88,
+      "safeMinCny": 88,
+      "medianCny": 88
+    }
+  ]
+}

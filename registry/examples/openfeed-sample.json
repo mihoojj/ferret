@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "merchant": {
+    "id": "polaris-cards",
+    "name": "北极星发卡",
+    "siteUrl": "https://polaris.example.com",
+    "platform": "OpenFeed",
+    "paymentFeeRate": 0.03
+  },
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "items": [
+    {
+      "skuId": "chatgpt-plus",
+      "title": "GPT Plus 官方直充卡密 · 免登自助 · 满月全保 · 可原号续费",
+      "priceCny": 90,
+      "stock": 34,
+      "buyUrl": "https://polaris.example.com/item/chatgpt-plus",
+      "warrantyLabel": "满月全保"
+    },
+    {
+      "skuId": "claude-pro",
+      "title": "Claude Pro 官方直充 · 独享 · 免交密码 · 满月全保",
+      "priceCny": 130,
+      "stock": 18,
+      "buyUrl": "https://polaris.example.com/item/claude-pro",
+      "warrantyLabel": "满月全保"
+    }
+  ]
+}

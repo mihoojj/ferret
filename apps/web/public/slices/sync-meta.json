@@ -1,0 +1,98 @@
+{
+  "generatedAt": "2026-12-26T16:10:20.304Z",
+  "fxUsdCny": 6.69,
+  "fxSource": "open.er-api.com",
+  "liveMerchantsSynced": 3,
+  "liveRelaysProbed": 6,
+  "sqliteDbPath": "data/ferret.db",
+  "adapterSummary": [
+    {
+      "sourceId": "fx-rates",
+      "adapter": "fx-rate",
+      "status": "ok",
+      "itemsCount": 166,
+      "latencyMs": 1661,
+      "note": "USD/CNY=6.69 (open.er-api.com)"
+    },
+    {
+      "sourceId": "mengzeshop",
+      "adapter": "public-catalog",
+      "status": "ok",
+      "itemsCount": 407,
+      "latencyMs": 2391,
+      "note": "同步 407 条真实在售报价"
+    },
+    {
+      "sourceId": "aisourceshop",
+      "adapter": "bigejia",
+      "status": "ok",
+      "itemsCount": 58,
+      "latencyMs": 1006,
+      "note": "匹配 58 条真实在售报价"
+    },
+    {
+      "sourceId": "opengate-shop",
+      "adapter": "dujiao",
+      "status": "ok",
+      "itemsCount": 15,
+      "latencyMs": 1723,
+      "note": "解析到 15 条匹配报价"
+    },
+    {
+      "sourceId": "demo-openfeed-shop",
+      "adapter": "openfeed",
+      "status": "skipped",
+      "itemsCount": 0,
+      "latencyMs": 0,
+      "note": "registry 中未启用（enabled: false）"
+    },
+    {
+      "sourceId": "aigrocery-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 1401,
+      "note": "HTTP 200 (1401ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "imixai-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 1572,
+      "note": "HTTP 200 (1572ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "yisama-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 802,
+      "note": "HTTP 200 (802ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "yuantou-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 812,
+      "note": "HTTP 200 (812ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "opengate-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 1178,
+      "note": "HTTP 200 (1178ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "chixiaotao-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 3,
+      "latencyMs": 4668,
+      "note": "HTTP 200 (4668ms) · 识别 3 主力模型系"
+    }
+  ]
+}

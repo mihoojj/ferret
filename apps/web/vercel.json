@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "cd ../.. && (pnpm install --frozen-lockfile || pnpm install)",
+  "buildCommand": "cd ../.. && pnpm --filter @ferret/core build && pnpm --filter @ferret/adapters build && pnpm --filter @ferret/web build"
+}

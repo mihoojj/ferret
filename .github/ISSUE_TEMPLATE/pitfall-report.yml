@@ -1,0 +1,30 @@
+name: 避坑 / 虚假标价举报 (Pitfall Report)
+description: 举报隐瞒手续费、虚假库存、货不对板或「仅保首登」未明示的报价。
+title: "[避坑举报] 店铺名 - 问题简述"
+labels: ["pitfall-report"]
+body:
+  - type: input
+    id: merchant
+    attributes:
+      label: 涉及店铺名称与 SKU
+      placeholder: 例如：XX 发卡 - ChatGPT Plus 月付直充
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: 问题类型
+      options:
+        - 隐瞒高额支付手续费（实际到手价与展示不符）
+        - 标题未明示「仅保首登」或「需交密码」
+        - 翻车拒绝按承诺质保补发/退款
+        - 长期虚假低价引流 / 无货占位
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 核验经过与截图说明
+      description: 请隐去个人敏感信息（账号密码、完整订单号）后粘贴客观经过或截图
+    validations:
+      required: true

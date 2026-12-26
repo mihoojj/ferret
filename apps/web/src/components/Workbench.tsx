@@ -1,0 +1,294 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import type {
+  CatalogSummarySlice,
+  OfficialRegionOffer,
+  RelayProvider,
+  ResetPlatformKey,
+  SkuItem,
+  SubscriptionQuote,
+} from "@ferret/core";
+import { CommandSearch } from "./CommandSearch";
+import { CompactHero } from "./CompactHero";
+import { CompareDrawer, type PinnedCompareItem } from "./CompareDrawer";
+import { OfficialRegions } from "./OfficialRegions";
+import { QuoteTable } from "./QuoteTable";
+import { RelayTable } from "./RelayTable";
+import { ResetMonitorPanel } from "./ResetMonitorPanel";
+import { SiteFooter } from "./SiteFooter";
+import { SiteHeader, type TopChannelKey } from "./SiteHeader";
+import { SubmitMerchantModal } from "./SubmitMerchantModal";
+
+const CHANNEL_SIDEBAR_TITLE: Record<
+  "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra",
+  string
+> = {
+  gpt: "GPT / Codex",
+  claude: "Claude 规格",
+  gemini: "Gemini / 反重力",
+  coding: "编程与搜索",
+  grok: "Grok 规格",
+  infra: "创作与配套",
+};
+
+interface WorkbenchProps {
+  summary: CatalogSummarySlice;
+  skus: SkuItem[];
+  relays: RelayProvider[];
+  regions: OfficialRegionOffer[];
+}
+
+function isBrandChannel(
+  ch: TopChannelKey,
+): ch is "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra" {
+  return (
+    ch === "gpt" ||
+    ch === "claude" ||
+    ch === "gemini" ||
+    ch === "coding" ||
+    ch === "grok" ||
+    ch === "infra"
+  );
+}
+
+export function Workbench({ summary, skus, relays, regions }: WorkbenchProps) {
+  const [theme, setTheme] = useState<"dark" | "light">("dark");
+  const [channel, setChannel] = useState<TopChannelKey>("gpt");
+  const [activeSkuId, setActiveSkuId] = useState<string>(skus[0]?.id ?? "chatgpt-plus");
+  const [resetPlatform, setResetPlatform] = useState<ResetPlatformKey>("codex");
+  const [currency, setCurrency] = useState<"CNY" | "USDT">("CNY");
+  const [compareItems, setCompareItems] = useState<PinnedCompareItem[]>([]);
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [submitOpen, setSubmitOpen] = useState(false);
+
+  useEffect(() => {
+    const saved = window.localStorage.getItem("ferret_theme");
+    if (saved === "light" || saved === "dark") {
+      setTheme(saved);
+      document.documentElement.setAttribute("data-theme", saved);
+    }
+  }, []);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setSearchOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
+  const toggleTheme = () => {
+    setTheme((prev) => {
+      const next = prev === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      window.localStorage.setItem("ferret_theme", next);
+      return next;
+    });
+  };
+
+  const handleSelectChannel = (next: TopChannelKey) => {
+    setChannel(next);
+    if (isBrandChannel(next)) {
+      const firstMatch = skus.find((s) => s.categoryGroup === next);
+      if (firstMatch) setActiveSkuId(firstMatch.id);
+    }
+  };
+
+  const channelSkus = useMemo(() => {
+    if (!isBrandChannel(channel)) return [];
+    return skus.filter((s) => s.categoryGroup === channel);
+  }, [skus, channel]);
+
+  const groupedChannelSkus = useMemo(() => {
+    const groups = new Map<string, SkuItem[]>();
+    for (const item of channelSkus) {
+      const arr = groups.get(item.subGroup) ?? [];
+      arr.push(item);
+      groups.set(item.subGroup, arr);
+    }
+    return Array.from(groups.entries());
+  }, [channelSkus]);
+
+  const activeSku = useMemo(
+    () => channelSkus.find((s) => s.id === activeSkuId) ?? channelSkus[0] ?? skus[0]!,
+    [channelSkus, activeSkuId, skus],
+  );
+
+  const compareIds = useMemo(() => compareItems.map((i) => i.quote.id), [compareItems]);
+
+  const handleToggleCompare = (quote: SubscriptionQuote, skuName: string) => {
+    setCompareItems((prev) => {
+      const exists = prev.some((p) => p.quote.id === quote.id);
+      if (exists) return prev.filter((p) => p.quote.id !== quote.id);
+      if (prev.length >= 3) return [...prev.slice(1), { skuName, quote }];
+      return [...prev, { skuName, quote }];
+    });
+  };
+
+  const jumpToSku = (skuId: string) => {
+    const target = skus.find((s) => s.id === skuId);
+    if (target) {
+      const ch = target.categoryGroup === "creative" ? "coding" : target.categoryGroup;
+      setChannel(ch);
+      setActiveSkuId(target.id);
+    }
+    const el = document.getElementById("workbench");
+    el?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  const jumpToReset = (plat: ResetPlatformKey) => {
+    setResetPlatform(plat);
+    setChannel("resets");
+    const el = document.getElementById("workbench");
+    el?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  return (
+    <div className="flex min-h-screen flex-col">
+      <SiteHeader
+        theme={theme}
+        activeChannel={channel}
+        onSelectChannel={handleSelectChannel}
+        onToggleTheme={toggleTheme}
+        onOpenSearch={() => setSearchOpen(true)}
+        onOpenSubmit={() => setSubmitOpen(true)}
+        merchantCount={summary.merchantCount}
+        verifiedMinutesAgo={summary.verifiedMinutesAgo}
+      />
+
+      <CompactHero
+        marquee={summary.marquee}
+        onSelectMarqueeSku={jumpToSku}
+        onOpenResets={() => jumpToReset("codex")}
+      />
+
+      {/* Exact v3 Full-Width Workspace (1560px, NO duplicate channel strip!) */}
+      <main id="workbench" className="mx-auto w-full max-w-[1560px] flex-1 px-4 pt-5 pb-10 sm:px-6 lg:px-8">
+        {isBrandChannel(channel) ? (
+          <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[232px_minmax(0,1fr)]">
+            {/* Exact v3 Left Sticky SKU Tree */}
+            <aside
+              aria-label="当前品牌规格列表"
+              className="no-scrollbar rounded-xl border px-2.5 py-3 lg:sticky lg:top-[106px] lg:max-h-[calc(100vh-124px)] lg:overflow-y-auto"
+              style={{
+                backgroundColor: "var(--bg-surface-1)",
+                borderColor: "var(--border-subtle)",
+              }}
+            >
+              <div
+                className="mb-2 flex items-center justify-between border-b px-2.5 pb-2 text-xs font-medium text-[var(--ink-muted)]"
+                style={{ borderColor: "var(--border-subtle)" }}
+              >
+                <span>
+                  {CHANNEL_SIDEBAR_TITLE[channel]} · {channelSkus.length}
+                </span>
+                <span>底价</span>
+              </div>
+
+              <div className="space-y-1.5">
+                {groupedChannelSkus.map(([subGroup, items]) => (
+                  <div key={subGroup}>
+                    <div className="px-2.5 pt-2 pb-1 text-[11px] font-semibold tracking-wider text-[var(--ink-muted)]">
+                      {subGroup}
+                    </div>
+                    <div className="flex flex-col gap-0.5">
+                      {items.map((item) => {
+                        const selected = item.id === activeSku.id;
+                        return (
+                          <button
+                            key={item.id}
+                            type="button"
+                            onClick={() => setActiveSkuId(item.id)}
+                            className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-[7px] border px-2.5 py-2 text-left text-[13.5px] transition-colors"
+                            style={
+                              selected
+                                ? {
+                                    backgroundColor: "var(--bg-surface-2)",
+                                    borderColor: "var(--border-subtle)",
+                                    color: "var(--ink-primary)",
+                                    fontWeight: 500,
+                                  }
+                                : {
+                                    backgroundColor: "transparent",
+                                    borderColor: "transparent",
+                                    color: "var(--ink-secondary)",
+                                  }
+                            }
+                          >
+                            {selected ? (
+                              <span
+                                className="absolute top-1.5 bottom-1.5 left-0 w-[2px] rounded-r"
+                                style={{ backgroundColor: "var(--brand-primary)" }}
+                              />
+                            ) : null}
+                            <span className="truncate">{item.shortName}</span>
+                            <span
+                              className="font-mono-num shrink-0 text-xs"
+                              style={{
+                                color: selected ? "var(--brand-glow)" : "var(--ink-muted)",
+                              }}
+                            >
+                              ¥{item.minLandedCny.toFixed(1)}
+                            </span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </aside>
+
+            {/* Right Quote Pane */}
+            <QuoteTable
+              sku={activeSku}
+              currency={currency}
+              onChangeCurrency={setCurrency}
+              compareIds={compareIds}
+              onToggleCompare={handleToggleCompare}
+              onJumpReset={jumpToReset}
+              onOpenSubmit={() => setSubmitOpen(true)}
+            />
+          </div>
+        ) : null}
+
+        {channel === "relays" ? <RelayTable relays={relays} /> : null}
+        {channel === "regions" ? <OfficialRegions regions={regions} /> : null}
+        {channel === "resets" ? <ResetMonitorPanel initialPlatform={resetPlatform} /> : null}
+      </main>
+
+      <SiteFooter onOpenSubmit={() => setSubmitOpen(true)} />
+
+      <CompareDrawer
+        items={compareItems}
+        open={drawerOpen}
+        onOpen={() => setDrawerOpen(true)}
+        onClose={() => setDrawerOpen(false)}
+        onRemove={(quoteId) =>
+          setCompareItems((prev) => prev.filter((item) => item.quote.id !== quoteId))
+        }
+        onClear={() => {
+          setCompareItems([]);
+          setDrawerOpen(false);
+        }}
+      />
+
+      <CommandSearch
+        open={searchOpen}
+        onClose={() => setSearchOpen(false)}
+        skus={skus}
+        relays={relays}
+        onPickSku={jumpToSku}
+        onOpenRelays={() => setChannel("relays")}
+        onOpenResets={() => jumpToReset("codex")}
+      />
+
+      <SubmitMerchantModal open={submitOpen} onClose={() => setSubmitOpen(false)} />
+    </div>
+  );
+}

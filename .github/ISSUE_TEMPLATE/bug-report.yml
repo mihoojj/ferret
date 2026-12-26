@@ -1,0 +1,17 @@
+name: Bug 反馈 / 新功能建议 (Bug or Feature)
+description: 报告页面问题、适配器解析异常，或提议新增 AI 订阅 SKU / 官方低价区。
+title: "[反馈] "
+labels: ["triage"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述或功能建议
+      placeholder: 请描述复现步骤或期望新增的 SKU / 适配器
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 运行环境（选填）
+      placeholder: 例如：Node 22 / Docker / Windows 11 / Chrome

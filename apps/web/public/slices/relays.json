@@ -1,0 +1,238 @@
+{
+  "generatedAt": "2026-12-26T16:10:20.304Z",
+  "items": [
+    {
+      "id": "yisama-api",
+      "name": "YisamaAPI",
+      "siteUrl": "https://api.yisama.asia",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 0.28,
+      "officialRatioLabel": "0.04x 官方",
+      "gptCnyPerUsd": 0.2,
+      "claudeCnyPerUsd": 0.9,
+      "geminiCnyPerUsd": 1,
+      "ttftMs": 802,
+      "uptime24h": 100,
+      "models": [
+        "o3 / Codex",
+        "GPT-6 / 5.x",
+        "Grok",
+        "Claude Sonnet",
+        "Kimi / GLM",
+        "Claude Opus"
+      ],
+      "paymentMethods": [
+        "支付宝"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "1:1 人民币充值，公开 118 款模型（含满血 Claude 0.9x、不降智 Plus 0.2x 与视频/生图分组）。"
+    },
+    {
+      "id": "imixai-api",
+      "name": "MixAI",
+      "siteUrl": "https://imixai.xyz",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 0.4,
+      "officialRatioLabel": "0.06x 官方",
+      "gptCnyPerUsd": 0.12,
+      "claudeCnyPerUsd": 0.14,
+      "geminiCnyPerUsd": 0.84,
+      "ttftMs": 1572,
+      "uptime24h": 100,
+      "models": [
+        "GPT-6 / 5.x",
+        "Claude Opus",
+        "Gemini 3 / 4",
+        "Kimi / GLM",
+        "Claude Sonnet",
+        "Grok"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "1:1 人民币计费，公开 89 款模型与 GPT 官 Key / Gemini 主力 / Claude 分组倍率。"
+    },
+    {
+      "id": "chixiaotao-api",
+      "name": "恶小梦 API",
+      "siteUrl": "https://api.chixiaotao.cn",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 0.6,
+      "officialRatioLabel": "0.09x 官方",
+      "gptCnyPerUsd": 0.04,
+      "geminiCnyPerUsd": 0.8,
+      "ttftMs": 4668,
+      "uptime24h": 100,
+      "models": [
+        "DeepSeek V4 / R1",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4"
+      ],
+      "paymentMethods": [
+        "支付宝"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "1:1 人民币计费，主打高缓存 OpenAI OAuth（0.1x）与 Gemini（0.8x）分组，支持公开验真。"
+    },
+    {
+      "id": "opengate-api",
+      "name": "OpenGate API",
+      "siteUrl": "https://api.opengate.stream",
+      "tier": "官转直连",
+      "cnyPerOfficialUsd": 0.8,
+      "officialRatioLabel": "0.12x 官方",
+      "claudeCnyPerUsd": 1.4,
+      "geminiCnyPerUsd": 0.8,
+      "ttftMs": 1178,
+      "uptime24h": 100,
+      "models": [
+        "Gemini 3 / 4",
+        "Kimi / GLM",
+        "DeepSeek V4 / R1",
+        "Claude Opus",
+        "Claude Sonnet",
+        "Grok"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "USDT"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "1:1 人民币直充永不过期，支持 Claude Max / Codex / Gemini / Grok 独立分组。"
+    },
+    {
+      "id": "aigrocery-api",
+      "name": "AI GROCERY API",
+      "siteUrl": "https://tokens.aigrocery.store",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 0.99,
+      "officialRatioLabel": "0.15x 官方",
+      "gptCnyPerUsd": 0.06,
+      "claudeCnyPerUsd": 0.06,
+      "geminiCnyPerUsd": 0.55,
+      "ttftMs": 1401,
+      "uptime24h": 100,
+      "models": [
+        "Kimi / GLM",
+        "Gemini 3 / 4",
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "DeepSeek V4 / R1",
+        "Claude Opus"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "USDT"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "公开 /api/pricing（51 分组 · 103 模型），多档 Claude / GPT / 国产模型分组可选。"
+    },
+    {
+      "id": "yuantou-api",
+      "name": "源头 API",
+      "siteUrl": "https://yuantouapi.com",
+      "tier": "高并发专线",
+      "cnyPerOfficialUsd": 1,
+      "officialRatioLabel": "0.15x 官方",
+      "gptCnyPerUsd": 0.15,
+      "claudeCnyPerUsd": 1,
+      "geminiCnyPerUsd": 1,
+      "ttftMs": 812,
+      "uptime24h": 100,
+      "models": [
+        "GPT-6 / 5.x",
+        "DeepSeek V4 / R1",
+        "Gemini 3 / 4",
+        "Claude Sonnet",
+        "o3 / Codex",
+        "Kimi / GLM"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "USDT"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "1:1 人民币余额直充，公开 59 款模型，提供 Claude 官转、ccmax 与国产模型特惠分组。"
+    }
+  ]
+}

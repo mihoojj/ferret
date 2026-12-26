@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "merchants": [
+    {
+      "id": "mengzeshop",
+      "name": "梦泽AI / Muse海贼团",
+      "adapter": "public-catalog",
+      "enabled": true,
+      "siteUrl": "https://mengzeshop.com",
+      "feedUrl": "https://compare.mengzeshop.com/api/items",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 18500,
+      "note": "商家主动公开的免登录只读 JSON 接口，涵盖梦泽AI（链动小铺）与 Muse海贼团（16688）双店实时在售现货。"
+    },
+    {
+      "id": "aisourceshop",
+      "name": "AI源头批发站",
+      "adapter": "bigejia",
+      "enabled": true,
+      "siteUrl": "https://aisourceshop.com",
+      "feedUrl": "https://aisourceshop.com/bigejia.json",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 9600,
+      "note": "商家主动公开的标准 bigejia.v1 JSON 接口，支持支付宝（2%）与 0% 手续费 USDT 自动秒发。"
+    },
+    {
+      "id": "opengate-shop",
+      "name": "OpenGate 数字卡网",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://shop.opengate.stream",
+      "feedUrl": "https://shop.opengate.stream/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 3200,
+      "note": "基于 Dujiao-Next 的公开只读商品 API，主打 Claude 独立环境与直充服务。"
+    },
+    {
+      "id": "demo-openfeed-shop",
+      "name": "社区 OpenFeed 接入模板（复制此项并改为 enabled: true）",
+      "adapter": "openfeed",
+      "enabled": false,
+      "siteUrl": "https://shop.example.com",
+      "feedUrl": "https://shop.example.com/ferret-feed.json",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 0,
+      "affParam": "aff=ferret",
+      "note": "欢迎发卡商家提交 OpenFeed v1 JSON 并发起 PR，支持站长自定义 affParam 返佣参数。"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+name: 商家免费收录申请 (Merchant Onboarding)
+description: 提交你的 OpenFeed JSON 或独角数卡公开店铺链接，无竞价排名、零抽成。
+title: "[商家收录] 店铺名称"
+labels: ["merchant-onboarding"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢申请接入 **雪貂 · Ferret**！请先在首页「申请收录 → 在线校验并提交」跑通 Zod 协议校验，或直接向 `registry/merchants.json` 提交 PR。
+  - type: input
+    id: merchant_name
+    attributes:
+      label: 店铺名称
+      placeholder: 例如：北极星发卡
+    validations:
+      required: true
+  - type: input
+    id: site_url
+    attributes:
+      label: 店铺首页 URL
+      placeholder: https://your-shop.example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: adapter
+    attributes:
+      label: 数据接入方式
+      options:
+        - OpenFeed JSON (推荐，自动更新库存与到手价)
+        - 独角数卡公开商品 JSON
+        - New-API / One-API 中转站探活
+    validations:
+      required: true
+  - type: input
+    id: feed_url
+    attributes:
+      label: 公开 Feed / 探活 URL
+      placeholder: https://your-shop.example.com/ferret-feed.json
+    validations:
+      required: true
+  - type: input
+    id: fee_rate
+    attributes:
+      label: 实际支付手续费率
+      description: 例如支付宝/微信通道费率 2% 请填 0.02，无手续费填 0
+      placeholder: "0.02"
+    validations:
+      required: true
+  - type: checkboxes
+    id: transparency
+    attributes:
+      label: 透明承诺
+      options:
+        - label: 我已如实标注支付手续费、质保范围（如是否仅保首登）及是否需要买家提供账号密码
+          required: true
+        - label: 我理解 Ferret 坚持自然到手价排序，无付费改排序机制
+          required: true

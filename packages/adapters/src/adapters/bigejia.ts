@@ -1,0 +1,314 @@
+import {
+  DEFAULT_USD_CNY_RATE,
+  SKUS,
+  analyzeQuotePitfalls,
+  calculateLandedPrice,
+  convertToUsdt,
+  inferQuoteMetadata,
+} from "@ferret/core";
+import type { MerchantRegistryEntry, SubscriptionQuote } from "@ferret/core";
+import { appendAffParam, assertSafePublicUrl } from "../security.js";
+
+const SKU_MAP = new Map(SKUS.map((s) => [s.id, s]));
+
+/**
+ * Only excludes store admin items (agency upgrades, difference top-ups, test listings).
+ */
+const EXCLUDE_ADMIN_PATTERN =
+  /代理|合伙人|补差价|续费链接专拍|测试商品|通用余额充值兑换码|体验充值码|标准充值码|编程主力码|进阶充值码|团队大额码|尊享批发码/i;
+
+export function matchSubscriptionSku(
+  title: string,
+  hints?: { brand?: string | null; plan?: string | null; fulfillment?: string | null; price?: number },
+): string | null {
+  if (EXCLUDE_ADMIN_PATTERN.test(title)) return null;
+
+  const brand = (hints?.brand || "").toLowerCase();
+  const plan = (hints?.plan || "").toLowerCase();
+  const fulfillment = (hints?.fulfillment || "").toLowerCase();
+  const price = hints?.price ?? 0;
+  const text = `${brand} ${plan} ${title}`;
+
+  const isAccount =
+    /独享成品|成品号|成品|白号|独立账号|新号/.test(fulfillment) ||
+    /成品号|成品|独享号|白号|账密2fa/i.test(title);
+  const isShort = /短效|周卡|7天|1天|3天|日卡|体验车|仅保首登/.test(title);
+
+  // ── Infrastructure & Utilities (high-precision first) ──────────────
+  if (brand === "sms" || /接码|短信验证|收码/.test(title)) {
+    return "gpt-sms-verify";
+  }
+  if (brand === "mail" || /gmail|outlook|protonmail|海外邮箱|谷歌邮箱|微软邮箱/i.test(title)) {
+    if (!/plus|pro|claude|gemini|grok|apple\s*id/i.test(title)) {
+      return "overseas-email";
+    }
+  }
+  if (/apple\s*id|美区\s*id|土区\s*id|日区\s*id/i.test(title)) {
+    return "us-apple-id";
+  }
+  if (/住宅\s*ip|静态住宅|美国\s*ip|isp\s*节点/i.test(title)) {
+    return "residential-ip";
+  }
+  if (/虚拟卡|验证卡|绑卡/i.test(title) && !/plus|pro|gemini|claude/i.test(title)) {
+    return "virtual-card";
+  }
+  if (/telegram\s*premium|tg\s*大会员|电报会员/i.test(title)) {
+    return "telegram-premium";
+  }
+
+  // ── Muse & Video / Audio / Design tools ────────────────────────────
+  if (brand === "muse" || /\bmuse\b/i.test(title)) {
+    return "muse-account";
+  }
+  if (/veo\s*3|veo3/i.test(title)) {
+    return "google-veo3";
+  }
+  if (/runway/i.test(title)) {
+    return "runway-pro";
+  }
+  if (/可灵|kling/i.test(title)) {
+    return "kling-ai";
+  }
+  if (/minimax|海螺/i.test(title)) {
+    return "minimax-hailuo";
+  }
+  if (/elevenlabs/i.test(title)) {
+    return "elevenlabs-creator";
+  }
+  if (/\bsuno\b/i.test(title)) {
+    return "suno-pro";
+  }
+  if (/midjourney/i.test(title)) {
+    return "midjourney-pro";
+  }
+  if (/figma/i.test(title)) {
+    return "figma-pro";
+  }
+  if (/gamma/i.test(title)) {
+    return "gamma-ppt";
+  }
+  if (/grammarly|wispr/i.test(title)) {
+    return "grammarly-pro";
+  }
+  if (/notion/i.test(title)) {
+    return "notion-ai-plus";
+  }
+  if (/manus/i.test(title)) {
+    return "manus-pro";
+  }
+  if (/jetbrains|pycharm|idea\s*教育/i.test(title)) {
+    return "jetbrains-edu";
+  }
+  if (/opencode/i.test(title)) {
+    return "opencode-pro";
+  }
+  if (/kiro/i.test(title)) {
+    return "kiro-pro";
+  }
+  if (/trae/i.test(title)) {
+    return "trae-pro";
+  }
+  if (/perplexity/i.test(title)) {
+    return "perplexity-pro";
+  }
+  if (/windsurf/i.test(title)) {
+    return "windsurf-pro";
+  }
+  if (/copilot\s*pro\+/i.test(title)) {
+    return "copilot-pro-plus";
+  }
+  if (/copilot/i.test(title)) {
+    return "copilot-pro";
+  }
+  if (/cursor\s*ultra/i.test(title)) {
+    return "cursor-ultra";
+  }
+  if (/cursor\s*pro\+/i.test(title)) {
+    return "cursor-pro-plus";
+  }
+  if (/\bcursor\b/i.test(title) && !/三合一|grok|gr0k/i.test(title)) {
+    return "cursor-pro";
+  }
+
+  // ── Anthropic / Claude ─────────────────────────────────────────────
+  if (brand === "claude" || /claude/i.test(text)) {
+    if (/kyc|实名|persona|portal/i.test(title)) return "claude-kyc";
+    if (/api\s*(编程)?额度|token\s*cdk|api\s*\$?\d+/i.test(title) || brand === "api") {
+      return "claude-api-credits";
+    }
+    if (/免费|白号|普通号|普号/.test(title) && (price === 0 || price < 40)) {
+      return "claude-free-account";
+    }
+    if (/20x|max\s*200/i.test(text)) return "claude-max-20x";
+    if (/max|5x|100\s*(刀|\$)/i.test(text)) return "claude-max-5x";
+    if (/team/i.test(text)) return "claude-team";
+    if (isAccount) return "claude-pro-account";
+    return "claude-pro";
+  }
+
+  // ── Google Gemini / Antigravity ────────────────────────────────────
+  if (brand === "gemini" || /gemini|antigravity|反重力|google\s*(one|ai)/i.test(text)) {
+    if (/ultra.*(家庭组|拼车|车位)/i.test(title)) return "gemini-ultra-family";
+    if (/ultra\s*5x|5x\s*ultra/i.test(text)) return "gemini-ai-ultra-5x";
+    if (/ultra|20x|30tb/i.test(text)) return "gemini-ai-ultra";
+    if (/家庭组|拼车|车位|5人组/i.test(text)) return "gemini-ai-pro-family";
+    if (/反重力|antigravity/i.test(text) && !/不包反重力|无反重力/.test(title)) {
+      return "antigravity-pro";
+    }
+    if (/ai\s*plus|\bplus\b/i.test(plan) || /google\s*ai\s*plus/i.test(title)) {
+      return "google-ai-plus";
+    }
+    if (isAccount) return "gemini-ai-pro-account";
+    return "gemini-ai-pro";
+  }
+
+  // ── xAI / Grok ─────────────────────────────────────────────────────
+  if (brand === "grok" || /grok|gr0k/i.test(text)) {
+    if (isShort && (price === 0 || price < 30)) return "grok-short";
+    if (/heavy|ultra|200\s*(刀|\$)|300\s*(刀|\$)/i.test(text)) return "supergrok-heavy";
+    if (/\bsuper\b/i.test(title) && price >= 400) return "grok-super-100";
+    if (/grok\s*plus|gr0k\s*plus|gro\s*plus|8\$/i.test(title) || plan === "plus") {
+      return "grok-plus";
+    }
+    return "supergrok";
+  }
+
+  // ── OpenAI / ChatGPT / Codex ───────────────────────────────────────
+  if (brand === "openai" || /chatgpt|gpt|codex|openai/i.test(text)) {
+    if (/codex.*(额度|积分|250|500|1000|2000|2500)|额度.*codex/i.test(title)) {
+      return "codex-credits";
+    }
+    if (/pro\s*50x|500\s*(刀|usd|\$)/i.test(text)) return "chatgpt-pro-500";
+    if (/pro\s*5x|100\s*(刀|usd|\$)|pro\s*100/i.test(text)) return "chatgpt-pro-100";
+    if (/pro\s*20x|200\s*(刀|usd|\$)|pro\s*200|\bpro\b/i.test(text) && !/plus/i.test(plan)) {
+      return "chatgpt-pro";
+    }
+    if (/team|business|企业席位|工作区/i.test(text)) {
+      if (isShort || /拼车|车位|10x车|5x车/i.test(title) || (price > 0 && price < 38)) {
+        return "chatgpt-team-short";
+      }
+      return "chatgpt-team";
+    }
+    if (/\bgo\b/i.test(plan) || /chatgpt\s*go|gpt\s*go/i.test(title)) {
+      return "chatgpt-go";
+    }
+    if (/半价|优惠号|50%/.test(title)) {
+      return "chatgpt-plus-half";
+    }
+    if (isShort || (price > 0 && price < 45)) {
+      return "chatgpt-plus-short";
+    }
+    if (isAccount) {
+      return "chatgpt-plus-account";
+    }
+    if (/plus|codex/i.test(text)) {
+      return "chatgpt-plus";
+    }
+  }
+
+  return null;
+}
+
+interface BigejiaItem {
+  id?: string | number;
+  title?: string;
+  price?: number | string;
+  status?: string;
+  stock?: number | string;
+  url?: string;
+}
+
+/**
+ * Clean MIT adapter for open `bigejia.v1` merchant JSON feeds (e.g. `aisourceshop.com/bigejia.json`).
+ */
+export async function fetchBigejiaQuotes(
+  entry: MerchantRegistryEntry,
+  options: { timeoutMs?: number; fxUsdCny?: number } = {},
+): Promise<{ ok: boolean; quotes: SubscriptionQuote[]; note?: string }> {
+  const { timeoutMs = 8000, fxUsdCny = DEFAULT_USD_CNY_RATE } = options;
+
+  let safeUrl: URL;
+  try {
+    safeUrl = assertSafePublicUrl(entry.feedUrl);
+  } catch (err) {
+    return { ok: false, quotes: [], note: err instanceof Error ? err.message : "Invalid URL" };
+  }
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(safeUrl.toString(), {
+      headers: {
+        Accept: "application/json",
+        "User-Agent": "FerretPriceBot/0.1 (+https://github.com/mihoojj/ferret; MIT)",
+      },
+      signal: controller.signal,
+    });
+
+    if (!res.ok) {
+      return { ok: false, quotes: [], note: `HTTP ${res.status}` };
+    }
+
+    const json = (await res.json()) as { items?: BigejiaItem[] };
+    const rawItems = Array.isArray(json?.items) ? json.items : [];
+    const quotes: SubscriptionQuote[] = [];
+
+    for (let i = 0; i < rawItems.length; i += 1) {
+      const it = rawItems[i]!;
+      const title = String(it.title ?? "").trim();
+      const price = Number(it.price ?? 0);
+      const stock = Math.max(0, Math.floor(Number(it.stock ?? 0)));
+      if (!title || !Number.isFinite(price) || price <= 0) continue;
+      if (it.status && it.status !== "in_stock" && stock <= 0) continue;
+
+      const skuId = matchSubscriptionSku(title, { price });
+      if (!skuId) continue;
+      const sku = SKU_MAP.get(skuId);
+      if (!sku) continue;
+
+      const landedPriceCny = calculateLandedPrice(price, entry.defaultFeeRate);
+      const usdtPrice = convertToUsdt(landedPriceCny, fxUsdCny);
+      const inferred = inferQuoteMetadata(title);
+      const analysis = analyzeQuotePitfalls({
+        title,
+        landedPriceCny,
+        medianLandedCny: sku.medianLandedCny,
+      });
+
+      const rawUrl = it.url ? new URL(it.url, entry.siteUrl).toString() : entry.siteUrl;
+      quotes.push({
+        id: `live-bgj-${entry.id}-${skuId}-${it.id ?? i}`,
+        skuId,
+        merchantId: entry.id,
+        merchantName: entry.name,
+        merchantPlatform: "OpenFeed",
+        merchantSales: entry.estimatedSales,
+        merchantUrl: appendAffParam(rawUrl, entry.affParam),
+        title,
+        rawPriceCny: price,
+        paymentFeeRate: entry.defaultFeeRate,
+        landedPriceCny,
+        usdtPrice,
+        stock,
+        verifiedMinutesAgo: 1,
+        deliveryType: inferred.deliveryType,
+        warrantyLabel: inferred.warrantyLabel,
+        requiresPassword: analysis.requiresPassword,
+        firstLoginOnly: analysis.firstLoginOnly,
+        isAnomalyLow: analysis.isAnomalyLow,
+        dataOrigin: "live",
+        tags: analysis.tags,
+      });
+    }
+
+    return { ok: true, quotes, note: `匹配 ${quotes.length} 条真实在售报价` };
+  } catch (err) {
+    return {
+      ok: false,
+      quotes: [],
+      note: err instanceof Error ? err.message : "抓取失败",
+    };
+  } finally {
+    clearTimeout(timer);
+  }
+}

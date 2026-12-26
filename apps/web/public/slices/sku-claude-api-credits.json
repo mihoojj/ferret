@@ -1,0 +1,234 @@
+{
+  "id": "claude-api-credits",
+  "brand": "claude",
+  "brandName": "Anthropic",
+  "categoryGroup": "claude",
+  "subGroup": "配套与额度",
+  "name": "Claude API 编程额度卡密",
+  "shortName": "Claude API 额度",
+  "subtitle": "面向 Claude Code / 终端编码的免封号 API 额度兑换码，按量扣费",
+  "officialUsd": 20,
+  "lowRegionNote": "也可对比「API 中转站」频道",
+  "resetPlatformRef": "claude",
+  "billingCycle": "额度包",
+  "quotes": [
+    {
+      "id": "q-ref-cl-api",
+      "merchantId": "m-ferret-ref",
+      "merchantName": "社区参考价",
+      "merchantPlatform": "待认领",
+      "merchantSales": 0,
+      "merchantUrl": "https://github.com/mihoojj/ferret/issues/new?template=merchant-onboarding.yml",
+      "title": "Claude API 编程额度 CDK · 自动秒发",
+      "rawPriceCny": 48,
+      "paymentFeeRate": 0,
+      "stock": 10,
+      "verifiedMinutesAgo": 30,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按余质保",
+      "skuId": "claude-api-credits",
+      "landedPriceCny": 48,
+      "usdtPrice": 7.17,
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "tags": [
+        {
+          "code": "no_password",
+          "label": "免交密码",
+          "tone": "safe"
+        }
+      ],
+      "dataOrigin": "demo"
+    }
+  ],
+  "officialCny": 133.8,
+  "quotesCount": 1,
+  "inStockCount": 1,
+  "minLandedCny": 48,
+  "medianLandedCny": 48,
+  "maxLandedCny": 48,
+  "minSafeLandedCny": 48,
+  "priceHistory30d": [
+    {
+      "date": "2026-11-27",
+      "minCny": 49.7,
+      "safeMinCny": 49.3,
+      "medianCny": 49
+    },
+    {
+      "date": "2026-11-28",
+      "minCny": 50.4,
+      "safeMinCny": 49.8,
+      "medianCny": 49.4
+    },
+    {
+      "date": "2026-11-29",
+      "minCny": 50.9,
+      "safeMinCny": 50.1,
+      "medianCny": 49.6
+    },
+    {
+      "date": "2026-11-30",
+      "minCny": 51.1,
+      "safeMinCny": 50.3,
+      "medianCny": 49.7
+    },
+    {
+      "date": "2026-12-01",
+      "minCny": 51,
+      "safeMinCny": 50.2,
+      "medianCny": 49.7
+    },
+    {
+      "date": "2026-12-02",
+      "minCny": 50.5,
+      "safeMinCny": 49.8,
+      "medianCny": 49.4
+    },
+    {
+      "date": "2026-12-03",
+      "minCny": 49.8,
+      "safeMinCny": 49.3,
+      "medianCny": 49
+    },
+    {
+      "date": "2026-12-04",
+      "minCny": 48.9,
+      "safeMinCny": 48.7,
+      "medianCny": 48.5
+    },
+    {
+      "date": "2026-12-05",
+      "minCny": 48,
+      "safeMinCny": 48.1,
+      "medianCny": 48
+    },
+    {
+      "date": "2026-12-06",
+      "minCny": 47.2,
+      "safeMinCny": 47.6,
+      "medianCny": 47.6
+    },
+    {
+      "date": "2026-12-07",
+      "minCny": 46.7,
+      "safeMinCny": 47.2,
+      "medianCny": 47.3
+    },
+    {
+      "date": "2026-12-08",
+      "minCny": 46.6,
+      "safeMinCny": 47.1,
+      "medianCny": 47.2
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 46.7,
+      "safeMinCny": 47.2,
+      "medianCny": 47.3
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 47.2,
+      "safeMinCny": 47.5,
+      "medianCny": 47.6
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 48,
+      "safeMinCny": 48.1,
+      "medianCny": 48
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 48.9,
+      "safeMinCny": 48.7,
+      "medianCny": 48.5
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 49.7,
+      "safeMinCny": 49.2,
+      "medianCny": 48.9
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 50.3,
+      "safeMinCny": 49.7,
+      "medianCny": 49.3
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 50.7,
+      "safeMinCny": 49.9,
+      "medianCny": 49.5
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 50.6,
+      "safeMinCny": 49.9,
+      "medianCny": 49.5
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 50.2,
+      "safeMinCny": 49.6,
+      "medianCny": 49.2
+    },
+    {
+      "date": "2026-12-18",
+      "minCny": 49.5,
+      "safeMinCny": 49.1,
+      "medianCny": 48.8
+    },
+    {
+      "date": "2026-12-19",
+      "minCny": 48.6,
+      "safeMinCny": 48.4,
+      "medianCny": 48.3
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 47.6,
+      "safeMinCny": 47.8,
+      "medianCny": 47.8
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 46.7,
+      "safeMinCny": 47.1,
+      "medianCny": 47.3
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 46.1,
+      "safeMinCny": 46.7,
+      "medianCny": 47
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 45.8,
+      "safeMinCny": 46.5,
+      "medianCny": 46.8
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 45.9,
+      "safeMinCny": 46.5,
+      "medianCny": 46.8
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 46.3,
+      "safeMinCny": 46.8,
+      "medianCny": 47.1
+    },
+    {
+      "date": "2026-12-26",
+      "minCny": 48,
+      "safeMinCny": 48,
+      "medianCny": 48
+    }
+  ]
+}
