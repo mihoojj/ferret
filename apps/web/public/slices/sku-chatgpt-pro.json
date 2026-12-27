@@ -132,7 +132,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1040.4,
       "usdtPrice": 155.52,
-      "stock": 46,
+      "stock": 39,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -171,7 +171,41 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 1075.7,
       "usdtPrice": 160.79,
-      "stock": 265,
+      "stock": 244,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-27",
+      "skuId": "chatgpt-pro",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G16914267",
+      "title": "Pro 20x 200刀会员 官充 月卡【质保订阅30天】可开票",
+      "rawPriceCny": 1068,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 1097.9,
+      "usdtPrice": 164.11,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -261,7 +295,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-27",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-28",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -273,7 +307,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 1104.07,
       "usdtPrice": 165.03,
-      "stock": 7,
+      "stock": 6,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -295,50 +329,6 @@
         {
           "code": "bank_card",
           "label": "银行卡充",
-          "tone": "neutral"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-28",
-      "skuId": "chatgpt-pro",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G62062728",
-      "title": "【官方正价卡充】Pro200 20X旗舰月卡/24H全自动直充个人号/质保30天/可开票",
-      "rawPriceCny": 1074,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 1104.07,
-      "usdtPrice": 165.03,
-      "stock": 5,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
           "tone": "neutral"
         },
         {
@@ -485,7 +475,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-43",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-46",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -524,7 +514,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-48",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-51",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -536,7 +526,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 1309.42,
       "usdtPrice": 195.73,
-      "stock": 92,
+      "stock": 91,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -623,6 +613,40 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": []
+    },
+    {
+      "id": "live-dj-vipai-pro-chatgpt-pro-24",
+      "skuId": "chatgpt-pro",
+      "merchantId": "vipai-pro",
+      "merchantName": "VIPAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://vipai.pro/products/chatgpt-pro-20x-us-ios-gift-card",
+      "title": "ChatGPT Pro 20x ·  iOS礼品卡美区🇺🇸",
+      "rawPriceCny": 1390,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1417.8,
+      "usdtPrice": 211.93,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ]
     },
     {
       "id": "live-dj-buygpt-pro-chatgpt-pro-10",
@@ -974,8 +998,8 @@
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 30,
-  "inStockCount": 29,
+  "quotesCount": 31,
+  "inStockCount": 30,
   "minLandedCny": 800,
   "medianLandedCny": 1346.4,
   "maxLandedCny": 3980,
@@ -983,177 +1007,177 @@
   "priceHistory30d": [
     {
       "date": "2026-11-28",
-      "minCny": 380.1,
-      "safeMinCny": 1197,
-      "medianCny": 1195.1
+      "minCny": 795.5,
+      "safeMinCny": 1017.4,
+      "medianCny": 1343.8
     },
     {
       "date": "2026-11-29",
-      "minCny": 384.5,
-      "safeMinCny": 1206.7,
-      "medianCny": 1202.7
+      "minCny": 802.3,
+      "safeMinCny": 1023.4,
+      "medianCny": 1350.1
     },
     {
       "date": "2026-11-30",
-      "minCny": 389.3,
-      "safeMinCny": 1217.1,
-      "medianCny": 1211
+      "minCny": 811.7,
+      "safeMinCny": 1031.7,
+      "medianCny": 1358.7
     },
     {
       "date": "2026-12-01",
-      "minCny": 393.6,
-      "safeMinCny": 1226.5,
-      "medianCny": 1218.3
+      "minCny": 821.8,
+      "safeMinCny": 1040.6,
+      "medianCny": 1368
     },
     {
       "date": "2026-12-02",
-      "minCny": 396.6,
-      "safeMinCny": 1233,
-      "medianCny": 1223.5
+      "minCny": 830.9,
+      "safeMinCny": 1048.6,
+      "medianCny": 1376.4
     },
     {
       "date": "2026-12-03",
-      "minCny": 397.9,
-      "safeMinCny": 1235.6,
-      "medianCny": 1225.6
+      "minCny": 837.3,
+      "safeMinCny": 1054.2,
+      "medianCny": 1382.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 397.1,
-      "safeMinCny": 1233.8,
-      "medianCny": 1224.2
+      "minCny": 839.8,
+      "safeMinCny": 1056.5,
+      "medianCny": 1384.6
     },
     {
       "date": "2026-12-05",
-      "minCny": 394.4,
-      "safeMinCny": 1227.9,
-      "medianCny": 1219.6
+      "minCny": 838.2,
+      "safeMinCny": 1054.9,
+      "medianCny": 1383
     },
     {
       "date": "2026-12-06",
-      "minCny": 390.4,
-      "safeMinCny": 1218.9,
-      "medianCny": 1212.5
+      "minCny": 832.6,
+      "safeMinCny": 1049.8,
+      "medianCny": 1377.8
     },
     {
       "date": "2026-12-07",
-      "minCny": 385.6,
-      "safeMinCny": 1208.2,
-      "medianCny": 1204.2
+      "minCny": 824,
+      "safeMinCny": 1042.1,
+      "medianCny": 1369.8
     },
     {
       "date": "2026-12-08",
-      "minCny": 380.9,
-      "safeMinCny": 1197.7,
-      "medianCny": 1195.9
+      "minCny": 813.9,
+      "safeMinCny": 1033,
+      "medianCny": 1360.4
     },
     {
       "date": "2026-12-09",
-      "minCny": 376.9,
-      "safeMinCny": 1188.9,
-      "medianCny": 1189.1
+      "minCny": 803.9,
+      "safeMinCny": 1024,
+      "medianCny": 1351
     },
     {
       "date": "2026-12-10",
-      "minCny": 374.4,
-      "safeMinCny": 1183.2,
-      "medianCny": 1184.6
+      "minCny": 795.6,
+      "safeMinCny": 1016.5,
+      "medianCny": 1343.3
     },
     {
       "date": "2026-12-11",
-      "minCny": 373.6,
-      "safeMinCny": 1181.3,
-      "medianCny": 1183.2
+      "minCny": 790.3,
+      "safeMinCny": 1011.6,
+      "medianCny": 1338.3
     },
     {
       "date": "2026-12-12",
-      "minCny": 374.5,
-      "safeMinCny": 1183.3,
-      "medianCny": 1184.7
+      "minCny": 788.5,
+      "safeMinCny": 1010,
+      "medianCny": 1336.6
     },
     {
       "date": "2026-12-13",
-      "minCny": 376.9,
-      "safeMinCny": 1188.6,
-      "medianCny": 1188.9
+      "minCny": 790.5,
+      "safeMinCny": 1011.7,
+      "medianCny": 1338.4
     },
     {
       "date": "2026-12-14",
-      "minCny": 380.3,
-      "safeMinCny": 1195.9,
-      "medianCny": 1194.7
+      "minCny": 795.7,
+      "safeMinCny": 1016.2,
+      "medianCny": 1343.1
     },
     {
       "date": "2026-12-15",
-      "minCny": 384,
-      "safeMinCny": 1203.9,
-      "medianCny": 1201
+      "minCny": 802.8,
+      "safeMinCny": 1022.5,
+      "medianCny": 1349.7
     },
     {
       "date": "2026-12-16",
-      "minCny": 387.2,
-      "safeMinCny": 1210.9,
-      "medianCny": 1206.5
+      "minCny": 810.5,
+      "safeMinCny": 1029.3,
+      "medianCny": 1356.7
     },
     {
       "date": "2026-12-17",
-      "minCny": 389.4,
-      "safeMinCny": 1215.7,
-      "medianCny": 1210.3
+      "minCny": 817.4,
+      "safeMinCny": 1035.3,
+      "medianCny": 1363
     },
     {
       "date": "2026-12-18",
-      "minCny": 390.2,
-      "safeMinCny": 1217.3,
-      "medianCny": 1211.6
+      "minCny": 822,
+      "safeMinCny": 1039.4,
+      "medianCny": 1367.3
     },
     {
       "date": "2026-12-19",
-      "minCny": 389.5,
-      "safeMinCny": 1215.5,
-      "medianCny": 1210.3
+      "minCny": 823.7,
+      "safeMinCny": 1040.8,
+      "medianCny": 1368.8
     },
     {
       "date": "2026-12-20",
-      "minCny": 387.3,
-      "safeMinCny": 1210.6,
-      "medianCny": 1206.4
+      "minCny": 822.1,
+      "safeMinCny": 1039.3,
+      "medianCny": 1367.3
     },
     {
       "date": "2026-12-21",
-      "minCny": 384,
-      "safeMinCny": 1203.4,
-      "medianCny": 1200.8
+      "minCny": 817.5,
+      "safeMinCny": 1035.1,
+      "medianCny": 1362.9
     },
     {
       "date": "2026-12-22",
-      "minCny": 380.3,
-      "safeMinCny": 1195.1,
-      "medianCny": 1194.3
+      "minCny": 810.6,
+      "safeMinCny": 1028.9,
+      "medianCny": 1356.5
     },
     {
       "date": "2026-12-23",
-      "minCny": 376.7,
-      "safeMinCny": 1187.1,
-      "medianCny": 1188
+      "minCny": 802.8,
+      "safeMinCny": 1021.8,
+      "medianCny": 1349.2
     },
     {
       "date": "2026-12-24",
-      "minCny": 373.9,
-      "safeMinCny": 1180.7,
-      "medianCny": 1183
+      "minCny": 795.2,
+      "safeMinCny": 1015,
+      "medianCny": 1342.1
     },
     {
       "date": "2026-12-25",
-      "minCny": 372.1,
-      "safeMinCny": 1176.8,
-      "medianCny": 1180
+      "minCny": 789.2,
+      "safeMinCny": 1009.5,
+      "medianCny": 1336.5
     },
     {
       "date": "2026-12-26",
-      "minCny": 1038.4,
-      "safeMinCny": 1038.4,
-      "medianCny": 1275
+      "minCny": 785.5,
+      "safeMinCny": 1006.1,
+      "medianCny": 1333
     },
     {
       "date": "2026-12-27",
