@@ -117,7 +117,7 @@ export function FeedbackWidget({
 
   const handleCopy = async () => {
     const pageUrl =
-      typeof window !== "undefined" ? window.location.href : "https://ferret-nine.vercel.app";
+      typeof window !== "undefined" ? window.location.href : "https://ferretai.top";
     const text = `【${currentType.label}】\n页面：${pageUrl}\n内容：${content.trim()}\n联系：${contact.trim() || "未留"}`;
     try {
       await navigator.clipboard.writeText(text);

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const SITE_URL = process.env.FERRET_SITE_URL || "https://ferret-nine.vercel.app";
+const SITE_URL = process.env.FERRET_SITE_URL || "https://ferretai.top";
 
 export default function robots(): MetadataRoute.Robots {
   return {

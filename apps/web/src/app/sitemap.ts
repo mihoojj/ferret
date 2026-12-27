@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SKUS } from "@ferret/core";
 
-const SITE_URL = process.env.FERRET_SITE_URL || "https://ferret-nine.vercel.app";
+const SITE_URL = process.env.FERRET_SITE_URL || "https://ferretai.top";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
