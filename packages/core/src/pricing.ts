@@ -12,7 +12,7 @@ export function round1(n: number): number {
 }
 
 export function calculateLandedPrice(rawPriceCny: number, paymentFeeRate: number): number {
-  return round1(rawPriceCny * (1 + Math.max(0, paymentFeeRate)));
+  return round2(rawPriceCny * (1 + Math.max(0, paymentFeeRate)));
 }
 
 export function convertToUsdt(landedPriceCny: number, usdCnyRate = DEFAULT_USD_CNY_RATE): number {

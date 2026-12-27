@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "对比 2026 核验后的 17 档官方订阅全球最低地区原币价、当日实时人民币折算与本站卡网稳妥底价。",
 };
 
-export default async function OfficialPricesPage() {
+export default async function RegionsPage() {
   const [summary, skus, relaysSlice, regionsSlice] = await Promise.all([
     loadSummarySlice(),
     loadAllSkuSlices(),

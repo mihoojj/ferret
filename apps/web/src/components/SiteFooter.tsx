@@ -84,9 +84,6 @@ export function SiteFooter({ onOpenFeedback }: { onOpenFeedback?: () => void }) 
             <a href="/pro" className="transition-colors hover:text-[var(--ink-primary)]">
               商家 Pro
             </a>
-            <a href="/open-shop" className="transition-colors hover:text-[var(--ink-primary)]">
-              开店指南
-            </a>
             <a href="/disclosure" className="transition-colors hover:text-[var(--ink-primary)]">
               商业披露
             </a>

@@ -13,40 +13,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-ld-gpt-alipay-gemini-ai-pro-account-0-0",
-      "skuId": "gemini-ai-pro-account",
-      "merchantId": "gpt-alipay",
-      "merchantName": "GPT·ALI·PAY",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://gpt-alipay.com/products/gemini-pro?sku=60",
-      "title": "Google AI Pro Gemini Pro 月卡充值 新号专享 · Gemini Pro（5TB）本人号月卡、年卡及独享成品号。新号专享月卡仅限符合条件的新 Goo",
-      "rawPriceCny": 87,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 87,
-      "usdtPrice": 13,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
       "id": "live-cat-mengzeshop-16688-gemini-ai-pro-account-176",
       "skuId": "gemini-ai-pro-account",
       "merchantId": "mengzeshop-16688",
@@ -56,10 +22,10 @@
       "merchantUrl": "https://www.16688.com.cn/goods/G72689081",
       "title": "Gemini Pro（正规实付） 月卡cdk直充【质保订阅30天】独享，非成品~AI咕咕",
       "rawPriceCny": 104.92,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 107,
-      "usdtPrice": 15.99,
-      "stock": 54,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 107.86,
+      "usdtPrice": 16.12,
+      "stock": 50,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -95,9 +61,9 @@
       "merchantUrl": "https://wzyp.cn/item/bt7057",
       "title": "Gemini Pro直充ios渠道【质保订阅30天】独享，非成品号，充你自己号",
       "rawPriceCny": 137.5,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 140.3,
-      "usdtPrice": 20.97,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 141.63,
+      "usdtPrice": 21.17,
       "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
@@ -128,178 +94,178 @@
   "officialCny": 133.7,
   "quotesCount": 2,
   "inStockCount": 2,
-  "minLandedCny": 107,
-  "medianLandedCny": 140.3,
-  "maxLandedCny": 140.3,
-  "minSafeLandedCny": 87,
+  "minLandedCny": 107.86,
+  "medianLandedCny": 141.63,
+  "maxLandedCny": 141.63,
+  "minSafeLandedCny": 107.86,
   "priceHistory30d": [
     {
       "date": "2026-11-28",
-      "minCny": 89.8,
-      "safeMinCny": 89.2,
-      "medianCny": 109
+      "minCny": 111.3,
+      "safeMinCny": 110.3,
+      "medianCny": 143.6
     },
     {
       "date": "2026-11-29",
-      "minCny": 90.5,
-      "safeMinCny": 89.6,
-      "medianCny": 109.5
+      "minCny": 111.8,
+      "safeMinCny": 110.6,
+      "medianCny": 143.9
     },
     {
       "date": "2026-11-30",
-      "minCny": 90.9,
-      "safeMinCny": 89.9,
-      "medianCny": 109.7
+      "minCny": 111.8,
+      "safeMinCny": 110.6,
+      "medianCny": 143.9
     },
     {
       "date": "2026-12-01",
-      "minCny": 90.9,
-      "safeMinCny": 89.9,
-      "medianCny": 109.8
+      "minCny": 111.4,
+      "safeMinCny": 110.3,
+      "medianCny": 143.7
     },
     {
       "date": "2026-12-02",
-      "minCny": 90.6,
-      "safeMinCny": 89.7,
-      "medianCny": 109.6
+      "minCny": 110.7,
+      "safeMinCny": 109.8,
+      "medianCny": 143.1
     },
     {
       "date": "2026-12-03",
-      "minCny": 90,
-      "safeMinCny": 89.3,
-      "medianCny": 109.1
+      "minCny": 109.7,
+      "safeMinCny": 109.1,
+      "medianCny": 142.4
     },
     {
       "date": "2026-12-04",
-      "minCny": 89.2,
-      "safeMinCny": 88.7,
-      "medianCny": 108.6
+      "minCny": 108.6,
+      "safeMinCny": 108.3,
+      "medianCny": 141.6
     },
     {
       "date": "2026-12-05",
-      "minCny": 88.3,
-      "safeMinCny": 88.1,
-      "medianCny": 108
+      "minCny": 107.6,
+      "safeMinCny": 107.6,
+      "medianCny": 140.9
     },
     {
       "date": "2026-12-06",
-      "minCny": 87.5,
-      "safeMinCny": 87.5,
-      "medianCny": 107.4
+      "minCny": 106.9,
+      "safeMinCny": 107.1,
+      "medianCny": 140.4
     },
     {
       "date": "2026-12-07",
-      "minCny": 86.9,
-      "safeMinCny": 87.1,
-      "medianCny": 107
+      "minCny": 106.6,
+      "safeMinCny": 106.9,
+      "medianCny": 140.1
     },
     {
       "date": "2026-12-08",
-      "minCny": 86.6,
-      "safeMinCny": 86.9,
-      "medianCny": 106.8
+      "minCny": 106.6,
+      "safeMinCny": 106.9,
+      "medianCny": 140.1
     },
     {
       "date": "2026-12-09",
-      "minCny": 86.7,
-      "safeMinCny": 86.9,
-      "medianCny": 106.9
+      "minCny": 107,
+      "safeMinCny": 107.2,
+      "medianCny": 140.4
     },
     {
       "date": "2026-12-10",
-      "minCny": 87,
-      "safeMinCny": 87.1,
-      "medianCny": 107.1
+      "minCny": 107.6,
+      "safeMinCny": 107.6,
+      "medianCny": 140.9
     },
     {
       "date": "2026-12-11",
-      "minCny": 87.5,
-      "safeMinCny": 87.5,
-      "medianCny": 107.4
+      "minCny": 108.4,
+      "safeMinCny": 108.1,
+      "medianCny": 141.4
     },
     {
       "date": "2026-12-12",
-      "minCny": 88.1,
-      "safeMinCny": 87.9,
-      "medianCny": 107.8
+      "minCny": 109.1,
+      "safeMinCny": 108.6,
+      "medianCny": 141.9
     },
     {
       "date": "2026-12-13",
-      "minCny": 88.7,
-      "safeMinCny": 88.3,
-      "medianCny": 108.2
+      "minCny": 109.6,
+      "safeMinCny": 109,
+      "medianCny": 142.3
     },
     {
       "date": "2026-12-14",
-      "minCny": 89.1,
-      "safeMinCny": 88.6,
-      "medianCny": 108.5
+      "minCny": 109.8,
+      "safeMinCny": 109.1,
+      "medianCny": 142.4
     },
     {
       "date": "2026-12-15",
-      "minCny": 89.3,
-      "safeMinCny": 88.7,
-      "medianCny": 108.6
+      "minCny": 109.7,
+      "safeMinCny": 109,
+      "medianCny": 142.3
     },
     {
       "date": "2026-12-16",
-      "minCny": 89.2,
-      "safeMinCny": 88.6,
-      "medianCny": 108.5
+      "minCny": 109.3,
+      "safeMinCny": 108.7,
+      "medianCny": 142
     },
     {
       "date": "2026-12-17",
-      "minCny": 88.8,
-      "safeMinCny": 88.4,
-      "medianCny": 108.3
+      "minCny": 108.6,
+      "safeMinCny": 108.2,
+      "medianCny": 141.5
     },
     {
       "date": "2026-12-18",
-      "minCny": 88.3,
-      "safeMinCny": 88,
-      "medianCny": 107.9
+      "minCny": 107.7,
+      "safeMinCny": 107.6,
+      "medianCny": 140.9
     },
     {
       "date": "2026-12-19",
-      "minCny": 87.6,
-      "safeMinCny": 87.5,
-      "medianCny": 107.4
+      "minCny": 106.9,
+      "safeMinCny": 107,
+      "medianCny": 140.3
     },
     {
       "date": "2026-12-20",
-      "minCny": 86.9,
-      "safeMinCny": 87,
-      "medianCny": 107
+      "minCny": 106.3,
+      "safeMinCny": 106.6,
+      "medianCny": 139.8
     },
     {
       "date": "2026-12-21",
-      "minCny": 86.4,
-      "safeMinCny": 86.6,
-      "medianCny": 106.6
+      "minCny": 105.9,
+      "safeMinCny": 106.3,
+      "medianCny": 139.5
     },
     {
       "date": "2026-12-22",
-      "minCny": 86.1,
-      "safeMinCny": 86.4,
-      "medianCny": 106.4
+      "minCny": 105.8,
+      "safeMinCny": 106.2,
+      "medianCny": 139.5
     },
     {
       "date": "2026-12-23",
-      "minCny": 86,
-      "safeMinCny": 86.4,
-      "medianCny": 106.4
+      "minCny": 106.1,
+      "safeMinCny": 106.4,
+      "medianCny": 139.6
     },
     {
       "date": "2026-12-24",
-      "minCny": 86.2,
-      "safeMinCny": 86.5,
-      "medianCny": 106.5
+      "minCny": 106.5,
+      "safeMinCny": 106.7,
+      "medianCny": 140
     },
     {
       "date": "2026-12-25",
-      "minCny": 86.6,
-      "safeMinCny": 86.7,
-      "medianCny": 106.7
+      "minCny": 107.1,
+      "safeMinCny": 107.1,
+      "medianCny": 140.4
     },
     {
       "date": "2026-12-26",
@@ -309,9 +275,9 @@
     },
     {
       "date": "2026-12-27",
-      "minCny": 107,
-      "safeMinCny": 107,
-      "medianCny": 140.3
+      "minCny": 107.86,
+      "safeMinCny": 107.86,
+      "medianCny": 141.63
     }
   ]
 }

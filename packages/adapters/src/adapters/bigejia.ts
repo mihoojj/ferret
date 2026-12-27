@@ -43,7 +43,7 @@ export function matchSubscriptionSku(
       return "overseas-email";
     }
   }
-  if (/apple\s*id|美区\s*id|土区\s*id|日区\s*id/i.test(title)) {
+  if (/apple\s*id|苹果\s*id|美区\s*id|土区\s*id|日区\s*id/i.test(title)) {
     return "us-apple-id";
   }
   if (/住宅\s*ip|静态住宅|美国\s*ip|isp\s*节点/i.test(title)) {
@@ -179,13 +179,13 @@ export function matchSubscriptionSku(
 
   // ── OpenAI / ChatGPT / Codex ───────────────────────────────────────
   if (brand === "openai" || /chatgpt|gpt|codex|openai/i.test(text)) {
-    if (/codex.*(额度|积分|250|500|1000|2000|2500)|额度.*codex/i.test(title)) {
+    if (/codex.*(额度|积分|250|500|1000|2000|2500)|额度.*codex|点数.*credits|credits.*充值/i.test(title)) {
       return "codex-credits";
     }
     if (/pro\s*50x|500\s*(刀|usd|\$)/i.test(text) && (price === 0 || price >= 1800)) {
       return "chatgpt-pro-500";
     }
-    if (/pro\s*5x|100\s*(刀|usd|\$)|pro\s*100/i.test(text) && (price === 0 || price >= 380)) {
+    if (/pro\s*(5x|10x)|100\s*(刀|usd|\$)|pro\s*100/i.test(text) && (price === 0 || price >= 380)) {
       return "chatgpt-pro-100";
     }
     if (

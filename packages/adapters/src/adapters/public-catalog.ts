@@ -121,7 +121,14 @@ export async function fetchPublicCatalogQuotes(
 
       if (/2个月|3个月|半年|年卡|12个月/.test(title) && sku.billingCycle === "月付") continue;
 
-      const landedPriceCny = calculateLandedPrice(price, entry.defaultFeeRate);
+      const shopLabel = it.shopShortName || entry.name;
+      const merchantId = `${entry.id}-${(it.shopId || "shop").toLowerCase()}`;
+      const platform =
+        it.shopId === "liandong" ? "链动小铺" : it.shopId === "16688" ? "16688发卡" : "公开目录";
+      const platformFeeRate =
+        it.shopId === "16688" ? 0.028 : it.shopId === "liandong" ? 0.03 : entry.defaultFeeRate;
+
+      const landedPriceCny = calculateLandedPrice(price, platformFeeRate);
       const usdtPrice = convertToUsdt(landedPriceCny, fxUsdCny);
       const inferred = inferQuoteMetadata(title);
       const analysis = analyzeQuotePitfalls({
@@ -130,10 +137,6 @@ export async function fetchPublicCatalogQuotes(
         medianLandedCny: sku.medianLandedCny,
       });
 
-      const shopLabel = it.shopShortName || entry.name;
-      const merchantId = `${entry.id}-${(it.shopId || "shop").toLowerCase()}`;
-      const platform =
-        it.shopId === "liandong" ? "链动小铺" : it.shopId === "16688" ? "16688发卡" : "公开目录";
       const rawUrl = it.buyerUrl || it.shopUrl || entry.siteUrl;
 
       quotes.push({
@@ -146,7 +149,7 @@ export async function fetchPublicCatalogQuotes(
         merchantUrl: appendAffParam(rawUrl, entry.affParam),
         title,
         rawPriceCny: price,
-        paymentFeeRate: entry.defaultFeeRate,
+        paymentFeeRate: platformFeeRate,
         landedPriceCny,
         usdtPrice,
         stock,

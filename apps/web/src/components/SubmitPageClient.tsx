@@ -839,6 +839,19 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </button>
               </div>
+
+              <div
+                className="rounded-xl border p-4 text-xs leading-relaxed text-[var(--ink-muted)]"
+                style={{
+                  borderColor: "var(--border-subtle)",
+                  backgroundColor: "var(--bg-surface-1)",
+                }}
+              >
+                <div className="font-medium text-[var(--ink-secondary)]">还没搭发卡站？</div>
+                <p className="mt-1">
+                  自建推荐开源 Dujiao-Next（零平台抽成、天然开放只读 JSON 接口）；免运维可用主流托管发卡平台，上架后直接在本页填表即可免费接入。
+                </p>
+              </div>
             </aside>
           </div>
         ) : (

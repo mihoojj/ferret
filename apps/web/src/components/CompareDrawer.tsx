@@ -119,7 +119,7 @@ export function CompareDrawer({
           onClick={onClose}
         >
           <div
-            className="flex max-h-[86vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border shadow-2xl"
+            className="flex max-h-[86vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border shadow-2xl"
             style={{
               borderColor: "var(--border-strong)",
               backgroundColor: "var(--bg-surface-1)",
@@ -186,7 +186,7 @@ export function CompareDrawer({
                       backgroundColor: "var(--qt-header-bg)",
                     }}
                   >
-                    <th className="w-28 px-5 py-3.5 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
+                    <th className="w-24 px-4 py-3.5 text-xs font-medium whitespace-nowrap text-[var(--ink-muted)]">
                       对比项
                     </th>
                     {items.map(({ skuName, quote }) => {
@@ -194,7 +194,7 @@ export function CompareDrawer({
                       return (
                         <th
                           key={quote.id}
-                          className="min-w-[220px] border-l px-5 py-3.5 align-top font-normal"
+                          className="min-w-[180px] border-l px-4 py-3.5 align-top font-normal"
                           style={{ borderColor: "var(--border-subtle)" }}
                         >
                           <div className="flex items-start justify-between gap-2">
@@ -269,12 +269,12 @@ export function CompareDrawer({
                                 color: isLowest ? "var(--qt-accent-ink)" : "var(--ink-primary)",
                               }}
                             >
-                              ¥{quote.landedPriceCny.toFixed(1)}
+                              ¥{quote.landedPriceCny.toFixed(2)}
                             </span>
                             {items.length > 1 ? (
                               diff > 0.05 ? (
                                 <span className="font-mono-num text-xs text-[var(--ink-muted)]">
-                                  +¥{diff.toFixed(1)}
+                                  +¥{diff.toFixed(2)}
                                 </span>
                               ) : (
                                 <span className="text-xs font-medium text-[var(--qt-accent-ink)]">
@@ -284,7 +284,7 @@ export function CompareDrawer({
                             ) : null}
                           </div>
                           <div className="font-mono-num mt-1 text-xs text-[var(--ink-muted)]">
-                            标价 ¥{quote.rawPriceCny} · 费率 {Math.round(quote.paymentFeeRate * 100)}% · ${quote.usdtPrice.toFixed(2)}
+                            标价 ¥{quote.rawPriceCny} · 费率 {Number((quote.paymentFeeRate * 100).toFixed(1))}% · ${quote.usdtPrice.toFixed(2)}
                           </div>
                         </td>
                       );

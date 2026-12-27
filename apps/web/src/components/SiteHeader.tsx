@@ -25,13 +25,13 @@ interface SiteHeaderProps {
   verifiedMinutesAgo: number;
 }
 
-const BRAND_TABS: Array<{ key: TopChannelKey; label: string; brand: BrandId }> = [
-  { key: "gpt", label: "GPT / Codex", brand: "openai" },
-  { key: "claude", label: "Claude", brand: "claude" },
-  { key: "gemini", label: "Gemini / 反重力", brand: "gemini" },
-  { key: "coding", label: "Cursor & 编程", brand: "cursor" },
-  { key: "grok", label: "Grok", brand: "grok" },
-  { key: "infra", label: "创作与配套", brand: "infra" },
+const BRAND_TABS: Array<{ key: TopChannelKey; slug: string; label: string; brand: BrandId }> = [
+  { key: "gpt", slug: "openai", label: "GPT / Codex", brand: "openai" },
+  { key: "claude", slug: "claude", label: "Claude", brand: "claude" },
+  { key: "gemini", slug: "gemini", label: "Gemini / 反重力", brand: "gemini" },
+  { key: "coding", slug: "coding", label: "Cursor & 编程", brand: "cursor" },
+  { key: "grok", slug: "grok", label: "Grok", brand: "grok" },
+  { key: "infra", slug: "tools", label: "创作与配套", brand: "infra" },
 ];
 
 export function SiteHeader({
@@ -167,7 +167,7 @@ export function SiteHeader({
           {BRAND_TABS.map((tab) => (
             <SubnavTab
               key={tab.key}
-              href={`/c/${tab.key}`}
+              href={`/radar/${tab.slug}`}
               active={activeChannel === tab.key}
               onClick={() => onSelectChannel(tab.key)}
             >
@@ -191,7 +191,7 @@ export function SiteHeader({
           </SubnavTab>
 
           <SubnavTab
-            href="/official-prices"
+            href="/regions"
             active={activeChannel === "regions"}
             onClick={() => onSelectChannel("regions")}
           >

@@ -222,6 +222,17 @@
       "note": "Google AI 垂直独立站，公开 Gemini AI Pro 与 Google AI Ultra 5x / 20x 报价。"
     },
     {
+      "id": "gptc",
+      "name": "GPTC 代充",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://gptc.cc",
+      "feedUrl": "https://gptc.cc/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 5100,
+      "note": "独立代充站，支持支付宝/微信免密直充 ChatGPT Plus 与 Pro 100 档。"
+    },
+    {
       "id": "demo-openfeed-shop",
       "name": "社区 OpenFeed 接入模板（复制此项并改为 enabled: true）",
       "adapter": "openfeed",

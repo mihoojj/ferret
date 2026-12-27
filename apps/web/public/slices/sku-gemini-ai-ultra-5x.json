@@ -23,7 +23,7 @@
       "title": "Gemini 官方卡充 CDK（Plus / Pro / 年卡 / Ultra 5X·20X · 个人号直充） · Gemini Pro 月卡 · 卡充（保30天）",
       "rawPriceCny": 148,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 151,
+      "landedPriceCny": 150.96,
       "usdtPrice": 22.57,
       "stock": 99,
       "verifiedMinutesAgo": 1,
@@ -52,74 +52,6 @@
         {
           "code": "bank_card",
           "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-171",
-      "skuId": "gemini-ai-ultra-5x",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/hpfe65",
-      "title": "【卡冲官方充值】Gemini Ultra 5x 20TB 一个月（质保订阅）",
-      "rawPriceCny": 680,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 693.6,
-      "usdtPrice": 103.68,
-      "stock": 41,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-gemini-ai-ultra-5x-186",
-      "skuId": "gemini-ai-ultra-5x",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G33671359",
-      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "rawPriceCny": 681,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 694.6,
-      "usdtPrice": 103.83,
-      "stock": 7,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
           "tone": "neutral"
         }
       ]
@@ -154,6 +86,74 @@
       ]
     },
     {
+      "id": "live-cat-mengzeshop-16688-gemini-ai-ultra-5x-186",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G33671359",
+      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "rawPriceCny": 681,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 700.07,
+      "usdtPrice": 104.64,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-171",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/hpfe65",
+      "title": "【卡冲官方充值】Gemini Ultra 5x 20TB 一个月（质保订阅）",
+      "rawPriceCny": 680,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 700.4,
+      "usdtPrice": 104.69,
+      "stock": 41,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
       "id": "live-bgj-aisourceshop-gemini-ai-ultra-5x-1000075-2",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "aisourceshop",
@@ -164,7 +164,7 @@
       "title": "Gemini 官方卡充 CDK（Plus / Pro / 年卡 / Ultra 5X·20X · 个人号直充） · Gemini Ultra 5X 月卡 · 卡充（保30天）",
       "rawPriceCny": 688,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 701.8,
+      "landedPriceCny": 701.76,
       "usdtPrice": 104.9,
       "stock": 99,
       "verifiedMinutesAgo": 1,
@@ -202,9 +202,9 @@
       "merchantUrl": "https://wzyp.cn/item/y8yu9j",
       "title": "Gemini Ultra 5x（可开票） 月卡直充【质保订阅30天】非成品号",
       "rawPriceCny": 708.75,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 722.9,
-      "usdtPrice": 108.06,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 730.01,
+      "usdtPrice": 109.12,
       "stock": 160,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
@@ -241,9 +241,9 @@
       "merchantUrl": "https://www.16688.com.cn/goods/G48631052",
       "title": "【代充 质保订阅30天】Google AI Ultra 5x 100刀 月卡 充值",
       "rawPriceCny": 718,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 732.4,
-      "usdtPrice": 109.48,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 738.1,
+      "usdtPrice": 110.33,
       "stock": 31,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -270,9 +270,9 @@
       "merchantUrl": "https://www.16688.com.cn/goods/G91811476",
       "title": "【一手源头直充】Gemini Ultra 5X/欧盟个人账号直充/质保订阅掉标补/可开票",
       "rawPriceCny": 747,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 761.9,
-      "usdtPrice": 113.89,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 767.92,
+      "usdtPrice": 114.79,
       "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -304,9 +304,9 @@
       "merchantUrl": "https://wzyp.cn/item/e1q1bs",
       "title": "Gemini Ultra 5x（可开票）成品号带反重力【质保订阅30天】",
       "rawPriceCny": 759.27,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 774.5,
-      "usdtPrice": 115.77,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 782.05,
+      "usdtPrice": 116.9,
       "stock": 50,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
@@ -344,7 +344,7 @@
       "title": "Gemini Ultra 5x 礼品卡 质保订阅",
       "rawPriceCny": 799,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 815,
+      "landedPriceCny": 814.98,
       "usdtPrice": 121.82,
       "stock": 1,
       "verifiedMinutesAgo": 1,
@@ -373,7 +373,7 @@
       "title": "Gemini Ultra 5x（20TB）一个月订阅",
       "rawPriceCny": 799,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 815,
+      "landedPriceCny": 814.98,
       "usdtPrice": 121.82,
       "stock": 0,
       "verifiedMinutesAgo": 1,
@@ -435,7 +435,7 @@
       "title": "Gemini Ultra 5x（20TB）Visa 卡付代充",
       "rawPriceCny": 899,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 917,
+      "landedPriceCny": 916.98,
       "usdtPrice": 137.07,
       "stock": 0,
       "verifiedMinutesAgo": 1,
@@ -487,8 +487,8 @@
       "title": "Gemini 官方卡充 CDK（Plus / Pro / 年卡 / Ultra 5X·20X · 个人号直充） · Gemini Pro 年卡（12个月）· 卡充（保30天）",
       "rawPriceCny": 1298,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 1324,
-      "usdtPrice": 197.91,
+      "landedPriceCny": 1323.96,
+      "usdtPrice": 197.9,
       "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -519,196 +519,190 @@
   "officialCny": 668.9,
   "quotesCount": 15,
   "inStockCount": 13,
-  "minLandedCny": 151,
-  "medianLandedCny": 761.9,
-  "maxLandedCny": 1324,
-  "minSafeLandedCny": 693.6,
+  "minLandedCny": 150.96,
+  "medianLandedCny": 767.92,
+  "maxLandedCny": 1323.96,
+  "minSafeLandedCny": 695,
   "priceHistory30d": [
     {
       "date": "2026-11-28",
-      "minCny": 150.7,
-      "safeMinCny": 694.4,
-      "medianCny": 723.1
+      "minCny": 45.1,
+      "safeMinCny": 686.8,
+      "medianCny": 695.9
     },
     {
       "date": "2026-11-29",
-      "minCny": 148.4,
-      "safeMinCny": 686.8,
-      "medianCny": 716.8
+      "minCny": 44.7,
+      "safeMinCny": 682.3,
+      "medianCny": 692.4
     },
     {
       "date": "2026-11-30",
-      "minCny": 147,
-      "safeMinCny": 682.3,
-      "medianCny": 713.2
+      "minCny": 44.6,
+      "safeMinCny": 681.8,
+      "medianCny": 692
     },
     {
       "date": "2026-12-01",
-      "minCny": 146.9,
-      "safeMinCny": 681.8,
-      "medianCny": 712.8
+      "minCny": 45,
+      "safeMinCny": 685.3,
+      "medianCny": 694.8
     },
     {
       "date": "2026-12-02",
-      "minCny": 148,
-      "safeMinCny": 685.3,
-      "medianCny": 715.7
+      "minCny": 45.6,
+      "safeMinCny": 692,
+      "medianCny": 700.2
     },
     {
       "date": "2026-12-03",
-      "minCny": 150.1,
-      "safeMinCny": 692,
-      "medianCny": 721.2
+      "minCny": 46.5,
+      "safeMinCny": 700.9,
+      "medianCny": 707.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 152.8,
-      "safeMinCny": 700.9,
-      "medianCny": 728.5
+      "minCny": 47.4,
+      "safeMinCny": 710.3,
+      "medianCny": 714.7
     },
     {
       "date": "2026-12-05",
-      "minCny": 155.8,
-      "safeMinCny": 710.3,
-      "medianCny": 736.2
+      "minCny": 48.1,
+      "safeMinCny": 718.5,
+      "medianCny": 721.3
     },
     {
       "date": "2026-12-06",
-      "minCny": 158.4,
-      "safeMinCny": 718.5,
-      "medianCny": 743
+      "minCny": 48.7,
+      "safeMinCny": 724.3,
+      "medianCny": 725.9
     },
     {
       "date": "2026-12-07",
-      "minCny": 160.2,
-      "safeMinCny": 724.3,
-      "medianCny": 747.7
+      "minCny": 48.9,
+      "safeMinCny": 726.5,
+      "medianCny": 727.6
     },
     {
       "date": "2026-12-08",
-      "minCny": 160.9,
-      "safeMinCny": 726.5,
-      "medianCny": 749.5
+      "minCny": 48.7,
+      "safeMinCny": 724.7,
+      "medianCny": 726.2
     },
     {
       "date": "2026-12-09",
-      "minCny": 160.4,
-      "safeMinCny": 724.7,
-      "medianCny": 748.1
+      "minCny": 48.2,
+      "safeMinCny": 719.2,
+      "medianCny": 721.8
     },
     {
       "date": "2026-12-10",
-      "minCny": 158.6,
-      "safeMinCny": 719.2,
-      "medianCny": 743.5
+      "minCny": 47.4,
+      "safeMinCny": 710.7,
+      "medianCny": 715.1
     },
     {
       "date": "2026-12-11",
-      "minCny": 156,
-      "safeMinCny": 710.7,
-      "medianCny": 736.6
+      "minCny": 46.5,
+      "safeMinCny": 700.6,
+      "medianCny": 707.1
     },
     {
       "date": "2026-12-12",
-      "minCny": 152.9,
-      "safeMinCny": 700.6,
-      "medianCny": 728.4
+      "minCny": 45.5,
+      "safeMinCny": 690.6,
+      "medianCny": 699.2
     },
     {
       "date": "2026-12-13",
-      "minCny": 149.8,
-      "safeMinCny": 690.6,
-      "medianCny": 720.2
+      "minCny": 44.8,
+      "safeMinCny": 682.2,
+      "medianCny": 692.5
     },
     {
       "date": "2026-12-14",
-      "minCny": 147.2,
-      "safeMinCny": 682.2,
-      "medianCny": 713.3
+      "minCny": 44.2,
+      "safeMinCny": 676.7,
+      "medianCny": 688.2
     },
     {
       "date": "2026-12-15",
-      "minCny": 145.5,
-      "safeMinCny": 676.7,
-      "medianCny": 708.8
+      "minCny": 44.1,
+      "safeMinCny": 674.9,
+      "medianCny": 686.8
     },
     {
       "date": "2026-12-16",
-      "minCny": 145,
-      "safeMinCny": 674.9,
-      "medianCny": 707.4
+      "minCny": 44.3,
+      "safeMinCny": 677.1,
+      "medianCny": 688.5
     },
     {
       "date": "2026-12-17",
-      "minCny": 145.7,
-      "safeMinCny": 677.1,
-      "medianCny": 709.2
+      "minCny": 44.8,
+      "safeMinCny": 682.7,
+      "medianCny": 693
     },
     {
       "date": "2026-12-18",
-      "minCny": 147.5,
-      "safeMinCny": 682.7,
-      "medianCny": 713.9
+      "minCny": 45.6,
+      "safeMinCny": 690.8,
+      "medianCny": 699.5
     },
     {
       "date": "2026-12-19",
-      "minCny": 150,
-      "safeMinCny": 690.8,
-      "medianCny": 720.5
+      "minCny": 46.5,
+      "safeMinCny": 699.9,
+      "medianCny": 706.7
     },
     {
       "date": "2026-12-20",
-      "minCny": 152.8,
-      "safeMinCny": 699.9,
-      "medianCny": 728
+      "minCny": 47.3,
+      "safeMinCny": 708.5,
+      "medianCny": 713.5
     },
     {
       "date": "2026-12-21",
-      "minCny": 155.5,
-      "safeMinCny": 708.5,
-      "medianCny": 735
+      "minCny": 47.9,
+      "safeMinCny": 714.9,
+      "medianCny": 718.7
     },
     {
       "date": "2026-12-22",
-      "minCny": 157.5,
-      "safeMinCny": 714.9,
-      "medianCny": 740.3
+      "minCny": 48.2,
+      "safeMinCny": 718.2,
+      "medianCny": 721.3
     },
     {
       "date": "2026-12-23",
-      "minCny": 158.6,
-      "safeMinCny": 718.2,
-      "medianCny": 743
+      "minCny": 48.2,
+      "safeMinCny": 717.7,
+      "medianCny": 720.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 158.4,
-      "safeMinCny": 717.7,
-      "medianCny": 742.6
+      "minCny": 47.8,
+      "safeMinCny": 713.4,
+      "medianCny": 717.5
     },
     {
       "date": "2026-12-25",
-      "minCny": 157.1,
-      "safeMinCny": 713.4,
-      "medianCny": 739.1
+      "minCny": 47.1,
+      "safeMinCny": 706,
+      "medianCny": 711.7
     },
     {
       "date": "2026-12-26",
-      "minCny": 154.9,
-      "safeMinCny": 706,
-      "medianCny": 733.1
-    },
-    {
-      "date": "2026-12-27",
       "minCny": 151,
       "safeMinCny": 693.6,
       "medianCny": 722.9
     },
     {
       "date": "2026-12-27",
-      "minCny": 151,
-      "safeMinCny": 693.6,
-      "medianCny": 761.9
+      "minCny": 150.96,
+      "safeMinCny": 695,
+      "medianCny": 767.92
     }
   ]
 }

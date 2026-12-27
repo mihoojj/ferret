@@ -54,11 +54,32 @@ function isBrandChannel(
   );
 }
 
+const CHANNEL_TO_RADAR_SLUG: Record<
+  "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra",
+  string
+> = {
+  gpt: "openai",
+  claude: "claude",
+  gemini: "gemini",
+  coding: "coding",
+  grok: "grok",
+  infra: "tools",
+};
+
+const RADAR_SLUG_TO_CHANNEL: Record<string, TopChannelKey> = {
+  openai: "gpt",
+  claude: "claude",
+  gemini: "gemini",
+  coding: "coding",
+  grok: "grok",
+  tools: "infra",
+};
+
 function channelToPath(ch: TopChannelKey): string {
   if (ch === "relays") return "/relays";
-  if (ch === "regions") return "/official-prices";
+  if (ch === "regions") return "/regions";
   if (ch === "resets") return "/resets";
-  return `/c/${ch}`;
+  return `/radar/${CHANNEL_TO_RADAR_SLUG[ch]}`;
 }
 
 export function Workbench({
@@ -105,19 +126,20 @@ export function Workbench({
       const p = window.location.pathname;
       if (p === "/relays") {
         setChannel("relays");
-      } else if (p === "/official-prices") {
+      } else if (p === "/regions") {
         setChannel("regions");
       } else if (p === "/resets") {
         setChannel("resets");
-      } else if (p.startsWith("/c/")) {
-        const ch = p.slice(3) as TopChannelKey;
-        if (isBrandChannel(ch)) {
+      } else if (p.startsWith("/radar/")) {
+        const slug = p.slice(7);
+        const ch = RADAR_SLUG_TO_CHANNEL[slug];
+        if (ch && isBrandChannel(ch)) {
           setChannel(ch);
           const first = skus.find((s) => s.categoryGroup === ch);
           if (first) setActiveSkuId(first.id);
         }
-      } else if (p.startsWith("/sku/")) {
-        const id = p.slice(5);
+      } else if (p.startsWith("/price/")) {
+        const id = p.slice(7);
         const found = skus.find((s) => s.id === id);
         if (found) {
           const ch = found.categoryGroup === "creative" ? "infra" : found.categoryGroup;
@@ -168,7 +190,7 @@ export function Workbench({
       const ch = target.categoryGroup === "creative" ? "infra" : target.categoryGroup;
       setChannel(ch);
       setActiveSkuId(target.id);
-      pushPath(`/sku/${target.id}`);
+      pushPath(`/price/${target.id}`);
     }
   };
 
@@ -270,7 +292,7 @@ export function Workbench({
                         return (
                           <a
                             key={item.id}
-                            href={`/sku/${item.id}`}
+                            href={`/price/${item.id}`}
                             onClick={(e) => {
                               e.preventDefault();
                               handleSelectSku(item.id);

@@ -13,22 +13,22 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-bgj-aisourceshop-codex-credits-1000048-0",
+      "id": "live-cat-mengzeshop-16688-codex-credits-360",
       "skuId": "codex-credits",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000048",
-      "title": "ChatGPT Codex 官方额度直充 CDK（250 / 500 / 1000 / 2000 / 2500 额度） · 250 额度（$10档）",
-      "rawPriceCny": 79,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 80.6,
-      "usdtPrice": 12.05,
-      "stock": 99,
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G13409141",
+      "title": "⚡【入门尝鲜·VIP2专线】Codex API 编程额度 10M Token CDK秒发 质保30天按余保",
+      "rawPriceCny": 25,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 25.7,
+      "usdtPrice": 3.84,
+      "stock": 12,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
+      "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
@@ -39,6 +39,128 @@
           "label": "异常低价预警",
           "tone": "risk"
         },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-codex-credits-361",
+      "skuId": "codex-credits",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G68533607",
+      "title": "🔥【日常开发·VIP2专线】Codex API 编程额度 50M Token CDK秒发 质保30天按余保",
+      "rawPriceCny": 47.57,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 48.9,
+      "usdtPrice": 7.31,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-codex-credits-362",
+      "skuId": "codex-credits",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G61079317",
+      "title": "🚀【高频编码·VIP2专线】Codex API 编程额度 100M Token CDK秒发 质保30天按余保",
+      "rawPriceCny": 77.99,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 80.17,
+      "usdtPrice": 11.98,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-bgj-aisourceshop-codex-credits-1000048-0",
+      "skuId": "codex-credits",
+      "merchantId": "aisourceshop",
+      "merchantName": "AI源头批发站",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 9600,
+      "merchantUrl": "https://aisourceshop.com/item/1000048",
+      "title": "ChatGPT Codex 官方额度直充 CDK（250 / 500 / 1000 / 2000 / 2500 额度） · 250 额度（$10档）",
+      "rawPriceCny": 79,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 80.58,
+      "usdtPrice": 12.04,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -65,15 +187,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ]
+      "tags": []
     },
     {
       "id": "live-dj-npcdan-store-codex-credits-100",
@@ -86,74 +202,20 @@
       "title": "Codex 额度点数充值｜250 点｜自助卡密充值",
       "rawPriceCny": 82.21,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 83.9,
-      "usdtPrice": 12.54,
+      "landedPriceCny": 83.85,
+      "usdtPrice": 12.53,
       "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-codex-credits-74",
-      "skuId": "codex-credits",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G28323960",
-      "title": "【官方充值】Codex 250额度 卡充CDK 一个月（质保订阅）",
-      "rawPriceCny": 83.02,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 84.7,
-      "usdtPrice": 12.66,
-      "stock": 12,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保订阅",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
           "tone": "neutral"
         }
       ]
@@ -169,7 +231,7 @@
       "title": "Codex 额度点数充值｜250 点｜自助卡密充值",
       "rawPriceCny": 86,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 87.7,
+      "landedPriceCny": 87.72,
       "usdtPrice": 13.11,
       "stock": 1,
       "verifiedMinutesAgo": 1,
@@ -177,20 +239,38 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-dj-buygpt-pro-codex-credits-20",
+      "skuId": "codex-credits",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/chatgptcredits",
+      "title": "ChatGPT 点数（Credits）充值",
+      "rawPriceCny": 89,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 90.78,
+      "usdtPrice": 13.57,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     },
     {
       "id": "live-dj-xxxyan-cc-codex-credits-34",
@@ -203,8 +283,8 @@
       "title": "Codex 额度Credits",
       "rawPriceCny": 142,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 144.8,
-      "usdtPrice": 21.64,
+      "landedPriceCny": 144.84,
+      "usdtPrice": 21.65,
       "stock": 51,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -226,7 +306,7 @@
       "title": "ChatGPT Codex 官方额度直充 CDK（250 / 500 / 1000 / 2000 / 2500 额度） · 500 额度（$20档）",
       "rawPriceCny": 152,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 155,
+      "landedPriceCny": 155.04,
       "usdtPrice": 23.17,
       "stock": 99,
       "verifiedMinutesAgo": 1,
@@ -301,7 +381,7 @@
       "title": "ChatGPT Codex 官方额度直充 CDK（250 / 500 / 1000 / 2000 / 2500 额度） · 1000 额度（$40档）",
       "rawPriceCny": 302,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 308,
+      "landedPriceCny": 308.04,
       "usdtPrice": 46.04,
       "stock": 99,
       "verifiedMinutesAgo": 1,
@@ -320,46 +400,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-codex-credits-32",
-      "skuId": "codex-credits",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G42687949",
-      "title": "【质保订阅30天】codex 50x代充 pro500刀 [老25x] 智利卡充 50x直充",
-      "rawPriceCny": 3136,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 3198.7,
-      "usdtPrice": 478.13,
-      "stock": 28,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_cl",
-          "label": "智利区",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-codex-credits-50",
+      "id": "live-cat-mengzeshop-liandong-codex-credits-49",
       "skuId": "codex-credits",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -368,9 +409,9 @@
       "merchantUrl": "https://wzyp.cn/item/lak04b",
       "title": "Codex ProMax 25X【官渠卡充/IOS充值可选】｜（500 刀套餐）质保订阅30天",
       "rawPriceCny": 3232.95,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 3297.6,
-      "usdtPrice": 492.91,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 3329.94,
+      "usdtPrice": 497.75,
       "stock": 1108,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -394,198 +435,192 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 12,
-  "inStockCount": 12,
-  "minLandedCny": 80.6,
-  "medianLandedCny": 155,
-  "maxLandedCny": 3297.6,
-  "minSafeLandedCny": 144.8,
+  "quotesCount": 14,
+  "inStockCount": 13,
+  "minLandedCny": 25.7,
+  "medianLandedCny": 90.78,
+  "maxLandedCny": 3329.94,
+  "minSafeLandedCny": 80.17,
   "priceHistory30d": [
     {
       "date": "2026-11-28",
-      "minCny": 79.2,
-      "safeMinCny": 305.1,
-      "medianCny": 305.5
+      "minCny": 79.7,
+      "safeMinCny": 292.1,
+      "medianCny": 292.3
     },
     {
       "date": "2026-11-29",
-      "minCny": 79.7,
-      "safeMinCny": 306.3,
-      "medianCny": 306.4
+      "minCny": 80.6,
+      "safeMinCny": 294.4,
+      "medianCny": 294.1
     },
     {
       "date": "2026-11-30",
-      "minCny": 80.6,
-      "safeMinCny": 308.7,
-      "medianCny": 308.3
+      "minCny": 81.8,
+      "safeMinCny": 297.4,
+      "medianCny": 296.5
     },
     {
       "date": "2026-12-01",
-      "minCny": 81.8,
-      "safeMinCny": 311.8,
-      "medianCny": 310.8
+      "minCny": 83,
+      "safeMinCny": 300.6,
+      "medianCny": 299
     },
     {
       "date": "2026-12-02",
-      "minCny": 83,
-      "safeMinCny": 315.1,
-      "medianCny": 313.4
+      "minCny": 84.1,
+      "safeMinCny": 303.4,
+      "medianCny": 301.2
     },
     {
       "date": "2026-12-03",
-      "minCny": 84.1,
-      "safeMinCny": 318.1,
-      "medianCny": 315.7
+      "minCny": 84.9,
+      "safeMinCny": 305.3,
+      "medianCny": 302.7
     },
     {
       "date": "2026-12-04",
-      "minCny": 84.9,
-      "safeMinCny": 320.1,
-      "medianCny": 317.3
+      "minCny": 85.2,
+      "safeMinCny": 306.1,
+      "medianCny": 303.3
     },
     {
       "date": "2026-12-05",
-      "minCny": 85.2,
-      "safeMinCny": 320.8,
-      "medianCny": 317.9
+      "minCny": 85,
+      "safeMinCny": 305.4,
+      "medianCny": 302.8
     },
     {
       "date": "2026-12-06",
-      "minCny": 85,
-      "safeMinCny": 320.2,
-      "medianCny": 317.4
+      "minCny": 84.2,
+      "safeMinCny": 303.6,
+      "medianCny": 301.3
     },
     {
       "date": "2026-12-07",
-      "minCny": 84.2,
-      "safeMinCny": 318.2,
-      "medianCny": 315.9
+      "minCny": 83.1,
+      "safeMinCny": 300.8,
+      "medianCny": 299.1
     },
     {
       "date": "2026-12-08",
-      "minCny": 83.1,
-      "safeMinCny": 315.3,
-      "medianCny": 313.6
+      "minCny": 81.9,
+      "safeMinCny": 297.5,
+      "medianCny": 296.6
     },
     {
       "date": "2026-12-09",
-      "minCny": 81.9,
-      "safeMinCny": 311.9,
-      "medianCny": 310.9
+      "minCny": 80.6,
+      "safeMinCny": 294.2,
+      "medianCny": 294
     },
     {
       "date": "2026-12-10",
-      "minCny": 80.6,
-      "safeMinCny": 308.5,
-      "medianCny": 308.2
+      "minCny": 79.6,
+      "safeMinCny": 291.6,
+      "medianCny": 291.9
     },
     {
       "date": "2026-12-11",
-      "minCny": 79.6,
-      "safeMinCny": 305.7,
-      "medianCny": 306
+      "minCny": 78.9,
+      "safeMinCny": 289.8,
+      "medianCny": 290.6
     },
     {
       "date": "2026-12-12",
-      "minCny": 78.9,
-      "safeMinCny": 303.9,
-      "medianCny": 304.6
+      "minCny": 78.7,
+      "safeMinCny": 289.3,
+      "medianCny": 290.2
     },
     {
       "date": "2026-12-13",
-      "minCny": 78.7,
-      "safeMinCny": 303.3,
-      "medianCny": 304.2
+      "minCny": 79,
+      "safeMinCny": 290,
+      "medianCny": 290.7
     },
     {
       "date": "2026-12-14",
-      "minCny": 79,
-      "safeMinCny": 304,
-      "medianCny": 304.8
+      "minCny": 79.7,
+      "safeMinCny": 291.7,
+      "medianCny": 292.1
     },
     {
       "date": "2026-12-15",
-      "minCny": 79.7,
-      "safeMinCny": 305.8,
-      "medianCny": 306.2
+      "minCny": 80.6,
+      "safeMinCny": 294.1,
+      "medianCny": 294
     },
     {
       "date": "2026-12-16",
-      "minCny": 80.6,
-      "safeMinCny": 308.3,
-      "medianCny": 308.2
+      "minCny": 81.7,
+      "safeMinCny": 296.8,
+      "medianCny": 296.1
     },
     {
       "date": "2026-12-17",
-      "minCny": 81.7,
-      "safeMinCny": 311.1,
-      "medianCny": 310.4
+      "minCny": 82.6,
+      "safeMinCny": 299.2,
+      "medianCny": 298
     },
     {
       "date": "2026-12-18",
-      "minCny": 82.6,
-      "safeMinCny": 313.6,
-      "medianCny": 312.4
+      "minCny": 83.3,
+      "safeMinCny": 300.9,
+      "medianCny": 299.3
     },
     {
       "date": "2026-12-19",
-      "minCny": 83.3,
-      "safeMinCny": 315.4,
-      "medianCny": 313.8
+      "minCny": 83.6,
+      "safeMinCny": 301.6,
+      "medianCny": 299.9
     },
     {
       "date": "2026-12-20",
-      "minCny": 83.6,
-      "safeMinCny": 316.2,
-      "medianCny": 314.4
+      "minCny": 83.5,
+      "safeMinCny": 301.2,
+      "medianCny": 299.6
     },
     {
       "date": "2026-12-21",
-      "minCny": 83.5,
-      "safeMinCny": 315.8,
-      "medianCny": 314.1
+      "minCny": 82.9,
+      "safeMinCny": 299.8,
+      "medianCny": 298.5
     },
     {
       "date": "2026-12-22",
-      "minCny": 82.9,
-      "safeMinCny": 314.3,
-      "medianCny": 312.9
+      "minCny": 82,
+      "safeMinCny": 297.6,
+      "medianCny": 296.7
     },
     {
       "date": "2026-12-23",
-      "minCny": 82,
-      "safeMinCny": 312,
-      "medianCny": 311.1
+      "minCny": 81,
+      "safeMinCny": 294.9,
+      "medianCny": 294.6
     },
     {
       "date": "2026-12-24",
-      "minCny": 81,
-      "safeMinCny": 309.2,
-      "medianCny": 308.9
+      "minCny": 80,
+      "safeMinCny": 292.2,
+      "medianCny": 292.5
     },
     {
       "date": "2026-12-25",
-      "minCny": 80,
-      "safeMinCny": 306.3,
-      "medianCny": 306.7
+      "minCny": 79.1,
+      "safeMinCny": 290,
+      "medianCny": 290.8
     },
     {
       "date": "2026-12-26",
-      "minCny": 79.1,
-      "safeMinCny": 304,
-      "medianCny": 304.8
-    },
-    {
-      "date": "2026-12-27",
       "minCny": 80.6,
       "safeMinCny": 308,
       "medianCny": 308
     },
     {
       "date": "2026-12-27",
-      "minCny": 80.6,
-      "safeMinCny": 144.8,
-      "medianCny": 155
+      "minCny": 25.7,
+      "safeMinCny": 80.17,
+      "medianCny": 90.78
     }
   ]
 }

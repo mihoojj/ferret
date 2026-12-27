@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, CreditCard } from "lucide-react";
 import {
   CODING_PLAN_BENCHMARKS,
   OFFICIAL_API_BENCHMARKS,
@@ -22,27 +22,24 @@ function computeRelayScore(r: RelayProvider): number {
     priceSamples.length > 0
       ? priceSamples.reduce((a, b) => a + b, 0) / priceSamples.length
       : r.cnyPerOfficialUsd;
-  // Lower avg CNY per official $1 scores higher (capped cleanly)
   const priceScore = Math.max(8, Math.min(30, 30 - Math.max(0, avgPrice - 0.15) * 9));
-  // Lower TTFT scores higher
   const latencyScore = Math.max(4, Math.min(15, 15 - Math.max(0, r.ttftMs - 400) / 140));
   const breadthScore = Math.min(10, 4 + Math.min(6, r.models.length));
   return Math.round(uptimeScore + priceScore + latencyScore + breadthScore);
 }
 
-function makeMonogram(name: string): string {
-  const ascii = name.replace(/[^A-Za-z0-9]/g, "");
-  if (ascii.length >= 2) return ascii.slice(0, 2).toUpperCase();
-  const chars = Array.from(name.trim());
-  return chars.slice(0, 2).join("");
+function getFallbackChar(name: string): string {
+  const cleaned = name.replace(/API$/i, "").trim();
+  const chars = Array.from(cleaned || name);
+  return (chars[0] || "A").toUpperCase();
 }
 
-function formatPaymentShort(method: string): string {
-  if (/支付宝|alipay/i.test(method)) return "支";
-  if (/微信|wechat/i.test(method)) return "微";
-  if (/usdt|crypto/i.test(method)) return "U";
-  if (/卡|visa|stripe|card/i.test(method)) return "卡";
-  return method.slice(0, 1);
+function getHostname(siteUrl: string): string {
+  try {
+    return new URL(siteUrl).hostname;
+  } catch {
+    return "";
+  }
 }
 
 function formatOfficialPct(cny: number | undefined, fxUsdCny: number): string {
@@ -61,11 +58,97 @@ function buildProbeBars(uptime24h: number, seed: string): Array<"ok" | "warn" | 
     for (let i = 0; i < seed.length; i++) hash = (hash * 31 + seed.charCodeAt(i)) % 997;
     const misses = total - okCount;
     for (let m = 0; m < misses; m++) {
-      const idx = (hash + m * 2) % (total - 1); // keep latest bar green when currently online
+      const idx = (hash + m * 2) % (total - 1);
       bars[idx] = m === 0 ? "warn" : "dim";
     }
   }
   return bars;
+}
+
+function RelayFavicon({ name, siteUrl }: { name: string; siteUrl: string }) {
+  const [failed, setFailed] = useState(false);
+  const host = getHostname(siteUrl);
+
+  if (failed || !host) {
+    return (
+      <div
+        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-[7px] border text-xs font-semibold text-[var(--ink-secondary)]"
+        style={{
+          backgroundColor: "var(--bg-surface-2)",
+          borderColor: "var(--border-subtle)",
+        }}
+      >
+        {getFallbackChar(name)}
+      </div>
+    );
+  }
+
+  return (
+    <div
+      className="flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-[7px] border"
+      style={{
+        backgroundColor: "var(--bg-surface-2)",
+        borderColor: "var(--border-subtle)",
+      }}
+    >
+      <img
+        src={`https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=64`}
+        alt={name}
+        width={18}
+        height={18}
+        loading="lazy"
+        onError={() => setFailed(true)}
+        className="h-[18px] w-[18px] rounded-[3px] object-contain"
+      />
+    </div>
+  );
+}
+
+function PaymentIcon({ method }: { method: string }) {
+  if (/支付宝|alipay/i.test(method)) {
+    return (
+      <span
+        title="支持支付宝"
+        className="inline-flex h-5 w-5 items-center justify-center text-[var(--ink-secondary)] hover:text-[#1677FF]"
+      >
+        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-label="支付宝">
+          <path d="M21.422 15.358c-3.83-1.153-6.055-1.84-6.055-1.84.805-1.402 1.348-3.047 1.563-4.823H12.75V6.96h5.084V5.747H12.75V3.5h-2.16c-.39 0-.49.338-.49.338v1.91H5.18v1.213h4.92v1.735H5.97v1.18h8.133c-.22 1.242-.654 2.387-1.267 3.385-2.063-.705-4.365-1.236-5.94-.927-2.203.433-3.273 1.984-2.992 3.553.29 1.615 1.844 2.66 3.927 2.456 2.138-.208 4.084-1.454 5.565-3.225 2.094.96 5.207 2.415 8.104 3.547V20.5a2 2 0 0 1-2 2H4.5a2 2 0 0 1-2-2V3.5a2 2 0 0 1 2-2h15a2 2 0 0 1 2 2v11.858zM7.947 17.56c-1.36.077-2.313-.513-2.464-1.39-.14-.82.49-1.663 1.718-1.91 1.22-.245 2.91.19 4.53.88-1.084 1.385-2.353 2.339-3.784 2.42z" />
+        </svg>
+      </span>
+    );
+  }
+  if (/微信|wechat/i.test(method)) {
+    return (
+      <span
+        title="支持微信支付"
+        className="inline-flex h-5 w-5 items-center justify-center text-[var(--ink-secondary)] hover:text-[#07C160]"
+      >
+        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-label="微信支付">
+          <path d="M8.69 3.5C4.56 3.5 1.2 6.32 1.2 9.8c0 1.99 1.1 3.77 2.82 4.93l-.71 2.13 2.46-1.23c.91.26 1.9.41 2.92.41.32 0 .64-.02.95-.05a5.5 5.5 0 0 1-.27-1.71c0-3.27 3.04-5.92 6.8-5.92.34 0 .68.02 1.01.07C16.37 5.56 12.87 3.5 8.69 3.5zm-2.5 5.05a.92.92 0 1 1 0-1.84.92.92 0 0 1 0 1.84zm5 0a.92.92 0 1 1 0-1.84.92.92 0 0 1 0 1.84zM22.8 14.28c0-2.83-2.75-5.13-6.15-5.13-3.4 0-6.15 2.3-6.15 5.13 0 2.84 2.75 5.14 6.15 5.14.72 0 1.41-.11 2.05-.3l1.95.98-.54-1.7c1.64-.94 2.69-2.44 2.69-4.12zm-8.18-.9a.78.78 0 1 1 0-1.56.78.78 0 0 1 0 1.56zm4.06 0a.78.78 0 1 1 0-1.56.78.78 0 0 1 0 1.56z" />
+        </svg>
+      </span>
+    );
+  }
+  if (/usdt|crypto/i.test(method)) {
+    return (
+      <span
+        title="支持 USDT"
+        className="inline-flex h-5 w-5 items-center justify-center text-[var(--ink-secondary)] hover:text-[#26A17B]"
+      >
+        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-label="USDT">
+          <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.9 6.7h-3.65v1.68c2.38.12 4.17.6 4.17 1.18 0 .59-1.79 1.07-4.17 1.19v4.25h-2.5v-4.25c-2.38-.12-4.17-.6-4.17-1.19 0-.58 1.79-1.06 4.17-1.18V8.7H7.1V6.8h9.8v1.9zm-4.9 3.16c1.9 0 3.35-.25 3.35-.56 0-.29-1.26-.52-2.97-.55v.92c-.12.01-.25.02-.38.02s-.26-.01-.38-.02v-.92c-1.71.03-2.97.26-2.97.55 0 .31 1.45.56 3.35.56z" />
+        </svg>
+      </span>
+    );
+  }
+  return (
+    <span
+      title={method}
+      className="inline-flex h-5 w-5 items-center justify-center text-[var(--ink-secondary)]"
+    >
+      <CreditCard className="h-3.5 w-3.5" />
+    </span>
+  );
 }
 
 export function RelayTable({
@@ -84,7 +167,6 @@ export function RelayTable({
     [relays],
   );
 
-  // Global KPI champions across all live relays
   const champions = useMemo(() => {
     const withGpt = scoredRelays.filter((r) => typeof r.gptCnyPerUsd === "number");
     const withClaude = scoredRelays.filter((r) => typeof r.claudeCnyPerUsd === "number");
@@ -96,28 +178,7 @@ export function RelayTable({
     const bestGemini = [...withGemini].sort(
       (a, b) => (a.geminiCnyPerUsd ?? 99) - (b.geminiCnyPerUsd ?? 99),
     )[0];
-    const topByScore = [...scoredRelays].sort((a, b) => b.score - a.score);
-    const officialStable =
-      topByScore.find((r) => r.tier === "官转直连" && r.uptime24h >= 90) ??
-      topByScore.find((r) => r.tier === "官转直连") ??
-      topByScore[2];
-    const picked: Array<{ badge: string; label: string; relay: (typeof scoredRelays)[number] }> = [];
-    const seen = new Set<string>();
-    const pushUnique = (badge: string, label: string, r?: (typeof scoredRelays)[number]) => {
-      if (!r || seen.has(r.id)) return;
-      seen.add(r.id);
-      picked.push({ badge, label, relay: r });
-    };
-    pushUnique("优", "综合评分第 1", topByScore[0]);
-    pushUnique("优", "实测低价优选", bestClaude ?? bestGpt);
-    pushUnique("稳", "官转 / 聚合直连", officialStable ?? topByScore[1]);
-    if (picked.length < 3) {
-      for (const r of topByScore) {
-        if (picked.length >= 3) break;
-        pushUnique("优", "实测优选", r);
-      }
-    }
-    return { bestGpt, bestClaude, bestGemini, cards: picked.slice(0, 3) };
+    return { bestGpt, bestClaude, bestGemini };
   }, [scoredRelays]);
 
   const filtered = useMemo(() => {
@@ -146,8 +207,8 @@ export function RelayTable({
 
   return (
     <div className="space-y-4">
-      {/* 1. Top Intelligence Header Strip */}
-      <div className="flex flex-col gap-3">
+      {/* 1. Top Intelligence Header Strip (Clean — zero free ad cards) */}
+      <div className="flex flex-col gap-2.5">
         <div className="flex flex-wrap items-baseline justify-between gap-3">
           <div className="flex flex-wrap items-baseline gap-2">
             <h1 className="text-[20px] font-bold tracking-tight text-[var(--ink-primary)]">
@@ -187,7 +248,7 @@ export function RelayTable({
           </div>
         </div>
 
-        {/* Summary KPI Strip */}
+        {/* Compact KPI Summary Line */}
         <div className="flex flex-wrap items-center justify-between gap-2 text-[13px] text-[var(--ink-secondary)]">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             {champions.bestGpt?.gptCnyPerUsd !== undefined ? (
@@ -267,62 +328,7 @@ export function RelayTable({
 
       {subTab === "relays" ? (
         <>
-          {/* 2. Pure Real-Data 3-Card Top Highlights (ZERO fake sponsor cards) */}
-          <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
-            {champions.cards.map(({ badge, label, relay }) => (
-              <a
-                key={relay.id}
-                href={buildOutboundUrl({
-                  type: "relay",
-                  id: relay.id,
-                  url: relay.siteUrl,
-                })}
-                target="_blank"
-                rel="noreferrer noopener"
-                className="group flex flex-col justify-between gap-2.5 rounded-xl border p-3.5 transition-colors hover:border-[var(--border-strong)]"
-                style={{
-                  borderColor: "var(--border-subtle)",
-                  backgroundColor: "var(--bg-surface-1)",
-                }}
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <div className="flex min-w-0 items-center gap-2">
-                      <span className="qt-tag-safe inline-flex h-5 w-5 shrink-0 items-center justify-center rounded text-[11px] font-semibold">
-                        {badge}
-                      </span>
-                      <span className="truncate text-sm font-semibold text-[var(--ink-primary)]">
-                        {relay.name}
-                      </span>
-                    </div>
-                    <span className="font-mono-num shrink-0 text-xs text-[var(--ink-muted)]">
-                      {label} · {relay.score}分
-                    </span>
-                  </div>
-                  <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-[var(--ink-secondary)]">
-                    {relay.note}
-                  </p>
-                </div>
-
-                <div className="flex items-center justify-between gap-2">
-                  <div className="flex flex-wrap gap-1.5">
-                    <span className="rounded bg-[var(--bg-surface-2)] px-1.5 py-0.5 text-[11px] text-[var(--ink-secondary)]">
-                      {relay.tier}
-                    </span>
-                    <span className="font-mono-num rounded bg-[var(--bg-surface-2)] px-1.5 py-0.5 text-[11px] text-[var(--ink-secondary)]">
-                      在线 {relay.uptime24h.toFixed(0)}%
-                    </span>
-                  </div>
-                  <span className="inline-flex items-center gap-0.5 text-xs text-[var(--ink-muted)] transition-colors group-hover:text-[var(--ink-primary)]">
-                    前往
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </span>
-                </div>
-              </a>
-            ))}
-          </div>
-
-          {/* 3. Institutional High-Density Ranking Table */}
+          {/* 2. Institutional High-Density Ranking Table */}
           <div className="quote-table-scope overflow-hidden rounded-xl">
             {/* Toolbar */}
             <div
@@ -500,7 +506,7 @@ export function RelayTable({
             </div>
           </div>
 
-          {/* 4. Transparent Scoring Rule Strip */}
+          {/* 3. Transparent Scoring Rule Strip */}
           <div
             id="relay-scoring"
             className="rounded-xl border px-4 py-3.5 text-xs leading-relaxed text-[var(--ink-muted)] sm:px-5"
@@ -665,7 +671,6 @@ function FragmentRow({
         className="transition-colors hover:bg-[var(--qt-row-hover)]"
         style={{ borderColor: "var(--qt-border)" }}
       >
-        {/* Rank */}
         <td
           className={`font-mono-num px-3 py-3 text-center text-xs ${
             rank <= 3 ? "font-semibold text-[var(--ink-primary)]" : "text-[var(--ink-muted)]"
@@ -674,18 +679,9 @@ function FragmentRow({
           {rank}
         </td>
 
-        {/* Site Identity */}
         <td className="px-3 py-3">
           <div className="flex items-center gap-2.5">
-            <div
-              className="font-mono-num flex h-7 w-7 shrink-0 items-center justify-center rounded-[7px] border text-[11px] font-bold text-[var(--ink-primary)]"
-              style={{
-                backgroundColor: "var(--bg-surface-2)",
-                borderColor: "var(--border-strong)",
-              }}
-            >
-              {makeMonogram(r.name)}
-            </div>
+            <RelayFavicon name={r.name} siteUrl={r.siteUrl} />
             <div className="min-w-0">
               <div className="flex items-center gap-1.5">
                 <a
@@ -710,7 +706,6 @@ function FragmentRow({
           </div>
         </td>
 
-        {/* Score */}
         <td className="px-3 py-3 text-center">
           <span
             className="font-mono-num text-[14px] font-bold"
@@ -722,7 +717,6 @@ function FragmentRow({
           </span>
         </td>
 
-        {/* ChatGPT */}
         <td className="px-3 py-3 text-right whitespace-nowrap">
           {r.gptCnyPerUsd !== undefined ? (
             <>
@@ -747,7 +741,6 @@ function FragmentRow({
           )}
         </td>
 
-        {/* Claude */}
         <td className="px-3 py-3 text-right whitespace-nowrap">
           {r.claudeCnyPerUsd !== undefined ? (
             <>
@@ -773,7 +766,6 @@ function FragmentRow({
           )}
         </td>
 
-        {/* Gemini */}
         <td className="px-3 py-3 text-right whitespace-nowrap">
           {r.geminiCnyPerUsd !== undefined ? (
             <>
@@ -799,26 +791,15 @@ function FragmentRow({
           )}
         </td>
 
-        {/* Payment */}
+        {/* Real Vector Payment Icons */}
         <td className="px-3 py-3 text-center whitespace-nowrap">
-          <div className="inline-flex items-center justify-center gap-1">
+          <div className="inline-flex items-center justify-center gap-1.5">
             {r.paymentMethods.slice(0, 3).map((pm) => (
-              <span
-                key={pm}
-                title={pm}
-                className="inline-flex h-5 min-w-5 items-center justify-center rounded border px-1 text-[11px] text-[var(--ink-secondary)]"
-                style={{
-                  borderColor: "var(--border-subtle)",
-                  backgroundColor: "var(--bg-surface-2)",
-                }}
-              >
-                {formatPaymentShort(pm)}
-              </span>
+              <PaymentIcon key={pm} method={pm} />
             ))}
           </div>
         </td>
 
-        {/* 24h Live Probe + 7-bar Signal */}
         <td className="px-3 py-3 text-right whitespace-nowrap">
           <div className="inline-flex items-center justify-end gap-2.5">
             <div className="text-right">
@@ -855,7 +836,6 @@ function FragmentRow({
           </div>
         </td>
 
-        {/* Go */}
         <td className="px-4 py-3 text-right whitespace-nowrap">
           <a
             href={buildOutboundUrl({ type: "relay", id: r.id, url: r.siteUrl })}

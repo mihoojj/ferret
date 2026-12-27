@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import NumberFlow from "@number-flow/react";
-import { ArrowUpRight, Check, Scale, ShieldAlert } from "lucide-react";
+import { ArrowUpRight, Check, ChevronDown, Scale, ShieldAlert } from "lucide-react";
 import {
   SKU_QUOTA_REFERENCES,
   type OfficialRegionOffer,
@@ -53,6 +53,7 @@ export function QuoteTable({
   const [excludePassword, setExcludePassword] = useState(false);
   const [selectedTag, setSelectedTag] = useState<string>("all");
   const [showAllTags, setShowAllTags] = useState(false);
+  const [expandedMerchants, setExpandedMerchants] = useState<Record<string, boolean>>({});
 
   const availableTags = useMemo(() => {
     const counts = new Map<string, number>();
@@ -76,6 +77,27 @@ export function QuoteTable({
       return true;
     });
   }, [sku.quotes, onlyInStock, excludeFirstLogin, excludePassword, selectedTag]);
+
+  // Group duplicate quotes from the same merchant so one store doesn't spam multiple rows
+  const groupedMerchants = useMemo(() => {
+    const groups: Array<{ primary: SubscriptionQuote; extras: SubscriptionQuote[] }> = [];
+    const byMerchant = new Map<string, number>();
+    for (const q of filteredQuotes) {
+      const key = `${q.merchantId}:${q.merchantName}`;
+      const existingIdx = byMerchant.get(key);
+      if (existingIdx === undefined) {
+        byMerchant.set(key, groups.length);
+        groups.push({ primary: q, extras: [] });
+      } else {
+        groups[existingIdx]!.extras.push(q);
+      }
+    }
+    return groups;
+  }, [filteredQuotes]);
+
+  const toggleMerchantExpand = (key: string) => {
+    setExpandedMerchants((prev) => ({ ...prev, [key]: !prev[key] }));
+  };
 
   const currentMin =
     filteredQuotes.length > 0
@@ -359,7 +381,7 @@ export function QuoteTable({
           <span className="text-right">对比 / 直达</span>
         </div>
 
-        {filteredQuotes.length === 0 ? (
+        {groupedMerchants.length === 0 ? (
           <div className="flex flex-col items-center justify-center gap-2 px-6 py-12 text-center">
             <ShieldAlert className="h-5 w-5 text-[var(--ink-muted)]" />
             <p className="text-[13px] text-[var(--ink-secondary)]">
@@ -368,199 +390,268 @@ export function QuoteTable({
           </div>
         ) : (
           <div className="divide-y" style={{ borderColor: "var(--qt-border)" }}>
-            {filteredQuotes.map((q, index) => {
+            {groupedMerchants.map(({ primary: q, extras }, index) => {
               const isTop = index === 0;
-              const isPinned = compareIds.includes(q.id);
-              const feePct = Math.round(q.paymentFeeRate * 100);
-              const displayPrice = currency === "CNY" ? q.landedPriceCny : q.usdtPrice;
+              const groupKey = `${sku.id}:${q.merchantId}:${q.merchantName}`;
+              const isExpanded = Boolean(expandedMerchants[groupKey]);
+              const extraMin =
+                extras.length > 0 ? Math.min(...extras.map((e) => e.landedPriceCny)) : 0;
+              const extraMax =
+                extras.length > 0 ? Math.max(...extras.map((e) => e.landedPriceCny)) : 0;
 
-              const alertTags = q.tags.filter((t) => t.tone === "risk" || t.tone === "warn");
-              const infoTags = q.tags.filter((t) => t.tone === "safe" || t.tone === "neutral");
+              const renderRow = (
+                rowQuote: SubscriptionQuote,
+                rowRank: number | null,
+                highlightTop: boolean,
+                isSubRow: boolean,
+              ) => {
+                const isPinned = compareIds.includes(rowQuote.id);
+                const feePct = Number((rowQuote.paymentFeeRate * 100).toFixed(1));
+                const displayPrice =
+                  currency === "CNY" ? rowQuote.landedPriceCny : rowQuote.usdtPrice;
+                const alertTags = rowQuote.tags.filter(
+                  (t) => t.tone === "risk" || t.tone === "warn",
+                );
+                const infoTags = rowQuote.tags.filter(
+                  (t) => t.tone === "safe" || t.tone === "neutral",
+                );
 
-              return (
-                <div
-                  key={q.id}
-                  className="relative grid grid-cols-1 gap-3 px-4 py-3.5 transition-colors hover:bg-[var(--qt-row-hover)] sm:px-5 lg:grid-cols-[30px_150px_minmax(0,1fr)_116px_122px_128px] lg:items-center"
-                  style={{
-                    backgroundColor: isTop ? "var(--qt-row-best-bg)" : undefined,
-                    borderColor: "var(--qt-border)",
-                  }}
-                >
-                  {isTop ? (
-                    <span
-                      className="absolute top-0 bottom-0 left-0 w-[2px]"
-                      style={{ backgroundColor: "var(--qt-accent)" }}
-                    />
-                  ) : null}
+                return (
+                  <div
+                    key={rowQuote.id}
+                    className={`relative grid grid-cols-1 gap-3 px-4 py-3.5 transition-colors hover:bg-[var(--qt-row-hover)] sm:px-5 lg:grid-cols-[30px_150px_minmax(0,1fr)_116px_122px_128px] lg:items-center ${
+                      isSubRow ? "border-t" : ""
+                    }`}
+                    style={{
+                      backgroundColor: highlightTop
+                        ? "var(--qt-row-best-bg)"
+                        : isSubRow
+                          ? "rgba(255,255,255,0.014)"
+                          : undefined,
+                      borderColor: "var(--qt-border)",
+                    }}
+                  >
+                    {highlightTop ? (
+                      <span
+                        className="absolute top-0 bottom-0 left-0 w-[2px]"
+                        style={{ backgroundColor: "var(--qt-accent)" }}
+                      />
+                    ) : null}
 
-                  <div className="hidden text-center lg:block">
-                    <span
-                      className="font-mono-num text-[13px] font-medium"
-                      style={{ color: isTop ? "var(--qt-accent-ink)" : "var(--ink-muted)" }}
-                    >
-                      {index + 1}
-                    </span>
-                  </div>
-
-                  <div className="min-w-0">
-                    <div className="flex items-center gap-1.5">
-                      <span className="truncate text-sm font-medium text-[var(--ink-primary)]">
-                        {q.merchantName}
-                      </span>
-                      {q.dataOrigin === "demo" ? (
+                    <div className="hidden text-center lg:block">
+                      {rowRank !== null ? (
                         <span
-                          className="shrink-0 rounded px-1.5 py-0.5 text-[11px] text-[var(--ink-muted)]"
-                          style={{ backgroundColor: "var(--bg-surface-2)" }}
-                          title="暂无实时商家报价，欢迎商家免费提交收录"
+                          className="font-mono-num text-[13px] font-medium"
+                          style={{
+                            color: highlightTop ? "var(--qt-accent-ink)" : "var(--ink-muted)",
+                          }}
                         >
-                          待认领
+                          {rowRank}
                         </span>
-                      ) : null}
+                      ) : (
+                        <span className="font-mono-num text-[11px] text-[var(--ink-muted)] opacity-50">
+                          └
+                        </span>
+                      )}
                     </div>
-                    <div className="font-mono-num mt-0.5 text-xs text-[var(--ink-muted)]">
-                      {q.merchantSales > 0
-                        ? `销量 ${
-                            q.merchantSales >= 10000
-                              ? `${(q.merchantSales / 10000).toFixed(1)}万`
-                              : q.merchantSales.toLocaleString()
-                          } · `
-                        : ""}
-                      {q.merchantPlatform}
-                    </div>
-                  </div>
 
-                  {/* Clean row title + restrained dot-separated info tags + highlighted risk badges */}
-                  <div className="min-w-0">
-                    <div className="text-sm leading-snug font-normal text-[var(--ink-primary)]">
-                      {q.title}
+                    <div className="min-w-0">
+                      {!isSubRow ? (
+                        <>
+                          <div className="flex items-center gap-1.5">
+                            <span className="truncate text-sm font-medium text-[var(--ink-primary)]">
+                              {rowQuote.merchantName}
+                            </span>
+                            {rowQuote.dataOrigin === "demo" ? (
+                              <span
+                                className="shrink-0 rounded px-1.5 py-0.5 text-[11px] text-[var(--ink-muted)]"
+                                style={{ backgroundColor: "var(--bg-surface-2)" }}
+                                title="暂无实时商家报价，欢迎商家免费提交收录"
+                              >
+                                待认领
+                              </span>
+                            ) : null}
+                          </div>
+                          <div className="font-mono-num mt-0.5 text-xs text-[var(--ink-muted)]">
+                            {rowQuote.merchantSales > 0
+                              ? `销量 ${
+                                  rowQuote.merchantSales >= 10000
+                                    ? `${(rowQuote.merchantSales / 10000).toFixed(1)}万`
+                                    : rowQuote.merchantSales.toLocaleString()
+                                } · `
+                              : ""}
+                            {rowQuote.merchantPlatform}
+                          </div>
+                        </>
+                      ) : (
+                        <div className="text-xs text-[var(--ink-muted)]">同店其余档位</div>
+                      )}
                     </div>
-                    <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
-                      {alertTags.map((tag) => (
-                        <span
-                          key={tag.code}
-                          className={`inline-flex h-[21px] items-center rounded-[5px] px-2 text-xs font-medium ${
-                            tag.tone === "risk" ? "qt-tag-risk" : "qt-tag-warn"
-                          }`}
-                        >
-                          {tag.label}
-                        </span>
-                      ))}
-                      {infoTags.map((tag, i) => (
-                        <span key={tag.code} className="inline-flex items-center gap-1.5">
-                          {i > 0 ? <span className="text-[var(--ink-muted)] opacity-45">·</span> : null}
+
+                    {/* Clean row title + restrained dot-separated info tags + inline expand trigger */}
+                    <div className="min-w-0">
+                      <div className="text-sm leading-snug font-normal text-[var(--ink-primary)]">
+                        {rowQuote.title}
+                      </div>
+                      <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+                        {alertTags.map((tag) => (
                           <span
-                            style={{
-                              color:
-                                tag.tone === "safe"
-                                  ? "var(--qt-tag-safe-ink)"
-                                  : "var(--ink-muted)",
-                              fontWeight: tag.tone === "safe" ? 500 : 400,
-                            }}
+                            key={tag.code}
+                            className={`inline-flex h-[21px] items-center rounded-[5px] px-2 text-xs font-medium ${
+                              tag.tone === "risk" ? "qt-tag-risk" : "qt-tag-warn"
+                            }`}
                           >
                             {tag.label}
                           </span>
-                        </span>
-                      ))}
-                    </div>
-                  </div>
+                        ))}
+                        {infoTags.map((tag, i) => (
+                          <span key={tag.code} className="inline-flex items-center gap-1.5">
+                            {i > 0 ? (
+                              <span className="text-[var(--ink-muted)] opacity-45">·</span>
+                            ) : null}
+                            <span
+                              style={{
+                                color:
+                                  tag.tone === "safe"
+                                    ? "var(--qt-tag-safe-ink)"
+                                    : "var(--ink-muted)",
+                                fontWeight: tag.tone === "safe" ? 500 : 400,
+                              }}
+                            >
+                              {tag.label}
+                            </span>
+                          </span>
+                        ))}
 
-                  <div className="flex items-center justify-between text-xs lg:block">
-                    <div
-                      className="font-mono-num inline-flex items-center gap-1.5 text-[13px]"
-                      style={{
-                        color:
-                          q.stock === 0 || q.stock < 10
-                            ? "var(--qt-stock-low-ink)"
-                            : "var(--qt-stock-ink)",
-                      }}
-                    >
-                      <span
-                        className="h-1.5 w-1.5 rounded-full"
+                        {!isSubRow && extras.length > 0 ? (
+                          <button
+                            type="button"
+                            onClick={() => toggleMerchantExpand(groupKey)}
+                            className="ml-1 inline-flex items-center gap-0.5 border-l pl-2 text-xs text-[var(--ink-secondary)] transition-colors hover:text-[var(--ink-primary)]"
+                            style={{ borderColor: "var(--border-subtle)" }}
+                          >
+                            <span>
+                              {isExpanded
+                                ? `收起 ${extras.length} 款同店`
+                                : `另有 ${extras.length} 款同店 ¥${extraMin.toFixed(2)}${
+                                    extraMax > extraMin ? `–${extraMax.toFixed(2)}` : ""
+                                  }`}
+                            </span>
+                            <ChevronDown
+                              className={`h-3.5 w-3.5 transition-transform ${
+                                isExpanded ? "rotate-180" : ""
+                              }`}
+                            />
+                          </button>
+                        ) : null}
+                      </div>
+                    </div>
+
+                    <div className="flex items-center justify-between text-xs lg:block">
+                      <div
+                        className="font-mono-num inline-flex items-center gap-1.5 text-[13px]"
                         style={{
-                          backgroundColor:
-                            q.stock === 0
-                              ? "var(--qt-stock-dot-out)"
-                              : q.stock < 10
-                                ? "var(--qt-stock-dot-low)"
-                                : "var(--qt-stock-dot-ok)",
+                          color:
+                            rowQuote.stock === 0 || rowQuote.stock < 10
+                              ? "var(--qt-stock-low-ink)"
+                              : "var(--qt-stock-ink)",
                         }}
-                      />
-                      <span>{q.stock === 0 ? "暂缺货" : `库存 ${q.stock}`}</span>
+                      >
+                        <span
+                          className="h-1.5 w-1.5 rounded-full"
+                          style={{
+                            backgroundColor:
+                              rowQuote.stock === 0
+                                ? "var(--qt-stock-dot-out)"
+                                : rowQuote.stock < 10
+                                  ? "var(--qt-stock-dot-low)"
+                                  : "var(--qt-stock-dot-ok)",
+                          }}
+                        />
+                        <span>{rowQuote.stock === 0 ? "暂缺货" : `库存 ${rowQuote.stock}`}</span>
+                      </div>
+                      <div className="font-mono-num text-xs text-[var(--ink-muted)] lg:mt-0.5">
+                        {rowQuote.verifiedMinutesAgo} 分钟前
+                      </div>
                     </div>
-                    <div className="font-mono-num text-xs text-[var(--ink-muted)] lg:mt-0.5">
-                      {q.verifiedMinutesAgo} 分钟前
-                    </div>
-                  </div>
 
-                  <div className="flex items-baseline justify-between lg:block lg:text-right">
-                    <div
-                      className="font-mono-num text-base font-semibold"
-                      style={{
-                        color: isTop ? "var(--qt-accent-ink)" : "var(--ink-primary)",
-                      }}
-                    >
-                      <span>{currency === "CNY" ? "¥" : "$"}</span>
-                      <NumberFlow
-                        value={displayPrice}
-                        format={{
-                          minimumFractionDigits: currency === "CNY" ? 1 : 2,
-                          maximumFractionDigits: currency === "CNY" ? 1 : 2,
+                    <div className="flex items-baseline justify-between lg:block lg:text-right">
+                      <div
+                        className="font-mono-num text-base font-semibold"
+                        style={{
+                          color: highlightTop ? "var(--qt-accent-ink)" : "var(--ink-primary)",
                         }}
-                      />
+                      >
+                        <span>{currency === "CNY" ? "¥" : "$"}</span>
+                        <NumberFlow
+                          value={displayPrice}
+                          format={{
+                            minimumFractionDigits: 2,
+                            maximumFractionDigits: 2,
+                          }}
+                        />
+                      </div>
+                      <div className="font-mono-num mt-0.5 text-xs text-[var(--ink-muted)]">
+                        {currency === "CNY"
+                          ? feePct > 0
+                            ? `标¥${rowQuote.rawPriceCny}+${feePct}%`
+                            : `标¥${rowQuote.rawPriceCny} · 0费`
+                          : "USDT 折算"}
+                      </div>
                     </div>
-                    <div className="font-mono-num mt-0.5 text-xs text-[var(--ink-muted)]">
-                      {currency === "CNY"
-                        ? feePct > 0
-                          ? `标¥${q.rawPriceCny}+${feePct}%`
-                          : `标¥${q.rawPriceCny} · 0费`
-                        : "USDT 折算"}
+
+                    <div className="flex items-center justify-end gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => onToggleCompare(rowQuote, sku.name)}
+                        title={isPinned ? "移出对比" : "加入对比"}
+                        aria-label={isPinned ? "移出对比" : "加入对比"}
+                        className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[7px] border transition-colors"
+                        style={
+                          isPinned
+                            ? {
+                                borderColor: "var(--qt-accent-border)",
+                                backgroundColor: "var(--qt-accent-soft)",
+                                color: "var(--qt-accent-ink)",
+                              }
+                            : {
+                                borderColor: "var(--qt-border)",
+                                backgroundColor: "var(--qt-header-bg)",
+                                color: "var(--ink-muted)",
+                              }
+                        }
+                      >
+                        <Scale className="h-3.5 w-3.5" />
+                      </button>
+
+                      <a
+                        href={buildOutboundUrl({
+                          type: "quote",
+                          id: rowQuote.merchantId,
+                          skuId: sku.id,
+                          url: rowQuote.merchantUrl,
+                        })}
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="inline-flex h-8 items-center gap-1 rounded-[7px] border px-3 text-[12.5px] font-medium whitespace-nowrap transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                        style={{
+                          borderColor: "var(--qt-border)",
+                          backgroundColor: "var(--qt-header-bg)",
+                          color: "var(--ink-secondary)",
+                        }}
+                      >
+                        <span>查看商品</span>
+                        <ArrowUpRight className="h-3.5 w-3.5" />
+                      </a>
                     </div>
                   </div>
+                );
+              };
 
-                  <div className="flex items-center justify-end gap-1.5">
-                    <button
-                      type="button"
-                      onClick={() => onToggleCompare(q, sku.name)}
-                      title={isPinned ? "移出右侧 PK 抽屉" : "加入右侧 PK 抽屉"}
-                      aria-label={isPinned ? "移出对比" : "加入对比"}
-                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[7px] border transition-colors"
-                      style={
-                        isPinned
-                          ? {
-                              borderColor: "var(--qt-accent-border)",
-                              backgroundColor: "var(--qt-accent-soft)",
-                              color: "var(--qt-accent-ink)",
-                            }
-                          : {
-                              borderColor: "var(--qt-border)",
-                              backgroundColor: "var(--qt-header-bg)",
-                              color: "var(--ink-muted)",
-                            }
-                      }
-                    >
-                      <Scale className="h-3.5 w-3.5" />
-                    </button>
-
-                    <a
-                      href={buildOutboundUrl({
-                        type: "quote",
-                        id: q.merchantId,
-                        skuId: sku.id,
-                        url: q.merchantUrl,
-                      })}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="inline-flex h-8 items-center gap-1 rounded-[7px] border px-3 text-[12.5px] font-medium whitespace-nowrap transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
-                      style={{
-                        borderColor: "var(--qt-border)",
-                        backgroundColor: "var(--qt-header-bg)",
-                        color: "var(--ink-secondary)",
-                      }}
-                    >
-                      <span>查看商品</span>
-                      <ArrowUpRight className="h-3.5 w-3.5" />
-                    </a>
-                  </div>
+              return (
+                <div key={groupKey} style={{ borderColor: "var(--qt-border)" }}>
+                  {renderRow(q, index + 1, isTop, false)}
+                  {isExpanded ? extras.map((ex) => renderRow(ex, null, false, true)) : null}
                 </div>
               );
             })}

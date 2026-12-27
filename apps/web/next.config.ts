@@ -6,6 +6,16 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      { source: "/c/gpt", destination: "/radar/openai", permanent: true },
+      { source: "/c/infra", destination: "/radar/tools", permanent: true },
+      { source: "/c/:brand", destination: "/radar/:brand", permanent: true },
+      { source: "/sku/:id", destination: "/price/:id", permanent: true },
+      { source: "/official-prices", destination: "/regions", permanent: true },
+      { source: "/open-shop", destination: "/submit", permanent: false },
+    ];
+  },
   async headers() {
     return [
       {

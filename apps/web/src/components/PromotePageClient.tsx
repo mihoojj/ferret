@@ -32,9 +32,9 @@ const TIERS: TierPlan[] = [
     name: "超级热门",
     subtitle: "流量最密、高意向买家集中",
     prices: {
-      3: { early: 99, list: 149 },
-      7: { early: 189, list: 269 },
-      14: { early: 339, list: 479 },
+      3: { early: 39, list: 99 },
+      7: { early: 69, list: 189 },
+      14: { early: 119, list: 339 },
     },
     skus: [
       { id: "chatgpt-plus", label: "ChatGPT Plus 月付直充", samplePrice: 122 },
@@ -47,9 +47,9 @@ const TIERS: TierPlan[] = [
     name: "热门品类",
     subtitle: "刚需高频、毛利空间稳健",
     prices: {
-      3: { early: 59, list: 99 },
-      7: { early: 109, list: 189 },
-      14: { early: 189, list: 329 },
+      3: { early: 19.9, list: 59 },
+      7: { early: 39, list: 109 },
+      14: { early: 69, list: 189 },
     },
     skus: [
       { id: "claude-pro", label: "Claude Pro 月付直充", samplePrice: 148 },
@@ -63,11 +63,11 @@ const TIERS: TierPlan[] = [
   {
     key: "regular",
     name: "常规品类",
-    subtitle: "竞争温和、小预算包首屏",
+    subtitle: "竞争温和、极低预算试投首屏",
     prices: {
-      3: { early: 29, list: 69 },
-      7: { early: 59, list: 119 },
-      14: { early: 99, list: 199 },
+      3: { early: 9.9, list: 29 },
+      7: { early: 19.9, list: 59 },
+      14: { early: 35, list: 99 },
     },
     skus: [
       { id: "supergrok", label: "SuperGrok 个人订阅", samplePrice: 178 },
@@ -209,8 +209,8 @@ export function PromotePageClient() {
 
             <div className="mt-5 grid grid-cols-3 gap-3">
               {[
-                { k: "起步价", v: "¥29 起", s: "3 天首发特惠" },
-                { k: "每页上限", v: "仅 3 席", s: "先到先得不泛滥" },
+                { k: "新站早鸟价", v: "¥9.9 起", s: "3 天低门槛试投" },
+                { k: "每页上限", v: "仅 3 席", s: "优质老店可申免测" },
                 { k: "点击归因", v: "实测可查", s: "独立 /go 导流计数" },
               ].map((m) => (
                 <div

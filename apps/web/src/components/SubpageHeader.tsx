@@ -4,7 +4,6 @@ const SUB_NAV = [
   { href: "/submit", label: "申请收录" },
   { href: "/promote", label: "单品置顶" },
   { href: "/pro", label: "商家 Pro" },
-  { href: "/open-shop", label: "开店指南" },
   { href: "/disclosure", label: "商业披露" },
 ];
 
