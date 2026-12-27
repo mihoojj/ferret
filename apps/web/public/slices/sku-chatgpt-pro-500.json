@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 3060,
       "usdtPrice": 457.4,
-      "stock": 3,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -169,60 +169,6 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-500-34",
-      "skuId": "chatgpt-pro-500",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G39630187",
-      "title": "🔥🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
-      "rawPriceCny": 3224,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 3314.27,
-      "usdtPrice": 495.41,
-      "stock": 2,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单",
-          "tone": "neutral"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
       "id": "live-dj-vipai-pro-chatgpt-pro-500-18",
       "skuId": "chatgpt-pro-500",
       "merchantId": "vipai-pro",
@@ -276,8 +222,8 @@
     }
   ],
   "officialCny": 3345,
-  "quotesCount": 7,
-  "inStockCount": 6,
+  "quotesCount": 6,
+  "inStockCount": 5,
   "minLandedCny": 3060,
   "medianLandedCny": 3243.6,
   "maxLandedCny": 3568.98,

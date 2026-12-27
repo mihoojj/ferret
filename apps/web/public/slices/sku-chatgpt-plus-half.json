@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-70",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-67",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 64.39,
       "usdtPrice": 9.62,
-      "stock": 6,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-71",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-68",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-72",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-69",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -93,7 +93,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 65.59,
       "usdtPrice": 9.8,
-      "stock": 75,
+      "stock": 67,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "质保订阅·封号不保",
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-50",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-47",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -132,7 +132,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 66.85,
       "usdtPrice": 9.99,
-      "stock": 56,
+      "stock": 55,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -154,6 +154,40 @@
         {
           "code": "bank_card",
           "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-10",
+      "skuId": "chatgpt-plus-half",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/kcj0uy",
+      "title": "【Plus成品号质保30天订阅】OpenAI Plus半价成品号代充独享【支持续费，升级，换绑】",
+      "rawPriceCny": 69.44,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 71.52,
+      "usdtPrice": 10.69,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ]
@@ -186,40 +220,6 @@
           "tone": "safe"
         }
       ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-9",
-      "skuId": "chatgpt-plus-half",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/4gsnyg",
-      "title": "G Plus｜官方帐单 主打稳定 直充半价·独享成品【订阅质保30天】",
-      "rawPriceCny": 82.96,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 85.45,
-      "usdtPrice": 12.77,
-      "stock": 6,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
     }
   ],
   "officialCny": 66.9,
@@ -227,7 +227,7 @@
   "inStockCount": 6,
   "minLandedCny": 64.39,
   "medianLandedCny": 66.85,
-  "maxLandedCny": 85.45,
+  "maxLandedCny": 73.44,
   "minSafeLandedCny": 64.39,
   "priceHistory30d": [
     {

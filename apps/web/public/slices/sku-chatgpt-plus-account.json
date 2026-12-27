@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-7",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-8",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 56.65,
       "usdtPrice": 8.47,
-      "stock": 174,
+      "stock": 166,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -36,7 +36,36 @@
       "tags": []
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-73",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-11",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/ipxil3",
+      "title": "[质保封号和订阅，邮箱一起给】plus 成品，质保一个月",
+      "rawPriceCny": 66.94,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 68.95,
+      "usdtPrice": 10.31,
+      "stock": 25,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-70",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -48,7 +77,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 70.69,
       "usdtPrice": 10.57,
-      "stock": 6,
+      "stock": 32,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保25天",
@@ -143,21 +172,21 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-40",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-1",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
       "merchantPlatform": "16688发卡",
       "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G29946822",
-      "title": "【直登codex】 质保30天plus｜个人独享成品号 （可开发票）",
-      "rawPriceCny": 91.96,
+      "merchantUrl": "https://www.16688.com.cn/goods/G17968803",
+      "title": "(个人独享）plus成品---（12.18耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
+      "rawPriceCny": 85,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 94.53,
-      "usdtPrice": 14.13,
-      "stock": 4,
+      "landedPriceCny": 87.38,
+      "usdtPrice": 13.06,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
+      "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -165,14 +194,9 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
+          "code": "dual_warranty",
+          "label": "满月全保",
           "tone": "safe"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
         },
         {
           "code": "exclusive",
@@ -182,7 +206,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-43",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-40",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -233,7 +257,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 150.96,
       "usdtPrice": 22.57,
-      "stock": 7,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -256,8 +280,8 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 7,
-  "inStockCount": 7,
+  "quotesCount": 8,
+  "inStockCount": 8,
   "minLandedCny": 56.65,
   "medianLandedCny": 77.06,
   "maxLandedCny": 150.96,
