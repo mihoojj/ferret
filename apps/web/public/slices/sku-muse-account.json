@@ -12,7 +12,7 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-310",
+      "id": "live-cat-mengzeshop-16688-muse-account-308",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 1029,
+      "stock": 1000,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "售后见详情",
@@ -46,22 +46,22 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-270",
+      "id": "live-cat-mengzeshop-16688-muse-account-315",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
       "merchantPlatform": "16688发卡",
       "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G90769406",
-      "title": "Muse 10亿token成品号，质保首登",
-      "rawPriceCny": 0.18,
+      "merchantUrl": "https://www.16688.com.cn/goods/G74993086",
+      "title": "muse邀请token10亿310亿",
+      "rawPriceCny": 0.12,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 0.2,
-      "usdtPrice": 0.03,
-      "stock": 3036,
+      "landedPriceCny": 0.1,
+      "usdtPrice": 0.01,
+      "stock": 156,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "保首登(1小时)",
+      "deliveryType": "team_invite",
+      "warrantyLabel": "售后见详情",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
@@ -71,50 +71,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
         }
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-274",
-      "skuId": "muse-account",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G23916657",
-      "title": "【首登24小时】Muse10亿成品号 | 没有通话功能丨独享账号",
-      "rawPriceCny": 0.25,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 0.3,
-      "usdtPrice": 0.04,
-      "stock": 1579,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "保首登(24小时)",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-muse-account-278",
+      "id": "live-cat-mengzeshop-liandong-muse-account-273",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -126,7 +87,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.3,
       "usdtPrice": 0.04,
-      "stock": 3793,
+      "stock": 2994,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -148,7 +109,36 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-313",
+      "id": "live-cat-mengzeshop-16688-muse-account-277",
+      "skuId": "muse-account",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G58695943",
+      "title": "muse成品号10亿 质保首登",
+      "rawPriceCny": 0.48,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.5,
+      "usdtPrice": 0.07,
+      "stock": 855,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "保首登(1小时)",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-muse-account-310",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -160,7 +150,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.6,
       "usdtPrice": 0.09,
-      "stock": 489,
+      "stock": 474,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -177,7 +167,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-283",
+      "id": "live-cat-mengzeshop-liandong-muse-account-280",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -189,7 +179,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.9,
       "usdtPrice": 0.13,
-      "stock": 139,
+      "stock": 123,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -270,14 +260,8 @@
   "minLandedCny": 0.1,
   "medianLandedCny": 0.6,
   "maxLandedCny": 36.7,
-  "minSafeLandedCny": 0.6,
+  "minSafeLandedCny": 0.5,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
     {
       "date": "2026-11-28",
       "minCny": 1,
@@ -448,8 +432,14 @@
     },
     {
       "date": "2026-12-26",
+      "minCny": 1,
+      "safeMinCny": 1,
+      "medianCny": 1
+    },
+    {
+      "date": "2026-12-27",
       "minCny": 0.1,
-      "safeMinCny": 0.6,
+      "safeMinCny": 0.5,
       "medianCny": 0.6
     }
   ]

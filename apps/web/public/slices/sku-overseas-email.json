@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 2139,
+      "stock": 2019,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -58,7 +58,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 1500,
+      "stock": 1445,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保7天",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-388",
+      "id": "live-cat-mengzeshop-16688-overseas-email-390",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-389",
+      "id": "live-cat-mengzeshop-16688-overseas-email-391",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -116,7 +116,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 1009,
+      "stock": 1007,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
@@ -156,7 +156,7 @@
       "tags": []
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-390",
+      "id": "live-cat-mengzeshop-16688-overseas-email-392",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -168,7 +168,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.8,
       "usdtPrice": 0.12,
-      "stock": 123,
+      "stock": 16,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -191,7 +191,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 22.2,
       "usdtPrice": 3.32,
-      "stock": 113,
+      "stock": 110,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -230,7 +230,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 23.3,
       "usdtPrice": 3.48,
-      "stock": 27,
+      "stock": 19,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
@@ -269,7 +269,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 24.3,
       "usdtPrice": 3.63,
-      "stock": 2,
+      "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -299,12 +299,6 @@
   "maxLandedCny": 24.3,
   "minSafeLandedCny": 0.5,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
     {
       "date": "2026-11-28",
       "minCny": 1,
@@ -475,6 +469,12 @@
     },
     {
       "date": "2026-12-26",
+      "minCny": 1,
+      "safeMinCny": 1,
+      "medianCny": 1
+    },
+    {
+      "date": "2026-12-27",
       "minCny": 0.1,
       "safeMinCny": 0.5,
       "medianCny": 0.5
