@@ -13,6 +13,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/official-prices`, lastModified: now, changeFrequency: "daily", priority: 0.9 },
     { url: `${SITE_URL}/resets`, lastModified: now, changeFrequency: "hourly", priority: 0.9 },
     { url: `${SITE_URL}/submit`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${SITE_URL}/promote`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${SITE_URL}/pro`, lastModified: now, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${SITE_URL}/open-shop`, lastModified: now, changeFrequency: "weekly", priority: 0.75 },
+    { url: `${SITE_URL}/disclosure`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     ...channels.map((ch) => ({
       url: `${SITE_URL}/c/${ch}`,
       lastModified: now,

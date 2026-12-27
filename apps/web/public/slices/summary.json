@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T17:22:50.729Z",
+  "generatedAt": "2026-12-27T05:52:46.101Z",
   "fxUsdCny": 6.69,
-  "merchantCount": 11,
+  "merchantCount": 25,
   "skuCount": 62,
   "relayCount": 10,
   "verifiedMinutesAgo": 2,
@@ -12,7 +12,7 @@
       "label": "ChatGPT Plus",
       "sublabel": "OpenAI",
       "targetSkuId": "chatgpt-plus",
-      "minPriceCny": 115.3
+      "minPriceCny": 114.2
     },
     {
       "id": "mq-claude",
@@ -20,7 +20,7 @@
       "label": "Claude Pro / Max",
       "sublabel": "Anthropic",
       "targetSkuId": "claude-pro",
-      "minPriceCny": 131.6
+      "minPriceCny": 122.4
     },
     {
       "id": "mq-gemini",
@@ -76,7 +76,7 @@
       "label": "Midjourney",
       "sublabel": "Image Gen",
       "targetSkuId": "midjourney-pro",
-      "minPriceCny": 158
+      "minPriceCny": 81.6
     },
     {
       "id": "mq-ag",
@@ -103,19 +103,13 @@
       "billingCycle": "月付",
       "badge": "最热",
       "officialCny": 133.8,
-      "quotesCount": 9,
-      "inStockCount": 9,
-      "minLandedCny": 115.3,
-      "medianLandedCny": 121.1,
-      "maxLandedCny": 139,
-      "minSafeLandedCny": 115.3,
+      "quotesCount": 23,
+      "inStockCount": 23,
+      "minLandedCny": 114.2,
+      "medianLandedCny": 134.6,
+      "maxLandedCny": 189,
+      "minSafeLandedCny": 114.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 74.5,
-          "safeMinCny": 96.4,
-          "medianCny": 99.9
-        },
         {
           "date": "2026-11-28",
           "minCny": 74.6,
@@ -289,6 +283,12 @@
           "minCny": 115.3,
           "safeMinCny": 115.3,
           "medianCny": 121.1
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 114.2,
+          "safeMinCny": 114.2,
+          "medianCny": 134.6
         }
       ]
     },
@@ -306,19 +306,13 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 1338,
-      "quotesCount": 11,
-      "inStockCount": 11,
-      "minLandedCny": 1038.4,
-      "medianLandedCny": 1275,
-      "maxLandedCny": 3799,
-      "minSafeLandedCny": 1038.4,
+      "quotesCount": 27,
+      "inStockCount": 26,
+      "minLandedCny": 635.5,
+      "medianLandedCny": 1213.8,
+      "maxLandedCny": 3780,
+      "minSafeLandedCny": 800,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 376.9,
-          "safeMinCny": 1190,
-          "medianCny": 1189.5
-        },
         {
           "date": "2026-11-28",
           "minCny": 380.1,
@@ -492,6 +486,12 @@
           "minCny": 1038.4,
           "safeMinCny": 1038.4,
           "medianCny": 1275
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 635.5,
+          "safeMinCny": 800,
+          "medianCny": 1213.8
         }
       ]
     },
@@ -516,12 +516,6 @@
       "maxLandedCny": 49,
       "minSafeLandedCny": 42.8,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 45,
-          "safeMinCny": 44.4,
-          "medianCny": 50.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 45.6,
@@ -695,6 +689,12 @@
           "minCny": 42.8,
           "safeMinCny": 42.8,
           "medianCny": 49
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 42.8,
+          "safeMinCny": 42.8,
+          "medianCny": 49
         }
       ]
     },
@@ -713,19 +713,13 @@
       "billingCycle": "月付",
       "badge": "推荐",
       "officialCny": 133.8,
-      "quotesCount": 6,
-      "inStockCount": 6,
+      "quotesCount": 9,
+      "inStockCount": 9,
       "minLandedCny": 19.9,
-      "medianLandedCny": 171.7,
+      "medianLandedCny": 158.1,
       "maxLandedCny": 273.4,
-      "minSafeLandedCny": 131.6,
+      "minSafeLandedCny": 122.4,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 94.3,
-          "safeMinCny": 136.5,
-          "medianCny": 135.7
-        },
         {
           "date": "2026-11-28",
           "minCny": 95.2,
@@ -899,6 +893,12 @@
           "minCny": 19.9,
           "safeMinCny": 131.6,
           "medianCny": 171.7
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 19.9,
+          "safeMinCny": 122.4,
+          "medianCny": 158.1
         }
       ]
     },
@@ -917,19 +917,13 @@
       "billingCycle": "月付",
       "badge": "开发者",
       "officialCny": 669,
-      "quotesCount": 6,
-      "inStockCount": 6,
+      "quotesCount": 9,
+      "inStockCount": 8,
       "minLandedCny": 375.4,
-      "medianLandedCny": 920,
-      "maxLandedCny": 1056.7,
+      "medianLandedCny": 1004.7,
+      "maxLandedCny": 1899,
       "minSafeLandedCny": 773.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 684.5,
-          "safeMinCny": 680.1,
-          "medianCny": 700.7
-        },
         {
           "date": "2026-11-28",
           "minCny": 676.9,
@@ -1103,6 +1097,12 @@
           "minCny": 375.4,
           "safeMinCny": 773.2,
           "medianCny": 920
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 375.4,
+          "safeMinCny": 773.2,
+          "medianCny": 1004.7
         }
       ]
     },
@@ -1121,18 +1121,12 @@
       "billingCycle": "月付",
       "officialCny": 1338,
       "quotesCount": 7,
-      "inStockCount": 7,
+      "inStockCount": 6,
       "minLandedCny": 1497.4,
       "medianLandedCny": 1849.6,
-      "maxLandedCny": 2368.4,
+      "maxLandedCny": 3059,
       "minSafeLandedCny": 1497.4,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 1331.2,
-          "safeMinCny": 1327.4,
-          "medianCny": 1322.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 1339,
@@ -1306,6 +1300,12 @@
           "minCny": 1497.4,
           "safeMinCny": 1497.4,
           "medianCny": 1849.6
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 1497.4,
+          "safeMinCny": 1497.4,
+          "medianCny": 1849.6
         }
       ]
     },
@@ -1323,19 +1323,13 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.7,
-      "quotesCount": 7,
-      "inStockCount": 7,
+      "quotesCount": 12,
+      "inStockCount": 11,
       "minLandedCny": 29.2,
-      "medianLandedCny": 124.4,
-      "maxLandedCny": 141.8,
+      "medianLandedCny": 139.4,
+      "maxLandedCny": 1733,
       "minSafeLandedCny": 120,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 28.6,
-          "safeMinCny": 54.2,
-          "medianCny": 54.1
-        },
         {
           "date": "2026-11-28",
           "minCny": 28.5,
@@ -1509,6 +1503,12 @@
           "minCny": 29.2,
           "safeMinCny": 120,
           "medianCny": 124.4
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 29.2,
+          "safeMinCny": 120,
+          "medianCny": 139.4
         }
       ]
     },
@@ -1526,19 +1526,13 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 1672.4,
-      "quotesCount": 8,
-      "inStockCount": 8,
+      "quotesCount": 14,
+      "inStockCount": 12,
       "minLandedCny": 1398,
-      "medianLandedCny": 1499.4,
-      "maxLandedCny": 1522.9,
+      "medianLandedCny": 1511.6,
+      "maxLandedCny": 1699,
       "minSafeLandedCny": 1398,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 989.8,
-          "safeMinCny": 992.2,
-          "medianCny": 991
-        },
         {
           "date": "2026-11-28",
           "minCny": 984.9,
@@ -1712,6 +1706,12 @@
           "minCny": 1398,
           "safeMinCny": 1398,
           "medianCny": 1499.4
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 1398,
+          "safeMinCny": 1398,
+          "medianCny": 1511.6
         }
       ]
     },
@@ -1731,17 +1731,11 @@
       "officialCny": 133.8,
       "quotesCount": 6,
       "inStockCount": 6,
-      "minLandedCny": 61.2,
-      "medianLandedCny": 171.4,
-      "maxLandedCny": 622.7,
+      "minLandedCny": 71.1,
+      "medianLandedCny": 229.2,
+      "maxLandedCny": 2291.3,
       "minSafeLandedCny": 153,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 56.8,
-          "safeMinCny": 120.1,
-          "medianCny": 120.1
-        },
         {
           "date": "2026-11-28",
           "minCny": 57.3,
@@ -1915,6 +1909,12 @@
           "minCny": 61.2,
           "safeMinCny": 153,
           "medianCny": 171.4
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 71.1,
+          "safeMinCny": 153,
+          "medianCny": 229.2
         }
       ]
     },
@@ -1938,12 +1938,6 @@
       "maxLandedCny": 86,
       "minSafeLandedCny": 86,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 88.8,
-          "safeMinCny": 88.1,
-          "medianCny": 87.6
-        },
         {
           "date": "2026-11-28",
           "minCny": 89.4,
@@ -2117,6 +2111,12 @@
           "minCny": 86,
           "safeMinCny": 86,
           "medianCny": 86
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 86,
+          "safeMinCny": 86,
+          "medianCny": 86
         }
       ]
     },
@@ -2140,12 +2140,6 @@
       "maxLandedCny": 6.4,
       "minSafeLandedCny": 6.4,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 59.3,
-          "safeMinCny": 59.4,
-          "medianCny": 59.3
-        },
         {
           "date": "2026-11-28",
           "minCny": 59.1,
@@ -2319,6 +2313,12 @@
           "minCny": 6.4,
           "safeMinCny": 6.4,
           "medianCny": 6.4
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 6.4,
+          "safeMinCny": 6.4,
+          "medianCny": 6.4
         }
       ]
     },
@@ -2343,12 +2343,6 @@
       "maxLandedCny": 228.5,
       "minSafeLandedCny": 170.3,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 168.5,
-          "safeMinCny": 169.3,
-          "medianCny": 178
-        },
         {
           "date": "2026-11-28",
           "minCny": 167.2,
@@ -2522,6 +2516,12 @@
           "minCny": 62.2,
           "safeMinCny": 170.3,
           "medianCny": 225.4
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 62.2,
+          "safeMinCny": 170.3,
+          "medianCny": 225.4
         }
       ]
     },
@@ -2545,12 +2545,6 @@
       "maxLandedCny": 140.8,
       "minSafeLandedCny": 140.8,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 130.8,
-          "safeMinCny": 131,
-          "medianCny": 130.9
-        },
         {
           "date": "2026-11-28",
           "minCny": 131.4,
@@ -2724,6 +2718,12 @@
           "minCny": 140.8,
           "safeMinCny": 140.8,
           "medianCny": 140.8
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 140.8,
+          "safeMinCny": 140.8,
+          "medianCny": 140.8
         }
       ]
     },
@@ -2742,17 +2742,11 @@
       "officialCny": 200.7,
       "quotesCount": 1,
       "inStockCount": 1,
-      "minLandedCny": 158,
-      "medianLandedCny": 158,
-      "maxLandedCny": 158,
-      "minSafeLandedCny": 158,
+      "minLandedCny": 81.6,
+      "medianLandedCny": 81.6,
+      "maxLandedCny": 81.6,
+      "minSafeLandedCny": 81.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 159.6,
-          "safeMinCny": 159.5,
-          "medianCny": 159.1
-        },
         {
           "date": "2026-11-28",
           "minCny": 157.5,
@@ -2926,6 +2920,12 @@
           "minCny": 158,
           "safeMinCny": 158,
           "medianCny": 158
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 81.6,
+          "safeMinCny": 81.6,
+          "medianCny": 81.6
         }
       ]
     },
@@ -2943,19 +2943,13 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 53.5,
-      "quotesCount": 6,
-      "inStockCount": 6,
+      "quotesCount": 8,
+      "inStockCount": 8,
       "minLandedCny": 31.4,
-      "medianLandedCny": 34.7,
-      "maxLandedCny": 38,
+      "medianLandedCny": 37.3,
+      "maxLandedCny": 80,
       "minSafeLandedCny": 31.4,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 39.2,
-          "safeMinCny": 38.6,
-          "medianCny": 41.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 39.3,
@@ -3129,6 +3123,12 @@
           "minCny": 31.4,
           "safeMinCny": 31.4,
           "medianCny": 34.7
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 31.4,
+          "safeMinCny": 31.4,
+          "medianCny": 37.3
         }
       ]
     },
@@ -3153,12 +3153,6 @@
       "maxLandedCny": 166.7,
       "minSafeLandedCny": 166.7,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 167.6,
-          "safeMinCny": 167.7,
-          "medianCny": 167.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 164.9,
@@ -3332,6 +3326,12 @@
           "minCny": 166.7,
           "safeMinCny": 166.7,
           "medianCny": 166.7
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 166.7,
+          "safeMinCny": 166.7,
+          "medianCny": 166.7
         }
       ]
     },
@@ -3356,12 +3356,6 @@
       "maxLandedCny": 156.1,
       "minSafeLandedCny": 107,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 18.9,
-          "safeMinCny": 30.1,
-          "medianCny": 30
-        },
         {
           "date": "2026-11-28",
           "minCny": 19.2,
@@ -3535,6 +3529,12 @@
           "minCny": 18.7,
           "safeMinCny": 107,
           "medianCny": 107
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 18.7,
+          "safeMinCny": 107,
+          "medianCny": 107
         }
       ]
     },
@@ -3552,19 +3552,13 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.7,
-      "quotesCount": 3,
-      "inStockCount": 3,
+      "quotesCount": 4,
+      "inStockCount": 4,
       "minLandedCny": 15.3,
-      "medianLandedCny": 142.8,
-      "maxLandedCny": 166.8,
-      "minSafeLandedCny": 142.8,
+      "medianLandedCny": 114.2,
+      "maxLandedCny": 142.8,
+      "minSafeLandedCny": 114.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 77.1,
-          "safeMinCny": 76,
-          "medianCny": 75.2
-        },
         {
           "date": "2026-11-28",
           "minCny": 77.1,
@@ -3738,6 +3732,12 @@
           "minCny": 15.3,
           "safeMinCny": 142.8,
           "medianCny": 142.8
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 15.3,
+          "safeMinCny": 114.2,
+          "medianCny": 114.2
         }
       ]
     },
@@ -3761,12 +3761,6 @@
       "maxLandedCny": 371.7,
       "minSafeLandedCny": 371.7,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 386.9,
-          "safeMinCny": 383.3,
-          "medianCny": 380.5
-        },
         {
           "date": "2026-11-28",
           "minCny": 381.7,
@@ -3940,6 +3934,12 @@
           "minCny": 371.7,
           "safeMinCny": 371.7,
           "medianCny": 371.7
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 371.7,
+          "safeMinCny": 371.7,
+          "medianCny": 371.7
         }
       ]
     },
@@ -3963,12 +3963,6 @@
       "maxLandedCny": 1267.9,
       "minSafeLandedCny": 1267.9,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 1320.1,
-          "safeMinCny": 1305.1,
-          "medianCny": 1294.6
-        },
         {
           "date": "2026-11-28",
           "minCny": 1301.3,
@@ -4142,6 +4136,12 @@
           "minCny": 1267.9,
           "safeMinCny": 1267.9,
           "medianCny": 1267.9
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 1267.9,
+          "safeMinCny": 1267.9,
+          "medianCny": 1267.9
         }
       ]
     },
@@ -4165,12 +4165,6 @@
       "maxLandedCny": 242.8,
       "minSafeLandedCny": 242.8,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 239,
-          "safeMinCny": 240.8,
-          "medianCny": 241
-        },
         {
           "date": "2026-11-28",
           "minCny": 238.6,
@@ -4344,6 +4338,12 @@
           "minCny": 242.8,
           "safeMinCny": 242.8,
           "medianCny": 242.8
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 242.8,
+          "safeMinCny": 242.8,
+          "medianCny": 242.8
         }
       ]
     },
@@ -4367,12 +4367,6 @@
       "maxLandedCny": 59.2,
       "minSafeLandedCny": 59.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 62.4,
-          "safeMinCny": 61.6,
-          "medianCny": 61
-        },
         {
           "date": "2026-11-28",
           "minCny": 62.7,
@@ -4546,6 +4540,12 @@
           "minCny": 59.2,
           "safeMinCny": 59.2,
           "medianCny": 59.2
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 59.2,
+          "safeMinCny": 59.2,
+          "medianCny": 59.2
         }
       ]
     },
@@ -4569,12 +4569,6 @@
       "maxLandedCny": 202,
       "minSafeLandedCny": 110.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 62.6,
-          "safeMinCny": 62.6,
-          "medianCny": 62.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 62.7,
@@ -4748,6 +4742,12 @@
           "minCny": 69.4,
           "safeMinCny": 110.2,
           "medianCny": 110.2
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 69.4,
+          "safeMinCny": 110.2,
+          "medianCny": 110.2
         }
       ]
     },
@@ -4771,12 +4771,6 @@
       "maxLandedCny": 69.4,
       "minSafeLandedCny": 29.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 134.1,
-          "safeMinCny": 134.2,
-          "medianCny": 133.9
-        },
         {
           "date": "2026-11-28",
           "minCny": 135.8,
@@ -4950,6 +4944,12 @@
           "minCny": 29.6,
           "safeMinCny": 29.6,
           "medianCny": 34.7
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 29.6,
+          "safeMinCny": 29.6,
+          "medianCny": 34.7
         }
       ]
     },
@@ -4973,12 +4973,6 @@
       "maxLandedCny": 118,
       "minSafeLandedCny": 118,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 118.5,
-          "safeMinCny": 118.6,
-          "medianCny": 118.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 117.6,
@@ -5152,6 +5146,12 @@
           "minCny": 118,
           "safeMinCny": 118,
           "medianCny": 118
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 118,
+          "safeMinCny": 118,
+          "medianCny": 118
         }
       ]
     },
@@ -5176,12 +5176,6 @@
       "maxLandedCny": 1445.3,
       "minSafeLandedCny": 597.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 1952.5,
-          "safeMinCny": 1944,
-          "medianCny": 1935.2
-        },
         {
           "date": "2026-11-28",
           "minCny": 1932.8,
@@ -5355,6 +5349,12 @@
           "minCny": 69.4,
           "safeMinCny": 597.6,
           "medianCny": 650.8
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 69.4,
+          "safeMinCny": 597.6,
+          "medianCny": 650.8
         }
       ]
     },
@@ -5372,19 +5372,13 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 5,
-      "inStockCount": 5,
+      "quotesCount": 8,
+      "inStockCount": 8,
       "minLandedCny": 56.1,
-      "medianLandedCny": 70.1,
-      "maxLandedCny": 101,
+      "medianLandedCny": 77.1,
+      "maxLandedCny": 151,
       "minSafeLandedCny": 56.1,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 58.6,
-          "safeMinCny": 103.2,
-          "medianCny": 102.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 59.4,
@@ -5558,6 +5552,12 @@
           "minCny": 56.1,
           "safeMinCny": 56.1,
           "medianCny": 70.1
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 56.1,
+          "safeMinCny": 56.1,
+          "medianCny": 77.1
         }
       ]
     },
@@ -5575,19 +5575,13 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 66.9,
-      "quotesCount": 5,
-      "inStockCount": 5,
+      "quotesCount": 6,
+      "inStockCount": 6,
       "minLandedCny": 63.9,
       "medianLandedCny": 66.2,
-      "maxLandedCny": 82,
+      "maxLandedCny": 84.6,
       "minSafeLandedCny": 63.9,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 66.6,
-          "safeMinCny": 65.9,
-          "medianCny": 67.8
-        },
         {
           "date": "2026-11-28",
           "minCny": 66.7,
@@ -5761,6 +5755,12 @@
           "minCny": 63.9,
           "safeMinCny": 63.9,
           "medianCny": 66.2
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 63.9,
+          "safeMinCny": 63.9,
+          "medianCny": 66.2
         }
       ]
     },
@@ -5785,12 +5785,6 @@
       "maxLandedCny": 123.4,
       "minSafeLandedCny": 5.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 128.4,
-          "safeMinCny": 127.2,
-          "medianCny": 126.3
-        },
         {
           "date": "2026-11-28",
           "minCny": 126.7,
@@ -5964,6 +5958,12 @@
           "minCny": 1.3,
           "safeMinCny": 5.2,
           "medianCny": 5.2
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 1.3,
+          "safeMinCny": 5.2,
+          "medianCny": 5.2
         }
       ]
     },
@@ -5981,19 +5981,13 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 669,
-      "quotesCount": 10,
-      "inStockCount": 10,
-      "minLandedCny": 630.4,
+      "quotesCount": 17,
+      "inStockCount": 16,
+      "minLandedCny": 627.3,
       "medianLandedCny": 666.1,
-      "maxLandedCny": 699,
-      "minSafeLandedCny": 630.4,
+      "maxLandedCny": 889,
+      "minSafeLandedCny": 627.3,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 614.6,
-          "safeMinCny": 620.8,
-          "medianCny": 652.7
-        },
         {
           "date": "2026-11-28",
           "minCny": 615.6,
@@ -6167,6 +6161,12 @@
           "minCny": 630.4,
           "safeMinCny": 630.4,
           "medianCny": 666.1
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 627.3,
+          "safeMinCny": 627.3,
+          "medianCny": 666.1
         }
       ]
     },
@@ -6184,19 +6184,13 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 3345,
-      "quotesCount": 3,
-      "inStockCount": 3,
-      "minLandedCny": 3149.8,
-      "medianLandedCny": 3190.6,
-      "maxLandedCny": 3288.5,
-      "minSafeLandedCny": 3149.8,
+      "quotesCount": 7,
+      "inStockCount": 6,
+      "minLandedCny": 3060,
+      "medianLandedCny": 3243.6,
+      "maxLandedCny": 3569,
+      "minSafeLandedCny": 3060,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 3323.8,
-          "safeMinCny": 3279.2,
-          "medianCny": 3291.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 3310.6,
@@ -6370,6 +6364,12 @@
           "minCny": 3149.8,
           "safeMinCny": 3149.8,
           "medianCny": 3190.6
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 3060,
+          "safeMinCny": 3060,
+          "medianCny": 3243.6
         }
       ]
     },
@@ -6394,12 +6394,6 @@
       "maxLandedCny": 24,
       "minSafeLandedCny": 24,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 24.7,
-          "safeMinCny": 24.5,
-          "medianCny": 24.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 24.9,
@@ -6573,6 +6567,12 @@
           "minCny": 24,
           "safeMinCny": 24,
           "medianCny": 24
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 24,
+          "safeMinCny": 24,
+          "medianCny": 24
         }
       ]
     },
@@ -6590,19 +6590,13 @@
       "resetPlatformRef": "codex",
       "billingCycle": "额度包",
       "officialCny": 133.8,
-      "quotesCount": 6,
-      "inStockCount": 6,
+      "quotesCount": 12,
+      "inStockCount": 12,
       "minLandedCny": 80.6,
-      "medianLandedCny": 308,
+      "medianLandedCny": 155,
       "maxLandedCny": 3297.6,
-      "minSafeLandedCny": 308,
+      "minSafeLandedCny": 144.8,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 79.2,
-          "safeMinCny": 291,
-          "medianCny": 291.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 79.7,
@@ -6776,6 +6770,12 @@
           "minCny": 80.6,
           "safeMinCny": 308,
           "medianCny": 308
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 80.6,
+          "safeMinCny": 144.8,
+          "medianCny": 155
         }
       ]
     },
@@ -6792,19 +6792,13 @@
       "lowRegionNote": "按次计费 · 几元起",
       "billingCycle": "额度包",
       "officialCny": 6.7,
-      "quotesCount": 8,
-      "inStockCount": 8,
+      "quotesCount": 12,
+      "inStockCount": 12,
       "minLandedCny": 0.1,
-      "medianLandedCny": 2.8,
+      "medianLandedCny": 3.8,
       "maxLandedCny": 93.8,
-      "minSafeLandedCny": 2.8,
+      "minSafeLandedCny": 2.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 1,
-          "safeMinCny": 3,
-          "medianCny": 3
-        },
         {
           "date": "2026-11-28",
           "minCny": 1,
@@ -6978,6 +6972,12 @@
           "minCny": 0.1,
           "safeMinCny": 2.8,
           "medianCny": 2.8
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 0.1,
+          "safeMinCny": 2.6,
+          "medianCny": 3.8
         }
       ]
     },
@@ -6995,19 +6995,13 @@
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 7,
-      "inStockCount": 7,
+      "quotesCount": 10,
+      "inStockCount": 9,
       "minLandedCny": 2.2,
-      "medianLandedCny": 5.1,
-      "maxLandedCny": 285.6,
-      "minSafeLandedCny": 4,
+      "medianLandedCny": 29.3,
+      "maxLandedCny": 2799,
+      "minSafeLandedCny": 29.3,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 2.2,
-          "safeMinCny": 4,
-          "medianCny": 5.1
-        },
         {
           "date": "2026-11-28",
           "minCny": 2.2,
@@ -7181,6 +7175,12 @@
           "minCny": 2.2,
           "safeMinCny": 4,
           "medianCny": 5.1
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 2.2,
+          "safeMinCny": 29.3,
+          "medianCny": 29.3
         }
       ]
     },
@@ -7198,19 +7198,13 @@
       "resetPlatformRef": "claude",
       "billingCycle": "额度包",
       "officialCny": 66.9,
-      "quotesCount": 8,
-      "inStockCount": 8,
-      "minLandedCny": 59.2,
+      "quotesCount": 11,
+      "inStockCount": 11,
+      "minLandedCny": 51,
       "medianLandedCny": 336.6,
       "maxLandedCny": 2415.4,
       "minSafeLandedCny": 300.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 62.1,
-          "safeMinCny": 311.3,
-          "medianCny": 346.2
-        },
         {
           "date": "2026-11-28",
           "minCny": 62.8,
@@ -7384,6 +7378,12 @@
           "minCny": 59.2,
           "safeMinCny": 300.2,
           "medianCny": 336.6
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 51,
+          "safeMinCny": 300.2,
+          "medianCny": 336.6
         }
       ]
     },
@@ -7408,12 +7408,6 @@
       "maxLandedCny": 5.1,
       "minSafeLandedCny": 4.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 2.6,
-          "safeMinCny": 4.6,
-          "medianCny": 4.6
-        },
         {
           "date": "2026-11-28",
           "minCny": 2.7,
@@ -7587,6 +7581,12 @@
           "minCny": 2.6,
           "safeMinCny": 4.6,
           "medianCny": 4.6
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 2.6,
+          "safeMinCny": 4.6,
+          "medianCny": 4.6
         }
       ]
     },
@@ -7611,12 +7611,6 @@
       "maxLandedCny": 48,
       "minSafeLandedCny": 48,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 49.7,
-          "safeMinCny": 49.3,
-          "medianCny": 49
-        },
         {
           "date": "2026-11-28",
           "minCny": 50.4,
@@ -7790,6 +7784,12 @@
           "minCny": 48,
           "safeMinCny": 48,
           "medianCny": 48
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 48,
+          "safeMinCny": 48,
+          "medianCny": 48
         }
       ]
     },
@@ -7814,12 +7814,6 @@
       "maxLandedCny": 43.6,
       "minSafeLandedCny": 38.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 39.1,
-          "safeMinCny": 39,
-          "medianCny": 43.9
-        },
         {
           "date": "2026-11-28",
           "minCny": 39.7,
@@ -7993,6 +7987,12 @@
           "minCny": 38.6,
           "safeMinCny": 38.6,
           "medianCny": 43.6
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 38.6,
+          "safeMinCny": 38.6,
+          "medianCny": 43.6
         }
       ]
     },
@@ -8010,19 +8010,13 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.7,
-      "quotesCount": 3,
-      "inStockCount": 3,
+      "quotesCount": 2,
+      "inStockCount": 2,
       "minLandedCny": 107,
-      "medianLandedCny": 128,
+      "medianLandedCny": 140.3,
       "maxLandedCny": 140.3,
       "minSafeLandedCny": 107,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 110.5,
-          "safeMinCny": 109.7,
-          "medianCny": 143
-        },
         {
           "date": "2026-11-28",
           "minCny": 111.3,
@@ -8196,6 +8190,12 @@
           "minCny": 107,
           "safeMinCny": 107,
           "medianCny": 128
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 107,
+          "safeMinCny": 107,
+          "medianCny": 140.3
         }
       ]
     },
@@ -8213,19 +8213,13 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 668.9,
-      "quotesCount": 10,
-      "inStockCount": 10,
+      "quotesCount": 15,
+      "inStockCount": 13,
       "minLandedCny": 151,
-      "medianLandedCny": 722.9,
+      "medianLandedCny": 761.9,
       "maxLandedCny": 1324,
       "minSafeLandedCny": 693.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 45.8,
-          "safeMinCny": 694.4,
-          "medianCny": 702
-        },
         {
           "date": "2026-11-28",
           "minCny": 45.1,
@@ -8399,6 +8393,12 @@
           "minCny": 151,
           "safeMinCny": 693.6,
           "medianCny": 722.9
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 151,
+          "safeMinCny": 693.6,
+          "medianCny": 761.9
         }
       ]
     },
@@ -8423,12 +8423,6 @@
       "maxLandedCny": 1514.7,
       "minSafeLandedCny": 1514.7,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 1551.1,
-          "safeMinCny": 1543.8,
-          "medianCny": 1536.6
-        },
         {
           "date": "2026-11-28",
           "minCny": 1529.4,
@@ -8602,6 +8596,12 @@
           "minCny": 1514.7,
           "safeMinCny": 1514.7,
           "medianCny": 1514.7
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 1514.7,
+          "safeMinCny": 1514.7,
+          "medianCny": 1514.7
         }
       ]
     },
@@ -8620,17 +8620,11 @@
       "officialCny": 133.8,
       "quotesCount": 1,
       "inStockCount": 1,
-      "minLandedCny": 68,
-      "medianLandedCny": 68,
-      "maxLandedCny": 68,
-      "minSafeLandedCny": 68,
+      "minLandedCny": 59.2,
+      "medianLandedCny": 59.2,
+      "maxLandedCny": 59.2,
+      "minSafeLandedCny": 59.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 59.9,
-          "safeMinCny": 59.8,
-          "medianCny": 59.7
-        },
         {
           "date": "2026-11-28",
           "minCny": 60.2,
@@ -8804,6 +8798,12 @@
           "minCny": 68,
           "safeMinCny": 68,
           "medianCny": 68
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 59.2,
+          "safeMinCny": 59.2,
+          "medianCny": 59.2
         }
       ]
     },
@@ -8827,12 +8827,6 @@
       "maxLandedCny": 269.3,
       "minSafeLandedCny": 202,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 101.3,
-          "safeMinCny": 199.6,
-          "medianCny": 200
-        },
         {
           "date": "2026-11-28",
           "minCny": 101.6,
@@ -9006,6 +9000,12 @@
           "minCny": 103.4,
           "safeMinCny": 202,
           "medianCny": 202
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 103.4,
+          "safeMinCny": 202,
+          "medianCny": 202
         }
       ]
     },
@@ -9029,12 +9029,6 @@
       "maxLandedCny": 314.2,
       "minSafeLandedCny": 314.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 93.5,
-          "safeMinCny": 324,
-          "medianCny": 321.7
-        },
         {
           "date": "2026-11-28",
           "minCny": 94.7,
@@ -9208,6 +9202,12 @@
           "minCny": 89.8,
           "safeMinCny": 314.2,
           "medianCny": 314.2
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 89.8,
+          "safeMinCny": 314.2,
+          "medianCny": 314.2
         }
       ]
     },
@@ -9231,12 +9231,6 @@
       "maxLandedCny": 39.8,
       "minSafeLandedCny": 39.8,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 41.3,
-          "safeMinCny": 40.9,
-          "medianCny": 40.7
-        },
         {
           "date": "2026-11-28",
           "minCny": 41,
@@ -9410,6 +9404,12 @@
           "minCny": 39.8,
           "safeMinCny": 39.8,
           "medianCny": 39.8
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 39.8,
+          "safeMinCny": 39.8,
+          "medianCny": 39.8
         }
       ]
     },
@@ -9433,12 +9433,6 @@
       "maxLandedCny": 151,
       "minSafeLandedCny": 151,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 154.3,
-          "safeMinCny": 153.7,
-          "medianCny": 153
-        },
         {
           "date": "2026-11-28",
           "minCny": 153.1,
@@ -9612,6 +9606,12 @@
           "minCny": 151,
           "safeMinCny": 151,
           "medianCny": 151
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 151,
+          "safeMinCny": 151,
+          "medianCny": 151
         }
       ]
     },
@@ -9632,16 +9632,10 @@
       "quotesCount": 6,
       "inStockCount": 6,
       "minLandedCny": 56.1,
-      "medianLandedCny": 64.9,
+      "medianLandedCny": 63.5,
       "maxLandedCny": 74.1,
       "minSafeLandedCny": 56.1,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 51.8,
-          "safeMinCny": 51.3,
-          "medianCny": 65
-        },
         {
           "date": "2026-11-28",
           "minCny": 52,
@@ -9815,6 +9809,12 @@
           "minCny": 56.1,
           "safeMinCny": 56.1,
           "medianCny": 64.9
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 56.1,
+          "safeMinCny": 56.1,
+          "medianCny": 63.5
         }
       ]
     },
@@ -9832,19 +9832,13 @@
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 669,
-      "quotesCount": 5,
-      "inStockCount": 5,
+      "quotesCount": 6,
+      "inStockCount": 6,
       "minLandedCny": 714,
-      "medianLandedCny": 739.4,
-      "maxLandedCny": 740.5,
+      "medianLandedCny": 740.5,
+      "maxLandedCny": 785.4,
       "minSafeLandedCny": 714,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 714.3,
-          "safeMinCny": 716,
-          "medianCny": 740.5
-        },
         {
           "date": "2026-11-28",
           "minCny": 720,
@@ -10018,6 +10012,12 @@
           "minCny": 714,
           "safeMinCny": 714,
           "medianCny": 739.4
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 714,
+          "safeMinCny": 714,
+          "medianCny": 740.5
         }
       ]
     },
@@ -10042,12 +10042,6 @@
       "maxLandedCny": 12,
       "minSafeLandedCny": 12,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 12.1,
-          "safeMinCny": 12.1,
-          "medianCny": 12.1
-        },
         {
           "date": "2026-11-28",
           "minCny": 12.1,
@@ -10221,6 +10215,12 @@
           "minCny": 12,
           "safeMinCny": 12,
           "medianCny": 12
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 12,
+          "safeMinCny": 12,
+          "medianCny": 12
         }
       ]
     },
@@ -10237,19 +10237,13 @@
       "lowRegionNote": "多档积分成品号现货",
       "billingCycle": "额度包",
       "officialCny": 66.9,
-      "quotesCount": 8,
-      "inStockCount": 8,
+      "quotesCount": 14,
+      "inStockCount": 11,
       "minLandedCny": 0.1,
-      "medianLandedCny": 0.6,
-      "maxLandedCny": 36.7,
-      "minSafeLandedCny": 0.6,
+      "medianLandedCny": 1.3,
+      "maxLandedCny": 70.4,
+      "minSafeLandedCny": 0.9,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 1,
-          "safeMinCny": 1,
-          "medianCny": 1
-        },
         {
           "date": "2026-11-28",
           "minCny": 1,
@@ -10423,6 +10417,12 @@
           "minCny": 0.1,
           "safeMinCny": 0.6,
           "medianCny": 0.6
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 0.1,
+          "safeMinCny": 0.9,
+          "medianCny": 1.3
         }
       ]
     },
@@ -10446,12 +10446,6 @@
       "maxLandedCny": 650.8,
       "minSafeLandedCny": 380.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 227.2,
-          "safeMinCny": 384.9,
-          "medianCny": 512.1
-        },
         {
           "date": "2026-11-28",
           "minCny": 223.5,
@@ -10625,6 +10619,12 @@
           "minCny": 224.4,
           "safeMinCny": 380.6,
           "medianCny": 508
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 224.4,
+          "safeMinCny": 380.6,
+          "medianCny": 508
         }
       ]
     },
@@ -10641,19 +10641,13 @@
       "lowRegionNote": "多档视频积分独享号",
       "billingCycle": "月付",
       "officialCny": 66.9,
-      "quotesCount": 2,
-      "inStockCount": 2,
+      "quotesCount": 3,
+      "inStockCount": 3,
       "minLandedCny": 60.2,
       "medianLandedCny": 63.2,
-      "maxLandedCny": 63.2,
+      "maxLandedCny": 548.4,
       "minSafeLandedCny": 60.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 58.7,
-          "safeMinCny": 59.3,
-          "medianCny": 62.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 58.9,
@@ -10827,6 +10821,12 @@
           "minCny": 60.2,
           "safeMinCny": 60.2,
           "medianCny": 63.2
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 60.2,
+          "safeMinCny": 60.2,
+          "medianCny": 63.2
         }
       ]
     },
@@ -10850,12 +10850,6 @@
       "maxLandedCny": 63.2,
       "minSafeLandedCny": 26.5,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 27.9,
-          "safeMinCny": 40.4,
-          "medianCny": 40
-        },
         {
           "date": "2026-11-28",
           "minCny": 27.4,
@@ -11029,6 +11023,12 @@
           "minCny": 26.5,
           "safeMinCny": 26.5,
           "medianCny": 38.8
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 26.5,
+          "safeMinCny": 26.5,
+          "medianCny": 38.8
         }
       ]
     },
@@ -11052,12 +11052,6 @@
       "maxLandedCny": 49,
       "minSafeLandedCny": 49,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 49.6,
-          "safeMinCny": 49.5,
-          "medianCny": 49.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 50.2,
@@ -11231,6 +11225,12 @@
           "minCny": 49,
           "safeMinCny": 49,
           "medianCny": 49
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 49,
+          "safeMinCny": 49,
+          "medianCny": 49
         }
       ]
     },
@@ -11254,12 +11254,6 @@
       "maxLandedCny": 130.6,
       "minSafeLandedCny": 130.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 134.3,
-          "safeMinCny": 133.5,
-          "medianCny": 132.8
-        },
         {
           "date": "2026-11-28",
           "minCny": 136.3,
@@ -11433,6 +11427,12 @@
           "minCny": 130.6,
           "safeMinCny": 130.6,
           "medianCny": 130.6
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 130.6,
+          "safeMinCny": 130.6,
+          "medianCny": 130.6
         }
       ]
     },
@@ -11456,12 +11456,6 @@
       "maxLandedCny": 49,
       "minSafeLandedCny": 49,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 20.2,
-          "safeMinCny": 49,
-          "medianCny": 49
-        },
         {
           "date": "2026-11-28",
           "minCny": 20.4,
@@ -11635,6 +11629,12 @@
           "minCny": 20.3,
           "safeMinCny": 49,
           "medianCny": 49
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 20.3,
+          "safeMinCny": 49,
+          "medianCny": 49
         }
       ]
     },
@@ -11651,19 +11651,13 @@
       "lowRegionNote": "新号几毛起 · 老号防风控更稳",
       "billingCycle": "额度包",
       "officialCny": 6.7,
-      "quotesCount": 9,
-      "inStockCount": 9,
+      "quotesCount": 14,
+      "inStockCount": 14,
       "minLandedCny": 0,
-      "medianLandedCny": 0.1,
+      "medianLandedCny": 12.2,
       "maxLandedCny": 24.3,
-      "minSafeLandedCny": 0.1,
+      "minSafeLandedCny": 10.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 1,
-          "safeMinCny": 1,
-          "medianCny": 1
-        },
         {
           "date": "2026-11-28",
           "minCny": 1,
@@ -11837,6 +11831,12 @@
           "minCny": 0,
           "safeMinCny": 0.1,
           "medianCny": 0.1
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 0,
+          "safeMinCny": 10.2,
+          "medianCny": 12.2
         }
       ]
     },
@@ -11853,19 +11853,13 @@
       "lowRegionNote": "推荐带 2FA + 独立原邮",
       "billingCycle": "额度包",
       "officialCny": 20.1,
-      "quotesCount": 1,
-      "inStockCount": 1,
-      "minLandedCny": 28.6,
-      "medianLandedCny": 28.6,
-      "maxLandedCny": 28.6,
-      "minSafeLandedCny": 28.6,
+      "quotesCount": 5,
+      "inStockCount": 5,
+      "minLandedCny": 10.2,
+      "medianLandedCny": 10.2,
+      "maxLandedCny": 30.5,
+      "minSafeLandedCny": 10.2,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 28.1,
-          "safeMinCny": 28.3,
-          "medianCny": 28.4
-        },
         {
           "date": "2026-11-28",
           "minCny": 28.3,
@@ -12039,6 +12033,12 @@
           "minCny": 28.6,
           "safeMinCny": 28.6,
           "medianCny": 28.6
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 10.2,
+          "safeMinCny": 10.2,
+          "medianCny": 10.2
         }
       ]
     },
@@ -12062,12 +12062,6 @@
       "maxLandedCny": 50.3,
       "minSafeLandedCny": 6.6,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 1.7,
-          "safeMinCny": 6.8,
-          "medianCny": 7.9
-        },
         {
           "date": "2026-11-28",
           "minCny": 1.7,
@@ -12241,6 +12235,12 @@
           "minCny": 1.6,
           "safeMinCny": 6.6,
           "medianCny": 7.7
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 1.6,
+          "safeMinCny": 6.6,
+          "medianCny": 7.7
         }
       ]
     },
@@ -12264,12 +12264,6 @@
       "maxLandedCny": 8.8,
       "minSafeLandedCny": 8.8,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 9,
-          "safeMinCny": 8.9,
-          "medianCny": 8.9
-        },
         {
           "date": "2026-11-28",
           "minCny": 8.9,
@@ -12443,6 +12437,12 @@
           "minCny": 8.8,
           "safeMinCny": 8.8,
           "medianCny": 8.8
+        },
+        {
+          "date": "2026-12-27",
+          "minCny": 8.8,
+          "safeMinCny": 8.8,
+          "medianCny": 8.8
         }
       ]
     },
@@ -12466,12 +12466,6 @@
       "maxLandedCny": 88,
       "minSafeLandedCny": 88,
       "priceHistory30d": [
-        {
-          "date": "2026-11-27",
-          "minCny": 91.2,
-          "safeMinCny": 90.5,
-          "medianCny": 89.9
-        },
         {
           "date": "2026-11-28",
           "minCny": 91.3,
@@ -12642,6 +12636,12 @@
         },
         {
           "date": "2026-12-26",
+          "minCny": 88,
+          "safeMinCny": 88,
+          "medianCny": 88
+        },
+        {
+          "date": "2026-12-27",
           "minCny": 88,
           "safeMinCny": 88,
           "medianCny": 88

@@ -13,6 +13,35 @@
   "billingCycle": "额度包",
   "quotes": [
     {
+      "id": "live-dj-beibei-shop-claude-kyc-c4adb867f50e49539f74ead6e",
+      "skuId": "claude-kyc",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/claude-kyc-assistance",
+      "title": "Claude KYC 验证服务",
+      "rawPriceCny": 50,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 51,
+      "usdtPrice": 7.62,
+      "stock": 34,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
+    },
+    {
       "id": "live-bgj-aisourceshop-claude-kyc-1000019-0",
       "skuId": "claude-kyc",
       "merchantId": "aisourceshop",
@@ -91,7 +120,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-143",
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-141",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -159,7 +188,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-142",
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-140",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -175,6 +204,64 @@
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-claude360-claude-kyc-0",
+      "skuId": "claude-kyc",
+      "merchantId": "claude360",
+      "merchantName": "Claude360",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4200,
+      "merchantUrl": "https://claude360.pro/products/claude-pro",
+      "title": "【货源偏紧】Claude Pro 成品号（精品·月付·保订阅·未过KYC·更稳）",
+      "rawPriceCny": 399,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 399,
+      "usdtPrice": 59.64,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-claude360-claude-kyc-1",
+      "skuId": "claude-kyc",
+      "merchantId": "claude360",
+      "merchantName": "Claude360",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4200,
+      "merchantUrl": "https://claude360.pro/products/claude-pro",
+      "title": "【即将售罄】Claude Pro 成品号（精品·月付·保订阅·已过KYC·较稳）",
+      "rawPriceCny": 489,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 489,
+      "usdtPrice": 73.09,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
@@ -291,19 +378,13 @@
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 8,
-  "inStockCount": 8,
-  "minLandedCny": 59.2,
+  "quotesCount": 11,
+  "inStockCount": 11,
+  "minLandedCny": 51,
   "medianLandedCny": 336.6,
   "maxLandedCny": 2415.4,
   "minSafeLandedCny": 300.2,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 62.1,
-      "safeMinCny": 311.3,
-      "medianCny": 346.2
-    },
     {
       "date": "2026-11-28",
       "minCny": 62.8,
@@ -475,6 +556,12 @@
     {
       "date": "2026-12-26",
       "minCny": 59.2,
+      "safeMinCny": 300.2,
+      "medianCny": 336.6
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 51,
       "safeMinCny": 300.2,
       "medianCny": 336.6
     }

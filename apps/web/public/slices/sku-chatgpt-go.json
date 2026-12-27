@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-48",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-51",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-49",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-52",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -59,7 +59,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 33.5,
       "usdtPrice": 5.01,
-      "stock": 11,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-11",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-14",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -169,7 +169,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-go-40",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-go-43",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -203,14 +203,14 @@
       ]
     },
     {
-      "id": "live-ld-gpt-alipay-chatgpt-go-4-0",
+      "id": "live-ld-gpt-alipay-chatgpt-go-4",
       "skuId": "chatgpt-go",
       "merchantId": "gpt-alipay",
       "merchantName": "GPT·ALI·PAY",
       "merchantPlatform": "独立站",
       "merchantSales": 6800,
       "merchantUrl": "https://gpt-alipay.com/products/chatgpt-go?sku=11",
-      "title": "正规卡充 · ChatGPT Go 个人账号正规卡充月卡，适合轻度问答与写作。支持支付宝、微信付款，订阅期内质",
+      "title": "正规卡充 · ChatGPT Go 个人账号正规卡充月卡，适合轻度问答与写作。当前在线结算以支付宝和 USDT",
       "rawPriceCny": 38,
       "paymentFeeRate": 0,
       "landedPriceCny": 38,
@@ -230,22 +230,62 @@
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-dj-buygpt-pro-chatgpt-go-19",
+      "skuId": "chatgpt-go",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/chatgptgo",
+      "title": "ChatGPT Go 一个月订阅",
+      "rawPriceCny": 69,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 70.4,
+      "usdtPrice": 10.52,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-payforgpt-chatgpt-go-28",
+      "skuId": "chatgpt-go",
+      "merchantId": "payforgpt",
+      "merchantName": "PayForGPT",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://payforgpt.com/products/chatgpt-go",
+      "title": "ChatGPT Go 月卡",
+      "rawPriceCny": 80,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 80,
+      "usdtPrice": 11.96,
+      "stock": 49,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     }
   ],
   "officialCny": 53.5,
-  "quotesCount": 6,
-  "inStockCount": 6,
+  "quotesCount": 8,
+  "inStockCount": 8,
   "minLandedCny": 31.4,
-  "medianLandedCny": 34.7,
-  "maxLandedCny": 38,
+  "medianLandedCny": 37.3,
+  "maxLandedCny": 80,
   "minSafeLandedCny": 31.4,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 39.2,
-      "safeMinCny": 38.6,
-      "medianCny": 41.4
-    },
     {
       "date": "2026-11-28",
       "minCny": 39.3,
@@ -419,6 +459,12 @@
       "minCny": 31.4,
       "safeMinCny": 31.4,
       "medianCny": 34.7
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 31.4,
+      "safeMinCny": 31.4,
+      "medianCny": 37.3
     }
   ]
 }

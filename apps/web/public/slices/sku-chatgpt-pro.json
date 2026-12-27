@@ -13,6 +13,208 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-dj-beibei-shop-chatgpt-pro-cmob252vk0002cdwka38j5hq3",
+      "skuId": "chatgpt-pro",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/gptpro-5x",
+      "title": "ChatGPT Pro 10X 月卡｜官方卡充｜1个月｜｜正规充值 【质保30天】【卡密可囤五天】",
+      "rawPriceCny": 623,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 635.5,
+      "usdtPrice": 94.99,
+      "stock": 48,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-beibei-shop-chatgpt-pro-cmq5x9jpq0262txwkpi61hsx5",
+      "skuId": "chatgpt-pro",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/3",
+      "title": "ChatGPT Pro 10X｜1个月｜iOS 官方正规充值 【秒冲】【质保30天】",
+      "rawPriceCny": 640,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 652.8,
+      "usdtPrice": 97.58,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-beibei-shop-chatgpt-pro-cmv3nnag80000e8wky45bg572",
+      "skuId": "chatgpt-pro",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/chatgpt-pro-5x-account",
+      "title": "ChatGPT Pro 10X 月卡｜ 成品号｜ 官方正规充值【质保订阅】",
+      "rawPriceCny": 688,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 701.8,
+      "usdtPrice": 104.9,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-plus-ai-chatgpt-pro-1",
+      "skuId": "chatgpt-pro",
+      "merchantId": "gpt-plus-ai",
+      "merchantName": "GPT-Plus.AI",
+      "merchantPlatform": "独立站",
+      "merchantSales": 5300,
+      "merchantUrl": "https://gpt-plus.ai/chatgpt-pro",
+      "title": "ChatGPT Pro $100/月 代充值 · ChatGPT Plus、ChatGPT Pro 代充值与续费服务，支持支付宝付款。",
+      "rawPriceCny": 800,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 800,
+      "usdtPrice": 119.58,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-buygpt-pro-chatgpt-pro-15",
+      "skuId": "chatgpt-pro",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/chatgptpro10x1",
+      "title": "ChatGPT Pro 10x 一个月订阅",
+      "rawPriceCny": 799,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 815,
+      "usdtPrice": 121.82,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-ka8-ai-chatgpt-pro-66",
+      "skuId": "chatgpt-pro",
+      "merchantId": "ka8-ai",
+      "merchantName": "卡吧 AI 严选",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://s.ka8.ai/products/ChatGPT-Pro200-Direct",
+      "title": "ChatGPT-Pro 200官方充值-自助链接充值-菲区",
+      "rawPriceCny": 999,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1019,
+      "usdtPrice": 152.32,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
       "id": "live-bgj-aisourceshop-chatgpt-pro-1000043-0",
       "skuId": "chatgpt-pro",
       "merchantId": "aisourceshop",
@@ -57,7 +259,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-24",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-27",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -69,7 +271,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1067.3,
       "usdtPrice": 159.54,
-      "stock": 284,
+      "stock": 268,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -91,7 +293,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-25",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-28",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -135,7 +337,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-26",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-29",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -179,7 +381,41 @@
       ]
     },
     {
-      "id": "live-ld-gpt-alipay-chatgpt-pro-6-0",
+      "id": "live-dj-npcdan-store-chatgpt-pro-66",
+      "skuId": "chatgpt-pro",
+      "merchantId": "npcdan-store",
+      "merchantName": "NPC蛋蛋卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5800,
+      "merchantUrl": "https://npcdan.store/products/ChatGPT-Pro200-Direct",
+      "title": "ChatGPT-Pro 200官方充值-自助链接充值-菲区",
+      "rawPriceCny": 1080,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1101.6,
+      "usdtPrice": 164.66,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-alipay-chatgpt-pro-6",
       "skuId": "chatgpt-pro",
       "merchantId": "gpt-alipay",
       "merchantName": "GPT·ALI·PAY",
@@ -213,7 +449,65 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-41",
+      "id": "live-dj-vipai-pro-chatgpt-pro-4",
+      "skuId": "chatgpt-pro",
+      "merchantId": "vipai-pro",
+      "merchantName": "VIPAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://vipai.pro/products/chatgpt-pro-20x",
+      "title": "ChatGPT Pro 20x · 仅限菲区20x续费🇵🇭",
+      "rawPriceCny": 1190,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1213.8,
+      "usdtPrice": 181.43,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-vipai-pro-chatgpt-pro-12",
+      "skuId": "chatgpt-pro",
+      "merchantId": "vipai-pro",
+      "merchantName": "VIPAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://vipai.pro/products/chatgpt%20pro%2020x",
+      "title": "ChatGPT Pro 20x · 菲区 / 新开 升级🇵🇭",
+      "rawPriceCny": 1190,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1213.8,
+      "usdtPrice": 181.43,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-44",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -296,7 +590,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-46",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-49",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -308,7 +602,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1296.7,
       "usdtPrice": 193.83,
-      "stock": 94,
+      "stock": 92,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -340,18 +634,18 @@
       ]
     },
     {
-      "id": "live-ld-oachong-chatgpt-pro-2-0",
+      "id": "live-ld-gpt-plus-ai-chatgpt-pro-2",
       "skuId": "chatgpt-pro",
-      "merchantId": "oachong",
-      "merchantName": "欧安AI充值",
+      "merchantId": "gpt-plus-ai",
+      "merchantName": "GPT-Plus.AI",
       "merchantPlatform": "独立站",
-      "merchantSales": 4100,
-      "merchantUrl": "https://oachong.com/order/",
-      "title": "ChatGPT Pro 200 代充 1个月 · 开通到自己账号，支付宝/微信付款，开通不成功全额退款",
-      "rawPriceCny": 1499,
+      "merchantSales": 5300,
+      "merchantUrl": "https://gpt-plus.ai/chatgpt-pro",
+      "title": "ChatGPT Pro $200/月 代充值 · ChatGPT Plus、ChatGPT Pro 代充值与续费服务，支持支付宝付款。",
+      "rawPriceCny": 1380,
       "paymentFeeRate": 0,
-      "landedPriceCny": 1499,
-      "usdtPrice": 224.07,
+      "landedPriceCny": 1380,
+      "usdtPrice": 206.28,
       "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -363,7 +657,172 @@
       "tags": []
     },
     {
-      "id": "live-ld-gpt-alipay-chatgpt-pro-7-0",
+      "id": "live-dj-buygpt-pro-chatgpt-pro-10",
+      "skuId": "chatgpt-pro",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/chatgptpro20x1",
+      "title": "ChatGPT Pro 20x 一个月订阅",
+      "rawPriceCny": 1399,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1427,
+      "usdtPrice": 213.3,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-payforgpt-chatgpt-pro-11",
+      "skuId": "chatgpt-pro",
+      "merchantId": "payforgpt",
+      "merchantName": "PayForGPT",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://payforgpt.com/products/chatgpt-pro-200-monthly",
+      "title": "ChatGPT Pro 200 月卡",
+      "rawPriceCny": 1499,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1499,
+      "usdtPrice": 224.07,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-ld-getgpt-pro-chatgpt-pro-2",
+      "skuId": "chatgpt-pro",
+      "merchantId": "getgpt-pro",
+      "merchantName": "GETGPT Pro",
+      "merchantPlatform": "独立站",
+      "merchantSales": 9500,
+      "merchantUrl": "https://getgpt.pro/purchase-gptpro?tier=gptpro",
+      "title": "ChatGPT Pro 200 月度充值 · GETGPT Pro 提供 ChatGPT Plus / Pro 代充服务，支持支付宝 / 微信",
+      "rawPriceCny": 1569,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1569,
+      "usdtPrice": 234.53,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-ld-payforchat-chatgpt-pro-1",
+      "skuId": "chatgpt-pro",
+      "merchantId": "payforchat",
+      "merchantName": "PayForChat",
+      "merchantPlatform": "独立站",
+      "merchantSales": 5400,
+      "merchantUrl": "https://www.payforchat.com/pro-20x",
+      "title": "Pro 200 月卡 · Pro 200 月度订阅，Work / Codex 可选 GPT-6.3 Astra / GPT",
+      "rawPriceCny": 1620,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1620,
+      "usdtPrice": 242.15,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-ka8-ai-chatgpt-pro-64",
+      "skuId": "chatgpt-pro",
+      "merchantId": "ka8-ai",
+      "merchantName": "卡吧 AI 严选",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://s.ka8.ai/products/ChatGPT-Pro500-Direct",
+      "title": "ChatGPT-Pro 500官方充值-自助链接充值-智利区",
+      "rawPriceCny": 3039,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3099.8,
+      "usdtPrice": 463.35,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-npcdan-store-chatgpt-pro-45",
+      "skuId": "chatgpt-pro",
+      "merchantId": "npcdan-store",
+      "merchantName": "NPC蛋蛋卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5800,
+      "merchantUrl": "https://npcdan.store/products/ChatGPT-Pro-50x",
+      "title": "ChatGPT-Pro 500官方充值-自助卡密充值-埃及区（若无货联系客服）",
+      "rawPriceCny": 3150,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3213,
+      "usdtPrice": 480.27,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gpt-alipay-chatgpt-pro-7",
       "skuId": "chatgpt-pro",
       "merchantId": "gpt-alipay",
       "merchantName": "GPT·ALI·PAY",
@@ -397,18 +856,52 @@
       ]
     },
     {
-      "id": "live-ld-oachong-chatgpt-pro-3-0",
+      "id": "live-dj-npcdan-store-chatgpt-pro-64",
       "skuId": "chatgpt-pro",
-      "merchantId": "oachong",
-      "merchantName": "欧安AI充值",
+      "merchantId": "npcdan-store",
+      "merchantName": "NPC蛋蛋卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5800,
+      "merchantUrl": "https://npcdan.store/products/ChatGPT-Pro500-Direct",
+      "title": "ChatGPT-Pro 500官方充值-自助链接充值-智利区",
+      "rawPriceCny": 3331.89,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3398.5,
+      "usdtPrice": 508,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-payforchat-chatgpt-pro-3",
+      "skuId": "chatgpt-pro",
+      "merchantId": "payforchat",
+      "merchantName": "PayForChat",
       "merchantPlatform": "独立站",
-      "merchantSales": 4100,
-      "merchantUrl": "https://oachong.com/order/",
-      "title": "ChatGPT Pro 500 代充 1个月 · 开通到自己账号，支付宝/微信付款，开通不成功全额退款",
-      "rawPriceCny": 3799,
+      "merchantSales": 5400,
+      "merchantUrl": "https://www.payforchat.com/pro-500",
+      "title": "Pro 500 月卡 · ChatGPT Pro 500 月度订阅：GPT-6.3 Astra 分批开放，包含用量约为 P",
+      "rawPriceCny": 3780,
       "paymentFeeRate": 0,
-      "landedPriceCny": 3799,
-      "usdtPrice": 567.86,
+      "landedPriceCny": 3780,
+      "usdtPrice": 565.02,
       "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -421,19 +914,13 @@
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 11,
-  "inStockCount": 11,
-  "minLandedCny": 1038.4,
-  "medianLandedCny": 1275,
-  "maxLandedCny": 3799,
-  "minSafeLandedCny": 1038.4,
+  "quotesCount": 27,
+  "inStockCount": 26,
+  "minLandedCny": 635.5,
+  "medianLandedCny": 1213.8,
+  "maxLandedCny": 3780,
+  "minSafeLandedCny": 800,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 376.9,
-      "safeMinCny": 1190,
-      "medianCny": 1189.5
-    },
     {
       "date": "2026-11-28",
       "minCny": 380.1,
@@ -607,6 +1094,12 @@
       "minCny": 1038.4,
       "safeMinCny": 1038.4,
       "medianCny": 1275
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 635.5,
+      "safeMinCny": 800,
+      "medianCny": 1213.8
     }
   ]
 }

@@ -31,14 +31,24 @@ export function SiteFooter({ onOpenFeedback }: { onOpenFeedback?: () => void }) 
 
           <div className="flex flex-wrap items-center gap-2">
             <a
-              href="/submit"
+              href="/promote"
               className="inline-flex h-8.5 items-center rounded-[7px] border px-3.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
               style={{
                 borderColor: "var(--border-subtle)",
                 backgroundColor: "var(--bg-surface-2)",
               }}
             >
-              商务 / 赞助合作
+              单品置顶
+            </a>
+            <a
+              href="/pro"
+              className="inline-flex h-8.5 items-center rounded-[7px] border px-3.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+              style={{
+                borderColor: "var(--border-subtle)",
+                backgroundColor: "var(--bg-surface-2)",
+              }}
+            >
+              商家 Pro
             </a>
             <a
               href="/submit"
@@ -68,8 +78,17 @@ export function SiteFooter({ onOpenFeedback }: { onOpenFeedback?: () => void }) 
             <a href="/submit" className="transition-colors hover:text-[var(--ink-primary)]">
               申请收录
             </a>
-            <a href="/submit" className="transition-colors hover:text-[var(--ink-primary)]">
-              商务合作
+            <a href="/promote" className="transition-colors hover:text-[var(--ink-primary)]">
+              单品置顶
+            </a>
+            <a href="/pro" className="transition-colors hover:text-[var(--ink-primary)]">
+              商家 Pro
+            </a>
+            <a href="/open-shop" className="transition-colors hover:text-[var(--ink-primary)]">
+              开店指南
+            </a>
+            <a href="/disclosure" className="transition-colors hover:text-[var(--ink-primary)]">
+              商业披露
             </a>
             {onOpenFeedback ? (
               <button
@@ -80,14 +99,6 @@ export function SiteFooter({ onOpenFeedback }: { onOpenFeedback?: () => void }) 
                 反馈建议
               </button>
             ) : null}
-            <a
-              href="https://github.com/mihoojj/ferret/tree/main/packages/mcp"
-              target="_blank"
-              rel="noreferrer noopener"
-              className="transition-colors hover:text-[var(--ink-primary)]"
-            >
-              开发者 MCP
-            </a>
             <a
               href="https://github.com/mihoojj/ferret"
               target="_blank"

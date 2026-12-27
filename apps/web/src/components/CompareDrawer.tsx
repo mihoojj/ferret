@@ -3,6 +3,7 @@
 import { ArrowUpRight, Check, Copy, Plus, Scale, Trash2, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { SubscriptionQuote } from "@ferret/core";
+import { buildOutboundUrl } from "@/lib/outbound";
 
 export interface PinnedCompareItem {
   skuName: string;
@@ -492,7 +493,12 @@ export function CompareDrawer({
                           style={{ borderColor: "var(--border-subtle)" }}
                         >
                           <a
-                            href={quote.merchantUrl}
+                            href={buildOutboundUrl({
+                              type: "quote",
+                              id: quote.merchantId,
+                              skuId: quote.skuId,
+                              url: quote.merchantUrl,
+                            })}
                             target="_blank"
                             rel="noreferrer noopener"
                             className={`inline-flex h-9 w-full items-center justify-center gap-1.5 rounded-lg text-xs font-semibold transition-colors ${

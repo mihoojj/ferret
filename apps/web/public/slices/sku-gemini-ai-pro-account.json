@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 107,
       "usdtPrice": 15.99,
-      "stock": 94,
+      "stock": 54,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -52,36 +52,7 @@
       ]
     },
     {
-      "id": "live-ld-gpt-alipay-gemini-ai-pro-account-0-0",
-      "skuId": "gemini-ai-pro-account",
-      "merchantId": "gpt-alipay",
-      "merchantName": "GPT·ALI·PAY",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://gpt-alipay.com/products/gemini-pro?sku=27",
-      "title": "正规充值 · 月卡 · Gemini Pro（5TB）本人号月卡、年卡及独享成品号。新号专享月卡仅限符合条件的新 Goo",
-      "rawPriceCny": 128,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 128,
-      "usdtPrice": 19.13,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-account-169",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-account-170",
       "skuId": "gemini-ai-pro-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -121,19 +92,13 @@
     }
   ],
   "officialCny": 133.7,
-  "quotesCount": 3,
-  "inStockCount": 3,
+  "quotesCount": 2,
+  "inStockCount": 2,
   "minLandedCny": 107,
-  "medianLandedCny": 128,
+  "medianLandedCny": 140.3,
   "maxLandedCny": 140.3,
   "minSafeLandedCny": 107,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 110.5,
-      "safeMinCny": 109.7,
-      "medianCny": 143
-    },
     {
       "date": "2026-11-28",
       "minCny": 111.3,
@@ -307,6 +272,12 @@
       "minCny": 107,
       "safeMinCny": 107,
       "medianCny": 128
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 107,
+      "safeMinCny": 107,
+      "medianCny": 140.3
     }
   ]
 }

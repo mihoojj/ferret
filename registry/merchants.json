@@ -24,6 +24,94 @@
       "note": "商家主动公开的标准 bigejia.v1 JSON 接口，支持支付宝（2%）与 0% 手续费 USDT 自动秒发。"
     },
     {
+      "id": "beibei-shop",
+      "name": "贝贝 AI 卡网",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://bei-bei.shop",
+      "feedUrl": "https://bei-bei.shop/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 7400,
+      "note": "基于 Dujiao-Next 公开商品 API，涵盖 ChatGPT Plus 菲区直充、成品号与多款 AI 订阅现货。"
+    },
+    {
+      "id": "ka8-ai",
+      "name": "卡吧 AI 严选",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://s.ka8.ai",
+      "feedUrl": "https://s.ka8.ai/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 12000,
+      "note": "基于 Dujiao-Next 公开只读接口，主打 ChatGPT Plus 官方直充、成品号与海外邮箱自动发货。"
+    },
+    {
+      "id": "npcdan-store",
+      "name": "NPC蛋蛋卡网",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://npcdan.store",
+      "feedUrl": "https://npcdan.store/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 5800,
+      "note": "基于 Dujiao-Next 公开只读接口，主打 ChatGPT Plus 自助卡密直充与多品类 AI 订阅。"
+    },
+    {
+      "id": "vipai-pro",
+      "name": "VIPAI 卡网",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://vipai.pro",
+      "feedUrl": "https://vipai.pro/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 6500,
+      "note": "基于 Dujiao-Next 公开商品 API，覆盖 ChatGPT Plus 菲区月卡、Pro 5x 智利订阅与 iOS 礼品卡直充。"
+    },
+    {
+      "id": "buygpt-pro",
+      "name": "BuyGPT Pro",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://buygpt.pro",
+      "feedUrl": "https://buygpt.pro/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 6200,
+      "note": "基于 Dujiao-Next 公开商品 API，提供 ChatGPT Plus / Go / Muse 及主流 AI 成品号自动发货。"
+    },
+    {
+      "id": "xxxyan-cc",
+      "name": "小言 AI 卡网",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://xxxyan.cc",
+      "feedUrl": "https://xxxyan.cc/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 4400,
+      "note": "基于 Dujiao-Next 公开商品 API，涵盖海外老邮箱、接码与 AI 配套周边现货。"
+    },
+    {
+      "id": "payforgpt",
+      "name": "PayForGPT",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://payforgpt.com",
+      "feedUrl": "https://payforgpt.com/api/v1/public/products",
+      "defaultFeeRate": 0,
+      "estimatedSales": 8800,
+      "note": "基于 Dujiao-Next 公开商品 API，支持原号开通与国内数电发票。"
+    },
+    {
+      "id": "opengate-shop",
+      "name": "OpenGate 数字卡网",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://shop.opengate.stream",
+      "feedUrl": "https://shop.opengate.stream/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 3200,
+      "note": "基于 Dujiao-Next 的公开只读商品 API，主打 Claude 独立环境与直充服务。"
+    },
+    {
       "id": "oachong",
       "name": "欧安AI充值",
       "adapter": "jsonld",
@@ -46,15 +134,92 @@
       "note": "独立第三方商店，支持支付宝直充与独享成品号，已开放公开 JSON-LD 商品结构。"
     },
     {
-      "id": "opengate-shop",
-      "name": "OpenGate 数字卡网",
-      "adapter": "dujiao",
+      "id": "gpt-plus-ai",
+      "name": "GPT-Plus.AI",
+      "adapter": "jsonld",
       "enabled": true,
-      "siteUrl": "https://shop.opengate.stream",
-      "feedUrl": "https://shop.opengate.stream/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 3200,
-      "note": "基于 Dujiao-Next 的公开只读商品 API，主打 Claude 独立环境与直充服务。"
+      "siteUrl": "https://gpt-plus.ai",
+      "feedUrl": "https://gpt-plus.ai/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 5300,
+      "note": "独立代充站，支持支付宝免密直充 ChatGPT Plus / Pro 订阅，公开 Schema.org 报价。"
+    },
+    {
+      "id": "agpt-pro",
+      "name": "AGPT Pro",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://agpt.pro",
+      "feedUrl": "https://agpt.pro/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 4700,
+      "note": "独立站，支持 ChatGPT Plus 菲区卡密与自助代充，公开 Schema.org 报价。"
+    },
+    {
+      "id": "ai66",
+      "name": "Ai66 自助秒充",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://ai66.org",
+      "feedUrl": "https://ai66.org/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 6100,
+      "note": "独立站，支持支付宝/微信 20 秒免密码自助秒充 ChatGPT Plus。"
+    },
+    {
+      "id": "getgpt-pro",
+      "name": "GETGPT Pro",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://getgpt.pro",
+      "feedUrl": "https://getgpt.pro/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 9500,
+      "note": "老牌独立代充站，公开 ChatGPT Plus / Pro 100 / Pro 200 结构化报价，支持开票。"
+    },
+    {
+      "id": "payforchat",
+      "name": "PayForChat",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://payforchat.com",
+      "feedUrl": "https://payforchat.com/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 5400,
+      "note": "独立代充站，支持微信/支付宝免密开通 ChatGPT Plus、Pro 100 与 Pro 200。"
+    },
+    {
+      "id": "upclaude",
+      "name": "UpClaude",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://upclaude.com",
+      "feedUrl": "https://upclaude.com/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 4800,
+      "note": "专注中文用户 Claude Pro 免密码代充，支持微信/支付宝并承诺失败原路退款。"
+    },
+    {
+      "id": "claude360",
+      "name": "Claude360",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://claude360.pro",
+      "feedUrl": "https://claude360.pro/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 4200,
+      "note": "Claude 垂直独立站，公开 Claude Pro / Max 成品号与直充结构化报价。"
+    },
+    {
+      "id": "gemini360",
+      "name": "Gemini360",
+      "adapter": "jsonld",
+      "enabled": true,
+      "siteUrl": "https://gemini360.pro",
+      "feedUrl": "https://gemini360.pro/",
+      "defaultFeeRate": 0,
+      "estimatedSales": 4600,
+      "note": "Google AI 垂直独立站，公开 Gemini AI Pro 与 Google AI Ultra 5x / 20x 报价。"
     },
     {
       "id": "demo-openfeed-shop",

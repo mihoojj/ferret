@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-170",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-171",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -103,7 +103,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 694.6,
       "usdtPrice": 103.83,
-      "stock": 12,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "id": "live-ld-gpt-alipay-gemini-ai-ultra-5x-1-0",
+      "id": "live-ld-gpt-alipay-gemini-ai-ultra-5x-1",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "gpt-alipay",
       "merchantName": "GPT·ALI·PAY",
@@ -193,7 +193,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-158",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-159",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -261,7 +261,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-gemini-ai-ultra-5x-160",
+      "id": "live-cat-mengzeshop-16688-gemini-ai-ultra-5x-161",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -295,7 +295,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-162",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-163",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -332,6 +332,149 @@
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-dj-vipai-pro-gemini-ai-ultra-5x-26",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "vipai-pro",
+      "merchantName": "VIPAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://vipai.pro/products/gemini-ultra-5x-ios",
+      "title": "Gemini Ultra 5x 礼品卡 质保订阅",
+      "rawPriceCny": 799,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 815,
+      "usdtPrice": 121.82,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-buygpt-pro-gemini-ai-ultra-5x-8",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/geminiultra",
+      "title": "Gemini Ultra 5x（20TB）一个月订阅",
+      "rawPriceCny": 799,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 815,
+      "usdtPrice": 121.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-payforgpt-gemini-ai-ultra-5x-30",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "payforgpt",
+      "merchantName": "PayForGPT",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://payforgpt.com/products/gemini-ultra-5x-monthly",
+      "title": "Google AI Ultra 5x 月卡（土区 · 质保订阅 ·  可开票）",
+      "rawPriceCny": 849,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 849,
+      "usdtPrice": 126.91,
+      "stock": 158,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-buygpt-pro-gemini-ai-ultra-5x-29",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/geminiultra-us",
+      "title": "Gemini Ultra 5x（20TB）Visa 卡付代充",
+      "rawPriceCny": 899,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 917,
+      "usdtPrice": 137.07,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gemini360-gemini-ai-ultra-5x-1",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "gemini360",
+      "merchantName": "Gemini360",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4600,
+      "merchantUrl": "https://gemini360.pro/products/gemini-ai-ultra",
+      "title": "Google AI Ultra（5x 用量）代充（月付·30天质保）",
+      "rawPriceCny": 928,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 928,
+      "usdtPrice": 138.71,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     },
     {
       "id": "live-bgj-aisourceshop-gemini-ai-ultra-5x-1000075-3",
@@ -374,19 +517,13 @@
     }
   ],
   "officialCny": 668.9,
-  "quotesCount": 10,
-  "inStockCount": 10,
+  "quotesCount": 15,
+  "inStockCount": 13,
   "minLandedCny": 151,
-  "medianLandedCny": 722.9,
+  "medianLandedCny": 761.9,
   "maxLandedCny": 1324,
   "minSafeLandedCny": 693.6,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 45.8,
-      "safeMinCny": 694.4,
-      "medianCny": 702
-    },
     {
       "date": "2026-11-28",
       "minCny": 45.1,
@@ -560,6 +697,12 @@
       "minCny": 151,
       "safeMinCny": 693.6,
       "medianCny": 722.9
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 151,
+      "safeMinCny": 693.6,
+      "medianCny": 761.9
     }
   ]
 }

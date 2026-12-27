@@ -12,6 +12,93 @@
   "billingCycle": "额度包",
   "quotes": [
     {
+      "id": "live-dj-xxxyan-cc-us-apple-id-4",
+      "skuId": "us-apple-id",
+      "merchantId": "xxxyan-cc",
+      "merchantName": "小言 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://xxxyan.cc/products/AppleID(USA%EF%BC%89",
+      "title": "Apple ID(美国）购买",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-xxxyan-cc-us-apple-id-7",
+      "skuId": "us-apple-id",
+      "merchantId": "xxxyan-cc",
+      "merchantName": "小言 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://xxxyan.cc/products/Apple%20ID(%E6%97%A5%E6%9C%AC%EF%BC%89%E8%B4%AD%E4%B9%B0",
+      "title": "Apple ID(日本）购买",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-xxxyan-cc-us-apple-id-26",
+      "skuId": "us-apple-id",
+      "merchantId": "xxxyan-cc",
+      "merchantName": "小言 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://xxxyan.cc/products/AppleID-PHP",
+      "title": "Apple ID(菲律宾）购买",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
       "id": "live-bgj-aisourceshop-us-apple-id-1000018-0",
       "skuId": "us-apple-id",
       "merchantId": "aisourceshop",
@@ -54,22 +141,50 @@
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-dj-vipai-pro-us-apple-id-9",
+      "skuId": "us-apple-id",
+      "merchantId": "vipai-pro",
+      "merchantName": "VIPAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://vipai.pro/products/apple%20id",
+      "title": "美区/港区 Apple ID | 带密保 ｜独享耐用",
+      "rawPriceCny": 29.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 30.5,
+      "usdtPrice": 4.56,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
     }
   ],
   "officialCny": 20.1,
-  "quotesCount": 1,
-  "inStockCount": 1,
-  "minLandedCny": 28.6,
-  "medianLandedCny": 28.6,
-  "maxLandedCny": 28.6,
-  "minSafeLandedCny": 28.6,
+  "quotesCount": 5,
+  "inStockCount": 5,
+  "minLandedCny": 10.2,
+  "medianLandedCny": 10.2,
+  "maxLandedCny": 30.5,
+  "minSafeLandedCny": 10.2,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 28.1,
-      "safeMinCny": 28.3,
-      "medianCny": 28.4
-    },
     {
       "date": "2026-11-28",
       "minCny": 28.3,
@@ -243,6 +358,12 @@
       "minCny": 28.6,
       "safeMinCny": 28.6,
       "medianCny": 28.6
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 10.2,
+      "safeMinCny": 10.2,
+      "medianCny": 10.2
     }
   ]
 }

@@ -13,40 +13,6 @@
   "badge": "热搜",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-cursor-pro-244",
-      "skuId": "cursor-pro",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G18414621",
-      "title": "【不看描述等于不需要售后】【12月24-25号开通】Gr-ok Premium + Cursor Premium 成品号14天质保1天 Gro Premium | Gr.ok Premium | Gork Premium成品号渠道1",
-      "rawPriceCny": 60,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 61.2,
-      "usdtPrice": 9.15,
-      "stock": 18,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "质保1天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
       "id": "live-cat-mengzeshop-liandong-cursor-pro-261",
       "skuId": "cursor-pro",
       "merchantId": "mengzeshop-liandong",
@@ -76,7 +42,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-cursor-pro-227",
+      "id": "live-cat-mengzeshop-16688-cursor-pro-226",
       "skuId": "cursor-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -88,7 +54,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 153,
       "usdtPrice": 22.87,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保订阅",
@@ -133,7 +99,7 @@
       "tags": []
     },
     {
-      "id": "live-cat-mengzeshop-liandong-cursor-pro-211",
+      "id": "live-cat-mengzeshop-liandong-cursor-pro-210",
       "skuId": "cursor-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -162,7 +128,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-cursor-pro-221",
+      "id": "live-cat-mengzeshop-16688-cursor-pro-220",
       "skuId": "cursor-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -199,22 +165,55 @@
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-cursor-pro-223",
+      "skuId": "cursor-pro",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G24668022",
+      "title": "【官方卡冲】美区 Gork Premium 年费会员（含SuperGork＋推.特蓝V+＋Cursor Pro）｜一年订阅，掉订阅质保30天，封号不保",
+      "rawPriceCny": 2246.4,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 2291.3,
+      "usdtPrice": 342.5,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ]
     }
   ],
   "officialCny": 133.8,
   "quotesCount": 6,
   "inStockCount": 6,
-  "minLandedCny": 61.2,
-  "medianLandedCny": 171.4,
-  "maxLandedCny": 622.7,
+  "minLandedCny": 71.1,
+  "medianLandedCny": 229.2,
+  "maxLandedCny": 2291.3,
   "minSafeLandedCny": 153,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 56.8,
-      "safeMinCny": 120.1,
-      "medianCny": 120.1
-    },
     {
       "date": "2026-11-28",
       "minCny": 57.3,
@@ -388,6 +387,12 @@
       "minCny": 61.2,
       "safeMinCny": 153,
       "medianCny": 171.4
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 71.1,
+      "safeMinCny": 153,
+      "medianCny": 229.2
     }
   ]
 }

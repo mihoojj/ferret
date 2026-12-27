@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-grok-super-100-207",
+      "id": "live-cat-mengzeshop-liandong-grok-super-100-206",
       "skuId": "grok-super-100",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-grok-super-100-210",
+      "id": "live-cat-mengzeshop-liandong-grok-super-100-209",
       "skuId": "grok-super-100",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -81,46 +81,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-grok-super-100-200",
-      "skuId": "grok-super-100",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G49195228",
-      "title": "🔥🔥🔥【美区官网直充】 G.rok Super 100美金套餐 一个月 质保30天订阅 （可开票）",
-      "rawPriceCny": 724.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 739.4,
-      "usdtPrice": 110.52,
-      "stock": 8,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-grok-super-100-217",
+      "id": "live-cat-mengzeshop-16688-grok-super-100-216",
       "skuId": "grok-super-100",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -159,7 +120,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-grok-super-100-222",
+      "id": "live-cat-mengzeshop-16688-grok-super-100-221",
       "skuId": "grok-super-100",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -196,22 +157,62 @@
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-grok-super-100-233",
+      "skuId": "grok-super-100",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G31834502",
+      "title": "Gro Super 15x 1个月",
+      "rawPriceCny": 736,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 750.7,
+      "usdtPrice": 112.21,
+      "stock": 17,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-grok-super-100-249",
+      "skuId": "grok-super-100",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/plxh7k",
+      "title": "Gr0k·X·Cursor 三合一订阅 Super 月卡",
+      "rawPriceCny": 770,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 785.4,
+      "usdtPrice": 117.4,
+      "stock": 97,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     }
   ],
   "officialCny": 669,
-  "quotesCount": 5,
-  "inStockCount": 5,
+  "quotesCount": 6,
+  "inStockCount": 6,
   "minLandedCny": 714,
-  "medianLandedCny": 739.4,
-  "maxLandedCny": 740.5,
+  "medianLandedCny": 740.5,
+  "maxLandedCny": 785.4,
   "minSafeLandedCny": 714,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 714.3,
-      "safeMinCny": 716,
-      "medianCny": 740.5
-    },
     {
       "date": "2026-11-28",
       "minCny": 720,
@@ -385,6 +386,12 @@
       "minCny": 714,
       "safeMinCny": 714,
       "medianCny": 739.4
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 714,
+      "safeMinCny": 714,
+      "medianCny": 740.5
     }
   ]
 }

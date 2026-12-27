@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-67",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-69",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-68",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-70",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -59,7 +59,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 65,
       "usdtPrice": 9.72,
-      "stock": 98,
+      "stock": 96,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保订阅·封号不保",
@@ -81,7 +81,46 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-45",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-71",
+      "skuId": "chatgpt-plus-half",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G66310872",
+      "title": "G_PT Plus 月卡｜ 菲区官方半价Plus 卡付自助充值卡密 一个月（仅限半价优惠账号）",
+      "rawPriceCny": 63.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 65.1,
+      "usdtPrice": 9.73,
+      "stock": 82,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "质保订阅·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-48",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -93,7 +132,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 66.2,
       "usdtPrice": 9.9,
-      "stock": 61,
+      "stock": 59,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -154,22 +193,22 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-70",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-9",
       "skuId": "chatgpt-plus-half",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
       "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G80119079",
-      "title": "🔥🔥 【官方直充】Codex【半价Plus】【质保订阅30天】 账号有半价优惠资格才能充！【充值到自己的号】【带官方账单】",
-      "rawPriceCny": 80.4,
+      "merchantUrl": "https://wzyp.cn/item/4gsnyg",
+      "title": "G Plus｜官方帐单 主打稳定 直充半价·独享成品【订阅质保30天】",
+      "rawPriceCny": 82.96,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 82,
-      "usdtPrice": 12.26,
-      "stock": 67,
+      "landedPriceCny": 84.6,
+      "usdtPrice": 12.65,
+      "stock": 6,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
+      "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
@@ -181,32 +220,21 @@
           "tone": "safe"
         },
         {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单",
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ]
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 5,
-  "inStockCount": 5,
+  "quotesCount": 6,
+  "inStockCount": 6,
   "minLandedCny": 63.9,
   "medianLandedCny": 66.2,
-  "maxLandedCny": 82,
+  "maxLandedCny": 84.6,
   "minSafeLandedCny": 63.9,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 66.6,
-      "safeMinCny": 65.9,
-      "medianCny": 67.8
-    },
     {
       "date": "2026-11-28",
       "minCny": 66.7,
@@ -377,6 +405,12 @@
     },
     {
       "date": "2026-12-26",
+      "minCny": 63.9,
+      "safeMinCny": 63.9,
+      "medianCny": 66.2
+    },
+    {
+      "date": "2026-12-27",
       "minCny": 63.9,
       "safeMinCny": 63.9,
       "medianCny": 66.2

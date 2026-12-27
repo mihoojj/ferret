@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import crypto from "node:crypto";
+import { checkDistributedRateLimit } from "@/lib/upstash";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -83,7 +84,13 @@ export async function POST(req: Request) {
 
   const forwarded = req.headers.get("x-forwarded-for") || "";
   const clientIp = forwarded.split(",")[0]?.trim() || "unknown";
-  if (!checkRateLimit(clientIp)) {
+  const distributedAllowed = await checkDistributedRateLimit(
+    `ferret:rl:inbox:${clientIp}`,
+    RATE_MAX_HITS,
+    Math.floor(RATE_WINDOW_MS / 1000),
+  );
+  const allowed = distributedAllowed !== null ? distributedAllowed : checkRateLimit(clientIp);
+  if (!allowed) {
     return NextResponse.json(
       { ok: false, error: "提交过于频繁，请 10 分钟后再试。" },
       { status: 429 },

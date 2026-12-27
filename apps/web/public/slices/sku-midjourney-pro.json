@@ -12,64 +12,37 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "q-mj-1",
-      "merchantId": "m-nord",
-      "merchantName": "北欧慢充所",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9100,
-      "merchantUrl": "https://example.com/nord-mj",
-      "title": "Midjourney Standard 独享直充 · 免交密码 · 满月全保 · 可原号续费",
-      "rawPriceCny": 158,
-      "paymentFeeRate": 0,
-      "stock": 16,
-      "verifiedMinutesAgo": 14,
-      "deliveryType": "card_key",
-      "warrantyLabel": "满月全保",
+      "id": "live-dj-xxxyan-cc-midjourney-pro-30",
       "skuId": "midjourney-pro",
-      "landedPriceCny": 158,
-      "usdtPrice": 23.62,
+      "merchantId": "xxxyan-cc",
+      "merchantName": "小言 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://xxxyan.cc/products/Midjourney-premium",
+      "title": "Midjourney会员代充",
+      "rawPriceCny": 80,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 81.6,
+      "usdtPrice": 12.2,
+      "stock": 20,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
-      "tags": [
-        {
-          "code": "dual_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
-          "code": "renewable",
-          "label": "支持续费",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "dataOrigin": "demo"
+      "dataOrigin": "live",
+      "tags": []
     }
   ],
   "officialCny": 200.7,
   "quotesCount": 1,
   "inStockCount": 1,
-  "minLandedCny": 158,
-  "medianLandedCny": 158,
-  "maxLandedCny": 158,
-  "minSafeLandedCny": 158,
+  "minLandedCny": 81.6,
+  "medianLandedCny": 81.6,
+  "maxLandedCny": 81.6,
+  "minSafeLandedCny": 81.6,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 159.6,
-      "safeMinCny": 159.5,
-      "medianCny": 159.1
-    },
     {
       "date": "2026-11-28",
       "minCny": 157.5,
@@ -243,6 +216,12 @@
       "minCny": 158,
       "safeMinCny": 158,
       "medianCny": 158
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 81.6,
+      "safeMinCny": 81.6,
+      "medianCny": 81.6
     }
   ]
 }

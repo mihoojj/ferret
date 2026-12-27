@@ -12,54 +12,43 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "q-ref-veo3",
-      "merchantId": "m-ferret-ref",
-      "merchantName": "社区参考价",
-      "merchantPlatform": "待认领",
-      "merchantSales": 0,
-      "merchantUrl": "https://github.com/mihoojj/ferret/issues/new?template=merchant-onboarding.yml",
-      "title": "Google Veo3 45K 视频积分独享号 · 自动秒发",
-      "rawPriceCny": 68,
-      "paymentFeeRate": 0,
-      "stock": 10,
-      "verifiedMinutesAgo": 30,
+      "id": "live-bgj-aisourceshop-google-veo3-1000080",
+      "skuId": "google-veo3",
+      "merchantId": "aisourceshop",
+      "merchantName": "AI源头批发站",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 9600,
+      "merchantUrl": "https://aisourceshop.com/item/1000080",
+      "title": "Google Veo3 / Flow AI 45K 视频积分独享号（插件登录 · 保25天）",
+      "rawPriceCny": 58,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 59.2,
+      "usdtPrice": 8.85,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
-      "skuId": "google-veo3",
-      "landedPriceCny": 68,
-      "usdtPrice": 10.16,
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
+      "dataOrigin": "live",
       "tags": [
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
         {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
-      ],
-      "dataOrigin": "demo"
+      ]
     }
   ],
   "officialCny": 133.8,
   "quotesCount": 1,
   "inStockCount": 1,
-  "minLandedCny": 68,
-  "medianLandedCny": 68,
-  "maxLandedCny": 68,
-  "minSafeLandedCny": 68,
+  "minLandedCny": 59.2,
+  "medianLandedCny": 59.2,
+  "maxLandedCny": 59.2,
+  "minSafeLandedCny": 59.2,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 59.9,
-      "safeMinCny": 59.8,
-      "medianCny": 59.7
-    },
     {
       "date": "2026-11-28",
       "minCny": 60.2,
@@ -233,6 +222,12 @@
       "minCny": 68,
       "safeMinCny": 68,
       "medianCny": 68
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 59.2,
+      "safeMinCny": 59.2,
+      "medianCny": 59.2
     }
   ]
 }

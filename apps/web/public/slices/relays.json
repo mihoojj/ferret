@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:22:50.729Z",
+  "generatedAt": "2026-12-27T05:52:46.101Z",
   "items": [
     {
       "id": "wishtoapp-api",
@@ -11,8 +11,8 @@
       "gptCnyPerUsd": 0.05,
       "claudeCnyPerUsd": 0.18,
       "geminiCnyPerUsd": 0.23,
-      "ttftMs": 603,
-      "uptime24h": 75,
+      "ttftMs": 960,
+      "uptime24h": 80,
       "models": [
         "o3 / Codex",
         "GPT-6 / 5.x",
@@ -50,7 +50,7 @@
       "gptCnyPerUsd": 0.05,
       "claudeCnyPerUsd": 0.06,
       "geminiCnyPerUsd": 0.05,
-      "ttftMs": 868,
+      "ttftMs": 798,
       "uptime24h": 100,
       "models": [
         "o3 / Codex",
@@ -89,8 +89,8 @@
       "gptCnyPerUsd": 0.06,
       "claudeCnyPerUsd": 0.15,
       "geminiCnyPerUsd": 0.7,
-      "ttftMs": 838,
-      "uptime24h": 75,
+      "ttftMs": 976,
+      "uptime24h": 80,
       "models": [
         "GPT-6 / 5.x",
         "DeepSeek V4 / R1",
@@ -127,9 +127,9 @@
       "cnyPerOfficialUsd": 0.2,
       "officialRatioLabel": "0.03x 官方",
       "gptCnyPerUsd": 0.2,
-      "geminiCnyPerUsd": 1.38,
-      "ttftMs": 796,
-      "uptime24h": 75,
+      "geminiCnyPerUsd": 1.33,
+      "ttftMs": 1048,
+      "uptime24h": 80,
       "models": [
         "DeepSeek V4 / R1",
         "Gemini 3 / 4",
@@ -168,15 +168,15 @@
       "gptCnyPerUsd": 0.2,
       "claudeCnyPerUsd": 0.9,
       "geminiCnyPerUsd": 1,
-      "ttftMs": 563,
+      "ttftMs": 974,
       "uptime24h": 100,
       "models": [
+        "Claude Opus",
         "DeepSeek V4 / R1",
-        "GPT-6 / 5.x",
-        "Gemini 3 / 4",
-        "Kimi / GLM",
         "Claude Sonnet",
-        "Grok"
+        "Gemini 3 / 4",
+        "Grok",
+        "Kimi / GLM"
       ],
       "paymentMethods": [
         "支付宝"
@@ -207,15 +207,15 @@
       "gptCnyPerUsd": 0.12,
       "claudeCnyPerUsd": 0.14,
       "geminiCnyPerUsd": 0.84,
-      "ttftMs": 639,
+      "ttftMs": 974,
       "uptime24h": 100,
       "models": [
-        "Gemini 3 / 4",
-        "Claude Opus",
-        "GPT-6 / 5.x",
+        "Kimi / GLM",
         "Claude Sonnet",
-        "o3 / Codex",
-        "DeepSeek V4 / R1"
+        "DeepSeek V4 / R1",
+        "Gemini 3 / 4",
+        "GPT-6 / 5.x",
+        "Claude Opus"
       ],
       "paymentMethods": [
         "支付宝",
@@ -246,12 +246,12 @@
       "officialRatioLabel": "0.09x 官方",
       "gptCnyPerUsd": 0.04,
       "geminiCnyPerUsd": 0.8,
-      "ttftMs": 1233,
+      "ttftMs": 1887,
       "uptime24h": 100,
       "models": [
         "GPT-6 / 5.x",
-        "Gemini 3 / 4",
-        "DeepSeek V4 / R1"
+        "DeepSeek V4 / R1",
+        "Gemini 3 / 4"
       ],
       "paymentMethods": [
         "支付宝"
@@ -280,16 +280,14 @@
       "cnyPerOfficialUsd": 0.8,
       "officialRatioLabel": "0.12x 官方",
       "claudeCnyPerUsd": 1.4,
-      "geminiCnyPerUsd": 0.8,
-      "ttftMs": 1267,
+      "ttftMs": 1172,
       "uptime24h": 100,
       "models": [
         "Grok",
-        "DeepSeek V4 / R1",
-        "Kimi / GLM",
-        "Gemini 3 / 4",
         "Claude Sonnet",
-        "Claude Opus"
+        "Claude Opus",
+        "Kimi / GLM",
+        "DeepSeek V4 / R1"
       ],
       "paymentMethods": [
         "支付宝",
@@ -321,15 +319,15 @@
       "gptCnyPerUsd": 0.06,
       "claudeCnyPerUsd": 0.06,
       "geminiCnyPerUsd": 0.55,
-      "ttftMs": 1127,
+      "ttftMs": 1621,
       "uptime24h": 100,
       "models": [
-        "Grok",
-        "Claude Opus",
-        "GPT-6 / 5.x",
-        "Kimi / GLM",
         "Gemini 3 / 4",
-        "Claude Sonnet"
+        "DeepSeek V4 / R1",
+        "Claude Opus",
+        "Claude Sonnet",
+        "o3 / Codex",
+        "Grok"
       ],
       "paymentMethods": [
         "支付宝",
@@ -361,14 +359,14 @@
       "gptCnyPerUsd": 0.15,
       "claudeCnyPerUsd": 1,
       "geminiCnyPerUsd": 1,
-      "ttftMs": 655,
+      "ttftMs": 1015,
       "uptime24h": 100,
       "models": [
+        "o3 / Codex",
         "GPT-6 / 5.x",
+        "Gemini 3 / 4",
         "Claude Opus",
         "DeepSeek V4 / R1",
-        "Claude Sonnet",
-        "Gemini 3 / 4",
         "Kimi / GLM"
       ],
       "paymentMethods": [

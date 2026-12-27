@@ -12,6 +12,7 @@ import {
 } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
 import { SkuDecisionDeck } from "./SkuDecisionDeck";
+import { buildOutboundUrl } from "@/lib/outbound";
 
 interface QuoteTableProps {
   sku: SkuItem;
@@ -541,7 +542,12 @@ export function QuoteTable({
                     </button>
 
                     <a
-                      href={q.merchantUrl}
+                      href={buildOutboundUrl({
+                        type: "quote",
+                        id: q.merchantId,
+                        skuId: sku.id,
+                        url: q.merchantUrl,
+                      })}
                       target="_blank"
                       rel="noreferrer noopener"
                       className="inline-flex h-8 items-center gap-1 rounded-[7px] border px-3 text-[12.5px] font-medium whitespace-nowrap transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"

@@ -143,8 +143,8 @@ export function matchSubscriptionSku(
     if (/免费|白号|普通号|普号/.test(title) && (price === 0 || price < 40)) {
       return "claude-free-account";
     }
-    if (/20x|max\s*200/i.test(text)) return "claude-max-20x";
-    if (/max|5x|100\s*(刀|\$)/i.test(text)) return "claude-max-5x";
+    if (/20x|max\s*200/i.test(text) && (price === 0 || price >= 700)) return "claude-max-20x";
+    if (/max|5x|100\s*(刀|\$)/i.test(text) && (price === 0 || price >= 350)) return "claude-max-5x";
     if (/team/i.test(text)) return "claude-team";
     if (isAccount) return "claude-pro-account";
     return "claude-pro";
@@ -153,7 +153,7 @@ export function matchSubscriptionSku(
   // ── Google Gemini / Antigravity ────────────────────────────────────
   if (brand === "gemini" || /gemini|antigravity|反重力|google\s*(one|ai)/i.test(text)) {
     if (/ultra.*(家庭组|拼车|车位)/i.test(title)) return "gemini-ultra-family";
-    if (/ultra\s*5x|5x\s*ultra/i.test(text)) return "gemini-ai-ultra-5x";
+    if (/ultra.*5x|5x.*ultra/i.test(text)) return "gemini-ai-ultra-5x";
     if (/ultra|20x|30tb/i.test(text)) return "gemini-ai-ultra";
     if (/家庭组|拼车|车位|5人组/i.test(text)) return "gemini-ai-pro-family";
     if (/反重力|antigravity/i.test(text) && !/不包反重力|无反重力/.test(title)) {
@@ -182,9 +182,18 @@ export function matchSubscriptionSku(
     if (/codex.*(额度|积分|250|500|1000|2000|2500)|额度.*codex/i.test(title)) {
       return "codex-credits";
     }
-    if (/pro\s*50x|500\s*(刀|usd|\$)/i.test(text)) return "chatgpt-pro-500";
-    if (/pro\s*5x|100\s*(刀|usd|\$)|pro\s*100/i.test(text)) return "chatgpt-pro-100";
-    if (/pro\s*20x|200\s*(刀|usd|\$)|pro\s*200|\bpro\b/i.test(text) && !/plus/i.test(plan)) {
+    if (/pro\s*50x|500\s*(刀|usd|\$)/i.test(text) && (price === 0 || price >= 1800)) {
+      return "chatgpt-pro-500";
+    }
+    if (/pro\s*5x|100\s*(刀|usd|\$)|pro\s*100/i.test(text) && (price === 0 || price >= 380)) {
+      return "chatgpt-pro-100";
+    }
+    if (
+      (/pro\s*20x|200\s*(刀|usd|\$)|pro\s*200|\bpro\b/i.test(text)) &&
+      !/plus/i.test(title) &&
+      !/plus/i.test(plan) &&
+      (price === 0 || price >= 750)
+    ) {
       return "chatgpt-pro";
     }
     if (/team|business|企业席位|工作区/i.test(text)) {

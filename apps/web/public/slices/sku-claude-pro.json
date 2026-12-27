@@ -14,7 +14,7 @@
   "badge": "推荐",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-claude-pro-408",
+      "id": "live-cat-mengzeshop-16688-claude-pro-409",
       "skuId": "claude-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 19.9,
       "usdtPrice": 2.97,
-      "stock": 13,
+      "stock": 30,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保6小时",
@@ -46,6 +46,58 @@
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-dj-beibei-shop-claude-pro-c4dbc4cab366c488100c29116",
+      "skuId": "claude-pro",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/claude-portal-assistance",
+      "title": "Claude 门户验证服务",
+      "rawPriceCny": 100,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 102,
+      "usdtPrice": 15.25,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-vipai-pro-claude-pro-16",
+      "skuId": "claude-pro",
+      "merchantId": "vipai-pro",
+      "merchantName": "VIPAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://vipai.pro/products/Claude-100",
+      "title": "Claude API 满血中转 100美元额度",
+      "rawPriceCny": 120,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 122.4,
+      "usdtPrice": 18.3,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     },
     {
       "id": "live-bgj-aisourceshop-claude-pro-1000082",
@@ -138,7 +190,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 171.7,
       "usdtPrice": 25.67,
-      "stock": 2,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保订阅·封号不保",
@@ -165,7 +217,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-claude-pro-125",
+      "id": "live-cat-mengzeshop-16688-claude-pro-123",
       "skuId": "claude-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -192,6 +244,29 @@
           "tone": "safe"
         }
       ]
+    },
+    {
+      "id": "live-ld-upclaude-claude-pro-0",
+      "skuId": "claude-pro",
+      "merchantId": "upclaude",
+      "merchantName": "UpClaude",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4800,
+      "merchantUrl": "https://upclaude.com/purchase",
+      "title": "Claude Pro 充值服务",
+      "rawPriceCny": 189,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 189,
+      "usdtPrice": 28.25,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     },
     {
       "id": "live-dj-opengate-shop-claude-pro-93",
@@ -224,19 +299,13 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 6,
-  "inStockCount": 6,
+  "quotesCount": 9,
+  "inStockCount": 9,
   "minLandedCny": 19.9,
-  "medianLandedCny": 171.7,
+  "medianLandedCny": 158.1,
   "maxLandedCny": 273.4,
-  "minSafeLandedCny": 131.6,
+  "minSafeLandedCny": 122.4,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 94.3,
-      "safeMinCny": 136.5,
-      "medianCny": 135.7
-    },
     {
       "date": "2026-11-28",
       "minCny": 95.2,
@@ -410,6 +479,12 @@
       "minCny": 19.9,
       "safeMinCny": 131.6,
       "medianCny": 171.7
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 19.9,
+      "safeMinCny": 122.4,
+      "medianCny": 158.1
     }
   ]
 }

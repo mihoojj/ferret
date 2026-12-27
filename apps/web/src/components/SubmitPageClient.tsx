@@ -2,13 +2,11 @@
 
 import {
   AlertCircle,
-  ArrowLeft,
   ArrowUpRight,
   Check,
   CheckCircle2,
   ChevronDown,
   Copy,
-  Github,
   Handshake,
   Loader2,
   Send,
@@ -19,6 +17,7 @@ import {
 import { useState } from "react";
 import { SiteFooter } from "./SiteFooter";
 import { FeedbackWidget } from "./FeedbackWidget";
+import { SubpageHeader } from "./SubpageHeader";
 
 type PageTab = "submit" | "business";
 type MerchantKind = "shop" | "relay";
@@ -265,54 +264,7 @@ export function SubmitPageClient({ initialTab = "submit" }: { initialTab?: PageT
 
   return (
     <div className="min-h-screen" style={{ backgroundColor: "var(--bg-canvas)" }}>
-      {/* Clean Dedicated Top Bar */}
-      <header
-        className="sticky top-0 z-30 h-14 border-b backdrop-blur-md"
-        style={{
-          borderColor: "var(--border-subtle)",
-          backgroundColor: "var(--header-bg)",
-        }}
-      >
-        <div className="mx-auto flex h-full max-w-[1160px] items-center justify-between gap-4 px-4 sm:px-6">
-          <div className="flex items-center gap-3">
-            <a href="/" className="flex items-center gap-2">
-              <img
-                src="/logo.jpg"
-                alt="雪貂 Ferret"
-                width={26}
-                height={26}
-                className="h-[26px] w-[26px] rounded-[6px] object-cover ring-1 ring-white/10"
-              />
-              <span className="text-[15px] font-semibold text-[var(--ink-primary)]">
-                雪貂 <span className="font-normal text-[var(--ink-muted)]">Ferret</span>
-              </span>
-            </a>
-            <span className="text-[var(--ink-muted)] opacity-40">/</span>
-            <span className="text-xs font-medium text-[var(--ink-secondary)]">收录与商务合作</span>
-          </div>
-
-          <div className="flex items-center gap-2">
-            <a
-              href="/"
-              className="inline-flex h-8 items-center gap-1.5 rounded-[7px] border px-3 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
-              style={{ borderColor: "var(--border-subtle)" }}
-            >
-              <ArrowLeft className="h-3.5 w-3.5" />
-              <span>返回比价首页</span>
-            </a>
-            <a
-              href="https://github.com/mihoojj/ferret"
-              target="_blank"
-              rel="noreferrer noopener"
-              className="hidden h-8 items-center gap-1.5 rounded-[7px] border px-3 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] sm:inline-flex"
-              style={{ borderColor: "var(--border-subtle)" }}
-            >
-              <Github className="h-3.5 w-3.5" />
-              <span>GitHub</span>
-            </a>
-          </div>
-        </div>
-      </header>
+      <SubpageHeader activePath="/submit" />
 
       <main className="mx-auto max-w-[1160px] px-4 py-8 sm:px-6 sm:py-10">
         {/* Hidden Honeypot */}

@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-ld-gpt-alipay-gemini-ai-ultra-2-0",
+      "id": "live-ld-gpt-alipay-gemini-ai-ultra-2",
       "skuId": "gemini-ai-ultra",
       "merchantId": "gpt-alipay",
       "merchantName": "GPT·ALI·PAY",
@@ -81,6 +81,63 @@
       ]
     },
     {
+      "id": "live-dj-beibei-shop-gemini-ai-ultra-cb30ff82595864c689c5a203a",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/gemini-ultra-20x-ios",
+      "title": "Gemini Ultra 20X 月卡｜iOS 官方正规充值｜【质保订阅】",
+      "rawPriceCny": 1390,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1417.8,
+      "usdtPrice": 211.93,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-buygpt-pro-gemini-ai-ultra-23",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/geminiultra20x",
+      "title": "Gemini Ultra 20x（30TB）一个月订阅",
+      "rawPriceCny": 1399,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1427,
+      "usdtPrice": 213.3,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
       "id": "live-cat-mengzeshop-16688-gemini-ai-ultra-190",
       "skuId": "gemini-ai-ultra",
       "merchantId": "mengzeshop-16688",
@@ -110,7 +167,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-157",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-158",
       "skuId": "gemini-ai-ultra",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -149,7 +206,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-161",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-162",
       "skuId": "gemini-ai-ultra",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -188,7 +245,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-165",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-166",
       "skuId": "gemini-ai-ultra",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -288,22 +345,136 @@
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-dj-payforgpt-gemini-ai-ultra-31",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "payforgpt",
+      "merchantName": "PayForGPT",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://payforgpt.com/products/gemini-ultra-20x-monthly",
+      "title": "Google AI Ultra 20x 月卡（土区 · 质保订阅 ·   可开票）",
+      "rawPriceCny": 1599,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1599,
+      "usdtPrice": 239.01,
+      "stock": 72,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-vipai-pro-gemini-ai-ultra-27",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "vipai-pro",
+      "merchantName": "VIPAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://vipai.pro/products/gemini-ultra-20x-ios",
+      "title": "Gemini Ultra 20x 礼品卡 质保订阅",
+      "rawPriceCny": 1599,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1631,
+      "usdtPrice": 243.8,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-buygpt-pro-gemini-ai-ultra-30",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/geminiultra20x-us",
+      "title": "Gemini Ultra 20x（30TB）Visa 卡付代充",
+      "rawPriceCny": 1599,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1631,
+      "usdtPrice": 243.8,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gemini360-gemini-ai-ultra-2",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "gemini360",
+      "merchantName": "Gemini360",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4600,
+      "merchantUrl": "https://gemini360.pro/products/gemini-ai-ultra",
+      "title": "Google AI Ultra（20x 用量）成品（月付·30天质保·只保首登和订阅）",
+      "rawPriceCny": 1699,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1699,
+      "usdtPrice": 253.96,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     }
   ],
   "officialCny": 1672.4,
-  "quotesCount": 8,
-  "inStockCount": 8,
+  "quotesCount": 14,
+  "inStockCount": 12,
   "minLandedCny": 1398,
-  "medianLandedCny": 1499.4,
-  "maxLandedCny": 1522.9,
+  "medianLandedCny": 1511.6,
+  "maxLandedCny": 1699,
   "minSafeLandedCny": 1398,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 989.8,
-      "safeMinCny": 992.2,
-      "medianCny": 991
-    },
     {
       "date": "2026-11-28",
       "minCny": 984.9,
@@ -477,6 +648,12 @@
       "minCny": 1398,
       "safeMinCny": 1398,
       "medianCny": 1499.4
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 1398,
+      "safeMinCny": 1398,
+      "medianCny": 1511.6
     }
   ]
 }

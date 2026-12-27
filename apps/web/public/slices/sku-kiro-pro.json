@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 103.4,
       "usdtPrice": 15.46,
-      "stock": 13,
+      "stock": 12,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保首登(30分钟)",
@@ -95,12 +95,6 @@
   "maxLandedCny": 269.3,
   "minSafeLandedCny": 202,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 101.3,
-      "safeMinCny": 199.6,
-      "medianCny": 200
-    },
     {
       "date": "2026-11-28",
       "minCny": 101.6,
@@ -271,6 +265,12 @@
     },
     {
       "date": "2026-12-26",
+      "minCny": 103.4,
+      "safeMinCny": 202,
+      "medianCny": 202
+    },
+    {
+      "date": "2026-12-27",
       "minCny": 103.4,
       "safeMinCny": 202,
       "medianCny": 202

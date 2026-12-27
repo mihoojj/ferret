@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-gemini-ai-pro-355",
+      "id": "live-cat-mengzeshop-16688-gemini-ai-pro-356",
       "skuId": "gemini-ai-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -57,7 +57,46 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-163",
+      "id": "live-ld-gpt-alipay-gemini-ai-pro-0",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/gemini-pro?sku=60",
+      "title": "Google AI Pro Gemini Pro 月卡充值 新号专享 · Gemini Pro（5TB）本人号月卡、年卡及独享成品号。新号专享月卡仅限符合条件的新 Goo",
+      "rawPriceCny": 87,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 87,
+      "usdtPrice": 13,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-164",
       "skuId": "gemini-ai-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -91,7 +130,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-164",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-165",
       "skuId": "gemini-ai-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -103,7 +142,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 120,
       "usdtPrice": 17.94,
-      "stock": 4,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -171,7 +210,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 124.5,
       "usdtPrice": 18.61,
-      "stock": 30,
+      "stock": 28,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -193,7 +232,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-154",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-155",
       "skuId": "gemini-ai-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -274,22 +313,124 @@
           "tone": "neutral"
         }
       ]
+    },
+    {
+      "id": "live-dj-buygpt-pro-gemini-ai-pro-28",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/geminipro",
+      "title": "Gemini Pro 一个月订阅",
+      "rawPriceCny": 159,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 162.2,
+      "usdtPrice": 24.25,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-payforgpt-gemini-ai-pro-29",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "payforgpt",
+      "merchantName": "PayForGPT",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://payforgpt.com/products/gemini-pro-monthly",
+      "title": "Gemini Pro 月卡（土区 · 质保订阅 ·   可开票）",
+      "rawPriceCny": 179,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 179,
+      "usdtPrice": 26.76,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-gemini360-gemini-ai-pro-0",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "gemini360",
+      "merchantName": "Gemini360",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4600,
+      "merchantUrl": "https://gemini360.pro/products/gemini-ai-pro",
+      "title": "Gemini AI Pro 代冲（月付·有质保）",
+      "rawPriceCny": 218,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 218,
+      "usdtPrice": 32.59,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-buygpt-pro-gemini-ai-pro-9",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/geminipro5tb1y",
+      "title": "Gemini Pro 5TB 一年订阅",
+      "rawPriceCny": 1699,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1733,
+      "usdtPrice": 259.04,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
     }
   ],
   "officialCny": 133.7,
-  "quotesCount": 7,
-  "inStockCount": 7,
+  "quotesCount": 12,
+  "inStockCount": 11,
   "minLandedCny": 29.2,
-  "medianLandedCny": 124.4,
-  "maxLandedCny": 141.8,
+  "medianLandedCny": 139.4,
+  "maxLandedCny": 1733,
   "minSafeLandedCny": 120,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 28.6,
-      "safeMinCny": 54.2,
-      "medianCny": 54.1
-    },
     {
       "date": "2026-11-28",
       "minCny": 28.5,
@@ -463,6 +604,12 @@
       "minCny": 29.2,
       "safeMinCny": 120,
       "medianCny": 124.4
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 29.2,
+      "safeMinCny": 120,
+      "medianCny": 139.4
     }
   ]
 }

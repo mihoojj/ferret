@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-supergrok-246",
+      "id": "live-cat-mengzeshop-liandong-supergrok-245",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-supergrok-249",
+      "id": "live-cat-mengzeshop-16688-supergrok-248",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -59,7 +59,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 62.2,
       "usdtPrice": 9.3,
-      "stock": 8,
+      "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "仅保首登",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-supergrok-201",
+      "id": "live-cat-mengzeshop-liandong-supergrok-200",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-supergrok-220",
+      "id": "live-cat-mengzeshop-16688-supergrok-219",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -127,7 +127,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 225.4,
       "usdtPrice": 33.69,
-      "stock": 150,
+      "stock": 148,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-supergrok-215",
+      "id": "live-cat-mengzeshop-16688-supergrok-214",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -193,7 +193,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-supergrok-229",
+      "id": "live-cat-mengzeshop-liandong-supergrok-228",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -230,12 +230,6 @@
   "maxLandedCny": 228.5,
   "minSafeLandedCny": 170.3,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 168.5,
-      "safeMinCny": 169.3,
-      "medianCny": 178
-    },
     {
       "date": "2026-11-28",
       "minCny": 167.2,
@@ -406,6 +400,12 @@
     },
     {
       "date": "2026-12-26",
+      "minCny": 62.2,
+      "safeMinCny": 170.3,
+      "medianCny": 225.4
+    },
+    {
+      "date": "2026-12-27",
       "minCny": 62.2,
       "safeMinCny": 170.3,
       "medianCny": 225.4

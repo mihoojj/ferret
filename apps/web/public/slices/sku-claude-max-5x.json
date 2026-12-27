@@ -121,7 +121,7 @@
       ]
     },
     {
-      "id": "live-ld-gpt-alipay-claude-max-5x-9-0",
+      "id": "live-ld-gpt-alipay-claude-max-5x-9",
       "skuId": "claude-max-5x",
       "merchantId": "gpt-alipay",
       "merchantName": "GPT·ALI·PAY",
@@ -211,22 +211,113 @@
           "tone": "safe"
         }
       ]
+    },
+    {
+      "id": "live-dj-buygpt-pro-claude-max-5x-25",
+      "skuId": "claude-max-5x",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/claudemaxaccount",
+      "title": "Claude Max 成品号（原 Max 5x）",
+      "rawPriceCny": 1599,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1631,
+      "usdtPrice": 243.8,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-payforgpt-claude-max-5x-36",
+      "skuId": "claude-max-5x",
+      "merchantId": "payforgpt",
+      "merchantName": "PayForGPT",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://payforgpt.com/products/claude-max-monthly",
+      "title": "Claude Max 成品号月卡（实卡/iOS · 免K/过K · 可开票）",
+      "rawPriceCny": 1799,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1799,
+      "usdtPrice": 268.91,
+      "stock": 30,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-ld-claude360-claude-max-5x-2",
+      "skuId": "claude-max-5x",
+      "merchantId": "claude360",
+      "merchantName": "Claude360",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4200,
+      "merchantUrl": "https://claude360.pro/products/claude-max",
+      "title": "Claude Max（原 Max 5x） 成品号（精选老美手搓·月付·有质保·只保订阅·需提前预定）",
+      "rawPriceCny": 1899,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 1899,
+      "usdtPrice": 283.86,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
     }
   ],
   "officialCny": 669,
-  "quotesCount": 6,
-  "inStockCount": 6,
+  "quotesCount": 9,
+  "inStockCount": 8,
   "minLandedCny": 375.4,
-  "medianLandedCny": 920,
-  "maxLandedCny": 1056.7,
+  "medianLandedCny": 1004.7,
+  "maxLandedCny": 1899,
   "minSafeLandedCny": 773.2,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 684.5,
-      "safeMinCny": 680.1,
-      "medianCny": 700.7
-    },
     {
       "date": "2026-11-28",
       "minCny": 676.9,
@@ -400,6 +491,12 @@
       "minCny": 375.4,
       "safeMinCny": 773.2,
       "medianCny": 920
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 375.4,
+      "safeMinCny": 773.2,
+      "medianCny": 1004.7
     }
   ]
 }

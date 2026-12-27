@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0,
       "usdtPrice": 0,
-      "stock": 22,
+      "stock": 4350,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保2天",
@@ -53,15 +53,20 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 2195,
+      "stock": 1999,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -82,18 +87,24 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 1800,
+      "stock": 1440,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保7天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-388",
+      "id": "live-cat-mengzeshop-16688-overseas-email-390",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -105,18 +116,24 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 977,
+      "stock": 976,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-389",
+      "id": "live-cat-mengzeshop-16688-overseas-email-391",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -128,18 +145,24 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 1009,
+      "stock": 1007,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-overseas-email-247",
+      "id": "live-cat-mengzeshop-liandong-overseas-email-246",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -157,9 +180,153 @@
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-xxxyan-cc-overseas-email-27",
+      "skuId": "overseas-email",
+      "merchantId": "xxxyan-cc",
+      "merchantName": "小言 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://xxxyan.cc/products/Gmail-account-2022-2025old",
+      "title": "Gmail(随机) 22年-25年",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
+      "stock": 93,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": []
+    },
+    {
+      "id": "live-dj-xxxyan-cc-overseas-email-1",
+      "skuId": "overseas-email",
+      "merchantId": "xxxyan-cc",
+      "merchantName": "小言 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://xxxyan.cc/products/Google-account",
+      "title": "Gmail(随机)一年以上",
+      "rawPriceCny": 12,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 12.2,
+      "usdtPrice": 1.82,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": []
+    },
+    {
+      "id": "live-dj-xxxyan-cc-overseas-email-20",
+      "skuId": "overseas-email",
+      "merchantId": "xxxyan-cc",
+      "merchantName": "小言 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://xxxyan.cc/products/Old-Gmail-Account-Usa",
+      "title": "Gmail(美国）2FA一年以上",
+      "rawPriceCny": 18,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 18.4,
+      "usdtPrice": 2.75,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-ka8-ai-overseas-email-28",
+      "skuId": "overseas-email",
+      "merchantId": "ka8-ai",
+      "merchantName": "卡吧 AI 严选",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://s.ka8.ai/products/gmail-account",
+      "title": "Gmail 谷歌邮箱｜随机区成品号｜不包登陆其他",
+      "rawPriceCny": 19.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 20.3,
+      "usdtPrice": 3.03,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-dj-npcdan-store-overseas-email-28",
+      "skuId": "overseas-email",
+      "merchantId": "npcdan-store",
+      "merchantName": "NPC蛋蛋卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5800,
+      "merchantUrl": "https://npcdan.store/products/gmail-account",
+      "title": "Gmail 谷歌邮箱｜随机区成品号｜不包登陆其他",
+      "rawPriceCny": 20,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 20.4,
+      "usdtPrice": 3.05,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
     },
     {
       "id": "live-dj-opengate-shop-overseas-email-39",
@@ -174,7 +341,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 22.2,
       "usdtPrice": 3.32,
-      "stock": 126,
+      "stock": 109,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -213,7 +380,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 23.3,
       "usdtPrice": 3.48,
-      "stock": 38,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
@@ -252,7 +419,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 24.3,
       "usdtPrice": 3.63,
-      "stock": 2,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -275,19 +442,13 @@
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 9,
-  "inStockCount": 9,
+  "quotesCount": 14,
+  "inStockCount": 14,
   "minLandedCny": 0,
-  "medianLandedCny": 0.1,
+  "medianLandedCny": 12.2,
   "maxLandedCny": 24.3,
-  "minSafeLandedCny": 0.1,
+  "minSafeLandedCny": 10.2,
   "priceHistory30d": [
-    {
-      "date": "2026-11-27",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
     {
       "date": "2026-11-28",
       "minCny": 1,
@@ -461,6 +622,12 @@
       "minCny": 0,
       "safeMinCny": 0.1,
       "medianCny": 0.1
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 0,
+      "safeMinCny": 10.2,
+      "medianCny": 12.2
     }
   ]
 }

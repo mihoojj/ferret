@@ -12,6 +12,20 @@ import { matchSubscriptionSku } from "./bigejia.js";
 
 const SKU_MAP = new Map(SKUS.map((s) => [s.id, s]));
 
+interface JsonLdOffer {
+  "@type"?: string | string[];
+  name?: string;
+  description?: string;
+  price?: number | string;
+  lowPrice?: number | string;
+  priceCurrency?: string;
+  availability?: string;
+  url?: string;
+  itemOffered?: { name?: string; description?: string; url?: string };
+  offers?: JsonLdOffer | JsonLdOffer[];
+  itemListElement?: Array<{ item?: JsonLdOffer } | JsonLdOffer>;
+}
+
 interface JsonLdNode {
   "@type"?: string | string[];
   "@graph"?: JsonLdNode[];
@@ -19,44 +33,103 @@ interface JsonLdNode {
   description?: string;
   url?: string;
   offers?: JsonLdOffer | JsonLdOffer[];
-  itemListElement?: Array<{ item?: JsonLdNode } | JsonLdNode>;
+  hasOfferCatalog?: JsonLdNode | JsonLdNode[];
+  itemListElement?: Array<{ item?: JsonLdNode | JsonLdOffer } | JsonLdNode | JsonLdOffer>;
 }
 
-interface JsonLdOffer {
-  "@type"?: string;
-  name?: string;
-  price?: number | string;
-  lowPrice?: number | string;
-  priceCurrency?: string;
-  availability?: string;
-  url?: string;
+interface ExtractedOffer {
+  name: string;
+  description: string;
+  price: number;
+  currency: string;
+  availability: string;
+  url: string;
 }
 
-function collectProducts(node: unknown, out: JsonLdNode[]): void {
+function flattenOffers(
+  raw: unknown,
+  parentName: string,
+  parentDesc: string,
+  parentUrl: string,
+  out: ExtractedOffer[],
+): void {
+  if (!raw) return;
+  if (Array.isArray(raw)) {
+    for (const item of raw) flattenOffers(item, parentName, parentDesc, parentUrl, out);
+    return;
+  }
+  if (typeof raw !== "object") return;
+  const obj = raw as JsonLdOffer & { item?: JsonLdOffer };
+  if (obj.item && typeof obj.item === "object") {
+    flattenOffers(obj.item, parentName, parentDesc, parentUrl, out);
+    return;
+  }
+
+  const nextName = String(obj.itemOffered?.name || obj.name || parentName || "").trim();
+  const nextDesc = String(obj.itemOffered?.description || obj.description || parentDesc || "").trim();
+  const nextUrl = String(obj.url || obj.itemOffered?.url || parentUrl || "").trim();
+
+  if (Array.isArray(obj.itemListElement) && obj.itemListElement.length > 0) {
+    flattenOffers(obj.itemListElement, nextName, nextDesc, nextUrl, out);
+  }
+  if (obj.offers) {
+    flattenOffers(obj.offers, nextName, nextDesc, nextUrl, out);
+  }
+
+  const rawPrice = Number(obj.price ?? obj.lowPrice ?? 0);
+  if (Number.isFinite(rawPrice) && rawPrice > 0 && nextName) {
+    out.push({
+      name: nextName,
+      description: nextDesc,
+      price: rawPrice,
+      currency: String(obj.priceCurrency || "CNY").toUpperCase(),
+      availability: String(obj.availability || ""),
+      url: nextUrl,
+    });
+  }
+}
+
+function collectNodeOffers(node: unknown, out: ExtractedOffer[]): void {
   if (!node) return;
   if (Array.isArray(node)) {
-    for (const item of node) collectProducts(item, out);
+    for (const item of node) collectNodeOffers(item, out);
     return;
   }
   if (typeof node !== "object") return;
   const obj = node as JsonLdNode;
   const types = Array.isArray(obj["@type"]) ? obj["@type"] : obj["@type"] ? [obj["@type"]] : [];
-  if (types.some((t) => /Product|OfferCatalog|SoftwareApplication/i.test(String(t))) && obj.offers) {
-    out.push(obj);
+  const isCatalogHost = types.some((t) =>
+    /Product|OfferCatalog|SoftwareApplication|Service|Offer/i.test(String(t)),
+  );
+  const pName = String(obj.name || "").trim();
+  const pDesc = String(obj.description || "").trim();
+  const pUrl = String(obj.url || "").trim();
+
+  if (isCatalogHost) {
+    if (obj.offers) flattenOffers(obj.offers, pName, pDesc, pUrl, out);
+    if (obj.hasOfferCatalog) flattenOffers(obj.hasOfferCatalog, pName, pDesc, pUrl, out);
+    if (types.some((t) => /^Offer$/i.test(String(t)))) {
+      flattenOffers(obj, pName, pDesc, pUrl, out);
+    }
   }
+
   if (Array.isArray(obj["@graph"])) {
-    collectProducts(obj["@graph"], out);
+    collectNodeOffers(obj["@graph"], out);
   }
   if (Array.isArray(obj.itemListElement)) {
     for (const el of obj.itemListElement) {
-      collectProducts("item" in el ? el.item : el, out);
+      if (el && typeof el === "object" && "item" in el && el.item) {
+        collectNodeOffers(el.item, out);
+      } else {
+        collectNodeOffers(el, out);
+      }
     }
   }
 }
 
 /**
- * Clean Schema.org JSON-LD Product/Offer adapter for independent shops
- * (e.g. oachong.com, gpt-alipay.com) that publish open structured data for search & price bots.
+ * Clean Schema.org JSON-LD Product / Service / OfferCatalog adapter for independent shops
+ * that publish open structured data for search engines and price comparison bots.
  */
 export async function fetchJsonLdQuotes(
   entry: MerchantRegistryEntry,
@@ -90,83 +163,96 @@ export async function fetchJsonLdQuotes(
       ...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi),
     ];
 
-    const products: JsonLdNode[] = [];
+    const extracted: ExtractedOffer[] = [];
     for (const m of scriptMatches) {
       try {
         const parsed = JSON.parse(m[1]!.trim()) as unknown;
-        collectProducts(parsed, products);
+        collectNodeOffers(parsed, extracted);
       } catch {
         // skip malformed ld+json block
       }
     }
 
     const quotes: SubscriptionQuote[] = [];
-    for (let i = 0; i < products.length; i += 1) {
-      const prod = products[i]!;
-      const offers = Array.isArray(prod.offers) ? prod.offers : prod.offers ? [prod.offers] : [];
+    const seen = new Set<string>();
 
-      for (let j = 0; j < offers.length; j += 1) {
-        const off = offers[j]!;
-        const currency = String(off.priceCurrency || "CNY").toUpperCase();
-        const rawPrice = Number(off.price ?? off.lowPrice ?? 0);
-        if (!Number.isFinite(rawPrice) || rawPrice <= 0) continue;
-        const priceCny = currency === "USD" ? Math.round(rawPrice * fxUsdCny * 10) / 10 : rawPrice;
+    for (let i = 0; i < extracted.length; i += 1) {
+      const off = extracted[i]!;
+      const priceCny =
+        off.currency === "USD" ? Math.round(off.price * fxUsdCny * 10) / 10 : off.price;
+      if (!Number.isFinite(priceCny) || priceCny <= 0) continue;
 
-        const outOfStock = /OutOfStock|SoldOut/i.test(String(off.availability || ""));
-        const baseName = String(off.name || prod.name || "").trim();
-        const desc = String(prod.description || "").trim();
-        const fullTitle = desc && !baseName.includes("质保") ? `${baseName} · ${desc.slice(0, 48)}` : baseName;
-        if (!baseName) continue;
+      const outOfStock = /OutOfStock|SoldOut/i.test(off.availability);
+      const baseName = off.name.trim();
+      const desc = off.description.trim();
+      const fullTitle =
+        desc && !baseName.includes("质保") && baseName.length < 40
+          ? `${baseName} · ${desc.slice(0, 48)}`
+          : baseName;
 
-        const skuId = matchSubscriptionSku(fullTitle, { price: priceCny });
-        if (!skuId) continue;
-        const sku = SKU_MAP.get(skuId);
-        if (!sku) continue;
+      // Match SKU on clean product name first so marketing copy in description never hijacks SKU
+      const skuId =
+        matchSubscriptionSku(baseName, { price: priceCny }) ??
+        matchSubscriptionSku(fullTitle, { price: priceCny });
+      if (!skuId) continue;
+      const sku = SKU_MAP.get(skuId);
+      if (!sku) continue;
 
-        const landedPriceCny = calculateLandedPrice(priceCny, entry.defaultFeeRate);
-        const usdtPrice = convertToUsdt(landedPriceCny, fxUsdCny);
-        const inferred = inferQuoteMetadata(fullTitle);
-        const analysis = analyzeQuotePitfalls({
-          title: fullTitle,
-          landedPriceCny,
-          medianLandedCny: sku.medianLandedCny,
-        });
+      const dedupeKey = `${skuId}:${priceCny}:${baseName.slice(0, 24)}`;
+      if (seen.has(dedupeKey)) continue;
+      seen.add(dedupeKey);
 
-        const rawUrl = off.url || prod.url || entry.siteUrl;
-        const absUrl = new URL(rawUrl, entry.siteUrl).toString();
+      const landedPriceCny = calculateLandedPrice(priceCny, entry.defaultFeeRate);
+      const usdtPrice = convertToUsdt(landedPriceCny, fxUsdCny);
+      const inferred = inferQuoteMetadata(fullTitle);
+      const analysis = analyzeQuotePitfalls({
+        title: fullTitle,
+        landedPriceCny,
+        medianLandedCny: sku.medianLandedCny,
+      });
 
-        quotes.push({
-          id: `live-ld-${entry.id}-${skuId}-${i}-${j}`,
-          skuId,
-          merchantId: entry.id,
-          merchantName: entry.name,
-          merchantPlatform: "独立站",
-          merchantSales: entry.estimatedSales,
-          merchantUrl: appendAffParam(absUrl, entry.affParam),
-          title: fullTitle,
-          rawPriceCny: priceCny,
-          paymentFeeRate: entry.defaultFeeRate,
-          landedPriceCny,
-          usdtPrice,
-          stock: outOfStock ? 0 : 99,
-          verifiedMinutesAgo: 1,
-          deliveryType: inferred.deliveryType,
-          warrantyLabel: inferred.warrantyLabel,
-          requiresPassword: analysis.requiresPassword,
-          firstLoginOnly: analysis.firstLoginOnly,
-          isAnomalyLow: analysis.isAnomalyLow,
-          dataOrigin: "live",
-          tags: analysis.tags,
-        });
+      let absUrl = entry.siteUrl;
+      try {
+        absUrl = new URL(off.url || entry.siteUrl, entry.siteUrl).toString();
+      } catch {
+        absUrl = entry.siteUrl;
       }
+
+      quotes.push({
+        id: `live-ld-${entry.id}-${skuId}-${i}`,
+        skuId,
+        merchantId: entry.id,
+        merchantName: entry.name,
+        merchantPlatform: "独立站",
+        merchantSales: entry.estimatedSales,
+        merchantUrl: appendAffParam(absUrl, entry.affParam),
+        title: fullTitle,
+        rawPriceCny: priceCny,
+        paymentFeeRate: entry.defaultFeeRate,
+        landedPriceCny,
+        usdtPrice,
+        stock: outOfStock ? 0 : 99,
+        verifiedMinutesAgo: 1,
+        deliveryType: inferred.deliveryType,
+        warrantyLabel: inferred.warrantyLabel,
+        requiresPassword: analysis.requiresPassword,
+        firstLoginOnly: analysis.firstLoginOnly,
+        isAnomalyLow: analysis.isAnomalyLow,
+        dataOrigin: "live",
+        tags: analysis.tags,
+      });
     }
 
-    return { ok: quotes.length > 0, quotes, note: `解析 JSON-LD ${quotes.length} 条报价` };
+    return {
+      ok: quotes.length > 0,
+      quotes,
+      note: `解析 JSON-LD ${quotes.length} 条报价`,
+    };
   } catch (err) {
     return {
       ok: false,
       quotes: [],
-      note: err instanceof Error ? err.message : "抓取失败",
+      note: err instanceof Error ? err.message : "Fetch error",
     };
   } finally {
     clearTimeout(timer);

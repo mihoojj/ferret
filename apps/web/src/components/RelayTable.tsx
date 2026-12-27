@@ -7,6 +7,7 @@ import {
   OFFICIAL_API_BENCHMARKS,
   type RelayProvider,
 } from "@ferret/core";
+import { buildOutboundUrl } from "@/lib/outbound";
 
 type RelaySortKey = "score" | "gpt" | "claude" | "gemini" | "latency";
 type RelayFilterKey = "all" | "uptime100" | "alipay" | "usdt" | "official" | "codex";
@@ -196,7 +197,11 @@ export function RelayTable({
                   ¥{champions.bestGpt.gptCnyPerUsd.toFixed(2)}/刀
                 </strong>{" "}
                 <a
-                  href={champions.bestGpt.siteUrl}
+                  href={buildOutboundUrl({
+                    type: "relay",
+                    id: champions.bestGpt.id,
+                    url: champions.bestGpt.siteUrl,
+                  })}
                   target="_blank"
                   rel="noreferrer noopener"
                   className="underline decoration-white/25 underline-offset-3 hover:text-[var(--ink-primary)]"
@@ -213,7 +218,11 @@ export function RelayTable({
                   ¥{champions.bestClaude.claudeCnyPerUsd.toFixed(2)}/刀
                 </strong>{" "}
                 <a
-                  href={champions.bestClaude.siteUrl}
+                  href={buildOutboundUrl({
+                    type: "relay",
+                    id: champions.bestClaude.id,
+                    url: champions.bestClaude.siteUrl,
+                  })}
                   target="_blank"
                   rel="noreferrer noopener"
                   className="underline decoration-white/25 underline-offset-3 hover:text-[var(--ink-primary)]"
@@ -230,7 +239,11 @@ export function RelayTable({
                   ¥{champions.bestGemini.geminiCnyPerUsd.toFixed(2)}/刀
                 </strong>{" "}
                 <a
-                  href={champions.bestGemini.siteUrl}
+                  href={buildOutboundUrl({
+                    type: "relay",
+                    id: champions.bestGemini.id,
+                    url: champions.bestGemini.siteUrl,
+                  })}
                   target="_blank"
                   rel="noreferrer noopener"
                   className="underline decoration-white/25 underline-offset-3 hover:text-[var(--ink-primary)]"
@@ -259,7 +272,11 @@ export function RelayTable({
             {champions.cards.map(({ badge, label, relay }) => (
               <a
                 key={relay.id}
-                href={relay.siteUrl}
+                href={buildOutboundUrl({
+                  type: "relay",
+                  id: relay.id,
+                  url: relay.siteUrl,
+                })}
                 target="_blank"
                 rel="noreferrer noopener"
                 className="group flex flex-col justify-between gap-2.5 rounded-xl border p-3.5 transition-colors hover:border-[var(--border-strong)]"
@@ -672,7 +689,7 @@ function FragmentRow({
             <div className="min-w-0">
               <div className="flex items-center gap-1.5">
                 <a
-                  href={r.siteUrl}
+                  href={buildOutboundUrl({ type: "relay", id: r.id, url: r.siteUrl })}
                   target="_blank"
                   rel="noreferrer noopener"
                   className="truncate text-[13.5px] font-semibold text-[var(--ink-primary)] hover:underline"
@@ -841,7 +858,7 @@ function FragmentRow({
         {/* Go */}
         <td className="px-4 py-3 text-right whitespace-nowrap">
           <a
-            href={r.siteUrl}
+            href={buildOutboundUrl({ type: "relay", id: r.id, url: r.siteUrl })}
             target="_blank"
             rel="noreferrer noopener"
             className="inline-flex h-7 items-center gap-1 rounded-[6px] border px-2.5 text-xs font-medium transition-colors hover:border-[var(--cta-bg)] hover:bg-[var(--cta-bg)] hover:text-[var(--cta-ink)]"
