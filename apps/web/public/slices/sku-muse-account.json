@@ -12,21 +12,21 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-316",
+      "id": "live-cat-mengzeshop-16688-muse-account-306",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
       "merchantPlatform": "16688发卡",
       "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G74993086",
-      "title": "muse邀请token10亿310亿",
-      "rawPriceCny": 0.12,
+      "merchantUrl": "https://www.16688.com.cn/goods/G82461608",
+      "title": "【爆款推荐】Muse 10亿词元Token助力特价来袭｜最高300亿｜ 低价自助兑换｜ 支持批量充值｜ 24小时售后服务",
+      "rawPriceCny": 0.08,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 0.12,
-      "usdtPrice": 0.02,
-      "stock": 492,
+      "landedPriceCny": 0.08,
+      "usdtPrice": 0.01,
+      "stock": 9460,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
+      "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-317",
+      "id": "live-cat-mengzeshop-16688-muse-account-307",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -53,7 +53,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.12,
       "usdtPrice": 0.02,
-      "stock": 488,
+      "stock": 1443,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "售后见详情",
@@ -87,7 +87,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.19,
       "usdtPrice": 0.03,
-      "stock": 1117,
+      "stock": 2008,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "仅保首登",
@@ -121,7 +121,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.31,
       "usdtPrice": 0.05,
-      "stock": 497,
+      "stock": 289,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -143,7 +143,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-291",
+      "id": "live-cat-mengzeshop-liandong-muse-account-295",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -155,7 +155,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.62,
       "usdtPrice": 0.09,
-      "stock": 280,
+      "stock": 222,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -169,6 +169,35 @@
           "label": "异常低价预警",
           "tone": "risk"
         },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-muse-account-290",
+      "skuId": "muse-account",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/8hpgzx",
+      "title": "【首登24小时】Muse40亿成品号 | 没有通话功能丨独享账号丨US环境住宅注册",
+      "rawPriceCny": 0.9,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 0.93,
+      "usdtPrice": 0.14,
+      "stock": 43,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "保首登(24小时)",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
           "code": "exclusive",
           "label": "独享",
@@ -221,35 +250,6 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": []
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-muse-account-297",
-      "skuId": "muse-account",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/cnqv86",
-      "title": "【先看库存再下单】Muse 成品号 额度10亿token",
-      "rawPriceCny": 1.56,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 1.61,
-      "usdtPrice": 0.24,
-      "stock": 419,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
     },
     {
       "id": "live-bgj-aisourceshop-muse-account-1000036-0",
@@ -423,190 +423,190 @@
   "officialCny": 66.9,
   "quotesCount": 14,
   "inStockCount": 11,
-  "minLandedCny": 0.12,
-  "medianLandedCny": 1.61,
+  "minLandedCny": 0.08,
+  "medianLandedCny": 1.33,
   "maxLandedCny": 70.38,
-  "minSafeLandedCny": 1.61,
+  "minSafeLandedCny": 0.93,
   "priceHistory30d": [
     {
       "date": "2026-11-29",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-11-30",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-01",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-02",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-03",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-04",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-05",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-06",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-07",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-08",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-09",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-10",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-11",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-12",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-13",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-14",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-15",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-16",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-17",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-18",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-19",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-20",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-21",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-22",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-23",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.3
     },
     {
       "date": "2026-12-24",
       "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-25",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-26",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-27",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "safeMinCny": 1,
+      "medianCny": 1.4
     },
     {
       "date": "2026-12-28",
-      "minCny": 0.12,
-      "safeMinCny": 1.61,
-      "medianCny": 1.61
+      "minCny": 0.08,
+      "safeMinCny": 0.93,
+      "medianCny": 1.33
     }
   ]
 }

@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 56.65,
       "usdtPrice": 8.47,
-      "stock": 160,
+      "stock": 127,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -34,6 +34,35 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": []
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-13",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/rrctrx",
+      "title": "越南实卡plus成品【保订阅+保封号】 |gamil邮箱|一卡一绑",
+      "rawPriceCny": 62.5,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 64.38,
+      "usdtPrice": 9.62,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        }
+      ]
     },
     {
       "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-11",
@@ -48,7 +77,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 74.36,
       "usdtPrice": 11.12,
-      "stock": 12,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -133,7 +162,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-38",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-39",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -145,7 +174,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 94.53,
       "usdtPrice": 14.13,
-      "stock": 4,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保30天",
@@ -172,43 +201,27 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-41",
+      "id": "live-ld-agpt-pro-chatgpt-plus-account-1",
       "skuId": "chatgpt-plus-account",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/ri0i3j",
-      "title": "【30天保封】plus 独享号，双保30天 （可开发票）",
-      "rawPriceCny": 99,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 101.97,
-      "usdtPrice": 15.24,
-      "stock": 20,
+      "merchantId": "agpt-pro",
+      "merchantName": "AGPT Pro",
+      "merchantPlatform": "独立站",
+      "merchantSales": 4700,
+      "merchantUrl": "https://www.agpt.pro/products/chatgpt-plus-account",
+      "title": "ChatGPT Plus 成品账号",
+      "rawPriceCny": 108,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 108,
+      "usdtPrice": 16.14,
+      "stock": 99,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "质保30天",
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
+      "tags": []
     },
     {
       "id": "live-dj-beibei-shop-chatgpt-plus-account-cmu0qy5hg02hwqpwk69rw2jt3",
@@ -223,7 +236,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 150.96,
       "usdtPrice": 22.57,
-      "stock": 14,
+      "stock": 3,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -246,8 +259,8 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 7,
-  "inStockCount": 7,
+  "quotesCount": 8,
+  "inStockCount": 8,
   "minLandedCny": 56.65,
   "medianLandedCny": 77.42,
   "maxLandedCny": 150.96,

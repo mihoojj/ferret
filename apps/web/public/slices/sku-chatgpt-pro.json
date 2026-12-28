@@ -132,7 +132,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1040.4,
       "usdtPrice": 155.52,
-      "stock": 126,
+      "stock": 118,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-26",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-2",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -167,11 +167,11 @@
       "merchantSales": 18500,
       "merchantUrl": "https://www.16688.com.cn/goods/G43130417",
       "title": "Pro 200 稳定正规渠道直充2（质保订阅30天，封号不质保，可开票。能拍就是有货，不用问有没有货）",
-      "rawPriceCny": 1044.22,
+      "rawPriceCny": 1040.95,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 1073.46,
-      "usdtPrice": 160.46,
-      "stock": 201,
+      "landedPriceCny": 1070.1,
+      "usdtPrice": 159.96,
+      "stock": 161,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -193,7 +193,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-27",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-28",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -295,7 +295,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-28",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-29",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -307,7 +307,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 1104.07,
       "usdtPrice": 165.03,
-      "stock": 5,
+      "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -475,7 +475,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-44",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-45",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -514,7 +514,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-49",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-50",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -526,7 +526,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 1309.42,
       "usdtPrice": 195.73,
-      "stock": 90,
+      "stock": 87,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -613,6 +613,40 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": []
+    },
+    {
+      "id": "live-dj-vipai-pro-chatgpt-pro-24",
+      "skuId": "chatgpt-pro",
+      "merchantId": "vipai-pro",
+      "merchantName": "VIPAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://vipai.pro/products/chatgpt-pro-20x-us-ios-gift-card",
+      "title": "ChatGPT Pro 20x ·  iOS礼品卡美区🇺🇸",
+      "rawPriceCny": 1390,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1417.8,
+      "usdtPrice": 211.93,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ]
     },
     {
       "id": "live-dj-buygpt-pro-chatgpt-pro-10",
@@ -964,8 +998,8 @@
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 30,
-  "inStockCount": 29,
+  "quotesCount": 31,
+  "inStockCount": 30,
   "minLandedCny": 800,
   "medianLandedCny": 1346.4,
   "maxLandedCny": 3980,
