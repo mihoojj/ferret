@@ -12,7 +12,7 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-447",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-440",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -24,7 +24,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 408,
+      "stock": 282,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-437",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-434",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-438",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-435",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -87,7 +87,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.61,
       "usdtPrice": 0.09,
-      "stock": 962,
+      "stock": 952,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-457",
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-456",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -167,29 +167,6 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-439",
-      "skuId": "gpt-sms-verify",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G79220280",
-      "title": "GP, T协助接codex",
-      "rawPriceCny": 2.75,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 2.83,
-      "usdtPrice": 0.42,
-      "stock": 89,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "售后见详情",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": []
-    },
-    {
       "id": "live-dj-opengate-shop-gpt-sms-verify-168",
       "skuId": "gpt-sms-verify",
       "merchantId": "opengate-shop",
@@ -213,7 +190,7 @@
       "tags": []
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-433",
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-430",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -254,7 +231,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 4.08,
       "usdtPrice": 0.61,
-      "stock": 84,
+      "stock": 65,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -390,66 +367,21 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": []
-    },
-    {
-      "id": "live-bgj-aisourceshop-gpt-sms-verify-1000032-0",
-      "skuId": "gpt-sms-verify",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000032",
-      "title": "ChatGPT Plus 1个月独享成品号（28天双保 · 带2FA免接码） · 28天双保免接码（带2FA · 已过Codex验证 · 秒发）",
-      "rawPriceCny": 92,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 93.84,
-      "usdtPrice": 14.03,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 15,
-  "inStockCount": 15,
+  "quotesCount": 13,
+  "inStockCount": 13,
   "minLandedCny": 0.08,
   "medianLandedCny": 3.86,
-  "maxLandedCny": 93.84,
+  "maxLandedCny": 15.2,
   "minSafeLandedCny": 2.55,
   "priceHistory30d": [
-    {
-      "date": "2026-11-28",
-      "minCny": 1,
-      "safeMinCny": 2.6,
-      "medianCny": 4
-    },
     {
       "date": "2026-11-29",
       "minCny": 1,
       "safeMinCny": 2.6,
-      "medianCny": 3.9
+      "medianCny": 4
     },
     {
       "date": "2026-11-30",
@@ -466,8 +398,8 @@
     {
       "date": "2026-12-02",
       "minCny": 1,
-      "safeMinCny": 2.5,
-      "medianCny": 3.8
+      "safeMinCny": 2.6,
+      "medianCny": 3.9
     },
     {
       "date": "2026-12-03",
@@ -490,8 +422,8 @@
     {
       "date": "2026-12-06",
       "minCny": 1,
-      "safeMinCny": 2.6,
-      "medianCny": 3.9
+      "safeMinCny": 2.5,
+      "medianCny": 3.8
     },
     {
       "date": "2026-12-07",
@@ -515,7 +447,7 @@
       "date": "2026-12-10",
       "minCny": 1,
       "safeMinCny": 2.6,
-      "medianCny": 4
+      "medianCny": 3.9
     },
     {
       "date": "2026-12-11",
@@ -533,7 +465,7 @@
       "date": "2026-12-13",
       "minCny": 1,
       "safeMinCny": 2.6,
-      "medianCny": 3.9
+      "medianCny": 4
     },
     {
       "date": "2026-12-14",
@@ -550,8 +482,8 @@
     {
       "date": "2026-12-16",
       "minCny": 1,
-      "safeMinCny": 2.5,
-      "medianCny": 3.8
+      "safeMinCny": 2.6,
+      "medianCny": 3.9
     },
     {
       "date": "2026-12-17",
@@ -587,12 +519,12 @@
       "date": "2026-12-22",
       "minCny": 1,
       "safeMinCny": 2.5,
-      "medianCny": 3.9
+      "medianCny": 3.8
     },
     {
       "date": "2026-12-23",
       "minCny": 1,
-      "safeMinCny": 2.6,
+      "safeMinCny": 2.5,
       "medianCny": 3.9
     },
     {
@@ -615,6 +547,12 @@
     },
     {
       "date": "2026-12-27",
+      "minCny": 1,
+      "safeMinCny": 2.6,
+      "medianCny": 3.9
+    },
+    {
+      "date": "2026-12-28",
       "minCny": 0.08,
       "safeMinCny": 2.55,
       "medianCny": 3.86

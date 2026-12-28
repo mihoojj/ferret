@@ -12,22 +12,51 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-302",
+      "id": "live-cat-mengzeshop-16688-muse-account-316",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
       "merchantPlatform": "16688发卡",
       "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G21555898",
-      "title": "MUSE 10亿Token 成品号 12.27注册。【质保首登】",
-      "rawPriceCny": 0.16,
+      "merchantUrl": "https://www.16688.com.cn/goods/G74993086",
+      "title": "muse邀请token10亿310亿",
+      "rawPriceCny": 0.12,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 0.16,
+      "landedPriceCny": 0.12,
       "usdtPrice": 0.02,
-      "stock": 3691,
+      "stock": 492,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "仅保首登",
+      "deliveryType": "team_invite",
+      "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-muse-account-317",
+      "skuId": "muse-account",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G96255732",
+      "title": "【自助卡密不能囤卡，立即使用】muse10亿词元token 助力邀请单次，全新IP隔离技术",
+      "rawPriceCny": 0.12,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 0.12,
+      "usdtPrice": 0.02,
+      "stock": 488,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "售后见详情",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
@@ -39,8 +68,8 @@
           "tone": "risk"
         },
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ]
@@ -58,7 +87,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.19,
       "usdtPrice": 0.03,
-      "stock": 2265,
+      "stock": 1117,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "仅保首登",
@@ -92,7 +121,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.31,
       "usdtPrice": 0.05,
-      "stock": 843,
+      "stock": 497,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -114,41 +143,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-277",
-      "skuId": "muse-account",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G23916657",
-      "title": "【首登24小时】Muse10亿成品号 | 没有通话功能丨独享账号",
-      "rawPriceCny": 0.37,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 0.38,
-      "usdtPrice": 0.06,
-      "stock": 2311,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "保首登(24小时)",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-muse-account-292",
+      "id": "live-cat-mengzeshop-liandong-muse-account-291",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -160,7 +155,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.62,
       "usdtPrice": 0.09,
-      "stock": 384,
+      "stock": 280,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -228,7 +223,7 @@
       "tags": []
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-298",
+      "id": "live-cat-mengzeshop-liandong-muse-account-297",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -240,7 +235,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 1.61,
       "usdtPrice": 0.24,
-      "stock": 425,
+      "stock": 419,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "仅保首登",
@@ -428,17 +423,11 @@
   "officialCny": 66.9,
   "quotesCount": 14,
   "inStockCount": 11,
-  "minLandedCny": 0.16,
+  "minLandedCny": 0.12,
   "medianLandedCny": 1.61,
   "maxLandedCny": 70.38,
   "minSafeLandedCny": 1.61,
   "priceHistory30d": [
-    {
-      "date": "2026-11-28",
-      "minCny": 1,
-      "safeMinCny": 1.6,
-      "medianCny": 1.6
-    },
     {
       "date": "2026-11-29",
       "minCny": 1,
@@ -490,14 +479,14 @@
     {
       "date": "2026-12-07",
       "minCny": 1,
-      "safeMinCny": 1.7,
+      "safeMinCny": 1.6,
       "medianCny": 1.6
     },
     {
       "date": "2026-12-08",
       "minCny": 1,
       "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "medianCny": 1.6
     },
     {
       "date": "2026-12-09",
@@ -521,12 +510,12 @@
       "date": "2026-12-12",
       "minCny": 1,
       "safeMinCny": 1.7,
-      "medianCny": 1.6
+      "medianCny": 1.7
     },
     {
       "date": "2026-12-13",
       "minCny": 1,
-      "safeMinCny": 1.6,
+      "safeMinCny": 1.7,
       "medianCny": 1.6
     },
     {
@@ -592,8 +581,8 @@
     {
       "date": "2026-12-24",
       "minCny": 1,
-      "safeMinCny": 1.7,
-      "medianCny": 1.7
+      "safeMinCny": 1.6,
+      "medianCny": 1.6
     },
     {
       "date": "2026-12-25",
@@ -609,7 +598,13 @@
     },
     {
       "date": "2026-12-27",
-      "minCny": 0.16,
+      "minCny": 1,
+      "safeMinCny": 1.7,
+      "medianCny": 1.7
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 0.12,
       "safeMinCny": 1.61,
       "medianCny": 1.61
     }
