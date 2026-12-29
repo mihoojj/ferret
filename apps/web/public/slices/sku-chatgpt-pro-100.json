@@ -144,7 +144,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 591.6,
       "usdtPrice": 88.43,
-      "stock": 14,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -267,7 +267,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 593.64,
       "usdtPrice": 88.74,
-      "stock": 165,
+      "stock": 161,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -354,7 +354,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 594.5,
       "usdtPrice": 88.86,
-      "stock": 40,
+      "stock": 38,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -534,7 +534,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 596.7,
       "usdtPrice": 89.19,
-      "stock": 41,
+      "stock": 28,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -684,37 +684,6 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-shuishui-chatgpt-pro-100-G86205726",
-      "skuId": "chatgpt-pro-100",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "codex PRO 5X 卡充瑞士（100💲）（同步官方售后）",
-      "rawPriceCny": 587.54,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 602.23,
-      "usdtPrice": 90.02,
-      "stock": 44,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s644467-chatgpt-pro-100-G34290024",
@@ -893,7 +862,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 606.9,
       "usdtPrice": 90.72,
-      "stock": 22,
+      "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -985,7 +954,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 611.92,
       "usdtPrice": 91.47,
-      "stock": 40,
+      "stock": 38,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1211,7 +1180,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 618.81,
       "usdtPrice": 92.5,
-      "stock": 40,
+      "stock": 38,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1435,6 +1404,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-pro-100-ek2xcr",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/ek2xcr",
+      "title": "【小店自营 pro100 主推】g-pro-100刀-10x官方充值 质保订阅30天",
+      "rawPriceCny": 612,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 627.3,
+      "usdtPrice": 93.77,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-bgj-aisourceshop-chatgpt-pro-100-1000074-0",
       "skuId": "chatgpt-pro-100",
       "merchantId": "aisourceshop",
@@ -1563,42 +1568,6 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-dj-morimm-shop-chatgpt-pro-100-64-90",
-      "skuId": "chatgpt-pro-100",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/gpt_pro100",
-      "title": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 [智利区]",
-      "rawPriceCny": 620,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 632.4,
-      "usdtPrice": 94.53,
-      "stock": 5,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_cl",
-          "label": "智利区",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-acg-aisou-pro-chatgpt-pro-100-46",
       "skuId": "chatgpt-pro-100",
       "merchantId": "aisou-pro",
@@ -1611,7 +1580,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 632.4,
       "usdtPrice": 94.53,
-      "stock": 29,
+      "stock": 28,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1775,7 +1744,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 640.37,
       "usdtPrice": 95.72,
-      "stock": 30,
+      "stock": 28,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1888,7 +1857,48 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-pro-100-g8rld7",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/g8rld7",
+      "title": "OpenAI Pro100刀正价代充【埃及渠道】【带官方账单】【质保一个月】",
+      "rawPriceCny": 625,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 640.63,
+      "usdtPrice": 95.76,
+      "stock": 77,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lccd-chatgpt-pro-100-G68155434",
@@ -1951,6 +1961,83 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-beibei-shop-chatgpt-pro-100-cmq5x9jpq0262txwkpi61hsx5-0",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/3",
+      "title": "ChatGPT Pro 10X｜1个月｜iOS 官方正规充值 【秒冲】【质保30天】",
+      "rawPriceCny": 630,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 642.6,
+      "usdtPrice": 96.05,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-pro-100-h7696o",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/h7696o",
+      "title": "【无手续费IOS官充】GPT Pro5X 月卡｜源头代充 官方充值 质保30天",
+      "rawPriceCny": 628,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 643.7,
+      "usdtPrice": 96.22,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-pingtouge-chatgpt-pro-100-G40947927",
@@ -2088,7 +2175,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 647.59,
       "usdtPrice": 96.8,
-      "stock": 40,
+      "stock": 38,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2450,7 +2537,43 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-100-22",
+      "id": "live-catfk-catfk-wqnioagz-chatgpt-pro-100-h1yhsw",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-wqnioagz",
+      "merchantName": "小克的 AI 公寓",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 5500,
+      "merchantUrl": "https://catfk.com/item/h1yhsw",
+      "title": "特价 Pro100无地区限制. 到期无订阅可用 .新号可用.  无邮箱限制 |官方直充自己账号|保订阅不包封号| 可囤",
+      "rawPriceCny": 645,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 661.12,
+      "usdtPrice": 98.82,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-100-23",
       "skuId": "chatgpt-pro-100",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -2554,7 +2677,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 661.89,
       "usdtPrice": 98.94,
-      "stock": 69,
+      "stock": 64,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -2665,42 +2788,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-morimm-shop-chatgpt-pro-100-64-89",
-      "skuId": "chatgpt-pro-100",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/gpt_pro100",
-      "title": "ChatGPT Pro5X (100刀) 卡付代充 同步官方售后 [菲区]",
-      "rawPriceCny": 650,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 663,
-      "usdtPrice": 99.1,
-      "stock": 7,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-changhong-chatgpt-pro-100-G86194580",
       "skuId": "chatgpt-pro-100",
       "merchantId": "16688-changhong",
@@ -2793,6 +2880,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-yujia-chatgpt-pro-100-m78cou",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/m78cou",
+      "title": "【小店自营 pro100 主推】g-pro-100刀-10x官方充值 质保订阅30天",
+      "rawPriceCny": 649,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 665.22,
+      "usdtPrice": 99.43,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-maichanren-chatgpt-pro-100-G29566382",
       "skuId": "chatgpt-pro-100",
       "merchantId": "16688-maichanren",
@@ -2851,7 +2974,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 666.25,
       "usdtPrice": 99.59,
-      "stock": 69,
+      "stock": 64,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -2885,7 +3008,79 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-100-23",
+      "id": "live-catfk-catfk-wuapi-chatgpt-pro-100-dsh7jk",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/dsh7jk",
+      "title": "ChatGPT Pro 100 智利 CDK｜质保30天",
+      "rawPriceCny": 650,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 666.25,
+      "usdtPrice": 99.59,
+      "stock": 24,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wqnioagz-chatgpt-pro-100-r6djas",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-wqnioagz",
+      "merchantName": "小克的 AI 公寓",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 5500,
+      "merchantUrl": "https://catfk.com/item/r6djas",
+      "title": "【官冲+无质保】Pro 100 | 10X｜自动发货｜充值到您的账号",
+      "rawPriceCny": 650,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 666.25,
+      "usdtPrice": 99.59,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-100-24",
       "skuId": "chatgpt-pro-100",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -2924,6 +3119,42 @@
         {
           "code": "invoice",
           "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-pro-100-qawz55",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/qawz55",
+      "title": "【卡充订阅】Gpt Pro100 Pro10x pro5x官方充值月卡 | 保订阅 | 无地区限制",
+      "rawPriceCny": 654,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 670.35,
+      "usdtPrice": 100.2,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         }
       ],
@@ -2989,7 +3220,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 670.86,
       "usdtPrice": 100.28,
-      "stock": 30,
+      "stock": 28,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3110,7 +3341,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-100-24",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-100-25",
       "skuId": "chatgpt-pro-100",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -3122,7 +3353,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 672.83,
       "usdtPrice": 100.57,
-      "stock": 29,
+      "stock": 26,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -3151,7 +3382,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-100-25",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-100-26",
       "skuId": "chatgpt-pro-100",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -3197,7 +3428,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-100-14",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-100-15",
       "skuId": "chatgpt-pro-100",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -3279,7 +3510,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-100-13",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-100-14",
       "skuId": "chatgpt-pro-100",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -3361,6 +3592,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-wqnioagz-chatgpt-pro-100-c6ga2m",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-wqnioagz",
+      "merchantName": "小克的 AI 公寓",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 5500,
+      "merchantUrl": "https://catfk.com/item/c6ga2m",
+      "title": "【美卡+30天质保】Pro 100 |10X｜自动发货｜充值到您的账号",
+      "rawPriceCny": 665,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 681.62,
+      "usdtPrice": 101.89,
+      "stock": 27,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-maihao-ai-chatgpt-pro-100-6139-6139",
       "skuId": "chatgpt-pro-100",
       "merchantId": "maihao-ai",
@@ -3418,6 +3685,73 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-pro-100-cq4ijl",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/cq4ijl",
+      "title": "【直充】G pro 10x 智利区充值 【质保一个月】",
+      "rawPriceCny": 669.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 686.65,
+      "usdtPrice": 102.64,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-chatgpt-pro-100-zwz973",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/zwz973",
+      "title": "g5xpro智区卡充",
+      "rawPriceCny": 671,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 687.78,
+      "usdtPrice": 102.81,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3578,7 +3912,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 693.41,
       "usdtPrice": 103.65,
-      "stock": 69,
+      "stock": 64,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -3610,6 +3944,37 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-plus-chatgpt-pro-100-2a48yo",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/2a48yo",
+      "title": "GPT PRO 100 1个月充值【官方卡充｜瑞区｜质保掉订阅｜不可覆盖】",
+      "rawPriceCny": 676.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 693.41,
+      "usdtPrice": 103.65,
+      "stock": 47,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-vipai-pro-chatgpt-pro-100-15-16",
@@ -3745,6 +4110,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-wuapi-chatgpt-pro-100-puf9mk",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/puf9mk",
+      "title": "ChatGPT Pro 100 菲区 CDK｜质保30天",
+      "rawPriceCny": 685,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 702.12,
+      "usdtPrice": 104.95,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-vipai-pro-chatgpt-pro-100-11-12",
       "skuId": "chatgpt-pro-100",
       "merchantId": "vipai-pro",
@@ -3834,7 +4240,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 704.69,
       "usdtPrice": 105.33,
-      "stock": 13,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "官方通道质保",
@@ -3851,6 +4257,37 @@
         {
           "code": "self_account",
           "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-chatgpt-pro-100-r9xapt",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/r9xapt",
+      "title": "GPT PRO 100 1个月充值【官方卡充｜智区｜质保掉订阅｜不可覆盖】",
+      "rawPriceCny": 687.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 704.69,
+      "usdtPrice": 105.33,
+      "stock": 40,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         }
       ],
@@ -3892,6 +4329,37 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-plus-chatgpt-pro-100-ipvfjd",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/ipvfjd",
+      "title": "【升级专用】Plus 升 Pro 100 质保30天",
+      "rawPriceCny": 693,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 710.33,
+      "usdtPrice": 106.18,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-maihao-ai-chatgpt-pro-100-6251-6251",
@@ -3959,6 +4427,88 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-chatgpt-pro-100-hxnd63",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/hxnd63",
+      "title": "ChatGPT Pro 5X 埃及 卡密｜质保30天",
+      "rawPriceCny": 696.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 713.91,
+      "usdtPrice": 106.71,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-chatgpt-pro-100-bp8yqm",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/bp8yqm",
+      "title": "Codex Pro 5X 埃及 CDK 卡充",
+      "rawPriceCny": 700.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 718.27,
+      "usdtPrice": 107.36,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-changhong-chatgpt-pro-100-G51035337",
@@ -4106,7 +4656,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 742.05,
       "usdtPrice": 110.92,
-      "stock": 8,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -4137,7 +4687,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 745.88,
       "usdtPrice": 111.49,
-      "stock": 22,
+      "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -4258,18 +4808,18 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-bgj-peipeiai-cc-chatgpt-pro-100-s16-G64302234",
+      "id": "live-bgj-peipeiai-cc-chatgpt-pro-100-s16-G66761221",
       "skuId": "chatgpt-pro-100",
       "merchantId": "peipeiai-cc",
       "merchantName": "佩佩 AI",
       "merchantPlatform": "OpenFeed",
       "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-s16-G64302234",
-      "title": "GP【保证金两万有保障可开票】OpenAI Pro100 5x  🇸🇪瑞典正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "rawPriceCny": 736.25,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G66761221",
+      "title": "【质保订阅30天】codex10x直充  pro100[老5x] 智利区卡充  10x代充",
+      "rawPriceCny": 734.73,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 750.98,
-      "usdtPrice": 112.25,
+      "landedPriceCny": 749.42,
+      "usdtPrice": 112.02,
       "stock": 3,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -4285,18 +4835,13 @@
           "tone": "safe"
         },
         {
-          "code": "card_key",
-          "label": "卡密兑换",
+          "code": "reg_cl",
+          "label": "智利区",
           "tone": "neutral"
         },
         {
-          "code": "receipt",
-          "label": "带账单",
-          "tone": "neutral"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         }
       ],
@@ -4439,7 +4984,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 762.96,
       "usdtPrice": 114.04,
-      "stock": 95,
+      "stock": 94,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -4461,37 +5006,6 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-ld-xiaoheiwan-chatgpt-pro-100-3",
-      "skuId": "chatgpt-pro-100",
-      "merchantId": "xiaoheiwan",
-      "merchantName": "小黑丸 AI",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/556c0e0c-3c78-4c0f-8085-4b3b2c6e64f9",
-      "title": "ChatGPT Pro 100 美金 成品号/账号代充 · 正版成品号/账号代充",
-      "rawPriceCny": 785,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 785,
-      "usdtPrice": 117.34,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
           "tone": "neutral"
         }
       ],
@@ -4536,7 +5050,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 800.78,
       "usdtPrice": 119.7,
-      "stock": 13,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "官方通道质保",
@@ -4745,7 +5259,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 885.36,
       "usdtPrice": 132.34,
-      "stock": 29,
+      "stock": 28,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -4876,6 +5390,42 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-shuishui-chatgpt-pro-100-G34588221",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "G Codex Pro 100 (10x) 成品号｜剩余约20天｜【无 Key 版】",
+      "rawPriceCny": 390.46,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 400.22,
+      "usdtPrice": 59.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-shuishui-chatgpt-pro-100-G61643564",
       "skuId": "chatgpt-pro-100",
       "merchantId": "16688-shuishui",
@@ -4928,6 +5478,47 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-pro-100-5xdn59",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/5xdn59",
+      "title": "GPT pro 5x 成品号 带账单 质保订阅",
+      "rawPriceCny": 565.48,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 579.62,
+      "usdtPrice": 86.64,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -5023,10 +5614,10 @@
       "merchantSales": 8900,
       "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
       "title": "【美区IOS】JPT Codex Pro 5X 100美元月卡 可覆盖 【质保30天】可开票^@【pro5x】",
-      "rawPriceCny": 588.51,
+      "rawPriceCny": 589.79,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 603.22,
-      "usdtPrice": 90.17,
+      "landedPriceCny": 604.53,
+      "usdtPrice": 90.36,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -5136,42 +5727,6 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-dj-beibei-shop-chatgpt-pro-100-cmq5x9jpq0262txwkpi61hsx5-0",
-      "skuId": "chatgpt-pro-100",
-      "merchantId": "beibei-shop",
-      "merchantName": "贝贝 AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 7400,
-      "merchantUrl": "https://bei-bei.shop/products/3",
-      "title": "ChatGPT Pro 10X｜1个月｜iOS 官方正规充值 【秒冲】【质保30天】",
-      "rawPriceCny": 630,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 642.6,
-      "usdtPrice": 96.05,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lccd-chatgpt-pro-100-G64319415",
@@ -5316,6 +5871,52 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-pro-100-ntxmr9",
+      "skuId": "chatgpt-pro-100",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/ntxmr9",
+      "title": "【美区IOS官充】GPT Pro5X 月卡｜源头代充 官方充值 质保30天",
+      "rawPriceCny": 660,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 676.5,
+      "usdtPrice": 101.12,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-chuangxing-chatgpt-pro-100-G21172454",
@@ -5478,13 +6079,13 @@
     }
   ],
   "officialCny": 669,
-  "quotesCount": 141,
-  "inStockCount": 124,
-  "outOfStockCount": 17,
+  "quotesCount": 157,
+  "inStockCount": 138,
+  "outOfStockCount": 19,
   "filteredBaitCount": 0,
   "minLandedCny": 568.31,
   "minRawLandedCny": 568.31,
-  "medianLandedCny": 659.59,
+  "medianLandedCny": 661.98,
   "maxLandedCny": 1086.5,
   "minSafeLandedCny": 568.31,
   "lowestMerchantId": "16688-shuishui",
@@ -5493,184 +6094,184 @@
   "lowestQuoteTitle": "🔥【Pro100正价独享】G Pro 100 月卡成品号 支持Codex 24h现配 7天掉订阅保",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 621.5,
-      "safeMinCny": 625.6,
-      "medianCny": 656.6
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 631.2,
-      "safeMinCny": 632.4,
-      "medianCny": 662.2
+      "minCny": 554,
+      "safeMinCny": 559.7,
+      "medianCny": 653.6
     },
     {
       "date": "2026-12-01",
-      "minCny": 643.2,
-      "safeMinCny": 640.7,
-      "medianCny": 669.1
+      "minCny": 554.9,
+      "safeMinCny": 560.3,
+      "medianCny": 654.2
     },
     {
       "date": "2026-12-02",
-      "minCny": 655.2,
-      "safeMinCny": 649,
-      "medianCny": 676
+      "minCny": 560.3,
+      "safeMinCny": 564,
+      "medianCny": 657.6
     },
     {
       "date": "2026-12-03",
-      "minCny": 665.2,
-      "safeMinCny": 656,
-      "medianCny": 681.7
+      "minCny": 569.1,
+      "safeMinCny": 570.1,
+      "medianCny": 663.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 671.5,
-      "safeMinCny": 660.3,
-      "medianCny": 685.3
+      "minCny": 579.8,
+      "safeMinCny": 577.6,
+      "medianCny": 670
     },
     {
       "date": "2026-12-05",
-      "minCny": 672.9,
-      "safeMinCny": 661.2,
-      "medianCny": 686.1
+      "minCny": 590.6,
+      "safeMinCny": 585.1,
+      "medianCny": 677
     },
     {
       "date": "2026-12-06",
-      "minCny": 669.1,
-      "safeMinCny": 658.5,
-      "medianCny": 683.8
+      "minCny": 599.7,
+      "safeMinCny": 591.4,
+      "medianCny": 682.7
     },
     {
       "date": "2026-12-07",
-      "minCny": 660.6,
-      "safeMinCny": 652.5,
-      "medianCny": 678.9
+      "minCny": 605.3,
+      "safeMinCny": 595.3,
+      "medianCny": 686.3
     },
     {
       "date": "2026-12-08",
-      "minCny": 648.8,
-      "safeMinCny": 644.2,
-      "medianCny": 672.1
+      "minCny": 606.6,
+      "safeMinCny": 596.1,
+      "medianCny": 687.1
     },
     {
       "date": "2026-12-09",
-      "minCny": 635.5,
-      "safeMinCny": 634.8,
-      "medianCny": 664.4
+      "minCny": 603.2,
+      "safeMinCny": 593.7,
+      "medianCny": 684.9
     },
     {
       "date": "2026-12-10",
-      "minCny": 622.8,
-      "safeMinCny": 625.9,
-      "medianCny": 657.1
+      "minCny": 595.5,
+      "safeMinCny": 588.3,
+      "medianCny": 679.9
     },
     {
       "date": "2026-12-11",
-      "minCny": 612.8,
-      "safeMinCny": 618.9,
-      "medianCny": 651.3
+      "minCny": 584.9,
+      "safeMinCny": 580.7,
+      "medianCny": 673.1
     },
     {
       "date": "2026-12-12",
-      "minCny": 607,
-      "safeMinCny": 614.8,
-      "medianCny": 647.9
+      "minCny": 572.9,
+      "safeMinCny": 572.3,
+      "medianCny": 665.4
     },
     {
       "date": "2026-12-13",
-      "minCny": 606.4,
-      "safeMinCny": 614.3,
-      "medianCny": 647.5
+      "minCny": 561.5,
+      "safeMinCny": 564.3,
+      "medianCny": 658
     },
     {
       "date": "2026-12-14",
-      "minCny": 610.8,
-      "safeMinCny": 617.3,
-      "medianCny": 650
+      "minCny": 552.4,
+      "safeMinCny": 557.9,
+      "medianCny": 652.2
     },
     {
       "date": "2026-12-15",
-      "minCny": 619.5,
-      "safeMinCny": 623.3,
-      "medianCny": 655
+      "minCny": 547.2,
+      "safeMinCny": 554.2,
+      "medianCny": 648.9
     },
     {
       "date": "2026-12-16",
-      "minCny": 630.9,
-      "safeMinCny": 631.3,
-      "medianCny": 661.6
+      "minCny": 546.6,
+      "safeMinCny": 553.8,
+      "medianCny": 648.5
     },
     {
       "date": "2026-12-17",
-      "minCny": 643.1,
-      "safeMinCny": 639.8,
-      "medianCny": 668.6
+      "minCny": 550.6,
+      "safeMinCny": 556.5,
+      "medianCny": 651
     },
     {
       "date": "2026-12-18",
-      "minCny": 653.9,
-      "safeMinCny": 647.3,
-      "medianCny": 674.8
+      "minCny": 558.5,
+      "safeMinCny": 561.9,
+      "medianCny": 656
     },
     {
       "date": "2026-12-19",
-      "minCny": 661.5,
-      "safeMinCny": 652.5,
-      "medianCny": 679.1
+      "minCny": 568.8,
+      "safeMinCny": 569.1,
+      "medianCny": 662.6
     },
     {
       "date": "2026-12-20",
-      "minCny": 664.5,
-      "safeMinCny": 654.6,
-      "medianCny": 680.8
+      "minCny": 579.8,
+      "safeMinCny": 576.8,
+      "medianCny": 669.6
     },
     {
       "date": "2026-12-21",
-      "minCny": 662.4,
-      "safeMinCny": 653.1,
-      "medianCny": 679.6
+      "minCny": 589.5,
+      "safeMinCny": 583.5,
+      "medianCny": 675.8
     },
     {
       "date": "2026-12-22",
-      "minCny": 655.4,
-      "safeMinCny": 648.1,
-      "medianCny": 675.5
+      "minCny": 596.4,
+      "safeMinCny": 588.3,
+      "medianCny": 680.1
     },
     {
       "date": "2026-12-23",
-      "minCny": 644.7,
-      "safeMinCny": 640.6,
-      "medianCny": 669.3
+      "minCny": 599.1,
+      "safeMinCny": 590.1,
+      "medianCny": 681.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 631.9,
-      "safeMinCny": 631.6,
-      "medianCny": 661.9
+      "minCny": 597.2,
+      "safeMinCny": 588.7,
+      "medianCny": 680.6
     },
     {
       "date": "2026-12-25",
-      "minCny": 619.2,
-      "safeMinCny": 622.6,
-      "medianCny": 654.5
+      "minCny": 590.9,
+      "safeMinCny": 584.3,
+      "medianCny": 676.5
     },
     {
       "date": "2026-12-26",
-      "minCny": 630.4,
-      "safeMinCny": 630.4,
-      "medianCny": 666.1
+      "minCny": 581.2,
+      "safeMinCny": 577.5,
+      "medianCny": 670.3
     },
     {
       "date": "2026-12-27",
-      "minCny": 627.3,
-      "safeMinCny": 627.3,
-      "medianCny": 675.18
+      "minCny": 569.7,
+      "safeMinCny": 569.4,
+      "medianCny": 662.9
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 558.2,
+      "safeMinCny": 561.3,
+      "medianCny": 655.5
     },
     {
       "date": "2026-12-29",
       "minCny": 568.31,
       "safeMinCny": 568.31,
-      "medianCny": 659.59
+      "medianCny": 661.98
     }
   ]
 }

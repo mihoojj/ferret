@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.13,
       "usdtPrice": 0.77,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -57,7 +57,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.37,
       "usdtPrice": 0.8,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -89,7 +89,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.37,
       "usdtPrice": 0.8,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -121,7 +121,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.64,
       "usdtPrice": 0.84,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -153,7 +153,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.64,
       "usdtPrice": 0.84,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -185,7 +185,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.64,
       "usdtPrice": 0.84,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -217,7 +217,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.64,
       "usdtPrice": 0.84,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -249,7 +249,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.89,
       "usdtPrice": 0.88,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -281,7 +281,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 6.15,
       "usdtPrice": 0.92,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -313,7 +313,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 6.15,
       "usdtPrice": 0.92,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -377,7 +377,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 6.41,
       "usdtPrice": 0.96,
-      "stock": 6,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -409,7 +409,39 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 6.41,
       "usdtPrice": 0.96,
-      "stock": 6,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-notion-ai-plus-dwsscj",
+      "skuId": "notion-ai-plus",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/dwsscj",
+      "title": "Notion Business 商业版｜3个月订阅激活链接 | 可使用Opus 5.5 |",
+      "rawPriceCny": 8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 8.2,
+      "usdtPrice": 1.23,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -686,13 +718,13 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 21,
+  "quotesCount": 22,
   "inStockCount": 0,
   "outOfStockCount": 7,
-  "filteredBaitCount": 21,
+  "filteredBaitCount": 22,
   "minLandedCny": 5.13,
   "minRawLandedCny": 5.13,
-  "medianLandedCny": 6.38,
+  "medianLandedCny": 6.41,
   "maxLandedCny": 13.04,
   "minSafeLandedCny": 5.13,
   "lowestMerchantId": "16688-s989312",
@@ -701,184 +733,184 @@
   "lowestQuoteTitle": "Notion Business 商业版｜3个月订阅激活链接 | 可使用Opus 5.5 |",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 117.2,
-      "safeMinCny": 117.7,
-      "medianCny": 117.7
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 117.4,
-      "safeMinCny": 117.8,
-      "medianCny": 117.8
+      "minCny": 5.2,
+      "safeMinCny": 5.2,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-01",
-      "minCny": 118.1,
-      "safeMinCny": 118.3,
-      "medianCny": 118.2
+      "minCny": 5.1,
+      "safeMinCny": 5.1,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-02",
-      "minCny": 119.4,
-      "safeMinCny": 119.2,
-      "medianCny": 118.9
+      "minCny": 5.1,
+      "safeMinCny": 5.1,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-03",
-      "minCny": 120.8,
-      "safeMinCny": 120.2,
-      "medianCny": 119.6
+      "minCny": 5.1,
+      "safeMinCny": 5.1,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-04",
-      "minCny": 122.1,
-      "safeMinCny": 121.1,
-      "medianCny": 120.4
+      "minCny": 5.1,
+      "safeMinCny": 5.1,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-05",
-      "minCny": 123.2,
-      "safeMinCny": 121.9,
-      "medianCny": 121
+      "minCny": 5.2,
+      "safeMinCny": 5.2,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-06",
-      "minCny": 123.8,
-      "safeMinCny": 122.3,
-      "medianCny": 121.3
+      "minCny": 5.3,
+      "safeMinCny": 5.2,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-07",
-      "minCny": 123.7,
-      "safeMinCny": 122.2,
-      "medianCny": 121.2
+      "minCny": 5.3,
+      "safeMinCny": 5.3,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-08",
-      "minCny": 123,
-      "safeMinCny": 121.7,
-      "medianCny": 120.8
+      "minCny": 5.4,
+      "safeMinCny": 5.3,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-09",
-      "minCny": 121.7,
-      "safeMinCny": 120.7,
-      "medianCny": 120.1
+      "minCny": 5.4,
+      "safeMinCny": 5.3,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-10",
-      "minCny": 120,
-      "safeMinCny": 119.6,
-      "medianCny": 119.2
+      "minCny": 5.4,
+      "safeMinCny": 5.3,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-11",
-      "minCny": 118.2,
-      "safeMinCny": 118.3,
-      "medianCny": 118.2
+      "minCny": 5.3,
+      "safeMinCny": 5.3,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-12",
-      "minCny": 116.6,
-      "safeMinCny": 117.1,
-      "medianCny": 117.3
+      "minCny": 5.3,
+      "safeMinCny": 5.2,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-13",
-      "minCny": 115.4,
-      "safeMinCny": 116.3,
-      "medianCny": 116.6
+      "minCny": 5.2,
+      "safeMinCny": 5.2,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-14",
-      "minCny": 114.8,
-      "safeMinCny": 115.9,
-      "medianCny": 116.3
+      "minCny": 5.1,
+      "safeMinCny": 5.1,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-15",
-      "minCny": 115,
-      "safeMinCny": 116,
-      "medianCny": 116.4
+      "minCny": 5.1,
+      "safeMinCny": 5.1,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-16",
-      "minCny": 115.9,
-      "safeMinCny": 116.6,
-      "medianCny": 116.9
+      "minCny": 5,
+      "safeMinCny": 5.1,
+      "medianCny": 6.3
     },
     {
       "date": "2026-12-17",
-      "minCny": 117.3,
-      "safeMinCny": 117.6,
-      "medianCny": 117.7
+      "minCny": 5,
+      "safeMinCny": 5,
+      "medianCny": 6.3
     },
     {
       "date": "2026-12-18",
-      "minCny": 119.1,
-      "safeMinCny": 118.8,
-      "medianCny": 118.6
+      "minCny": 5,
+      "safeMinCny": 5,
+      "medianCny": 6.3
     },
     {
       "date": "2026-12-19",
-      "minCny": 120.8,
-      "safeMinCny": 120,
-      "medianCny": 119.6
+      "minCny": 5,
+      "safeMinCny": 5.1,
+      "medianCny": 6.3
     },
     {
       "date": "2026-12-20",
-      "minCny": 122.2,
-      "safeMinCny": 121,
-      "medianCny": 120.3
+      "minCny": 5.1,
+      "safeMinCny": 5.1,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-21",
-      "minCny": 123,
-      "safeMinCny": 121.6,
-      "medianCny": 120.8
+      "minCny": 5.2,
+      "safeMinCny": 5.2,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-22",
-      "minCny": 123.1,
-      "safeMinCny": 121.6,
-      "medianCny": 120.8
+      "minCny": 5.3,
+      "safeMinCny": 5.2,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-23",
-      "minCny": 122.4,
-      "safeMinCny": 121.1,
-      "medianCny": 120.4
+      "minCny": 5.3,
+      "safeMinCny": 5.3,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-24",
-      "minCny": 121,
-      "safeMinCny": 120.1,
-      "medianCny": 119.6
+      "minCny": 5.3,
+      "safeMinCny": 5.3,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-25",
-      "minCny": 119.1,
-      "safeMinCny": 118.8,
-      "medianCny": 118.6
+      "minCny": 5.4,
+      "safeMinCny": 5.3,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-26",
-      "minCny": 118,
-      "safeMinCny": 118,
-      "medianCny": 118
+      "minCny": 5.3,
+      "safeMinCny": 5.3,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-27",
-      "minCny": 118,
-      "safeMinCny": 118,
-      "medianCny": 118
+      "minCny": 5.3,
+      "safeMinCny": 5.2,
+      "medianCny": 6.5
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 5.2,
+      "safeMinCny": 5.2,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-29",
       "minCny": 5.13,
       "safeMinCny": 5.13,
-      "medianCny": 6.38
+      "medianCny": 6.41
     }
   ]
 }

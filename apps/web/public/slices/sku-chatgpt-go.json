@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 26.52,
       "usdtPrice": 3.96,
-      "stock": 880,
+      "stock": 707,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -72,7 +72,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 27.4,
       "usdtPrice": 4.1,
-      "stock": 422,
+      "stock": 421,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -113,7 +113,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 27.4,
       "usdtPrice": 4.1,
-      "stock": 16,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -154,7 +154,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 27.4,
       "usdtPrice": 4.1,
-      "stock": 422,
+      "stock": 421,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -282,7 +282,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 27.65,
       "usdtPrice": 4.13,
-      "stock": 16,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -389,7 +389,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 28.21,
       "usdtPrice": 4.22,
-      "stock": 422,
+      "stock": 421,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -430,7 +430,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 28.56,
       "usdtPrice": 4.27,
-      "stock": 376,
+      "stock": 363,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -548,14 +548,14 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 8200,
       "merchantUrl": "https://www.16688.com.cn/shop/S445214",
-      "title": "GP,T Codex GO会员充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【官方自助卡充】",
+      "title": "🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
       "rawPriceCny": 28.18,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 28.88,
       "usdtPrice": 4.32,
       "stock": 76,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -586,6 +586,11 @@
           "code": "receipt",
           "label": "带账单",
           "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -604,7 +609,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 28.94,
       "usdtPrice": 4.33,
-      "stock": 422,
+      "stock": 421,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -703,6 +708,62 @@
         {
           "code": "card_key",
           "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s382980-chatgpt-go-G47311969",
+      "skuId": "chatgpt-go",
+      "merchantId": "16688-s382980",
+      "merchantName": "an 的小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S382980",
+      "title": "🔥🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
+      "rawPriceCny": 28.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 29.21,
+      "usdtPrice": 4.37,
+      "stock": 59,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -865,7 +926,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 30.1,
       "usdtPrice": 4.5,
-      "stock": 16,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -906,7 +967,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 30.13,
       "usdtPrice": 4.5,
-      "stock": 422,
+      "stock": 421,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -947,7 +1008,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 30.13,
       "usdtPrice": 4.5,
-      "stock": 422,
+      "stock": 421,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1188,7 +1249,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 30.6,
       "usdtPrice": 4.57,
-      "stock": 254,
+      "stock": 190,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1289,6 +1350,57 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-pingtouge-chatgpt-go-G47870495",
+      "skuId": "chatgpt-go",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "GP,T Codex GO会员充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【官方自助卡充】",
+      "rawPriceCny": 30.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 31.01,
+      "usdtPrice": 4.64,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-chatgpt-go-G30946473",
       "skuId": "chatgpt-go",
       "merchantId": "16688-pingtouge",
@@ -1352,14 +1464,14 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 7600,
       "merchantUrl": "https://www.16688.com.cn/shop/S265669",
-      "title": "GP,T Codex GO会员充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【官方自助卡充】",
+      "title": "🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
       "rawPriceCny": 30.36,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 31.12,
       "usdtPrice": 4.65,
       "stock": 76,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -1389,6 +1501,11 @@
         {
           "code": "receipt",
           "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -1603,14 +1720,14 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 8100,
       "merchantUrl": "https://www.16688.com.cn/shop/s394476",
-      "title": "GP,T Codex GO会员充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【官方自助卡充】",
+      "title": "🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
       "rawPriceCny": 30.64,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 31.41,
       "usdtPrice": 4.7,
       "stock": 76,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -1640,6 +1757,11 @@
         {
           "code": "receipt",
           "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -1782,7 +1904,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 32.84,
       "usdtPrice": 4.91,
-      "stock": 16,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1823,7 +1945,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 32.88,
       "usdtPrice": 4.91,
-      "stock": 422,
+      "stock": 421,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1891,42 +2013,6 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-dj-morimm-shop-chatgpt-go-38-42",
-      "skuId": "chatgpt-go",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/gpt-go",
-      "title": "ChatGPT GO  埃及区官方代充 同步官方售后",
-      "rawPriceCny": 33,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 33.66,
-      "usdtPrice": 5.03,
-      "stock": 35,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "reg_eg",
-          "label": "埃及区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "live-dj-whh985-shop-chatgpt-go-30-37",
@@ -2021,7 +2107,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-55",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-56",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -2062,7 +2148,69 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-56",
+      "id": "live-catfk-catfk-plus-chatgpt-go-cf0rkb",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/cf0rkb",
+      "title": "GPT Go 1个月充值【官方卡充｜埃区｜质保掉订阅｜不可覆盖】",
+      "rawPriceCny": 33,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 33.82,
+      "usdtPrice": 5.06,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-go-tapk09",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/tapk09",
+      "title": "GPT Go 1个月充值【官方卡充｜埃区｜质保掉订阅｜不可覆盖】",
+      "rawPriceCny": 33,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 33.82,
+      "usdtPrice": 5.06,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-57",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -2110,7 +2258,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 34.05,
       "usdtPrice": 5.09,
-      "stock": 21,
+      "stock": 16,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2151,7 +2299,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 34.08,
       "usdtPrice": 5.09,
-      "stock": 432,
+      "stock": 421,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2221,7 +2369,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-15",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-16",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -2260,6 +2408,57 @@
         {
           "code": "invoice",
           "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-58",
+      "skuId": "chatgpt-go",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G98777003",
+      "title": "GP,T Codex GO会员充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【官方自助卡充】",
+      "rawPriceCny": 33.55,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 34.49,
+      "usdtPrice": 5.16,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
           "tone": "neutral"
         }
       ],
@@ -2320,7 +2519,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 34.68,
       "usdtPrice": 5.18,
-      "stock": 102,
+      "stock": 101,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2337,52 +2536,6 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-57",
-      "skuId": "chatgpt-go",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G40867410",
-      "title": "【官方充值】Codex Go 埃及 CDK 质保订阅30天",
-      "rawPriceCny": 34.16,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 35.12,
-      "usdtPrice": 5.25,
-      "stock": 16,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "reg_eg",
-          "label": "埃及区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -2428,14 +2581,14 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 9800,
       "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "title": "GP,T Codex GO会员充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【官方自助卡充】",
+      "title": "🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
       "rawPriceCny": 34.5,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 35.36,
       "usdtPrice": 5.29,
       "stock": 76,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -2465,6 +2618,11 @@
         {
           "code": "receipt",
           "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -2565,6 +2723,67 @@
           "label": "质保30天",
           "tone": "safe"
         },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-go-5te01w",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/5te01w",
+      "title": "ChatGPT Go 月卡｜自助秒充 · 自动发卡",
+      "rawPriceCny": 35.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 36.08,
+      "usdtPrice": 5.39,
+      "stock": 100,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-chatgpt-go-gqm7wc",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/gqm7wc",
+      "title": "Codex Go 埃及 CDK",
+      "rawPriceCny": 35.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 36.49,
+      "usdtPrice": 5.45,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
           "code": "reg_eg",
           "label": "埃及区",
@@ -2729,7 +2948,48 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-go-47",
+      "id": "live-catfk-catfk-yujia-chatgpt-go-hb2pkz",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/hb2pkz",
+      "title": "【官方充值】Codex Go [埃区] CDK 质保30天",
+      "rawPriceCny": 36.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 37.21,
+      "usdtPrice": 5.56,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-go-48",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -2886,6 +3146,42 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-go-7oqlsf",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/7oqlsf",
+      "title": "【官方充值】GPT Go 质保30天",
+      "rawPriceCny": 39.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 40.59,
+      "usdtPrice": 6.07,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-aivora-cn-chatgpt-go-1-1",
@@ -3063,7 +3359,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 42.84,
       "usdtPrice": 6.4,
-      "stock": 254,
+      "stock": 190,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -3087,21 +3383,21 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-ld-xiaoheiwan-chatgpt-go-4",
+      "id": "live-catfk-catfk-wuapi-chatgpt-go-p4ngna",
       "skuId": "chatgpt-go",
-      "merchantId": "xiaoheiwan",
-      "merchantName": "小黑丸 AI",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/38ef7b9e-50f9-43a7-a92a-e00a90124ae9",
-      "title": "ChatGPT Go 激活码 月会员自助充值｜iOS 正规充值｜自动发货 · ChatGPT Go CDK 月会员自助充值卡密，iOS 正规充值渠道，未使用卡密长期有效，支持",
-      "rawPriceCny": 48,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 48,
-      "usdtPrice": 7.17,
-      "stock": 99,
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/p4ngna",
+      "title": "Codex Go 菲区 CDK",
+      "rawPriceCny": 42.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 43.87,
+      "usdtPrice": 6.56,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
+      "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -3109,18 +3405,13 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
           "code": "card_key",
           "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
           "tone": "neutral"
         }
       ],
@@ -3128,19 +3419,152 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-ld-xiaoheiwan-chatgpt-go-7",
+      "id": "live-catfk-catfk-2l361b33-chatgpt-go-tzlaka",
       "skuId": "chatgpt-go",
-      "merchantId": "xiaoheiwan",
-      "merchantName": "小黑丸 AI",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/681d0a48-8938-4c2f-8686-97b7a340fef6",
-      "title": "【埃及】ChatGPT Go 30天会员｜自助充值激活码 · 【埃及】ChatGPT Go 30天会员｜自助充值激活码，小黑丸 AI 服务商品。",
-      "rawPriceCny": 48,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 48,
-      "usdtPrice": 7.17,
-      "stock": 99,
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/tzlaka",
+      "title": "【官方充值】Codex Go [埃区] CDK 质保30天",
+      "rawPriceCny": 43,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 44.08,
+      "usdtPrice": 6.59,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-go-8sqd91",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/8sqd91",
+      "title": "【官方充值】Codex Go [埃及] CDK 质保订阅30天",
+      "rawPriceCny": 44,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 45.1,
+      "usdtPrice": 6.74,
+      "stock": 15,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-go-fzf38i",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/fzf38i",
+      "title": "【官方充值】Codex Go [菲律宾] CDK 质保订阅30天",
+      "rawPriceCny": 46,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 47.15,
+      "usdtPrice": 7.05,
+      "stock": 20,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-chatgpt-go-1lsppw",
+      "skuId": "chatgpt-go",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/1lsppw",
+      "title": "ChatGPT Go 月卡 卡密｜质保30天",
+      "rawPriceCny": 46.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 47.56,
+      "usdtPrice": 7.11,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -3150,9 +3574,9 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "reg_eg",
-          "label": "埃及区",
-          "tone": "neutral"
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         },
         {
           "code": "card_key",
@@ -3176,7 +3600,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 48.55,
       "usdtPrice": 7.26,
-      "stock": 102,
+      "stock": 101,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -3272,6 +3696,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-maihao-ai-chatgpt-go-43481-47734",
+      "skuId": "chatgpt-go",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-go-link-24-hours-p43481",
+      "title": "ChatGPT GO 链接, , 24 小时",
+      "rawPriceCny": 10.98,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 11.2,
+      "usdtPrice": 1.67,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-chatgpt-go-G72356561",
       "skuId": "chatgpt-go",
       "merchantId": "16688-pingtouge",
@@ -3362,57 +3817,6 @@
         {
           "code": "auto_deliver",
           "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-pingtouge-chatgpt-go-G47870495",
-      "skuId": "chatgpt-go",
-      "merchantId": "16688-pingtouge",
-      "merchantName": "平头哥 AI 源头直供",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
-      "title": "GP,T Codex GO会员充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【官方自助卡充】",
-      "rawPriceCny": 30.25,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 31.01,
-      "usdtPrice": 4.64,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "官方通道质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单",
           "tone": "neutral"
         }
       ],
@@ -3563,31 +3967,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-maihao-ai-chatgpt-go-42608-46822",
-      "skuId": "chatgpt-go",
-      "merchantId": "maihao-ai",
-      "merchantName": "Maihao AI",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 14500,
-      "merchantUrl": "https://maihao.ai/products/chatgpt-go-3-months-account-p42608",
-      "title": "ChatGPT Go 3 个月账号",
-      "rawPriceCny": 44.69,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 45.58,
-      "usdtPrice": 6.81,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-16688-16688-pifa-chatgpt-go-G62980383",
       "skuId": "chatgpt-go",
       "merchantId": "16688-pifa",
@@ -3666,13 +4045,13 @@
     }
   ],
   "officialCny": 53.5,
-  "quotesCount": 91,
-  "inStockCount": 80,
-  "outOfStockCount": 11,
+  "quotesCount": 100,
+  "inStockCount": 90,
+  "outOfStockCount": 10,
   "filteredBaitCount": 0,
   "minLandedCny": 26.52,
   "minRawLandedCny": 26.52,
-  "medianLandedCny": 32.7,
+  "medianLandedCny": 33.09,
   "maxLandedCny": 70.38,
   "minSafeLandedCny": 26.52,
   "lowestMerchantId": "jzai1688",
@@ -3681,184 +4060,184 @@
   "lowestQuoteTitle": "【官方充值】ChatGPT GO- 卡充渠道-（质保订阅） [egyptian district / египетский район / mısır bölgesi / quận Ai Cập / 埃及区 / 埃及區]",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 39.1,
-      "safeMinCny": 38.5,
-      "medianCny": 41.3
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 38.7,
-      "safeMinCny": 38.2,
-      "medianCny": 41
+      "minCny": 28.3,
+      "safeMinCny": 27.9,
+      "medianCny": 34.4
     },
     {
       "date": "2026-12-01",
-      "minCny": 38,
-      "safeMinCny": 37.7,
-      "medianCny": 40.6
+      "minCny": 28.4,
+      "safeMinCny": 27.9,
+      "medianCny": 34.4
     },
     {
       "date": "2026-12-02",
-      "minCny": 37.3,
-      "safeMinCny": 37.2,
-      "medianCny": 40.2
+      "minCny": 28.3,
+      "safeMinCny": 27.8,
+      "medianCny": 34.3
     },
     {
       "date": "2026-12-03",
-      "minCny": 36.6,
-      "safeMinCny": 36.7,
-      "medianCny": 39.8
+      "minCny": 28,
+      "safeMinCny": 27.6,
+      "medianCny": 34.1
     },
     {
       "date": "2026-12-04",
-      "minCny": 36,
-      "safeMinCny": 36.3,
-      "medianCny": 39.4
+      "minCny": 27.5,
+      "safeMinCny": 27.3,
+      "medianCny": 33.8
     },
     {
       "date": "2026-12-05",
-      "minCny": 35.7,
-      "safeMinCny": 36,
-      "medianCny": 39.2
+      "minCny": 27,
+      "safeMinCny": 26.9,
+      "medianCny": 33.4
     },
     {
       "date": "2026-12-06",
-      "minCny": 35.6,
-      "safeMinCny": 36,
-      "medianCny": 39.2
+      "minCny": 26.4,
+      "safeMinCny": 26.5,
+      "medianCny": 33.1
     },
     {
       "date": "2026-12-07",
-      "minCny": 35.8,
-      "safeMinCny": 36.1,
-      "medianCny": 39.3
+      "minCny": 26,
+      "safeMinCny": 26.2,
+      "medianCny": 32.8
     },
     {
       "date": "2026-12-08",
-      "minCny": 36.3,
-      "safeMinCny": 36.5,
-      "medianCny": 39.6
+      "minCny": 25.8,
+      "safeMinCny": 26,
+      "medianCny": 32.6
     },
     {
       "date": "2026-12-09",
-      "minCny": 36.9,
-      "safeMinCny": 36.9,
-      "medianCny": 39.9
+      "minCny": 25.7,
+      "safeMinCny": 26,
+      "medianCny": 32.6
     },
     {
       "date": "2026-12-10",
-      "minCny": 37.5,
-      "safeMinCny": 37.3,
-      "medianCny": 40.3
+      "minCny": 25.9,
+      "safeMinCny": 26.1,
+      "medianCny": 32.7
     },
     {
       "date": "2026-12-11",
-      "minCny": 38.1,
-      "safeMinCny": 37.8,
-      "medianCny": 40.7
+      "minCny": 26.2,
+      "safeMinCny": 26.3,
+      "medianCny": 32.9
     },
     {
       "date": "2026-12-12",
-      "minCny": 38.6,
-      "safeMinCny": 38,
-      "medianCny": 40.9
+      "minCny": 26.7,
+      "safeMinCny": 26.7,
+      "medianCny": 33.2
     },
     {
       "date": "2026-12-13",
-      "minCny": 38.7,
-      "safeMinCny": 38.2,
-      "medianCny": 41
+      "minCny": 27.1,
+      "safeMinCny": 27,
+      "medianCny": 33.5
     },
     {
       "date": "2026-12-14",
-      "minCny": 38.6,
-      "safeMinCny": 38.1,
-      "medianCny": 41
+      "minCny": 27.6,
+      "safeMinCny": 27.3,
+      "medianCny": 33.8
     },
     {
       "date": "2026-12-15",
-      "minCny": 38.3,
-      "safeMinCny": 37.8,
-      "medianCny": 40.8
+      "minCny": 27.9,
+      "safeMinCny": 27.5,
+      "medianCny": 34
     },
     {
       "date": "2026-12-16",
-      "minCny": 37.7,
-      "safeMinCny": 37.4,
-      "medianCny": 40.4
+      "minCny": 28,
+      "safeMinCny": 27.6,
+      "medianCny": 34.1
     },
     {
       "date": "2026-12-17",
-      "minCny": 37.1,
-      "safeMinCny": 37,
-      "medianCny": 40
+      "minCny": 27.9,
+      "safeMinCny": 27.5,
+      "medianCny": 34.1
     },
     {
       "date": "2026-12-18",
-      "minCny": 36.4,
-      "safeMinCny": 36.5,
-      "medianCny": 39.6
+      "minCny": 27.7,
+      "safeMinCny": 27.3,
+      "medianCny": 33.9
     },
     {
       "date": "2026-12-19",
-      "minCny": 35.8,
-      "safeMinCny": 36.1,
-      "medianCny": 39.3
+      "minCny": 27.3,
+      "safeMinCny": 27.1,
+      "medianCny": 33.6
     },
     {
       "date": "2026-12-20",
-      "minCny": 35.4,
-      "safeMinCny": 35.8,
-      "medianCny": 39.1
+      "minCny": 26.8,
+      "safeMinCny": 26.7,
+      "medianCny": 33.3
     },
     {
       "date": "2026-12-21",
-      "minCny": 35.3,
-      "safeMinCny": 35.7,
-      "medianCny": 39
+      "minCny": 26.3,
+      "safeMinCny": 26.4,
+      "medianCny": 32.9
     },
     {
       "date": "2026-12-22",
-      "minCny": 35.4,
-      "safeMinCny": 35.8,
-      "medianCny": 39
+      "minCny": 25.9,
+      "safeMinCny": 26.1,
+      "medianCny": 32.7
     },
     {
       "date": "2026-12-23",
-      "minCny": 35.8,
-      "safeMinCny": 36.1,
-      "medianCny": 39.3
+      "minCny": 25.6,
+      "safeMinCny": 25.9,
+      "medianCny": 32.5
     },
     {
       "date": "2026-12-24",
-      "minCny": 36.3,
-      "safeMinCny": 36.4,
-      "medianCny": 39.6
+      "minCny": 25.5,
+      "safeMinCny": 25.8,
+      "medianCny": 32.4
     },
     {
       "date": "2026-12-25",
-      "minCny": 36.9,
-      "safeMinCny": 36.8,
-      "medianCny": 39.9
+      "minCny": 25.6,
+      "safeMinCny": 25.9,
+      "medianCny": 32.5
     },
     {
       "date": "2026-12-26",
-      "minCny": 31.4,
-      "safeMinCny": 31.4,
-      "medianCny": 34.7
+      "minCny": 25.9,
+      "safeMinCny": 26.1,
+      "medianCny": 32.6
     },
     {
       "date": "2026-12-27",
-      "minCny": 31.66,
-      "safeMinCny": 31.66,
-      "medianCny": 37.7
+      "minCny": 26.2,
+      "safeMinCny": 26.3,
+      "medianCny": 32.9
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 26.6,
+      "safeMinCny": 26.6,
+      "medianCny": 33.2
     },
     {
       "date": "2026-12-29",
       "minCny": 26.52,
       "safeMinCny": 26.52,
-      "medianCny": 32.7
+      "medianCny": 33.09
     }
   ]
 }

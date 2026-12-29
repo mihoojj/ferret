@@ -14,6 +14,42 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-team-short-bftgkz",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/bftgkz",
+      "title": "ChatGPT Business 临期成品号｜非轮转｜质保首登",
+      "rawPriceCny": 17,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 17.42,
+      "usdtPrice": 2.6,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-bgj-peipeiai-cc-chatgpt-team-short-ld-a434xv",
       "skuId": "chatgpt-team-short",
       "merchantId": "peipeiai-cc",
@@ -43,6 +79,42 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-team-short-xqbmr1",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/xqbmr1",
+      "title": "GPT Team 月卡Business codex席位x1 拉你号上车【正规车位】可随时上车保30天 openAi",
+      "rawPriceCny": 148.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 152.21,
+      "usdtPrice": 22.75,
+      "stock": 1191,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-aizuidijia-chatgpt-team-short-G54223307",
@@ -101,6 +173,37 @@
           "code": "shared",
           "label": "拼车共享",
           "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-team-short-56kr8h",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/56kr8h",
+      "title": "二車非轮换長效｜账号+密码+2FA|  5x team，质保下单后1小时使用，不保证使用额度，不保證智力，可开siwc",
+      "rawPriceCny": 49.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 50.74,
+      "usdtPrice": 7.58,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -403,7 +506,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.47,
       "usdtPrice": 0.82,
-      "stock": 194,
+      "stock": 172,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -440,7 +543,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 5.64,
       "usdtPrice": 0.84,
-      "stock": 194,
+      "stock": 172,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -477,7 +580,44 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 10.35,
       "usdtPrice": 1.55,
-      "stock": 737,
+      "stock": 732,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-chatgpt-team-short-G85636361",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【自营】🔥【仅反代无账密】已绑定 📱 codex 1X Team 桌面已绑 ｜📦仅提供sub2/cpa格式下载｜📌请看商品简介",
+      "rawPriceCny": 10.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 10.66,
+      "usdtPrice": 1.59,
+      "stock": 732,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -514,7 +654,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 11.62,
       "usdtPrice": 1.74,
-      "stock": 737,
+      "stock": 732,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -787,199 +927,199 @@
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 22,
-  "inStockCount": 1,
-  "outOfStockCount": 17,
-  "filteredBaitCount": 10,
-  "minLandedCny": 19.13,
+  "quotesCount": 26,
+  "inStockCount": 3,
+  "outOfStockCount": 18,
+  "filteredBaitCount": 11,
+  "minLandedCny": 17.42,
   "minRawLandedCny": 5.47,
-  "medianLandedCny": 119.92,
-  "maxLandedCny": 135.3,
-  "minSafeLandedCny": 19.13,
-  "lowestMerchantId": "peipeiai-cc",
-  "lowestMerchantName": "佩佩 AI",
-  "lowestMerchantGrade": "B",
-  "lowestQuoteTitle": "🚀🚀🚀人气热卖 🔥【仅反代无账密】codex Team 已接马｜📦仅提供sub2/cpa格式下载｜📌请看商品简介",
+  "medianLandedCny": 119.91,
+  "maxLandedCny": 152.21,
+  "minSafeLandedCny": 152.21,
+  "lowestMerchantId": "catfk-2l361b33",
+  "lowestMerchantName": "云猫 AI 福利铺",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "ChatGPT Business 临期成品号｜非轮转｜质保首登",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 25,
-      "safeMinCny": 24.8,
-      "medianCny": 24.6
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 25.1,
-      "safeMinCny": 24.8,
-      "medianCny": 24.6
+      "minCny": 17.9,
+      "safeMinCny": 155.5,
+      "medianCny": 121.9
     },
     {
       "date": "2026-12-01",
-      "minCny": 25,
-      "safeMinCny": 24.8,
-      "medianCny": 24.6
+      "minCny": 18,
+      "safeMinCny": 156.4,
+      "medianCny": 122.4
     },
     {
       "date": "2026-12-02",
-      "minCny": 24.9,
-      "safeMinCny": 24.7,
-      "medianCny": 24.5
+      "minCny": 18.1,
+      "safeMinCny": 157,
+      "medianCny": 122.8
     },
     {
       "date": "2026-12-03",
-      "minCny": 24.7,
-      "safeMinCny": 24.5,
-      "medianCny": 24.4
+      "minCny": 18.2,
+      "safeMinCny": 157.2,
+      "medianCny": 122.9
     },
     {
       "date": "2026-12-04",
-      "minCny": 24.4,
-      "safeMinCny": 24.4,
-      "medianCny": 24.3
+      "minCny": 18.1,
+      "safeMinCny": 157,
+      "medianCny": 122.8
     },
     {
       "date": "2026-12-05",
-      "minCny": 24.2,
-      "safeMinCny": 24.2,
-      "medianCny": 24.1
+      "minCny": 18.1,
+      "safeMinCny": 156.4,
+      "medianCny": 122.4
     },
     {
       "date": "2026-12-06",
-      "minCny": 24,
-      "safeMinCny": 24.1,
-      "medianCny": 24
+      "minCny": 17.9,
+      "safeMinCny": 155.5,
+      "medianCny": 121.9
     },
     {
       "date": "2026-12-07",
-      "minCny": 23.9,
-      "safeMinCny": 24,
-      "medianCny": 24
+      "minCny": 17.7,
+      "safeMinCny": 154.5,
+      "medianCny": 121.2
     },
     {
       "date": "2026-12-08",
-      "minCny": 23.9,
-      "safeMinCny": 24,
-      "medianCny": 24
+      "minCny": 17.6,
+      "safeMinCny": 153.5,
+      "medianCny": 120.6
     },
     {
       "date": "2026-12-09",
-      "minCny": 24,
-      "safeMinCny": 24,
-      "medianCny": 24
+      "minCny": 17.5,
+      "safeMinCny": 152.7,
+      "medianCny": 120.1
     },
     {
       "date": "2026-12-10",
-      "minCny": 24.1,
-      "safeMinCny": 24.1,
-      "medianCny": 24.1
+      "minCny": 17.4,
+      "safeMinCny": 152.2,
+      "medianCny": 119.8
     },
     {
       "date": "2026-12-11",
-      "minCny": 24.3,
-      "safeMinCny": 24.2,
-      "medianCny": 24.2
+      "minCny": 17.4,
+      "safeMinCny": 152.1,
+      "medianCny": 119.8
     },
     {
       "date": "2026-12-12",
-      "minCny": 24.4,
-      "safeMinCny": 24.3,
-      "medianCny": 24.2
+      "minCny": 17.4,
+      "safeMinCny": 152.3,
+      "medianCny": 119.9
     },
     {
       "date": "2026-12-13",
-      "minCny": 24.5,
-      "safeMinCny": 24.4,
-      "medianCny": 24.3
+      "minCny": 17.5,
+      "safeMinCny": 152.9,
+      "medianCny": 120.3
     },
     {
       "date": "2026-12-14",
-      "minCny": 24.6,
-      "safeMinCny": 24.4,
-      "medianCny": 24.3
+      "minCny": 17.6,
+      "safeMinCny": 153.5,
+      "medianCny": 120.7
     },
     {
       "date": "2026-12-15",
-      "minCny": 24.6,
-      "safeMinCny": 24.4,
-      "medianCny": 24.3
+      "minCny": 17.7,
+      "safeMinCny": 154.2,
+      "medianCny": 121.1
     },
     {
       "date": "2026-12-16",
-      "minCny": 24.5,
-      "safeMinCny": 24.4,
-      "medianCny": 24.3
+      "minCny": 17.8,
+      "safeMinCny": 154.8,
+      "medianCny": 121.5
     },
     {
       "date": "2026-12-17",
-      "minCny": 24.4,
-      "safeMinCny": 24.3,
-      "medianCny": 24.2
+      "minCny": 17.9,
+      "safeMinCny": 155,
+      "medianCny": 121.6
     },
     {
       "date": "2026-12-18",
-      "minCny": 24.2,
-      "safeMinCny": 24.2,
-      "medianCny": 24.1
+      "minCny": 17.9,
+      "safeMinCny": 155,
+      "medianCny": 121.6
     },
     {
       "date": "2026-12-19",
-      "minCny": 24,
-      "safeMinCny": 24,
-      "medianCny": 24
+      "minCny": 17.8,
+      "safeMinCny": 154.6,
+      "medianCny": 121.4
     },
     {
       "date": "2026-12-20",
-      "minCny": 23.9,
-      "safeMinCny": 23.9,
-      "medianCny": 23.9
+      "minCny": 17.7,
+      "safeMinCny": 154,
+      "medianCny": 121
     },
     {
       "date": "2026-12-21",
-      "minCny": 23.8,
-      "safeMinCny": 23.9,
-      "medianCny": 23.9
+      "minCny": 17.6,
+      "safeMinCny": 153.2,
+      "medianCny": 120.5
     },
     {
       "date": "2026-12-22",
-      "minCny": 23.7,
-      "safeMinCny": 23.8,
-      "medianCny": 23.9
+      "minCny": 17.4,
+      "safeMinCny": 152.4,
+      "medianCny": 120
     },
     {
       "date": "2026-12-23",
-      "minCny": 23.8,
-      "safeMinCny": 23.8,
-      "medianCny": 23.9
+      "minCny": 17.3,
+      "safeMinCny": 151.7,
+      "medianCny": 119.6
     },
     {
       "date": "2026-12-24",
-      "minCny": 23.9,
-      "safeMinCny": 23.9,
-      "medianCny": 23.9
+      "minCny": 17.3,
+      "safeMinCny": 151.3,
+      "medianCny": 119.3
     },
     {
       "date": "2026-12-25",
-      "minCny": 24,
-      "safeMinCny": 24,
-      "medianCny": 24
+      "minCny": 17.2,
+      "safeMinCny": 151.1,
+      "medianCny": 119.2
     },
     {
       "date": "2026-12-26",
-      "minCny": 24,
-      "safeMinCny": 24,
-      "medianCny": 24
+      "minCny": 17.3,
+      "safeMinCny": 151.2,
+      "medianCny": 119.3
     },
     {
       "date": "2026-12-27",
-      "minCny": 24,
-      "safeMinCny": 24,
-      "medianCny": 24
+      "minCny": 17.3,
+      "safeMinCny": 151.6,
+      "medianCny": 119.5
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 17.4,
+      "safeMinCny": 152.2,
+      "medianCny": 119.9
     },
     {
       "date": "2026-12-29",
-      "minCny": 19.13,
-      "safeMinCny": 19.13,
-      "medianCny": 119.92
+      "minCny": 17.42,
+      "safeMinCny": 152.21,
+      "medianCny": 119.91
     }
   ]
 }

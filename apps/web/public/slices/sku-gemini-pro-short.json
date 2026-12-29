@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 12.2,
       "usdtPrice": 1.82,
-      "stock": 3,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -48,6 +48,78 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-shuishui-gemini-pro-short-G19557703",
+      "skuId": "gemini-pro-short",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【独家渠道丨个人邮箱不带2FA】Gemini Pro成品号丨保1H首登丨更稳定不易跳人机【不可反代】",
+      "rawPriceCny": 27.22,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 27.9,
+      "usdtPrice": 4.17,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-shuishui-gemini-pro-short-G29800912",
+      "skuId": "gemini-pro-short",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【独家渠道・个人邮箱不带2FA】Gemini Pro成品号丨保1H首登丨更稳定不易跳人机（不可反代）丨轻松使用Pro4A最新模型（不可用反重力）",
+      "rawPriceCny": 27.28,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 27.96,
+      "usdtPrice": 4.18,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-aizuidijia-gemini-pro-short-G75314346",
@@ -242,7 +314,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 30.56,
       "usdtPrice": 4.57,
-      "stock": 36,
+      "stock": 25,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -278,7 +350,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 30.75,
       "usdtPrice": 4.6,
-      "stock": 36,
+      "stock": 25,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -410,19 +482,19 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-bgj-peipeiai-cc-gemini-pro-short-s16-G47585180",
+      "id": "live-16688-16688-freelife-gemini-pro-short-G12816780",
       "skuId": "gemini-pro-short",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-s16-G47585180",
-      "title": "个人邮箱不带2FA丨保1H首登丨Gemini Pro成品号丨更稳定不易跳人机（不可反代）丨轻松使用Pro4A最新模型（不可用反重力）",
-      "rawPriceCny": 32.08,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 32.72,
-      "usdtPrice": 4.89,
-      "stock": 4,
+      "merchantId": "16688-freelife",
+      "merchantName": "Free-life AI小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6900,
+      "merchantUrl": "https://www.16688.com.cn/shop/s412526",
+      "title": "Gemini Pro 1个月成品号 | 不质保订阅｜不可用反重力【质保2H内首登】",
+      "rawPriceCny": 32.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 32.9,
+      "usdtPrice": 4.92,
+      "stock": 25,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -432,9 +504,9 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         },
         {
           "code": "exclusive",
@@ -443,7 +515,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-peipeiai-cc-gemini-pro-short-s16-G11418304",
@@ -458,7 +530,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 33.15,
       "usdtPrice": 4.96,
-      "stock": 10,
+      "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -494,7 +566,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 33.33,
       "usdtPrice": 4.98,
-      "stock": 36,
+      "stock": 25,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -530,7 +602,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 34.34,
       "usdtPrice": 5.13,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -555,7 +627,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 34.34,
       "usdtPrice": 5.13,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -580,7 +652,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 34.39,
       "usdtPrice": 5.14,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -605,7 +677,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 34.39,
       "usdtPrice": 5.14,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -630,7 +702,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 34.39,
       "usdtPrice": 5.14,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -691,7 +763,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 34.73,
       "usdtPrice": 5.19,
-      "stock": 36,
+      "stock": 25,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -727,7 +799,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 34.73,
       "usdtPrice": 5.19,
-      "stock": 36,
+      "stock": 25,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -763,7 +835,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 37.52,
       "usdtPrice": 5.61,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -788,7 +860,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 39.08,
       "usdtPrice": 5.84,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -991,6 +1063,73 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-gemini-pro-short-szf77s",
+      "skuId": "gemini-pro-short",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/szf77s",
+      "title": "Gemini Pro 可用最新模型成品号独享带邮箱【质保1小时内首登】（不包GCP）反重力已封禁",
+      "rawPriceCny": 42.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 43.97,
+      "usdtPrice": 6.57,
+      "stock": 1004,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-gemini-pro-short-s16-G17100883",
+      "skuId": "gemini-pro-short",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G17100883",
+      "title": "谷歌Gemini pro 成品号哈基米成品账号 不可用反重力 【随机邮箱-带2fa】包可用网页【官方活动有掉订阅可能介意勿拍】",
+      "rawPriceCny": 43.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 44.63,
+      "usdtPrice": 6.67,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-pifa-gemini-pro-short-G15862744",
@@ -1302,37 +1441,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-shuishui-gemini-pro-short-G63165283",
-      "skuId": "gemini-pro-short",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "【独家渠道・个人邮箱】Gemini Pro成品号丨保1H首登丨更稳定不易跳人机（不可反代）丨轻松使用Pro4A最新模型（不可用反重力）",
-      "rawPriceCny": 26.48,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 27.14,
-      "usdtPrice": 4.06,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-16688-16688-aizuidijia-gemini-pro-short-G58350262",
       "skuId": "gemini-pro-short",
       "merchantId": "16688-aizuidijia",
@@ -1362,6 +1470,31 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-shuishui-gemini-pro-short-G19795306",
+      "skuId": "gemini-pro-short",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【自营】反重力已封禁Gemini pro 可用最新模型【独家渠道】2020-2026年邮箱 （不包GCP）（不包谷歌全家桶）（质保1小时内首登）",
+      "rawPriceCny": 27.22,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 27.9,
+      "usdtPrice": 4.17,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s814032-gemini-pro-short-G43695145",
@@ -1822,15 +1955,15 @@
     }
   ],
   "officialCny": 40.1,
-  "quotesCount": 56,
-  "inStockCount": 35,
+  "quotesCount": 60,
+  "inStockCount": 39,
   "outOfStockCount": 21,
   "filteredBaitCount": 2,
   "minLandedCny": 12.2,
   "minRawLandedCny": 12.2,
   "medianLandedCny": 34.34,
   "maxLandedCny": 88.41,
-  "minSafeLandedCny": 28.19,
+  "minSafeLandedCny": 27.9,
   "lowestMerchantId": "id99cc",
   "lowestMerchantName": "ID99 账号站",
   "lowestMerchantGrade": "A",
@@ -1839,181 +1972,181 @@
     {
       "date": "2026-11-30",
       "minCny": 12,
-      "safeMinCny": 27.9,
-      "medianCny": 38.8
+      "safeMinCny": 27.6,
+      "medianCny": 34.1
     },
     {
       "date": "2026-12-01",
       "minCny": 12.2,
-      "safeMinCny": 28.2,
-      "medianCny": 39
+      "safeMinCny": 27.9,
+      "medianCny": 34.3
     },
     {
       "date": "2026-12-02",
       "minCny": 12.4,
-      "safeMinCny": 28.5,
-      "medianCny": 39.4
+      "safeMinCny": 28.2,
+      "medianCny": 34.7
     },
     {
       "date": "2026-12-03",
       "minCny": 12.6,
-      "safeMinCny": 28.9,
-      "medianCny": 39.9
+      "safeMinCny": 28.6,
+      "medianCny": 35
     },
     {
       "date": "2026-12-04",
       "minCny": 12.8,
-      "safeMinCny": 29.3,
-      "medianCny": 40.2
+      "safeMinCny": 29,
+      "medianCny": 35.3
     },
     {
       "date": "2026-12-05",
       "minCny": 13,
-      "safeMinCny": 29.5,
-      "medianCny": 40.5
+      "safeMinCny": 29.2,
+      "medianCny": 35.6
     },
     {
       "date": "2026-12-06",
       "minCny": 13,
-      "safeMinCny": 29.6,
-      "medianCny": 40.6
+      "safeMinCny": 29.3,
+      "medianCny": 35.7
     },
     {
       "date": "2026-12-07",
       "minCny": 13,
-      "safeMinCny": 29.5,
-      "medianCny": 40.5
+      "safeMinCny": 29.2,
+      "medianCny": 35.6
     },
     {
       "date": "2026-12-08",
       "minCny": 12.9,
-      "safeMinCny": 29.3,
-      "medianCny": 40.3
+      "safeMinCny": 29,
+      "medianCny": 35.4
     },
     {
       "date": "2026-12-09",
       "minCny": 12.7,
-      "safeMinCny": 29,
-      "medianCny": 39.9
+      "safeMinCny": 28.7,
+      "medianCny": 35.1
     },
     {
       "date": "2026-12-10",
       "minCny": 12.4,
-      "safeMinCny": 28.6,
-      "medianCny": 39.5
+      "safeMinCny": 28.3,
+      "medianCny": 34.7
     },
     {
       "date": "2026-12-11",
       "minCny": 12.2,
-      "safeMinCny": 28.2,
-      "medianCny": 39
+      "safeMinCny": 27.9,
+      "medianCny": 34.3
     },
     {
       "date": "2026-12-12",
       "minCny": 11.9,
-      "safeMinCny": 27.8,
-      "medianCny": 38.6
+      "safeMinCny": 27.5,
+      "medianCny": 34
     },
     {
       "date": "2026-12-13",
       "minCny": 11.8,
-      "safeMinCny": 27.6,
-      "medianCny": 38.4
+      "safeMinCny": 27.3,
+      "medianCny": 33.7
     },
     {
       "date": "2026-12-14",
       "minCny": 11.7,
-      "safeMinCny": 27.5,
-      "medianCny": 38.3
+      "safeMinCny": 27.2,
+      "medianCny": 33.7
     },
     {
       "date": "2026-12-15",
       "minCny": 11.8,
-      "safeMinCny": 27.6,
-      "medianCny": 38.4
+      "safeMinCny": 27.3,
+      "medianCny": 33.7
     },
     {
       "date": "2026-12-16",
       "minCny": 11.9,
-      "safeMinCny": 27.8,
-      "medianCny": 38.6
+      "safeMinCny": 27.5,
+      "medianCny": 34
     },
     {
       "date": "2026-12-17",
       "minCny": 12.1,
-      "safeMinCny": 28.1,
-      "medianCny": 39
+      "safeMinCny": 27.8,
+      "medianCny": 34.3
     },
     {
       "date": "2026-12-18",
       "minCny": 12.4,
-      "safeMinCny": 28.5,
-      "medianCny": 39.4
+      "safeMinCny": 28.2,
+      "medianCny": 34.6
     },
     {
       "date": "2026-12-19",
       "minCny": 12.6,
-      "safeMinCny": 28.9,
-      "medianCny": 39.8
+      "safeMinCny": 28.6,
+      "medianCny": 35
     },
     {
       "date": "2026-12-20",
       "minCny": 12.8,
-      "safeMinCny": 29.1,
-      "medianCny": 40.1
+      "safeMinCny": 28.8,
+      "medianCny": 35.2
     },
     {
       "date": "2026-12-21",
       "minCny": 12.9,
-      "safeMinCny": 29.3,
-      "medianCny": 40.3
+      "safeMinCny": 29,
+      "medianCny": 35.4
     },
     {
       "date": "2026-12-22",
       "minCny": 12.9,
-      "safeMinCny": 29.3,
-      "medianCny": 40.2
+      "safeMinCny": 29,
+      "medianCny": 35.4
     },
     {
       "date": "2026-12-23",
       "minCny": 12.8,
-      "safeMinCny": 29.1,
-      "medianCny": 40.1
+      "safeMinCny": 28.8,
+      "medianCny": 35.2
     },
     {
       "date": "2026-12-24",
       "minCny": 12.6,
-      "safeMinCny": 28.8,
-      "medianCny": 39.7
+      "safeMinCny": 28.5,
+      "medianCny": 34.9
     },
     {
       "date": "2026-12-25",
       "minCny": 12.3,
-      "safeMinCny": 28.4,
-      "medianCny": 39.3
+      "safeMinCny": 28.1,
+      "medianCny": 34.6
     },
     {
       "date": "2026-12-26",
       "minCny": 12.1,
-      "safeMinCny": 28,
-      "medianCny": 38.9
+      "safeMinCny": 27.7,
+      "medianCny": 34.2
     },
     {
       "date": "2026-12-27",
       "minCny": 11.9,
-      "safeMinCny": 27.7,
-      "medianCny": 38.5
+      "safeMinCny": 27.4,
+      "medianCny": 33.8
     },
     {
       "date": "2026-12-28",
       "minCny": 11.7,
-      "safeMinCny": 27.4,
-      "medianCny": 38.2
+      "safeMinCny": 27.1,
+      "medianCny": 33.6
     },
     {
       "date": "2026-12-29",
       "minCny": 12.2,
-      "safeMinCny": 28.19,
+      "safeMinCny": 27.9,
       "medianCny": 34.34
     }
   ]

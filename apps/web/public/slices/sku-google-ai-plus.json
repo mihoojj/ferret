@@ -14,42 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-16688-16688-maidangxie-google-ai-plus-G18844534",
-      "skuId": "google-ai-plus",
-      "merchantId": "16688-maidangxie",
-      "merchantName": "麦当蟹AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8200,
-      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
-      "title": "【独家自营】Google AI Plus ✦ Gemini Plus 12M｜💳 自助绑卡激活｜💎 个人独享｜🎁 专属领取链接｜🛡️ 24小时质保",
-      "rawPriceCny": 12.16,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 12.46,
-      "usdtPrice": 1.86,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-16688-16688-maichanren-google-ai-plus-G11278717",
       "skuId": "google-ai-plus",
       "merchantId": "16688-maichanren",
@@ -242,7 +206,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 26.39,
       "usdtPrice": 3.94,
-      "stock": 75,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -329,7 +293,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 35.7,
       "usdtPrice": 5.34,
-      "stock": 27,
+      "stock": 28,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -401,7 +365,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 36.56,
       "usdtPrice": 5.46,
-      "stock": 58,
+      "stock": 57,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -432,7 +396,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 38.44,
       "usdtPrice": 5.75,
-      "stock": 58,
+      "stock": 57,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -463,7 +427,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 38.8,
       "usdtPrice": 5.8,
-      "stock": 58,
+      "stock": 57,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -494,7 +458,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 39.46,
       "usdtPrice": 5.9,
-      "stock": 58,
+      "stock": 57,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -513,6 +477,114 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-catfk-catfk-plus-google-ai-plus-x9mkea",
+      "skuId": "google-ai-plus",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/x9mkea",
+      "title": "Gemini Plus 1个月充值【官方卡充｜日区｜质保掉订阅｜不可覆盖】",
+      "rawPriceCny": 38.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.46,
+      "usdtPrice": 5.9,
+      "stock": 45,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-google-ai-plus-ggq0o3",
+      "skuId": "google-ai-plus",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/ggq0o3",
+      "title": "Gemini Plus 1个月充值【官方卡充｜日区｜质保掉订阅｜不可覆盖】",
+      "rawPriceCny": 38.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.46,
+      "usdtPrice": 5.9,
+      "stock": 45,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wqnioagz-google-ai-plus-suhjtb",
+      "skuId": "google-ai-plus",
+      "merchantId": "catfk-wqnioagz",
+      "merchantName": "小克的 AI 公寓",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 5500,
+      "merchantUrl": "https://catfk.com/item/suhjtb",
+      "title": "【美卡+质保30天】Gemini Plus官网正规充值",
+      "rawPriceCny": 38.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.46,
+      "usdtPrice": 5.9,
+      "stock": 103,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-kotori-google-ai-plus-G18161540",
       "skuId": "google-ai-plus",
       "merchantId": "16688-kotori",
@@ -525,7 +597,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 41,
       "usdtPrice": 6.13,
-      "stock": 58,
+      "stock": 57,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -556,7 +628,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 42.46,
       "usdtPrice": 6.35,
-      "stock": 58,
+      "stock": 57,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保订阅",
@@ -648,7 +720,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 44.63,
       "usdtPrice": 6.67,
-      "stock": 65,
+      "stock": 57,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -688,6 +760,68 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-google-ai-plus-chva2l",
+      "skuId": "google-ai-plus",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/chva2l",
+      "title": "【官方充值】Gemini Plus月卡",
+      "rawPriceCny": 58.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 59.76,
+      "usdtPrice": 8.93,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-google-ai-plus-fvd4q0",
+      "skuId": "google-ai-plus",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/fvd4q0",
+      "title": "【官方充值】Gemini Plus月卡",
+      "rawPriceCny": 58.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 59.76,
+      "usdtPrice": 8.93,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1134,48 +1268,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-shuishui-google-ai-plus-G75310205",
-      "skuId": "google-ai-plus",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "【独家自营】Google AI Plus ✦ Gemini Plus 12M｜💳 自助绑卡激活｜💎 个人独享｜🎁 专属领取链接｜🛡️ 24小时质保",
-      "rawPriceCny": 10.2,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 10.45,
-      "usdtPrice": 1.56,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-dj-maihao-ai-google-ai-plus-42441-46655",
       "skuId": "google-ai-plus",
       "merchantId": "maihao-ai",
@@ -1214,199 +1306,199 @@
     }
   ],
   "officialCny": 33.4,
-  "quotesCount": 36,
-  "inStockCount": 23,
+  "quotesCount": 39,
+  "inStockCount": 27,
   "outOfStockCount": 12,
-  "filteredBaitCount": 2,
-  "minLandedCny": 12.46,
-  "minRawLandedCny": 10.45,
-  "medianLandedCny": 38.8,
+  "filteredBaitCount": 1,
+  "minLandedCny": 23.9,
+  "minRawLandedCny": 23.9,
+  "medianLandedCny": 39.46,
   "maxLandedCny": 94.68,
   "minSafeLandedCny": 26.39,
-  "lowestMerchantId": "16688-maidangxie",
-  "lowestMerchantName": "麦当蟹AI",
+  "lowestMerchantId": "16688-maichanren",
+  "lowestMerchantName": "AI 卖铲人",
   "lowestMerchantGrade": "B",
-  "lowestQuoteTitle": "【独家自营】Google AI Plus ✦ Gemini Plus 12M｜💳 自助绑卡激活｜💎 个人独享｜🎁 专属领取链接｜🛡️ 24小时质保",
+  "lowestQuoteTitle": "🌈 【独家自营】Google AI Plus ✦ Gemini Plus 12M｜💳 自助绑卡激活｜💎 个人独享｜🎁 专属领取链接｜🛡️ 24小时质保",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 40.2,
-      "safeMinCny": 39.8,
-      "medianCny": 44.7
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 40.7,
-      "safeMinCny": 40.2,
-      "medianCny": 44.9
+      "minCny": 24.2,
+      "safeMinCny": 26.7,
+      "medianCny": 39.8
     },
     {
       "date": "2026-12-01",
-      "minCny": 41,
-      "safeMinCny": 40.3,
-      "medianCny": 45.1
+      "minCny": 24.6,
+      "safeMinCny": 27,
+      "medianCny": 40.1
     },
     {
       "date": "2026-12-02",
-      "minCny": 41,
-      "safeMinCny": 40.3,
-      "medianCny": 45.1
+      "minCny": 24.9,
+      "safeMinCny": 27.2,
+      "medianCny": 40.4
     },
     {
       "date": "2026-12-03",
-      "minCny": 40.7,
-      "safeMinCny": 40.1,
-      "medianCny": 44.9
+      "minCny": 25.2,
+      "safeMinCny": 27.5,
+      "medianCny": 40.7
     },
     {
       "date": "2026-12-04",
-      "minCny": 40.2,
-      "safeMinCny": 39.8,
-      "medianCny": 44.6
+      "minCny": 25.4,
+      "safeMinCny": 27.6,
+      "medianCny": 40.8
     },
     {
       "date": "2026-12-05",
-      "minCny": 39.5,
-      "safeMinCny": 39.3,
-      "medianCny": 44.2
+      "minCny": 25.4,
+      "safeMinCny": 27.6,
+      "medianCny": 40.8
     },
     {
       "date": "2026-12-06",
-      "minCny": 38.8,
-      "safeMinCny": 38.8,
-      "medianCny": 43.8
+      "minCny": 25.2,
+      "safeMinCny": 27.4,
+      "medianCny": 40.7
     },
     {
       "date": "2026-12-07",
-      "minCny": 38.2,
-      "safeMinCny": 38.4,
-      "medianCny": 43.4
+      "minCny": 24.9,
+      "safeMinCny": 27.2,
+      "medianCny": 40.4
     },
     {
       "date": "2026-12-08",
-      "minCny": 37.7,
-      "safeMinCny": 38,
-      "medianCny": 43.1
+      "minCny": 24.5,
+      "safeMinCny": 26.9,
+      "medianCny": 40
     },
     {
       "date": "2026-12-09",
-      "minCny": 37.4,
-      "safeMinCny": 37.8,
-      "medianCny": 42.9
+      "minCny": 24,
+      "safeMinCny": 26.5,
+      "medianCny": 39.6
     },
     {
       "date": "2026-12-10",
-      "minCny": 37.5,
-      "safeMinCny": 37.9,
-      "medianCny": 42.9
+      "minCny": 23.6,
+      "safeMinCny": 26.2,
+      "medianCny": 39.3
     },
     {
       "date": "2026-12-11",
-      "minCny": 37.8,
-      "safeMinCny": 38.1,
-      "medianCny": 43.1
+      "minCny": 23.3,
+      "safeMinCny": 26,
+      "medianCny": 39
     },
     {
       "date": "2026-12-12",
-      "minCny": 38.3,
-      "safeMinCny": 38.5,
-      "medianCny": 43.5
+      "minCny": 23.2,
+      "safeMinCny": 25.9,
+      "medianCny": 38.8
     },
     {
       "date": "2026-12-13",
-      "minCny": 39,
-      "safeMinCny": 38.9,
-      "medianCny": 43.9
+      "minCny": 23.2,
+      "safeMinCny": 25.9,
+      "medianCny": 38.9
     },
     {
       "date": "2026-12-14",
-      "minCny": 39.7,
-      "safeMinCny": 39.4,
-      "medianCny": 44.3
+      "minCny": 23.4,
+      "safeMinCny": 26,
+      "medianCny": 39
     },
     {
       "date": "2026-12-15",
-      "minCny": 40.2,
-      "safeMinCny": 39.8,
-      "medianCny": 44.6
+      "minCny": 23.7,
+      "safeMinCny": 26.3,
+      "medianCny": 39.3
     },
     {
       "date": "2026-12-16",
-      "minCny": 40.6,
-      "safeMinCny": 40,
-      "medianCny": 44.9
+      "minCny": 24.1,
+      "safeMinCny": 26.6,
+      "medianCny": 39.7
     },
     {
       "date": "2026-12-17",
-      "minCny": 40.7,
-      "safeMinCny": 40.1,
-      "medianCny": 44.9
+      "minCny": 24.6,
+      "safeMinCny": 26.9,
+      "medianCny": 40.1
     },
     {
       "date": "2026-12-18",
-      "minCny": 40.5,
-      "safeMinCny": 39.9,
-      "medianCny": 44.8
+      "minCny": 24.9,
+      "safeMinCny": 27.2,
+      "medianCny": 40.4
     },
     {
       "date": "2026-12-19",
-      "minCny": 40,
-      "safeMinCny": 39.6,
-      "medianCny": 44.5
+      "minCny": 25.1,
+      "safeMinCny": 27.4,
+      "medianCny": 40.6
     },
     {
       "date": "2026-12-20",
-      "minCny": 39.3,
-      "safeMinCny": 39.1,
-      "medianCny": 44.1
+      "minCny": 25.2,
+      "safeMinCny": 27.4,
+      "medianCny": 40.6
     },
     {
       "date": "2026-12-21",
-      "minCny": 38.5,
-      "safeMinCny": 38.6,
-      "medianCny": 43.6
+      "minCny": 25.1,
+      "safeMinCny": 27.3,
+      "medianCny": 40.5
     },
     {
       "date": "2026-12-22",
-      "minCny": 37.8,
-      "safeMinCny": 38.1,
-      "medianCny": 43.1
+      "minCny": 24.8,
+      "safeMinCny": 27.1,
+      "medianCny": 40.3
     },
     {
       "date": "2026-12-23",
-      "minCny": 37.2,
-      "safeMinCny": 37.6,
-      "medianCny": 42.7
+      "minCny": 24.3,
+      "safeMinCny": 26.7,
+      "medianCny": 39.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 36.9,
-      "safeMinCny": 37.4,
-      "medianCny": 42.5
+      "minCny": 23.9,
+      "safeMinCny": 26.4,
+      "medianCny": 39.4
     },
     {
       "date": "2026-12-25",
-      "minCny": 36.8,
-      "safeMinCny": 37.3,
-      "medianCny": 42.5
+      "minCny": 23.4,
+      "safeMinCny": 26,
+      "medianCny": 39
     },
     {
       "date": "2026-12-26",
-      "minCny": 38.6,
-      "safeMinCny": 38.6,
-      "medianCny": 43.6
+      "minCny": 23,
+      "safeMinCny": 25.7,
+      "medianCny": 38.7
     },
     {
       "date": "2026-12-27",
-      "minCny": 38.86,
-      "safeMinCny": 38.86,
-      "medianCny": 43.98
+      "minCny": 22.8,
+      "safeMinCny": 25.6,
+      "medianCny": 38.5
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 22.8,
+      "safeMinCny": 25.5,
+      "medianCny": 38.5
     },
     {
       "date": "2026-12-29",
-      "minCny": 12.46,
+      "minCny": 23.9,
       "safeMinCny": 26.39,
-      "medianCny": 38.8
+      "medianCny": 39.46
     }
   ]
 }

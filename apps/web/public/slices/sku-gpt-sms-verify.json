@@ -13,42 +13,6 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-dj-morimm-shop-gpt-sms-verify-26-30",
-      "skuId": "gpt-sms-verify",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/gpt_fr",
-      "title": "GPT 普号 未接码 | 账密带2fa 包首登其他不管",
-      "rawPriceCny": 0.05,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 0.05,
-      "usdtPrice": 0.01,
-      "stock": 7,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-acg-id99cc-gpt-sms-verify-18365",
       "skuId": "gpt-sms-verify",
       "merchantId": "id99cc",
@@ -92,7 +56,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.42,
       "usdtPrice": 0.06,
-      "stock": 36121,
+      "stock": 36016,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -123,7 +87,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.42,
       "usdtPrice": 0.06,
-      "stock": 19387,
+      "stock": 20614,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -154,7 +118,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.5,
       "usdtPrice": 0.07,
-      "stock": 36126,
+      "stock": 36464,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -173,7 +137,38 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-434",
+      "id": "live-catfk-catfk-yujia-gpt-sms-verify-o1qw23",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/o1qw23",
+      "title": "GPT codex注册free号专用 gmail/icloud短效临时收码邮箱 半小时有效期OpenAI",
+      "rawPriceCny": 0.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.51,
+      "usdtPrice": 0.08,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-431",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -209,7 +204,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-435",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-432",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -240,7 +235,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-440",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-437",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -252,7 +247,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.82,
       "usdtPrice": 0.12,
-      "stock": 1888,
+      "stock": 1870,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -271,7 +266,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-461",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-458",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -302,7 +297,74 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-455",
+      "id": "live-catfk-catfk-wuapi-gpt-sms-verify-rmdq3u",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/rmdq3u",
+      "title": "ChatGPT 短信接码 一次性",
+      "rawPriceCny": 1.56,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.6,
+      "usdtPrice": 0.24,
+      "stock": 67,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-gpt-sms-verify-rw47im",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/rw47im",
+      "title": "codex接码美区",
+      "rawPriceCny": 1.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.79,
+      "usdtPrice": 0.27,
+      "stock": 470,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-452",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -331,6 +393,42 @@
         {
           "code": "card_key",
           "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-gpt-sms-verify-fjw2lq",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/fjw2lq",
+      "title": "【美区接码-单次】GPT/Codex，实体号池，速度巨快，绝不做垃圾货",
+      "rawPriceCny": 1.76,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.8,
+      "usdtPrice": 0.27,
+      "stock": 322,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
           "tone": "neutral"
         }
       ],
@@ -381,9 +479,40 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1.88,
       "usdtPrice": 0.28,
-      "stock": 151,
+      "stock": 1005,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-gpt-sms-verify-4tycx8",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/4tycx8",
+      "title": "（100%来码）24小时自助 GPT Plus/codex短信一次性接码",
+      "rawPriceCny": 1.89,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.94,
+      "usdtPrice": 0.29,
+      "stock": 67,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -449,14 +578,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -479,23 +603,49 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 3.06,
       "usdtPrice": 0.46,
-      "stock": 72,
+      "stock": 71,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-gpt-sms-verify-spfmen",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/spfmen",
+      "title": "【Google】账号一次性短信接码 CDK｜随机地区",
+      "rawPriceCny": 3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.08,
+      "usdtPrice": 0.46,
+      "stock": 23,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -521,20 +671,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-436",
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-433",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -546,21 +690,15 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 3.22,
       "usdtPrice": 0.48,
-      "stock": 42,
+      "stock": 39,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "无质保/不退换",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -577,21 +715,15 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 3.54,
       "usdtPrice": 0.53,
-      "stock": 47,
+      "stock": 46,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -627,7 +759,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-431",
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-428",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -683,19 +815,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-morimm-shop-gpt-sms-verify-50-54",
+      "id": "live-catfk-catfk-2l361b33-gpt-sms-verify-hmdf2o",
       "skuId": "gpt-sms-verify",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/Codex_num",
-      "title": "【codex 接码 】美国实卡包来码 一次用cdk",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/hmdf2o",
+      "title": "【Codex / ChatGPT】随机地区手机号｜一次性短信接码",
       "rawPriceCny": 4,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 4.08,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.1,
       "usdtPrice": 0.61,
-      "stock": 1,
+      "stock": 135,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -703,18 +835,7 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -740,6 +861,87 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-gpt-sms-verify-obwzx5",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/obwzx5",
+      "title": "🔥🔥火爆热销【智选系列】-单次codex短信验证码接码 codex接码 codex验证码 短信接码 手机接码",
+      "rawPriceCny": 4.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.41,
+      "usdtPrice": 0.66,
+      "stock": 821,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-gpt-sms-verify-bmjciu",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/bmjciu",
+      "title": "codex短效接码",
+      "rawPriceCny": 4.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.41,
+      "usdtPrice": 0.66,
+      "stock": 539,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wqnioagz-gpt-sms-verify-m32g5e",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-wqnioagz",
+      "merchantName": "小克的 AI 公寓",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 5500,
+      "merchantUrl": "https://catfk.com/item/m32g5e",
+      "title": "ChatGPT 接码 美国手机号验证 自助取号即时出号",
+      "rawPriceCny": 4.88,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 5,
+      "usdtPrice": 0.75,
+      "stock": 127,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -781,7 +983,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 5.2,
       "usdtPrice": 0.78,
-      "stock": 33,
+      "stock": 29,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1174,31 +1376,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-shuishui-gpt-sms-verify-G31293700",
-      "skuId": "gpt-sms-verify",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "自助注册Gmail邮箱自定义前缀｜自主注册开通谷歌账号、Gmail 免发短信验证",
-      "rawPriceCny": 32.98,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 33.8,
-      "usdtPrice": 5.05,
-      "stock": 7,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-16688-16688-lccd-gpt-sms-verify-G91772066",
       "skuId": "gpt-sms-verify",
       "merchantId": "16688-lccd",
@@ -1261,7 +1438,32 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 38.25,
       "usdtPrice": 5.72,
-      "stock": 4,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-shuishui-gpt-sms-verify-G31293700",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "自助注册Gmail邮箱自定义前缀｜自主注册开通谷歌账号、Gmail 免发短信验证",
+      "rawPriceCny": 37.44,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 38.38,
+      "usdtPrice": 5.74,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1382,35 +1584,236 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-bgj-peipeiai-cc-gpt-sms-verify-s16-G79160740",
+      "id": "live-catfk-catfk-wuapi-gpt-sms-verify-rs6qqj",
       "skuId": "gpt-sms-verify",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-s16-G79160740",
-      "title": "Antigravity 包反重力 pro 成品号 支持5.5+4.0 带rt凭证 需过自拍验证或短信验证【保1H首登】",
-      "rawPriceCny": 143.75,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 146.63,
-      "usdtPrice": 21.92,
-      "stock": 3,
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/rs6qqj",
+      "title": "Codex 接码 多国 自动绑定",
+      "rawPriceCny": 0.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.77,
+      "usdtPrice": 0.12,
+      "stock": 0,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
+      "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-gpt-sms-verify-lyjr63",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/lyjr63",
+      "title": "Codex 接码 短效",
+      "rawPriceCny": 0.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.01,
+      "usdtPrice": 0.15,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-gpt-sms-verify-a2y9dj",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/a2y9dj",
+      "title": "Codex短效接码(10起9折，27,57,56,54都还可以)",
+      "rawPriceCny": 1.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.33,
+      "usdtPrice": 0.2,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-gpt-sms-verify-nyr4s4",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/nyr4s4",
+      "title": "Outlook 美区 接码 长效60天",
+      "rawPriceCny": 1.48,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.52,
+      "usdtPrice": 0.23,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-gpt-sms-verify-fpbh32",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/fpbh32",
+      "title": "Codex 接码 智利 【单次接码】",
+      "rawPriceCny": 1.53,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.57,
+      "usdtPrice": 0.23,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-gpt-sms-verify-s6r6cp",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/s6r6cp",
+      "title": "Codex 接码 加拿大 【单次接码】",
+      "rawPriceCny": 2.07,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.12,
+      "usdtPrice": 0.32,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-gpt-sms-verify-6zxh1y",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/6zxh1y",
+      "title": "Codex 接码 美区 【单次接码】",
+      "rawPriceCny": 2.07,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.12,
+      "usdtPrice": 0.32,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-maihao-ai-gpt-sms-verify-43136-47355",
@@ -1582,199 +1985,199 @@
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 53,
-  "inStockCount": 47,
-  "outOfStockCount": 6,
+  "quotesCount": 67,
+  "inStockCount": 54,
+  "outOfStockCount": 13,
   "filteredBaitCount": 0,
-  "minLandedCny": 0.05,
-  "minRawLandedCny": 0.05,
-  "medianLandedCny": 5.55,
-  "maxLandedCny": 146.63,
-  "minSafeLandedCny": 3.67,
-  "lowestMerchantId": "morimm-shop",
-  "lowestMerchantName": "MoriMM 卡网",
+  "minLandedCny": 0.23,
+  "minRawLandedCny": 0.23,
+  "medianLandedCny": 4.1,
+  "maxLandedCny": 132.6,
+  "minSafeLandedCny": 3.06,
+  "lowestMerchantId": "id99cc",
+  "lowestMerchantName": "ID99 账号站",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "GPT 普号 未接码 | 账密带2fa 包首登其他不管",
+  "lowestQuoteTitle": "- 2025/2026年 - 已短信验证 - IP：MIX - 性别：MIX - 格式：Login, Password",
   "priceHistory30d": [
-    {
-      "date": "2026-11-29",
-      "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
-    },
     {
       "date": "2026-11-30",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.2,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-01",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.1,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-02",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.1,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-03",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.1,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-04",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-05",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-06",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-07",
       "minCny": 1,
       "safeMinCny": 3,
-      "medianCny": 2.9
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-08",
       "minCny": 1,
-      "safeMinCny": 3,
-      "medianCny": 3
+      "safeMinCny": 3.1,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-09",
       "minCny": 1,
-      "safeMinCny": 3,
-      "medianCny": 3
+      "safeMinCny": 3.1,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-10",
       "minCny": 1,
-      "safeMinCny": 3,
-      "medianCny": 3
+      "safeMinCny": 3.1,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-11",
       "minCny": 1,
-      "safeMinCny": 3,
-      "medianCny": 3
+      "safeMinCny": 3.2,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-12",
       "minCny": 1,
-      "safeMinCny": 3,
-      "medianCny": 3
+      "safeMinCny": 3.2,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-13",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.2,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-14",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.2,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-15",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.1,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-16",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.1,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-17",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3.1,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-18",
       "minCny": 1,
-      "safeMinCny": 2.8,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-19",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-20",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4
     },
     {
       "date": "2026-12-21",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4
     },
     {
       "date": "2026-12-22",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-23",
       "minCny": 1,
-      "safeMinCny": 2.9,
-      "medianCny": 2.9
+      "safeMinCny": 3,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-24",
       "minCny": 1,
-      "safeMinCny": 3,
-      "medianCny": 2.9
+      "safeMinCny": 3.1,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-25",
       "minCny": 1,
-      "safeMinCny": 3,
-      "medianCny": 2.9
+      "safeMinCny": 3.1,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-26",
-      "minCny": 0.1,
-      "safeMinCny": 2.8,
-      "medianCny": 2.8
+      "minCny": 1,
+      "safeMinCny": 3.1,
+      "medianCny": 4.1
     },
     {
       "date": "2026-12-27",
-      "minCny": 0.08,
-      "safeMinCny": 2.55,
-      "medianCny": 3.86
+      "minCny": 1,
+      "safeMinCny": 3.1,
+      "medianCny": 4.2
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 1,
+      "safeMinCny": 3.1,
+      "medianCny": 4.2
     },
     {
       "date": "2026-12-29",
-      "minCny": 0.05,
-      "safeMinCny": 3.67,
-      "medianCny": 5.55
+      "minCny": 0.23,
+      "safeMinCny": 3.06,
+      "medianCny": 4.1
     }
   ]
 }

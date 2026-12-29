@@ -56,7 +56,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3.14,
       "usdtPrice": 0.47,
-      "stock": 361,
+      "stock": 360,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -80,7 +80,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-boost-272",
+      "id": "live-cat-mengzeshop-liandong-muse-boost-271",
       "skuId": "muse-boost",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -96,6 +96,31 @@
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-muse-boost-1tzk32",
+      "skuId": "muse-boost",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/1tzk32",
+      "title": "muse代邀请30人",
+      "rawPriceCny": 4.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.51,
+      "usdtPrice": 0.67,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
@@ -303,7 +328,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 17.3,
       "usdtPrice": 2.59,
-      "stock": 92,
+      "stock": 91,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -459,90 +484,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lccd-muse-boost-G40349701",
-      "skuId": "muse-boost",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "muse邀请码另有muse成品号",
-      "rawPriceCny": 0.02,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.02,
-      "usdtPrice": 0,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-pingtouge-muse-boost-G75955053",
-      "skuId": "muse-boost",
-      "merchantId": "16688-pingtouge",
-      "merchantName": "平头哥 AI 源头直供",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
-      "title": "muse邀请码另有muse成品号",
-      "rawPriceCny": 0.02,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.02,
-      "usdtPrice": 0,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-16688-16688-pingtouge-muse-boost-G81717917",
       "skuId": "muse-boost",
       "merchantId": "16688-pingtouge",
@@ -597,7 +538,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 17596,
+      "stock": 17592,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -629,7 +570,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -661,7 +602,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -693,7 +634,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 17596,
+      "stock": 17592,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -762,7 +703,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -831,7 +772,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -900,7 +841,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -932,7 +873,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -964,7 +905,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.08,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1033,7 +974,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.09,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1065,7 +1006,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.09,
       "usdtPrice": 0.01,
-      "stock": 30192,
+      "stock": 17490,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1097,7 +1038,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.09,
       "usdtPrice": 0.01,
-      "stock": 450,
+      "stock": 401,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1134,7 +1075,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.09,
       "usdtPrice": 0.01,
-      "stock": 31440,
+      "stock": 17525,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1166,7 +1107,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 587,
+      "stock": 585,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1208,7 +1149,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.11,
       "usdtPrice": 0.02,
-      "stock": 12769,
+      "stock": 12755,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1245,7 +1186,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.11,
       "usdtPrice": 0.02,
-      "stock": 450,
+      "stock": 401,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1282,7 +1223,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.11,
       "usdtPrice": 0.02,
-      "stock": 587,
+      "stock": 585,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1324,7 +1265,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.11,
       "usdtPrice": 0.02,
-      "stock": 4068,
+      "stock": 2984,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1356,7 +1297,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.11,
       "usdtPrice": 0.02,
-      "stock": 5654,
+      "stock": 5435,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1398,7 +1339,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.11,
       "usdtPrice": 0.02,
-      "stock": 5654,
+      "stock": 5435,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1440,7 +1381,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.11,
       "usdtPrice": 0.02,
-      "stock": 4068,
+      "stock": 2984,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1541,7 +1482,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.12,
       "usdtPrice": 0.02,
-      "stock": 4068,
+      "stock": 2984,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1573,7 +1514,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.12,
       "usdtPrice": 0.02,
-      "stock": 12769,
+      "stock": 12755,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1610,7 +1551,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.12,
       "usdtPrice": 0.02,
-      "stock": 4068,
+      "stock": 2984,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1642,7 +1583,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.13,
       "usdtPrice": 0.02,
-      "stock": 4068,
+      "stock": 2984,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1674,7 +1615,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.13,
       "usdtPrice": 0.02,
-      "stock": 12769,
+      "stock": 12755,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1711,7 +1652,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.13,
       "usdtPrice": 0.02,
-      "stock": 5654,
+      "stock": 5435,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1753,7 +1694,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.13,
       "usdtPrice": 0.02,
-      "stock": 618,
+      "stock": 405,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1790,7 +1731,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 582,
+      "stock": 580,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -1822,7 +1763,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.27,
       "usdtPrice": 0.04,
-      "stock": 215,
+      "stock": 210,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1891,7 +1832,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.63,
       "usdtPrice": 0.09,
-      "stock": 810,
+      "stock": 807,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1928,7 +1869,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.76,
       "usdtPrice": 0.11,
-      "stock": 994,
+      "stock": 993,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1965,7 +1906,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.79,
       "usdtPrice": 0.12,
-      "stock": 994,
+      "stock": 993,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2034,7 +1975,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 1.03,
       "usdtPrice": 0.15,
-      "stock": 504,
+      "stock": 503,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(2小时)",
@@ -2202,7 +2143,44 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-muse-boost-270",
+      "id": "live-catfk-catfk-wqnioagz-muse-boost-b7xxhl",
+      "skuId": "muse-boost",
+      "merchantId": "catfk-wqnioagz",
+      "merchantName": "小克的 AI 公寓",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 5500,
+      "merchantUrl": "https://catfk.com/item/b7xxhl",
+      "title": "Muse 邀请助力 10亿 Token 兑换码 自动充值",
+      "rawPriceCny": 1.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.85,
+      "usdtPrice": 0.28,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-muse-boost-269",
       "skuId": "muse-boost",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -2284,6 +2262,48 @@
       "merchantSales": 16000,
       "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
       "title": "Muse AI 邀请码｜新用户注册邀请｜非成品号、非代邀请",
+      "rawPriceCny": 0.02,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.02,
+      "usdtPrice": 0,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lccd-muse-boost-G40349701",
+      "skuId": "muse-boost",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "muse邀请码另有muse成品号",
       "rawPriceCny": 0.02,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.02,
@@ -2486,6 +2506,48 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-pingtouge-muse-boost-G75955053",
+      "skuId": "muse-boost",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "muse邀请码另有muse成品号",
+      "rawPriceCny": 0.02,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.02,
+      "usdtPrice": 0,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-s394476-muse-boost-G57628872",
       "skuId": "muse-boost",
       "merchantId": "16688-s394476",
@@ -2614,7 +2676,7 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 8400,
       "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
-      "title": "🔥Muse丨10亿成品日抛号丨带cookie和邀请码格式丨独享账号丨质保2h内首登",
+      "title": "🔥Muse丨10亿成品小概率日抛号丨带cookie和邀请码格式丨独享账号丨质保2h内首登",
       "rawPriceCny": 0.31,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.32,
@@ -2773,10 +2835,10 @@
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 79,
-  "inStockCount": 14,
-  "outOfStockCount": 15,
-  "filteredBaitCount": 64,
+  "quotesCount": 81,
+  "inStockCount": 15,
+  "outOfStockCount": 17,
+  "filteredBaitCount": 65,
   "minLandedCny": 2.06,
   "minRawLandedCny": 0.02,
   "medianLandedCny": 9.48,
@@ -2791,175 +2853,175 @@
       "date": "2026-11-30",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.1
+      "medianCny": 9.6
     },
     {
       "date": "2026-12-01",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.1
+      "medianCny": 9.6
     },
     {
       "date": "2026-12-02",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.1
+      "medianCny": 9.5
     },
     {
       "date": "2026-12-03",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8
+      "medianCny": 9.5
     },
     {
       "date": "2026-12-04",
       "minCny": 2,
       "safeMinCny": 2.1,
-      "medianCny": 8
+      "medianCny": 9.5
     },
     {
       "date": "2026-12-05",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8
+      "medianCny": 9.5
     },
     {
       "date": "2026-12-06",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8
+      "medianCny": 9.5
     },
     {
       "date": "2026-12-07",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.1
+      "medianCny": 9.5
     },
     {
       "date": "2026-12-08",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.1
+      "medianCny": 9.6
     },
     {
       "date": "2026-12-09",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.6
     },
     {
       "date": "2026-12-10",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.7
     },
     {
       "date": "2026-12-11",
       "minCny": 2.2,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.7
     },
     {
       "date": "2026-12-12",
       "minCny": 2.2,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.7
     },
     {
       "date": "2026-12-13",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.7
     },
     {
       "date": "2026-12-14",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.6
     },
     {
       "date": "2026-12-15",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.1
+      "medianCny": 9.6
     },
     {
       "date": "2026-12-16",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8
+      "medianCny": 9.5
     },
     {
       "date": "2026-12-17",
       "minCny": 2,
       "safeMinCny": 2,
-      "medianCny": 8
+      "medianCny": 9.4
     },
     {
       "date": "2026-12-18",
       "minCny": 2,
       "safeMinCny": 2,
-      "medianCny": 7.9
+      "medianCny": 9.4
     },
     {
       "date": "2026-12-19",
       "minCny": 2,
       "safeMinCny": 2,
-      "medianCny": 7.9
+      "medianCny": 9.4
     },
     {
       "date": "2026-12-20",
       "minCny": 2,
       "safeMinCny": 2,
-      "medianCny": 7.9
+      "medianCny": 9.4
     },
     {
       "date": "2026-12-21",
       "minCny": 2,
       "safeMinCny": 2,
-      "medianCny": 7.9
+      "medianCny": 9.4
     },
     {
       "date": "2026-12-22",
       "minCny": 2,
       "safeMinCny": 2.1,
-      "medianCny": 8
+      "medianCny": 9.4
     },
     {
       "date": "2026-12-23",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.1
+      "medianCny": 9.5
     },
     {
       "date": "2026-12-24",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.1
+      "medianCny": 9.6
     },
     {
       "date": "2026-12-25",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.6
     },
     {
       "date": "2026-12-26",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.7
     },
     {
       "date": "2026-12-27",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.7
     },
     {
       "date": "2026-12-28",
       "minCny": 2.1,
       "safeMinCny": 2.1,
-      "medianCny": 8.2
+      "medianCny": 9.7
     },
     {
       "date": "2026-12-29",
