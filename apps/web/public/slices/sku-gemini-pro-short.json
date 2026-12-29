@@ -14,42 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-acg-id99cc-gemini-pro-short-9281",
-      "skuId": "gemini-pro-short",
-      "merchantId": "id99cc",
-      "merchantName": "ID99 账号站",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 7800,
-      "merchantUrl": "https://id99.cc/item/9281",
-      "title": "【混合IP个人谷歌】-【20-24年注册的账号】-【2FA登录】-【GCP大概率有，不包反重力，项目自测，项目问题不售后！有价值邮箱自行改密，只质保3天内首登！】",
-      "rawPriceCny": 11.96,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 12.2,
-      "usdtPrice": 1.82,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-aizuidijia-gemini-pro-short-G75314346",
       "skuId": "gemini-pro-short",
       "merchantId": "16688-aizuidijia",
@@ -273,6 +237,31 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 6900,
       "merchantUrl": "https://www.16688.com.cn/shop/s412526",
+      "title": "【Gemini Pro 可用最新模型】反重力已封禁【质保6H内首登】gemini pro2020-2026年邮箱 【不包GCP】",
+      "rawPriceCny": 33.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 34.34,
+      "usdtPrice": 5.13,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s989312-gemini-pro-short-G93117581",
+      "skuId": "gemini-pro-short",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
       "title": "【Gemini Pro 可用最新模型】反重力已封禁【质保6H内首登】gemini pro2020-2026年邮箱 【不包GCP】",
       "rawPriceCny": 33.5,
       "paymentFeeRate": 0.025,
@@ -626,6 +615,68 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-gemini-pro-short-uotcvv",
+      "skuId": "gemini-pro-short",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/uotcvv",
+      "title": "Gemini Pro 可用最新模型成品号独享带邮箱【质保1小时内首登】（不包GCP）反重力已封禁",
+      "rawPriceCny": 42.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 43.97,
+      "usdtPrice": 6.57,
+      "stock": 1004,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-gemini-pro-short-szf77s",
+      "skuId": "gemini-pro-short",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/szf77s",
+      "title": "Gemini Pro 可用最新模型成品号独享带邮箱【质保1小时内首登】（不包GCP）反重力已封禁",
+      "rawPriceCny": 42.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 43.97,
+      "usdtPrice": 6.57,
+      "stock": 1004,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1122,6 +1173,48 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-id99cc-gemini-pro-short-9281",
+      "skuId": "gemini-pro-short",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/9281",
+      "title": "【混合IP个人谷歌】-【20-24年注册的账号】-【2FA登录】-【GCP大概率有，不包反重力，项目自测，项目问题不售后！有价值邮箱自行改密，只质保3天内首登！】",
+      "rawPriceCny": 11.96,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 12.2,
+      "usdtPrice": 1.82,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lccd-gemini-pro-short-G75901314",
       "skuId": "gemini-pro-short",
       "merchantId": "16688-lccd",
@@ -1175,19 +1268,19 @@
     }
   ],
   "officialCny": 40.1,
-  "quotesCount": 37,
-  "inStockCount": 24,
+  "quotesCount": 40,
+  "inStockCount": 26,
   "outOfStockCount": 13,
-  "filteredBaitCount": 1,
-  "minLandedCny": 12.2,
+  "filteredBaitCount": 2,
+  "minLandedCny": 28.19,
   "minRawLandedCny": 12.2,
-  "medianLandedCny": 39.08,
+  "medianLandedCny": 39.46,
   "maxLandedCny": 88.41,
   "minSafeLandedCny": 28.19,
-  "lowestMerchantId": "id99cc",
-  "lowestMerchantName": "ID99 账号站",
+  "lowestMerchantId": "16688-aizuidijia",
+  "lowestMerchantName": "AI低价源头铺",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【混合IP个人谷歌】-【20-24年注册的账号】-【2FA登录】-【GCP大概率有，不包反重力，项目自测，项目问题不售后！有价值邮箱自行改密，只质保3天内首登！】",
+  "lowestQuoteTitle": "【独家渠道・个人邮箱不带2FA】Gemini Pro成品号丨保1H首登丨更稳定不易跳人机（不可反代）丨轻松使用Pro4A最新模型（不可用反重力）",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -1365,9 +1458,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 12.2,
+      "minCny": 28.19,
       "safeMinCny": 28.19,
-      "medianCny": 39.08
+      "medianCny": 39.46
     }
   ]
 }

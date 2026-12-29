@@ -13,6 +13,38 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-16688-16688-s989312-notion-ai-plus-G97638080",
+      "skuId": "notion-ai-plus",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "Notion Business 商业版｜3个月订阅激活链接 | 可使用Opus 5.5 |",
+      "rawPriceCny": 5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 5.13,
+      "usdtPrice": 0.77,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-maidangxie-notion-ai-plus-G96819234",
       "skuId": "notion-ai-plus",
       "merchantId": "16688-maidangxie",
@@ -237,6 +269,38 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-2l361b33-notion-ai-plus-dwsscj",
+      "skuId": "notion-ai-plus",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/dwsscj",
+      "title": "Notion Business 商业版｜3个月订阅激活链接 | 可使用Opus 5.5 |",
+      "rawPriceCny": 8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 8.2,
+      "usdtPrice": 1.23,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-lccd-notion-ai-plus-G73503414",
       "skuId": "notion-ai-plus",
       "merchantId": "16688-lccd",
@@ -334,18 +398,18 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 10,
+  "quotesCount": 12,
   "inStockCount": 0,
   "outOfStockCount": 3,
-  "filteredBaitCount": 10,
-  "minLandedCny": 5.37,
-  "minRawLandedCny": 5.37,
+  "filteredBaitCount": 12,
+  "minLandedCny": 5.13,
+  "minRawLandedCny": 5.13,
   "medianLandedCny": 6.41,
   "maxLandedCny": 10.03,
-  "minSafeLandedCny": 5.37,
-  "lowestMerchantId": "16688-maidangxie",
-  "lowestMerchantName": "麦当蟹AI",
-  "lowestMerchantGrade": "B",
+  "minSafeLandedCny": 5.13,
+  "lowestMerchantId": "16688-s989312",
+  "lowestMerchantName": "open 科技",
+  "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "Notion Business 商业版｜3个月订阅激活链接 | 可使用Opus 5.5 |",
   "priceHistory30d": [
     {
@@ -524,8 +588,8 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 5.37,
-      "safeMinCny": 5.37,
+      "minCny": 5.13,
+      "safeMinCny": 5.13,
       "medianCny": 6.41
     }
   ]

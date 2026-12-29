@@ -48,15 +48,57 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-gemini-ultra-family-2rbnvq",
+      "skuId": "gemini-ultra-family",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/2rbnvq",
+      "title": "Gemini Ultra 20X 家庭组席位 月卡",
+      "rawPriceCny": 390,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 399.75,
+      "usdtPrice": 59.75,
+      "stock": 1185,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 334.5,
-  "quotesCount": 1,
+  "quotesCount": 2,
   "inStockCount": 1,
   "outOfStockCount": 0,
-  "filteredBaitCount": 0,
+  "filteredBaitCount": 1,
   "minLandedCny": 1529.55,
-  "minRawLandedCny": 1529.55,
+  "minRawLandedCny": 399.75,
   "medianLandedCny": 1529.55,
   "maxLandedCny": 1529.55,
   "minSafeLandedCny": 1529.55,

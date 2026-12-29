@@ -61,7 +61,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.02,
       "usdtPrice": 0,
-      "stock": 4309,
+      "stock": 4259,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -83,6 +83,42 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s989312-residential-ip-G81975423",
+      "skuId": "residential-ip",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "G free普号 |icloud | AT | 2FA | 一号一住宅ip | 未接🐴| 可定制",
+      "rawPriceCny": 0.02,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.02,
+      "usdtPrice": 0,
+      "stock": 10658,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-aizuidijia-residential-ip-G40028827",
@@ -133,7 +169,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.03,
       "usdtPrice": 0,
-      "stock": 4309,
+      "stock": 4259,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -241,7 +277,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.03,
       "usdtPrice": 0,
-      "stock": 4309,
+      "stock": 4259,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -349,7 +385,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.03,
       "usdtPrice": 0,
-      "stock": 4309,
+      "stock": 4259,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -421,7 +457,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.26,
       "usdtPrice": 0.19,
-      "stock": 18,
+      "stock": 17,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -614,7 +650,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-residential-ip-283",
+      "id": "live-cat-mengzeshop-16688-residential-ip-282",
       "skuId": "residential-ip",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -626,7 +662,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 1.58,
       "usdtPrice": 0.24,
-      "stock": 2937,
+      "stock": 2936,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保3小时",
@@ -879,7 +915,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lufei-residential-ip-G97210417",
@@ -1240,6 +1276,56 @@
         }
       ],
       "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-plus-residential-ip-se4fk9",
+      "skuId": "residential-ip",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/se4fk9",
+      "title": "gp~~~~t普通账号（手搓，微软邮箱，高质量住宅IP注册，更适合充pro）",
+      "rawPriceCny": 6.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 6.76,
+      "usdtPrice": 1.01,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-residential-ip-picaxg",
+      "skuId": "residential-ip",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/picaxg",
+      "title": "gp~~~~t普通账号（手搓，微软邮箱，高质量住宅IP注册，更适合充pro）",
+      "rawPriceCny": 6.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 6.76,
+      "usdtPrice": 1.01,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
       "merchantGrade": "A"
     },
     {
@@ -1292,6 +1378,68 @@
         {
           "code": "reg_us",
           "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-residential-ip-l21wrh",
+      "skuId": "residential-ip",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/l21wrh",
+      "title": "Muse成品号自带10亿 纯住宅ip 每日现做独立注册，手搓巨稳定,基本没有封号",
+      "rawPriceCny": 25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 25.62,
+      "usdtPrice": 3.83,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-ggbondai-residential-ip-9zkokg",
+      "skuId": "residential-ip",
+      "merchantId": "catfk-ggbondai",
+      "merchantName": "肖恩 AI",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 6800,
+      "merchantUrl": "https://catfk.com/item/9zkokg",
+      "title": "Muse成品号自带10亿 纯住宅ip 每日现做独立注册，手搓巨稳定,基本没有封号",
+      "rawPriceCny": 25.96,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 26.61,
+      "usdtPrice": 3.98,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ],
@@ -1645,8 +1793,8 @@
     }
   ],
   "officialCny": 33.5,
-  "quotesCount": 48,
-  "inStockCount": 39,
+  "quotesCount": 53,
+  "inStockCount": 44,
   "outOfStockCount": 9,
   "filteredBaitCount": 0,
   "minLandedCny": 0.02,

@@ -85,6 +85,42 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s989312-elevenlabs-creator-G95072251",
+      "skuId": "elevenlabs-creator",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "🎙️【稀缺高稳·131K积分】ElevenLabs AI语音 Vibi兑换码 按量扣减 质保30天",
+      "rawPriceCny": 38.49,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.45,
+      "usdtPrice": 5.9,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-bgj-aisourceshop-elevenlabs-creator-1000006-2",
       "skuId": "elevenlabs-creator",
       "merchantId": "aisourceshop",
@@ -182,6 +218,11 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -201,7 +242,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 18.57,
       "usdtPrice": 2.78,
-      "stock": 1,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -213,6 +254,11 @@
         {
           "code": "bait_filtered",
           "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
           "tone": "risk"
         }
       ],
@@ -314,7 +360,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-bgj-aisourceshop-elevenlabs-creator-1000006-0",
@@ -384,6 +430,11 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -392,13 +443,13 @@
     }
   ],
   "officialCny": 147.2,
-  "quotesCount": 11,
-  "inStockCount": 4,
+  "quotesCount": 12,
+  "inStockCount": 5,
   "outOfStockCount": 1,
   "filteredBaitCount": 7,
   "minLandedCny": 34.68,
   "minRawLandedCny": 15.85,
-  "medianLandedCny": 69.36,
+  "medianLandedCny": 39.45,
   "maxLandedCny": 140.76,
   "minSafeLandedCny": 34.68,
   "lowestMerchantId": "aisourceshop",
@@ -584,7 +635,7 @@
       "date": "2026-12-29",
       "minCny": 34.68,
       "safeMinCny": 34.68,
-      "medianCny": 69.36
+      "medianCny": 39.45
     }
   ]
 }

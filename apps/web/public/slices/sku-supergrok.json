@@ -45,6 +45,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s989312-supergrok-G17054705",
+      "skuId": "supergrok",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "Gro·X·Cursor 三合一订阅 Plus 月卡",
+      "rawPriceCny": 68,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 69.7,
+      "usdtPrice": 10.42,
+      "stock": 42,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-sff05-top-supergrok-5570",
       "skuId": "supergrok",
       "merchantId": "sff05-top",
@@ -107,6 +138,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-yujia-supergrok-jjj4a2",
+      "skuId": "supergrok",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/jjj4a2",
+      "title": "【自营】Xai Plus 月卡 质保订阅",
+      "rawPriceCny": 70,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 71.75,
+      "usdtPrice": 10.72,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-id99cc-supergrok-12358",
       "skuId": "supergrok",
       "merchantId": "id99cc",
@@ -135,7 +202,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-supergrok-G86097749",
@@ -167,6 +234,99 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-plus-supergrok-rfjgvr",
+      "skuId": "supergrok",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/rfjgvr",
+      "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
+      "rawPriceCny": 71.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.29,
+      "usdtPrice": 10.96,
+      "stock": 63,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-supergrok-wngs91",
+      "skuId": "supergrok",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/wngs91",
+      "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
+      "rawPriceCny": 71.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.29,
+      "usdtPrice": 10.96,
+      "stock": 63,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-supergrok-xm8cbv",
+      "skuId": "supergrok",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/xm8cbv",
+      "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
+      "rawPriceCny": 73,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 74.82,
+      "usdtPrice": 11.18,
+      "stock": 63,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-ld-chonggrok-supergrok-0",
@@ -387,7 +547,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-aisou-pro-supergrok-108",
@@ -697,6 +857,56 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-2l361b33-supergrok-r49xcw",
+      "skuId": "supergrok",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/r49xcw",
+      "title": "GroK Premium （蓝V+Bot+gpok 4X） 月卡",
+      "rawPriceCny": 215,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 220.37,
+      "usdtPrice": 32.94,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-supergrok-sfd3x6",
+      "skuId": "supergrok",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/sfd3x6",
+      "title": "Grok Premium 蓝V 4X 月卡",
+      "rawPriceCny": 215.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 221.14,
+      "usdtPrice": 33.06,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-lccd-supergrok-G11271217",
       "skuId": "supergrok",
       "merchantId": "16688-lccd",
@@ -777,6 +987,47 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-supergrok-sfmmsa",
+      "skuId": "supergrok",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/sfmmsa",
+      "title": "【旧版本】Grok-Super  30刀 1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票",
+      "rawPriceCny": 218.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 224.37,
+      "usdtPrice": 33.54,
+      "stock": 45,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-xai-supergrok-G15002181",
@@ -937,6 +1188,37 @@
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-supergrok-wcezk6",
+      "skuId": "supergrok",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/wcezk6",
+      "title": "【质保订阅】Gr ok Premium30刀 1个月充值",
+      "rawPriceCny": 220,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 225.5,
+      "usdtPrice": 33.71,
+      "stock": 25,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         }
       ],
       "isBait": false,
@@ -1168,6 +1450,67 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-wqnioagz-supergrok-pbpsqo",
+      "skuId": "supergrok",
+      "merchantId": "catfk-wqnioagz",
+      "merchantName": "小克的 AI 公寓",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 5500,
+      "merchantUrl": "https://catfk.com/item/pbpsqo",
+      "title": "GroK Premium （蓝V+Bot+gpok 4X） 月卡",
+      "rawPriceCny": 230,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 235.75,
+      "usdtPrice": 35.24,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-supergrok-k8fqe2",
+      "skuId": "supergrok",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/k8fqe2",
+      "title": "GroK Premium 30$ 官方订阅卡充 质保30天订阅",
+      "rawPriceCny": 231,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 236.77,
+      "usdtPrice": 35.39,
+      "stock": 77,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-supergrok-203",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-liandong",
@@ -1200,6 +1543,31 @@
           "tone": "neutral"
         }
       ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wqnioagz-supergrok-m1jdk6",
+      "skuId": "supergrok",
+      "merchantId": "catfk-wqnioagz",
+      "merchantName": "小克的 AI 公寓",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 5500,
+      "merchantUrl": "https://catfk.com/item/m1jdk6",
+      "title": "Gork Premium（新版三合一）（没货找客服）",
+      "rawPriceCny": 235,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 240.87,
+      "usdtPrice": 36,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1659,6 +2027,145 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-plus-supergrok-47jpq4",
+      "skuId": "supergrok",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/47jpq4",
+      "title": "【直充】Super Grok一个月自助直充卡密【质保一个月】",
+      "rawPriceCny": 93.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 95.84,
+      "usdtPrice": 14.33,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-supergrok-3b8agf",
+      "skuId": "supergrok",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/3b8agf",
+      "title": "Grok Super 1个月 直充",
+      "rawPriceCny": 104,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 106.6,
+      "usdtPrice": 15.93,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-supergrok-4l97av",
+      "skuId": "supergrok",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/4l97av",
+      "title": "【直充】Grok Super两个月自助直充卡密【质保两个月】",
+      "rawPriceCny": 121,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 124.03,
+      "usdtPrice": 18.54,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-supergrok-8ikxni",
+      "skuId": "supergrok",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/8ikxni",
+      "title": "Grok Super 2个月 直充",
+      "rawPriceCny": 130,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 133.25,
+      "usdtPrice": 19.92,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-zynexus-ai-supergrok-11-11",
       "skuId": "supergrok",
       "merchantId": "zynexus-ai",
@@ -1793,6 +2300,43 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s989312-supergrok-G52815893",
+      "skuId": "supergrok",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "Gork 普号 自产邮箱注册 可开通plus 不用担心被找回",
+      "rawPriceCny": 0.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.41,
+      "usdtPrice": 0.06,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-supergrok-G15854365",
       "skuId": "supergrok",
       "merchantId": "16688-aizuidijia",
@@ -1806,6 +2350,43 @@
       "landedPriceCny": 0.51,
       "usdtPrice": 0.08,
       "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-wuapi-supergrok-q93zwf",
+      "skuId": "supergrok",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/q93zwf",
+      "title": "Grok 账号 微软邮箱 账密 SSO",
+      "rawPriceCny": 0.64,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.66,
+      "usdtPrice": 0.1,
+      "stock": 14,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1901,7 +2482,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-supergrok-6098-6098",
@@ -2049,6 +2630,48 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-plus-supergrok-64cc2s",
+      "skuId": "supergrok",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/64cc2s",
+      "title": "Twitte推X账号【2021-2025/邮箱不可用/2FA】",
+      "rawPriceCny": 46,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 47.15,
+      "usdtPrice": 7.05,
+      "stock": 71,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
     },
     {
@@ -2258,13 +2881,13 @@
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 63,
-  "inStockCount": 47,
-  "outOfStockCount": 8,
-  "filteredBaitCount": 12,
+  "quotesCount": 82,
+  "inStockCount": 59,
+  "outOfStockCount": 12,
+  "filteredBaitCount": 15,
   "minLandedCny": 69.19,
-  "minRawLandedCny": 0.51,
-  "medianLandedCny": 225.5,
+  "minRawLandedCny": 0.41,
+  "medianLandedCny": 221.4,
   "maxLandedCny": 663,
   "minSafeLandedCny": 198.9,
   "lowestMerchantId": "16688-aizuidijia",
@@ -2450,7 +3073,7 @@
       "date": "2026-12-29",
       "minCny": 69.19,
       "safeMinCny": 198.9,
-      "medianCny": 225.5
+      "medianCny": 221.4
     }
   ]
 }

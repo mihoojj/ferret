@@ -32,6 +32,42 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-ggbondai-claude-max-account-1ffbvx",
+      "skuId": "claude-max-account",
+      "merchantId": "catfk-ggbondai",
+      "merchantName": "肖恩 AI",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 6800,
+      "merchantUrl": "https://catfk.com/item/1ffbvx",
+      "title": "【GG自营】Claude max 5x成品号｜【实卡免k】",
+      "rawPriceCny": 1400,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1435,
+      "usdtPrice": 214.5,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
@@ -41,6 +77,31 @@
           "tone": "neutral"
         }
       ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-claude-max-account-244z8g",
+      "skuId": "claude-max-account",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/244z8g",
+      "title": "【成品】Claude Max 5x",
+      "rawPriceCny": 1428.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1464.62,
+      "usdtPrice": 218.93,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -125,9 +186,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "no_ban_warranty",
           "label": "封号不保",
@@ -241,15 +307,15 @@
     }
   ],
   "officialCny": 669,
-  "quotesCount": 7,
-  "inStockCount": 3,
+  "quotesCount": 9,
+  "inStockCount": 5,
   "outOfStockCount": 4,
   "filteredBaitCount": 0,
   "minLandedCny": 920,
   "minRawLandedCny": 920,
-  "medianLandedCny": 1285.2,
+  "medianLandedCny": 1435,
   "maxLandedCny": 2142.25,
-  "minSafeLandedCny": 920,
+  "minSafeLandedCny": 1435,
   "lowestMerchantId": "gpt-alipay",
   "lowestMerchantName": "GPT·ALI·PAY",
   "lowestMerchantGrade": "A",
@@ -432,8 +498,8 @@
     {
       "date": "2026-12-29",
       "minCny": 920,
-      "safeMinCny": 920,
-      "medianCny": 1285.2
+      "safeMinCny": 1435,
+      "medianCny": 1435
     }
   ]
 }

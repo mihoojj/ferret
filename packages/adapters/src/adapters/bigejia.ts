@@ -24,7 +24,7 @@ function normalizeObfuscatedTitle(raw: string): string {
     .replace(/\bgt[-_.\s]?p\b/gi, "GPT")
     .replace(/gp[,.\s*·|_-]t/gi, "GPT")
     .replace(/c[,.\s*·|_-]?laude/gi, "Claude")
-    .replace(/gem[,.\s*·|_-]?ini/gi, "Gemini")
+    .replace(/gem[,.\s*·|_-]?ini|哈吉米/gi, "Gemini")
     .replace(/\bgork\b|gr[,.\s*·|_-]?[o0*]k|gro[·*]/gi, "Grok")
     .replace(/cur[,.\s*·|_-]?sor/gi, "Cursor")
     .replace(/cod[,.\s*·|_-]?ex/gi, "Codex");

@@ -16,6 +16,7 @@ import {
 import type { RelayProvider, SkuItem, SubscriptionQuote, SyncMetaSlice } from "@ferret/core";
 import { fetchAcgFakaQuotes } from "../adapters/acgfaka.js";
 import { fetchBigejiaQuotes } from "../adapters/bigejia.js";
+import { fetchCatfkQuotes } from "../adapters/catfk.js";
 import { fetchDujiaoPublicQuotes } from "../adapters/dujiao.js";
 import { applyFxRatesToRegions, fetchLiveFxRates } from "../adapters/fx-rate.js";
 import { fetchJsonLdQuotes } from "../adapters/jsonld.js";
@@ -141,6 +142,11 @@ async function main() {
             note = res.note;
           } else if (entry.adapter === "shop16688") {
             const res = await fetchShop16688Quotes(entry, { fxUsdCny: fx.usdCny });
+            quotes = res.quotes;
+            ok = res.ok && quotes.length > 0;
+            note = res.note;
+          } else if (entry.adapter === "catfk") {
+            const res = await fetchCatfkQuotes(entry, { fxUsdCny: fx.usdCny });
             quotes = res.quotes;
             ok = res.ok && quotes.length > 0;
             note = res.note;

@@ -229,7 +229,7 @@ export function computeMerchantDirectory(
     const breadthScore = Math.min(45, skusCount * 3.5 + Math.min(20, acc.quotesCount * 0.45));
     const stockScore = Math.round(stockRatio * 20);
     const cleanScore = Math.round((1 - Math.min(1, baitRatio * 1.6)) * 15);
-    const platScore = /独角|Dujiao|异次元|16688|链动|OpenFeed|bigejia/i.test(acc.platform)
+    const platScore = /独角|Dujiao|异次元|16688|云猫|链动|OpenFeed|bigejia/i.test(acc.platform)
       ? 10
       : 7;
     const signalScore = acc.sales >= 3000 ? 10 : acc.sales > 0 ? 6 : 4;
@@ -438,7 +438,7 @@ export type MerchantFeedPayload = z.infer<typeof MerchantFeedSchema>;
 export const MerchantRegistryEntrySchema = z.object({
   id: z.string().min(2).max(64).regex(/^[a-z0-9-]+$/),
   name: z.string().min(1).max(64),
-  adapter: z.enum(["openfeed", "dujiao", "acgfaka", "shop16688", "bigejia", "public-catalog", "jsonld"]),
+  adapter: z.enum(["openfeed", "dujiao", "acgfaka", "shop16688", "catfk", "bigejia", "public-catalog", "jsonld"]),
   enabled: z.boolean().default(true),
   siteUrl: z.string().url(),
   feedUrl: z.string().url(),

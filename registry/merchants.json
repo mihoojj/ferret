@@ -665,6 +665,105 @@
       "note": "基于 Dujiao-Next 公开商品 API，20+ 商品覆盖主流 AI 订阅与成品号。"
     },
     {
+      "id": "catfk-plus",
+      "name": "爱上 AI（云猫大店）",
+      "adapter": "catfk",
+      "enabled": true,
+      "siteUrl": "https://catfk.com/shop/plus",
+      "feedUrl": "https://catfk.com/shopApi/Shop/goodsList?token=plus",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 15000,
+      "note": "云猫寄售平台头部大店（820 款商品），覆盖 GPT / Claude / Gemini / 接码与微软邮箱。"
+    },
+    {
+      "id": "catfk-yujia",
+      "name": "哈哈哈的云小店",
+      "adapter": "catfk",
+      "enabled": true,
+      "siteUrl": "https://catfk.com/shop/Yujia",
+      "feedUrl": "https://catfk.com/shopApi/Shop/goodsList?token=Yujia",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 13500,
+      "note": "云猫寄售平台高分大店（579 款商品），主打低价 Gemini / GPT / Claude 成品号与直充。"
+    },
+    {
+      "id": "catfk-wuapi",
+      "name": "武 API 中转铺",
+      "adapter": "catfk",
+      "enabled": true,
+      "siteUrl": "https://catfk.com/shop/wuapi.cc",
+      "feedUrl": "https://catfk.com/shopApi/Shop/goodsList?token=wuapi.cc",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 8200,
+      "note": "云猫寄售平台 A 级大店（185 款商品），覆盖主流 AI 订阅与额度卡密。"
+    },
+    {
+      "id": "catfk-2l361b33",
+      "name": "云猫 AI 福利铺",
+      "adapter": "catfk",
+      "enabled": true,
+      "siteUrl": "https://catfk.com/shop/2L361B33",
+      "feedUrl": "https://catfk.com/shopApi/Shop/goodsList?token=2L361B33",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 7400,
+      "note": "云猫寄售平台 A 级店铺（161 款商品），主打低价 Gemini Pro 与主流 AI 成品号。"
+    },
+    {
+      "id": "catfk-ggbondai",
+      "name": "肖恩 AI",
+      "adapter": "catfk",
+      "enabled": true,
+      "siteUrl": "https://catfk.com/shop/GGbondai",
+      "feedUrl": "https://catfk.com/shopApi/Shop/goodsList?token=GGbondai",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 6800,
+      "note": "云猫寄售平台 A 级店铺（113 款商品），主打 Gemini / GPT / Claude 现货。"
+    },
+    {
+      "id": "catfk-wqnioagz",
+      "name": "小克的 AI 公寓",
+      "adapter": "catfk",
+      "enabled": true,
+      "siteUrl": "https://catfk.com/shop/WQNIOAGZ",
+      "feedUrl": "https://catfk.com/shopApi/Shop/goodsList?token=WQNIOAGZ",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 5500,
+      "note": "云猫寄售平台 A 级店铺（72 款商品），覆盖主流 AI 账号与订阅卡密。"
+    },
+    {
+      "id": "16688-s989312",
+      "name": "open 科技",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S989312",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S989312",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 7900,
+      "note": "16688 平台高分大店（89 款 / 72 在售），主打低价 Gemini Pro / GPT iOS 官方直充。"
+    },
+    {
+      "id": "16688-s205325",
+      "name": "AI 奥特曼源头批发",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S205325",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S205325",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 6200,
+      "note": "16688 平台 8888 保证金源头批发店，主打正规实付 Gemini / GPT 月卡直充。"
+    },
+    {
+      "id": "16688-s878919",
+      "name": "低价稳定源头（可开票）",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S878919",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S878919",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 3800,
+      "note": "16688 平台 100% 现货小店，主打 Gemini Pro iOS 官方直充（可开票）。"
+    },
+    {
       "id": "demo-openfeed-shop",
       "name": "社区 OpenFeed 接入模板（复制此项并改为 enabled: true）",
       "adapter": "openfeed",

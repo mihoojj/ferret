@@ -261,6 +261,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-catfk-catfk-2l361b33-claude-max-20x-account-imz6li",
+      "skuId": "claude-max-20x-account",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/imz6li",
+      "title": "Claude Max 20x 200刀 成品号",
+      "rawPriceCny": 2285,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2342.13,
+      "usdtPrice": 350.09,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-lccd-claude-max-20x-account-G56786571",
       "skuId": "claude-max-20x-account",
       "merchantId": "16688-lccd",
@@ -305,6 +336,37 @@
       "landedPriceCny": 2401.57,
       "usdtPrice": 358.98,
       "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-claude-max-20x-account-ffmtj9",
+      "skuId": "claude-max-20x-account",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/ffmtj9",
+      "title": "Claude Max 20x 200刀 成品号",
+      "rawPriceCny": 2475,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2536.88,
+      "usdtPrice": 379.2,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -427,6 +489,56 @@
           "tone": "neutral"
         }
       ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-claude-max-20x-account-6mo4ld",
+      "skuId": "claude-max-20x-account",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/6mo4ld",
+      "title": "Claude MAX 20X 成品",
+      "rawPriceCny": 2200,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2255,
+      "usdtPrice": 337.07,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-claude-max-20x-account-omdwej",
+      "skuId": "claude-max-20x-account",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/omdwej",
+      "title": "Claude MAX 20X 成品",
+      "rawPriceCny": 2200,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2255,
+      "usdtPrice": 337.07,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -555,13 +667,13 @@
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 15,
-  "inStockCount": 10,
-  "outOfStockCount": 5,
+  "quotesCount": 19,
+  "inStockCount": 12,
+  "outOfStockCount": 7,
   "filteredBaitCount": 0,
   "minLandedCny": 1629.75,
   "minRawLandedCny": 1629.75,
-  "medianLandedCny": 2248.75,
+  "medianLandedCny": 2255,
   "maxLandedCny": 3058.98,
   "minSafeLandedCny": 1629.75,
   "lowestMerchantId": "16688-aizuidijia",
@@ -747,7 +859,7 @@
       "date": "2026-12-29",
       "minCny": 1629.75,
       "safeMinCny": 1629.75,
-      "medianCny": 2248.75
+      "medianCny": 2255
     }
   ]
 }

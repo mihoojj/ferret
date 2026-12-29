@@ -110,6 +110,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s989312-cursor-ultra-G80520119",
+      "skuId": "cursor-ultra",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "【正规实付】Cursor ultra月卡成品号，质保订阅28天【官方会员】",
+      "rawPriceCny": 1145,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1173.63,
+      "usdtPrice": 175.43,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-xai-cursor-ultra-G95503412",
       "skuId": "cursor-ultra",
       "merchantId": "16688-xai",
@@ -147,13 +183,13 @@
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 4,
+  "quotesCount": 5,
   "inStockCount": 2,
-  "outOfStockCount": 2,
+  "outOfStockCount": 3,
   "filteredBaitCount": 0,
   "minLandedCny": 1280.29,
   "minRawLandedCny": 1280.29,
-  "medianLandedCny": 1280.29,
+  "medianLandedCny": 1194.64,
   "maxLandedCny": 1530,
   "minSafeLandedCny": 1280.29,
   "lowestMerchantId": "mengzeshop-liandong",
@@ -339,7 +375,7 @@
       "date": "2026-12-29",
       "minCny": 1280.29,
       "safeMinCny": 1280.29,
-      "medianCny": 1280.29
+      "medianCny": 1194.64
     }
   ]
 }

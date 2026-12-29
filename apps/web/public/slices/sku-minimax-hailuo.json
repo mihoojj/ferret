@@ -134,13 +134,49 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s989312-minimax-hailuo-G68803180",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
+      "rawPriceCny": 57.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 59.44,
+      "usdtPrice": 8.88,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         },
         {
           "code": "card_key",
@@ -358,15 +394,15 @@
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 10,
-  "inStockCount": 7,
+  "quotesCount": 11,
+  "inStockCount": 8,
   "outOfStockCount": 2,
   "filteredBaitCount": 1,
   "minLandedCny": 20.3,
   "minRawLandedCny": 11.12,
   "medianLandedCny": 59.75,
   "maxLandedCny": 169.12,
-  "minSafeLandedCny": 59.75,
+  "minSafeLandedCny": 38.76,
   "lowestMerchantId": "aivora-cn",
   "lowestMerchantName": "Aivora 卡网",
   "lowestMerchantGrade": "A",
@@ -549,7 +585,7 @@
     {
       "date": "2026-12-29",
       "minCny": 20.3,
-      "safeMinCny": 59.75,
+      "safeMinCny": 38.76,
       "medianCny": 59.75
     }
   ]

@@ -38,6 +38,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s989312-perplexity-pro-G57594964",
+      "skuId": "perplexity-pro",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "Perplexity Max 成品号 有效期10天以上 可用最新 Claude Opus 5.6 模型 全程质保",
+      "rawPriceCny": 506,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 518.65,
+      "usdtPrice": 77.53,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-maihao-ai-perplexity-pro-41915-45906",
       "skuId": "perplexity-pro",
       "merchantId": "maihao-ai",
@@ -151,7 +182,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-perplexity-pro-5917-5917",
@@ -247,7 +278,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-bgj-aisourceshop-perplexity-pro-1000025",
@@ -357,14 +388,14 @@
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 10,
+  "quotesCount": 11,
   "inStockCount": 1,
-  "outOfStockCount": 1,
+  "outOfStockCount": 2,
   "filteredBaitCount": 9,
   "minLandedCny": 315.12,
   "minRawLandedCny": 7.93,
-  "medianLandedCny": 315.12,
-  "maxLandedCny": 315.12,
+  "medianLandedCny": 518.65,
+  "maxLandedCny": 518.65,
   "minSafeLandedCny": 315.12,
   "lowestMerchantId": "maihao-ai",
   "lowestMerchantName": "Maihao AI",
@@ -549,7 +580,7 @@
       "date": "2026-12-29",
       "minCny": 315.12,
       "safeMinCny": 315.12,
-      "medianCny": 315.12
+      "medianCny": 518.65
     }
   ]
 }

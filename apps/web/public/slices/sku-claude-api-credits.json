@@ -39,6 +39,31 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s989312-claude-api-credits-G24416434",
+      "skuId": "claude-api-credits",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "🔥【VIP1主力】Claude API 50M额度 可叠加 Claude Code 30天按余保",
+      "rawPriceCny": 42.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 44.06,
+      "usdtPrice": 6.59,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-aivora-cn-claude-api-credits-137-220",
       "skuId": "claude-api-credits",
       "merchantId": "aivora-cn",
@@ -300,6 +325,43 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s989312-claude-api-credits-G30388180",
+      "skuId": "claude-api-credits",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "⚡【VIP1入门】Claude API 10M额度 Claude Code/桌面端 30天按余保",
+      "rawPriceCny": 21.69,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 22.23,
+      "usdtPrice": 3.32,
+      "stock": 14,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-claude-api-credits-363",
       "skuId": "claude-api-credits",
       "merchantId": "mengzeshop-16688",
@@ -338,10 +400,10 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 11,
-  "inStockCount": 7,
+  "quotesCount": 13,
+  "inStockCount": 8,
   "outOfStockCount": 0,
-  "filteredBaitCount": 4,
+  "filteredBaitCount": 5,
   "minLandedCny": 43.96,
   "minRawLandedCny": 10.1,
   "medianLandedCny": 49.98,

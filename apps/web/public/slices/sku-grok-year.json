@@ -137,6 +137,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-yujia-grok-year-ua9rxx",
+      "skuId": "grok-year",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/ua9rxx",
+      "title": "【自营】gro Premium 4x 30刀正价年卡【质保订阅】",
+      "rawPriceCny": 2261,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2317.52,
+      "usdtPrice": 346.42,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-changhong-grok-year-G28523394",
       "skuId": "grok-year",
       "merchantId": "16688-changhong",
@@ -254,6 +285,68 @@
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-grok-year-a9sjpo",
+      "skuId": "grok-year",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/a9sjpo",
+      "title": "【自营】gro Super 15x 正价100刀年卡【质保订阅】",
+      "rawPriceCny": 7800,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 7995,
+      "usdtPrice": 1195.07,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-grok-year-isnbk3",
+      "skuId": "grok-year",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/isnbk3",
+      "title": "【自营】Xai Ultra 正价50X 新版年卡【质保订阅】",
+      "rawPriceCny": 15400,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 15785,
+      "usdtPrice": 2359.49,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         }
       ],
       "isBait": false,
@@ -560,17 +653,59 @@
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-grok-year-xqozf2",
+      "skuId": "grok-year",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/xqozf2",
+      "title": "【自营】Xai Plus 年卡 质保订阅",
+      "rawPriceCny": 650,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 666.25,
+      "usdtPrice": 99.59,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 642.2,
-  "quotesCount": 12,
-  "inStockCount": 6,
+  "quotesCount": 16,
+  "inStockCount": 9,
   "outOfStockCount": 0,
-  "filteredBaitCount": 6,
+  "filteredBaitCount": 7,
   "minLandedCny": 2140.53,
   "minRawLandedCny": 321.3,
   "medianLandedCny": 2345.2,
-  "maxLandedCny": 2665,
+  "maxLandedCny": 15785,
   "minSafeLandedCny": 2140.53,
   "lowestMerchantId": "16688-maidangxie",
   "lowestMerchantName": "麦当蟹AI",

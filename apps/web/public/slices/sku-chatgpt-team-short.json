@@ -14,6 +14,78 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-team-short-bftgkz",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/bftgkz",
+      "title": "ChatGPT Business 临期成品号｜非轮转｜质保首登",
+      "rawPriceCny": 17,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 17.42,
+      "usdtPrice": 2.6,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-team-short-xqbmr1",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/xqbmr1",
+      "title": "GPT Team 月卡Business codex席位x1 拉你号上车【正规车位】可随时上车保30天 openAi",
+      "rawPriceCny": 148.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 152.21,
+      "usdtPrice": 22.75,
+      "stock": 1191,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-chatgpt-team-short-G54223307",
       "skuId": "chatgpt-team-short",
       "merchantId": "16688-aizuidijia",
@@ -70,6 +142,37 @@
           "code": "shared",
           "label": "拼车共享",
           "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-team-short-56kr8h",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/56kr8h",
+      "title": "二車非轮换長效｜账号+密码+2FA|  5x team，质保下单后1小时使用，不保证使用额度，不保證智力，可开siwc",
+      "rawPriceCny": 49.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 50.74,
+      "usdtPrice": 7.58,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -462,19 +565,19 @@
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 13,
-  "inStockCount": 0,
-  "outOfStockCount": 13,
+  "quotesCount": 16,
+  "inStockCount": 2,
+  "outOfStockCount": 14,
   "filteredBaitCount": 4,
-  "minLandedCny": 49.71,
-  "minRawLandedCny": 49.71,
+  "minLandedCny": 17.42,
+  "minRawLandedCny": 17.42,
   "medianLandedCny": 119.91,
-  "maxLandedCny": 135.3,
-  "minSafeLandedCny": 49.71,
-  "lowestMerchantId": "16688-aizuidijia",
-  "lowestMerchantName": "AI低价源头铺",
+  "maxLandedCny": 152.21,
+  "minSafeLandedCny": 152.21,
+  "lowestMerchantId": "catfk-2l361b33",
+  "lowestMerchantName": "云猫 AI 福利铺",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "{源头}【正规车位保上车7天】team车位周卡codex Team 周卡Business 标准席位x1 拉你号上车",
+  "lowestQuoteTitle": "ChatGPT Business 临期成品号｜非轮转｜质保首登",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -652,8 +755,8 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 49.71,
-      "safeMinCny": 49.71,
+      "minCny": 17.42,
+      "safeMinCny": 152.21,
       "medianCny": 119.91
     }
   ]

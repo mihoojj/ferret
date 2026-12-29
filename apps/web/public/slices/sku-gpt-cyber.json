@@ -11,17 +11,47 @@
   "officialUsd": 20,
   "lowRegionNote": "特殊权限认证通道",
   "billingCycle": "额度包",
-  "quotes": [],
+  "quotes": [
+    {
+      "id": "live-catfk-catfk-2l361b33-gpt-cyber-bck429",
+      "skuId": "gpt-cyber",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/bck429",
+      "title": "GPT 破甲工具 codex破甲工具【Windows/Mac通用】【GPT cyber效果】",
+      "rawPriceCny": 298,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 305.45,
+      "usdtPrice": 45.66,
+      "stock": 68,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    }
+  ],
   "officialCny": 133.8,
-  "quotesCount": 0,
-  "inStockCount": 0,
+  "quotesCount": 1,
+  "inStockCount": 1,
   "outOfStockCount": 0,
   "filteredBaitCount": 0,
-  "minLandedCny": 0,
-  "minRawLandedCny": 0,
-  "medianLandedCny": 0,
-  "maxLandedCny": 0,
-  "minSafeLandedCny": 0,
+  "minLandedCny": 305.45,
+  "minRawLandedCny": 305.45,
+  "medianLandedCny": 305.45,
+  "maxLandedCny": 305.45,
+  "minSafeLandedCny": 305.45,
+  "lowestMerchantId": "catfk-2l361b33",
+  "lowestMerchantName": "云猫 AI 福利铺",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "GPT 破甲工具 codex破甲工具【Windows/Mac通用】【GPT cyber效果】",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -199,9 +229,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 0,
-      "safeMinCny": 0,
-      "medianCny": 0
+      "minCny": 305.45,
+      "safeMinCny": 305.45,
+      "medianCny": 305.45
     }
   ]
 }
