@@ -4,6 +4,7 @@
   "brandName": "Antigravity",
   "categoryGroup": "gemini",
   "subGroup": "ANTIGRAVITY",
+  "form": "direct",
   "name": "Antigravity Pro 开发者档",
   "shortName": "Antigravity Pro",
   "subtitle": "Google Antigravity IDE 高频 Agent 额度与模型配额",
@@ -13,46 +14,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-antigravity-pro-421",
-      "skuId": "antigravity-pro",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G43502419",
-      "title": "Google Gmail 账户24h首登保 反重力不可用 （普通邮箱无pro） 独享随机地区【独享保首登丨除了首登什么不保丨不保证能薅Pro羊毛】谷歌Gmail邮箱（不包gcp，有使用痕迹)",
-      "rawPriceCny": 15,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 15.42,
-      "usdtPrice": 2.3,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保首登(24小时)",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-dj-beibei-shop-antigravity-pro-cmxh0jy820i57udwkpi05d940",
+      "id": "live-dj-beibei-shop-antigravity-pro-cmxh0jy820i57udwkpi05d940-0",
       "skuId": "antigravity-pro",
       "merchantId": "beibei-shop",
       "merchantName": "贝贝 AI 卡网",
@@ -64,29 +26,26 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 48.96,
       "usdtPrice": 7.32,
-      "stock": 4,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-antigravity-pro-196",
+      "id": "live-cat-mengzeshop-16688-antigravity-pro-199",
       "skuId": "antigravity-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -94,10 +53,10 @@
       "merchantSales": 18500,
       "merchantUrl": "https://www.16688.com.cn/goods/G48181843",
       "title": "Gemini Pro 一个月 个人独享 成品号 | 不质保反重力一切可用性 | 质保一个月订阅 不质保封号",
-      "rawPriceCny": 112,
+      "rawPriceCny": 91.2,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 115.14,
-      "usdtPrice": 17.21,
+      "landedPriceCny": 93.75,
+      "usdtPrice": 14.01,
       "stock": 9,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
@@ -122,10 +81,84 @@
           "label": "独享",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-antigravity-pro-178",
+      "id": "live-cat-mengzeshop-liandong-antigravity-pro-150",
+      "skuId": "antigravity-pro",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/fbxv9a",
+      "title": "已售8000+【正规实付 质保订阅30天】独享GeminiPro月卡代充 antigravityPro 哈吉米Pro",
+      "rawPriceCny": 117.6,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 121.13,
+      "usdtPrice": 18.11,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-antigravity-pro-176",
+      "skuId": "antigravity-pro",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G98343839",
+      "title": "【正价直冲 质保订阅30天】独享Gemini Pro月卡代充 antigravityPro GeminiPro 哈吉米Pro",
+      "rawPriceCny": 118.34,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 121.65,
+      "usdtPrice": 18.18,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-antigravity-pro-181",
       "skuId": "antigravity-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -133,10 +166,10 @@
       "merchantSales": 18500,
       "merchantUrl": "https://www.16688.com.cn/goods/G20154137",
       "title": "Antigravity 反重力 官方代充 【质保订阅】（非协议不易掉订阅・独家渠道）",
-      "rawPriceCny": 140,
+      "rawPriceCny": 142.5,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 143.92,
-      "usdtPrice": 21.51,
+      "landedPriceCny": 146.49,
+      "usdtPrice": 21.9,
       "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -156,196 +189,350 @@
           "label": "充自己号",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-antigravity-pro-160-160",
+      "skuId": "antigravity-pro",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-ag-scan-dual",
+      "title": "Antigravity 反重力双选项扫码代过（100%包过）",
+      "rawPriceCny": 34.2,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 34.88,
+      "usdtPrice": 5.21,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-antigravity-pro-161-161",
+      "skuId": "antigravity-pro",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-ag-scan-single",
+      "title": "Antigravity 反重力单选项扫码二验/三验代过",
+      "rawPriceCny": 40.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 41.31,
+      "usdtPrice": 6.17,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-antigravity-pro-223-223",
+      "skuId": "antigravity-pro",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-exp-3313",
+      "title": "【真机稳定·不含反重力】Gemini Pro 3个月独享成品号（含辅邮+2FA+RT·24小时保）",
+      "rawPriceCny": 62.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 64.06,
+      "usdtPrice": 9.58,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-antigravity-pro-418",
+      "skuId": "antigravity-pro",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G43502419",
+      "title": "Google Gmail 账户24h首登保 反重力不可用 （普通邮箱无pro） 独享随机地区【独享保首登丨除了首登什么不保丨不保证能薅Pro羊毛】谷歌Gmail邮箱（不包gcp，有使用痕迹)",
+      "rawPriceCny": 15,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 15.42,
+      "usdtPrice": 2.3,
+      "stock": 27,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保首登(24小时)",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 133.7,
-  "quotesCount": 4,
-  "inStockCount": 4,
-  "minLandedCny": 15.42,
-  "medianLandedCny": 115.14,
-  "maxLandedCny": 143.92,
-  "minSafeLandedCny": 115.14,
+  "quotesCount": 9,
+  "inStockCount": 5,
+  "outOfStockCount": 3,
+  "filteredBaitCount": 1,
+  "minLandedCny": 48.96,
+  "minRawLandedCny": 15.42,
+  "medianLandedCny": 93.75,
+  "maxLandedCny": 146.49,
+  "minSafeLandedCny": 48.96,
+  "lowestMerchantId": "beibei-shop",
+  "lowestMerchantName": "贝贝 AI 卡网",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "Gemini 美区 反重力普号 带 RT  已过二验【质保首登】",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 76.6,
+      "safeMinCny": 75.6,
+      "medianCny": 74.9
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 16.4,
-      "safeMinCny": 120.3,
-      "medianCny": 119.2
+      "minCny": 75.7,
+      "safeMinCny": 74.9,
+      "medianCny": 74.4
     },
     {
       "date": "2026-12-01",
-      "minCny": 16.4,
-      "safeMinCny": 120.3,
-      "medianCny": 119.1
+      "minCny": 74.5,
+      "safeMinCny": 74.1,
+      "medianCny": 73.8
     },
     {
       "date": "2026-12-02",
-      "minCny": 16.2,
-      "safeMinCny": 119.7,
-      "medianCny": 118.6
+      "minCny": 73.3,
+      "safeMinCny": 73.3,
+      "medianCny": 73.1
     },
     {
       "date": "2026-12-03",
-      "minCny": 16.1,
-      "safeMinCny": 118.7,
-      "medianCny": 117.9
+      "minCny": 72.2,
+      "safeMinCny": 72.5,
+      "medianCny": 72.5
     },
     {
       "date": "2026-12-04",
-      "minCny": 15.8,
-      "safeMinCny": 117.4,
-      "medianCny": 116.8
+      "minCny": 71.4,
+      "safeMinCny": 71.9,
+      "medianCny": 72
     },
     {
       "date": "2026-12-05",
-      "minCny": 15.5,
-      "safeMinCny": 116,
-      "medianCny": 115.8
+      "minCny": 71,
+      "safeMinCny": 71.6,
+      "medianCny": 71.8
     },
     {
       "date": "2026-12-06",
-      "minCny": 15.3,
-      "safeMinCny": 114.8,
-      "medianCny": 114.8
+      "minCny": 71.1,
+      "safeMinCny": 71.7,
+      "medianCny": 71.9
     },
     {
       "date": "2026-12-07",
-      "minCny": 15.1,
-      "safeMinCny": 113.9,
-      "medianCny": 114.1
+      "minCny": 71.7,
+      "safeMinCny": 72.1,
+      "medianCny": 72.2
     },
     {
       "date": "2026-12-08",
-      "minCny": 15.1,
-      "safeMinCny": 113.4,
-      "medianCny": 113.8
+      "minCny": 72.7,
+      "safeMinCny": 72.8,
+      "medianCny": 72.8
     },
     {
       "date": "2026-12-09",
-      "minCny": 15.1,
-      "safeMinCny": 113.6,
-      "medianCny": 113.9
+      "minCny": 73.9,
+      "safeMinCny": 73.6,
+      "medianCny": 73.4
     },
     {
       "date": "2026-12-10",
-      "minCny": 15.2,
-      "safeMinCny": 114.2,
-      "medianCny": 114.4
+      "minCny": 75,
+      "safeMinCny": 74.4,
+      "medianCny": 74
     },
     {
       "date": "2026-12-11",
-      "minCny": 15.4,
-      "safeMinCny": 115.3,
-      "medianCny": 115.2
+      "minCny": 76,
+      "safeMinCny": 75.1,
+      "medianCny": 74.6
     },
     {
       "date": "2026-12-12",
-      "minCny": 15.7,
-      "safeMinCny": 116.6,
-      "medianCny": 116.2
+      "minCny": 76.6,
+      "safeMinCny": 75.5,
+      "medianCny": 74.9
     },
     {
       "date": "2026-12-13",
-      "minCny": 15.9,
-      "safeMinCny": 117.9,
-      "medianCny": 117.3
+      "minCny": 76.7,
+      "safeMinCny": 75.5,
+      "medianCny": 74.9
     },
     {
       "date": "2026-12-14",
-      "minCny": 16.1,
-      "safeMinCny": 118.9,
-      "medianCny": 118.1
+      "minCny": 76.2,
+      "safeMinCny": 75.2,
+      "medianCny": 74.7
     },
     {
       "date": "2026-12-15",
-      "minCny": 16.2,
-      "safeMinCny": 119.6,
-      "medianCny": 118.6
+      "minCny": 75.3,
+      "safeMinCny": 74.6,
+      "medianCny": 74.1
     },
     {
       "date": "2026-12-16",
-      "minCny": 16.3,
-      "safeMinCny": 119.6,
-      "medianCny": 118.6
+      "minCny": 74,
+      "safeMinCny": 73.7,
+      "medianCny": 73.5
     },
     {
       "date": "2026-12-17",
-      "minCny": 16.2,
-      "safeMinCny": 119.1,
-      "medianCny": 118.2
+      "minCny": 72.6,
+      "safeMinCny": 72.7,
+      "medianCny": 72.7
     },
     {
       "date": "2026-12-18",
-      "minCny": 16,
-      "safeMinCny": 118.1,
-      "medianCny": 117.4
+      "minCny": 71.3,
+      "safeMinCny": 71.8,
+      "medianCny": 72
     },
     {
       "date": "2026-12-19",
-      "minCny": 15.7,
-      "safeMinCny": 116.7,
-      "medianCny": 116.3
+      "minCny": 70.3,
+      "safeMinCny": 71.1,
+      "medianCny": 71.4
     },
     {
       "date": "2026-12-20",
-      "minCny": 15.4,
-      "safeMinCny": 115.1,
-      "medianCny": 115.1
+      "minCny": 69.8,
+      "safeMinCny": 70.7,
+      "medianCny": 71.1
     },
     {
       "date": "2026-12-21",
-      "minCny": 15.1,
-      "safeMinCny": 113.7,
-      "medianCny": 114
+      "minCny": 69.8,
+      "safeMinCny": 70.7,
+      "medianCny": 71.1
     },
     {
       "date": "2026-12-22",
-      "minCny": 14.9,
-      "safeMinCny": 112.6,
-      "medianCny": 113.1
+      "minCny": 70.3,
+      "safeMinCny": 71,
+      "medianCny": 71.4
     },
     {
       "date": "2026-12-23",
-      "minCny": 14.8,
-      "safeMinCny": 111.9,
-      "medianCny": 112.6
+      "minCny": 71.3,
+      "safeMinCny": 71.7,
+      "medianCny": 71.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 14.8,
-      "safeMinCny": 111.9,
-      "medianCny": 112.6
+      "minCny": 72.6,
+      "safeMinCny": 72.6,
+      "medianCny": 72.6
     },
     {
       "date": "2026-12-25",
-      "minCny": 14.9,
-      "safeMinCny": 112.5,
-      "medianCny": 113.1
+      "minCny": 73.9,
+      "safeMinCny": 73.5,
+      "medianCny": 73.4
     },
     {
       "date": "2026-12-26",
-      "minCny": 15.1,
-      "safeMinCny": 113.6,
-      "medianCny": 113.9
+      "minCny": 15.3,
+      "safeMinCny": 142.8,
+      "medianCny": 142.8
     },
     {
       "date": "2026-12-27",
-      "minCny": 15.4,
-      "safeMinCny": 115,
-      "medianCny": 115
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 15.7,
-      "safeMinCny": 116.5,
-      "medianCny": 116.2
-    },
-    {
-      "date": "2026-12-29",
       "minCny": 15.42,
       "safeMinCny": 115.14,
       "medianCny": 115.14
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 48.96,
+      "safeMinCny": 48.96,
+      "medianCny": 93.75
     }
   ]
 }

@@ -1,5 +1,11 @@
 import { z } from "zod";
-import type { PitfallTag } from "./types.js";
+import type {
+  MerchantDirectoryEntry,
+  MerchantGrade,
+  PitfallTag,
+  SkuForm,
+  SkuItem,
+} from "./types.js";
 
 export const DEFAULT_USD_CNY_RATE = 7.24;
 
@@ -17,6 +23,263 @@ export function calculateLandedPrice(rawPriceCny: number, paymentFeeRate: number
 
 export function convertToUsdt(landedPriceCny: number, usdCnyRate = DEFAULT_USD_CNY_RATE): number {
   return round2(landedPriceCny / usdCnyRate);
+}
+
+/**
+ * Infers canonical product form so direct top-up, ready accounts, shared seats,
+ * CDK/credit packs, and infra tools never pollute each other's lowest price.
+ */
+export function inferSkuForm(params: {
+  id: string;
+  name: string;
+  subGroup?: string;
+  categoryGroup?: string;
+}): SkuForm {
+  const id = params.id.toLowerCase();
+  const text = `${params.id} ${params.name} ${params.subGroup || ""}`;
+  if (
+    id.includes("family") ||
+    id.includes("team-short") ||
+    /拼车|家庭组|合租|共享/.test(text)
+  ) {
+    return "shared";
+  }
+  if (
+    id.includes("cdk") ||
+    id.includes("credits") ||
+    id.includes("points") ||
+    id.includes("gift-card") ||
+    id.includes("api") ||
+    /卡密|cdk|点数|积分|额度包|礼品卡/i.test(text)
+  ) {
+    return "cdk";
+  }
+  if (
+    id.includes("email") ||
+    id.includes("mail") ||
+    id.includes("sms") ||
+    id.includes("apple-id") ||
+    id.includes("residential-ip") ||
+    id.includes("virtual-card") ||
+    id.includes("kyc") ||
+    id.includes("telegram") ||
+    /邮箱|接码|虚拟卡|住宅|apple\s*id|kyc|实名/i.test(text)
+  ) {
+    return "tool";
+  }
+  if (
+    id.includes("account") ||
+    id.includes("acct") ||
+    id.includes("muse-account") ||
+    /成品号|独享号|白号|普号|积分号/.test(text)
+  ) {
+    return "account";
+  }
+  return "direct";
+}
+
+const BAIT_TITLE_PATTERN =
+  /补差价|补价|差价专拍|定金|预付|咨询拍|拍前联系|联系客服|专拍链接|测试商品|测试拍|一元拍|1元拍|代理加盟|合伙人|批发专拍|体验1天|1天体验|首单体验|仅拍运费|运费补拍|占位/i;
+
+/**
+ * Transparent anti-bait filter: flags deposit/placeholder/ultra-short hook listings
+ * so they never distort a SKU's real lowest landed price.
+ */
+export function detectBaitQuote(params: {
+  title: string;
+  landedPriceCny: number;
+  officialCny: number;
+  medianLandedCny: number;
+  form: SkuForm;
+}): { isBait: boolean; reason?: string } {
+  const { title, landedPriceCny, officialCny, medianLandedCny, form } = params;
+
+  if (!Number.isFinite(landedPriceCny) || landedPriceCny <= 0) {
+    return { isBait: true, reason: "无效价格" };
+  }
+  if (BAIT_TITLE_PATTERN.test(title)) {
+    return { isBait: true, reason: "引流/差价/咨询专拍" };
+  }
+  if (form !== "tool" && landedPriceCny < 2) {
+    return { isBait: true, reason: "极低引流标价" };
+  }
+  if (form === "direct" && officialCny >= 100 && landedPriceCny < officialCny * 0.22) {
+    return { isBait: true, reason: "远低于官价底线" };
+  }
+  if (form === "account" && officialCny >= 100 && landedPriceCny < officialCny * 0.14) {
+    return { isBait: true, reason: "疑似空号/天卡引流" };
+  }
+  if (form === "cdk" && officialCny >= 80 && landedPriceCny < officialCny * 0.18) {
+    return { isBait: true, reason: "异常低价卡密" };
+  }
+  if (
+    form !== "tool" &&
+    medianLandedCny >= 30 &&
+    landedPriceCny < medianLandedCny * 0.32
+  ) {
+    return { isBait: true, reason: "偏离中位价过低" };
+  }
+
+  return { isBait: false };
+}
+
+/**
+ * Computes transparent A/B/C/D public-signal grades for every live merchant.
+ * Grades reflect breadth, stock health, cleanliness & platform transparency — never paid.
+ */
+export function computeMerchantDirectory(
+  skus: SkuItem[],
+  registryHints?: Map<
+    string,
+    { siteUrl?: string; note?: string; estimatedSales?: number; defaultFeeRate?: number }
+  >,
+): { entries: MerchantDirectoryEntry[]; gradeByMerchantId: Map<string, MerchantGrade> } {
+  interface Acc {
+    id: string;
+    name: string;
+    siteUrl: string;
+    platform: string;
+    skuIds: Set<string>;
+    quotesCount: number;
+    inStockCount: number;
+    baitCount: number;
+    minPriceCny: number;
+    categories: Set<string>;
+    forms: Set<SkuForm>;
+    feeRate: number;
+    sales: number;
+    verifiedMin: number;
+    dataOrigin: "live" | "demo";
+  }
+
+  const accMap = new Map<string, Acc>();
+  const BRAND_LABEL: Record<string, string> = {
+    openai: "ChatGPT",
+    claude: "Claude",
+    gemini: "Gemini",
+    antigravity: "反重力",
+    cursor: "Cursor",
+    grok: "Grok",
+    copilot: "Copilot",
+    windsurf: "Windsurf",
+    perplexity: "Perplexity",
+    midjourney: "Midjourney",
+    muse: "Muse",
+    mail: "邮箱",
+    sms: "接码",
+    apple: "Apple ID",
+    infra: "工具",
+  };
+
+  for (const sku of skus) {
+    const form = sku.form ?? inferSkuForm(sku);
+    const catLabel = BRAND_LABEL[sku.brand] || sku.brandName || "AI";
+    for (const q of sku.quotes) {
+      if (q.dataOrigin === "demo") continue;
+      let acc = accMap.get(q.merchantId);
+      if (!acc) {
+        let originUrl = q.merchantUrl;
+        try {
+          originUrl = new URL(q.merchantUrl).origin;
+        } catch {
+          // keep raw
+        }
+        const hint = registryHints?.get(q.merchantId);
+        acc = {
+          id: q.merchantId,
+          name: q.merchantName,
+          siteUrl: hint?.siteUrl || originUrl,
+          platform: q.merchantPlatform,
+          skuIds: new Set(),
+          quotesCount: 0,
+          inStockCount: 0,
+          baitCount: 0,
+          minPriceCny: Number.POSITIVE_INFINITY,
+          categories: new Set(),
+          forms: new Set(),
+          feeRate: q.paymentFeeRate,
+          sales: q.merchantSales || hint?.estimatedSales || 0,
+          verifiedMin: q.verifiedMinutesAgo,
+          dataOrigin: "live",
+        };
+        accMap.set(q.merchantId, acc);
+      }
+      acc.skuIds.add(sku.id);
+      acc.quotesCount += 1;
+      if (q.stock > 0) acc.inStockCount += 1;
+      if (q.isBait) acc.baitCount += 1;
+      if (!q.isBait && q.stock > 0 && q.landedPriceCny < acc.minPriceCny) {
+        acc.minPriceCny = q.landedPriceCny;
+      }
+      acc.categories.add(catLabel);
+      acc.forms.add(form);
+      acc.verifiedMin = Math.min(acc.verifiedMin, q.verifiedMinutesAgo);
+    }
+  }
+
+  const entries: MerchantDirectoryEntry[] = [];
+  const gradeByMerchantId = new Map<string, MerchantGrade>();
+
+  for (const acc of accMap.values()) {
+    const skusCount = acc.skuIds.size;
+    const stockRatio = acc.quotesCount > 0 ? acc.inStockCount / acc.quotesCount : 0;
+    const baitRatio = acc.quotesCount > 0 ? acc.baitCount / acc.quotesCount : 0;
+
+    // 0-100 transparent public-signal score
+    const breadthScore = Math.min(45, skusCount * 3.5 + Math.min(20, acc.quotesCount * 0.45));
+    const stockScore = Math.round(stockRatio * 20);
+    const cleanScore = Math.round((1 - Math.min(1, baitRatio * 1.6)) * 15);
+    const platScore = /独角|Dujiao|异次元|16688|链动|OpenFeed|bigejia/i.test(acc.platform)
+      ? 10
+      : 7;
+    const signalScore = acc.sales >= 3000 ? 10 : acc.sales > 0 ? 6 : 4;
+    const score = Math.max(10, Math.min(99, Math.round(breadthScore + stockScore + cleanScore + platScore + signalScore)));
+
+    let grade: MerchantGrade = "C";
+    if (acc.inStockCount === 0 || baitRatio > 0.5 || !acc.name || acc.name.includes("待认领")) {
+      grade = "D";
+    } else if (score >= 74 && skusCount >= 4 && acc.quotesCount >= 10) {
+      grade = "A";
+    } else if (score >= 56 && skusCount >= 2 && acc.quotesCount >= 3) {
+      grade = "B";
+    } else if (acc.quotesCount >= 1) {
+      grade = "C";
+    } else {
+      grade = "D";
+    }
+
+    gradeByMerchantId.set(acc.id, grade);
+    const hint = registryHints?.get(acc.id);
+    entries.push({
+      id: acc.id,
+      name: acc.name,
+      siteUrl: acc.siteUrl,
+      platform: acc.platform,
+      grade,
+      score,
+      skusCount,
+      quotesCount: acc.quotesCount,
+      inStockCount: acc.inStockCount,
+      baitCount: acc.baitCount,
+      minPriceCny: Number.isFinite(acc.minPriceCny) ? round2(acc.minPriceCny) : 0,
+      categories: [...acc.categories].slice(0, 6),
+      forms: [...acc.forms],
+      paymentFeeRate: acc.feeRate,
+      verifiedMinutesAgo: acc.verifiedMin,
+      note: hint?.note,
+      dataOrigin: acc.dataOrigin,
+    });
+  }
+
+  const gradeRank: Record<MerchantGrade, number> = { A: 0, B: 1, C: 2, D: 3 };
+  entries.sort(
+    (a, b) =>
+      gradeRank[a.grade] - gradeRank[b.grade] ||
+      b.score - a.score ||
+      b.quotesCount - a.quotesCount,
+  );
+
+  return { entries, gradeByMerchantId };
 }
 
 export interface PitfallAnalysis {
@@ -163,13 +426,15 @@ export type MerchantFeedPayload = z.infer<typeof MerchantFeedSchema>;
 export const MerchantRegistryEntrySchema = z.object({
   id: z.string().min(2).max(64).regex(/^[a-z0-9-]+$/),
   name: z.string().min(1).max(64),
-  adapter: z.enum(["openfeed", "dujiao", "bigejia", "public-catalog", "jsonld"]),
+  adapter: z.enum(["openfeed", "dujiao", "acgfaka", "bigejia", "public-catalog", "jsonld"]),
   enabled: z.boolean().default(true),
   siteUrl: z.string().url(),
   feedUrl: z.string().url(),
   defaultFeeRate: z.number().min(0).max(0.2).default(0),
   estimatedSales: z.number().int().min(0).default(0),
   affParam: z.string().max(120).optional(),
+  categoryFilter: z.string().max(200).optional(),
+  maxPages: z.number().int().min(1).max(20).optional(),
   note: z.string().max(160).optional(),
 });
 

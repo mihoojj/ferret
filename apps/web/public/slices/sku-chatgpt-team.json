@@ -4,6 +4,7 @@
   "brandName": "OpenAI",
   "categoryGroup": "gpt",
   "subGroup": "TEAM",
+  "form": "direct",
   "name": "ChatGPT Team 独立席位",
   "shortName": "Team 正规席位",
   "subtitle": "邮箱邀请加入独立工作区，数据不参与训练",
@@ -13,266 +14,356 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "q-team-1",
-      "merchantId": "m-polaris",
-      "merchantName": "北极星发卡",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 12400,
-      "merchantUrl": "https://example.com/polaris-team",
-      "title": "ChatGPT Team 邮箱邀请独享席位 · 免交密码 · 满月全保",
-      "rawPriceCny": 42,
-      "paymentFeeRate": 0.02,
-      "stock": 68,
-      "verifiedMinutesAgo": 7,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "满月全保",
+      "id": "live-dj-maihao-ai-chatgpt-team-42770-46984",
       "skuId": "chatgpt-team",
-      "landedPriceCny": 42.84,
-      "usdtPrice": 6.4,
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/auto-add-slot-chatgpt-business-x2-quota-1-month-24-hour-warranty-p42770",
+      "title": "(自动添加) ChatGPT Business 席位 X2 额度 1 个月 24-小时质保",
+      "rawPriceCny": 45.03,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 45.93,
+      "usdtPrice": 6.87,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-team-42769-46983",
+      "skuId": "chatgpt-team",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/auto-add-slot-chatgpt-business-x2-quota-1-month-p42769",
+      "title": "(自动添加) ChatGPT Business 席位 X2 配额 1 个月",
+      "rawPriceCny": 45.03,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 45.93,
+      "usdtPrice": 6.87,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-team-42651-46865",
+      "skuId": "chatgpt-team",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-business-slot-used-for-1-month-p42651",
+      "title": "ChatGPT Business 席位使用期限为 1 个月",
+      "rawPriceCny": 48.49,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 49.46,
+      "usdtPrice": 7.39,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-team-42755-46969",
+      "skuId": "chatgpt-team",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/auto-add-slot-chatgpt-business-1-month-p42755",
+      "title": "ChatGPT Business 席位 — 1 个月，自动添加",
+      "rawPriceCny": 61.76,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 63,
+      "usdtPrice": 9.42,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-chatgpt-team-94-94",
+      "skuId": "chatgpt-team",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-exp-1966",
+      "title": "ChatGPT Plus 30天双保独享成品（越南实卡·直登Codex·可换绑邮箱）",
+      "rawPriceCny": 92.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 94.66,
+      "usdtPrice": 14.15,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
       "tags": [
-        {
-          "code": "dual_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
         {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
       ],
-      "dataOrigin": "demo"
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "q-team-2",
-      "merchantId": "m-aurora",
-      "merchantName": "极光数字铺",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 5420,
-      "merchantUrl": "https://example.com/aurora-team",
-      "title": "GPT Team 独立空间邀请 · 可原号续费 · 满月全保",
-      "rawPriceCny": 48,
-      "paymentFeeRate": 0.02,
-      "stock": 25,
-      "verifiedMinutesAgo": 15,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "满月全保",
+      "id": "live-dj-opengate-shop-chatgpt-team-35-35",
       "skuId": "chatgpt-team",
-      "landedPriceCny": 48.96,
-      "usdtPrice": 7.32,
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-g62290381",
+      "title": "ChatGPT Business 1母+4子团队成品（5独立1.25x额度·30天保）",
+      "rawPriceCny": 212,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 216.24,
+      "usdtPrice": 32.32,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
-      "tags": [
-        {
-          "code": "dual_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "renewable",
-          "label": "支持续费",
-          "tone": "neutral"
-        }
-      ],
-      "dataOrigin": "demo"
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 2,
-  "inStockCount": 2,
-  "minLandedCny": 42.84,
-  "medianLandedCny": 48.96,
-  "maxLandedCny": 48.96,
-  "minSafeLandedCny": 42.84,
+  "quotesCount": 6,
+  "inStockCount": 0,
+  "outOfStockCount": 6,
+  "filteredBaitCount": 0,
+  "minLandedCny": 45.93,
+  "minRawLandedCny": 45.93,
+  "medianLandedCny": 63,
+  "maxLandedCny": 216.24,
+  "minSafeLandedCny": 45.93,
+  "lowestMerchantId": "maihao-ai",
+  "lowestMerchantName": "Maihao AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "(自动添加) ChatGPT Business 席位 X2 额度 1 个月 24-小时质保",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 45.9,
+      "safeMinCny": 45,
+      "medianCny": 51
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 45,
-      "safeMinCny": 44.5,
-      "medianCny": 50.4
+      "minCny": 45.8,
+      "safeMinCny": 45,
+      "medianCny": 51
     },
     {
       "date": "2026-12-01",
-      "minCny": 45.6,
-      "safeMinCny": 44.9,
-      "medianCny": 50.8
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 45.9,
-      "safeMinCny": 45.1,
-      "medianCny": 50.9
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 45.9,
-      "safeMinCny": 45,
-      "medianCny": 50.9
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 45.5,
-      "safeMinCny": 44.8,
+      "minCny": 45.4,
+      "safeMinCny": 44.7,
       "medianCny": 50.7
     },
     {
-      "date": "2026-12-05",
-      "minCny": 44.8,
-      "safeMinCny": 44.3,
-      "medianCny": 50.2
+      "date": "2026-12-02",
+      "minCny": 44.7,
+      "safeMinCny": 44.2,
+      "medianCny": 50.3
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-03",
       "minCny": 43.9,
-      "safeMinCny": 43.7,
+      "safeMinCny": 43.6,
       "medianCny": 49.7
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-04",
       "minCny": 43,
       "safeMinCny": 43,
-      "medianCny": 49.1
+      "medianCny": 49.2
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-05",
       "minCny": 42.2,
-      "safeMinCny": 42.5,
-      "medianCny": 48.6
+      "safeMinCny": 42.4,
+      "medianCny": 48.7
     },
     {
-      "date": "2026-12-09",
-      "minCny": 41.7,
-      "safeMinCny": 42.1,
+      "date": "2026-12-06",
+      "minCny": 41.6,
+      "safeMinCny": 42,
       "medianCny": 48.3
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-07",
       "minCny": 41.4,
       "safeMinCny": 41.9,
       "medianCny": 48.1
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-08",
       "minCny": 41.5,
-      "safeMinCny": 42,
+      "safeMinCny": 41.9,
       "medianCny": 48.2
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-09",
       "minCny": 41.9,
-      "safeMinCny": 42.3,
-      "medianCny": 48.4
+      "safeMinCny": 42.2,
+      "medianCny": 48.5
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 42.6,
+      "safeMinCny": 42.7,
+      "medianCny": 48.9
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 43.4,
+      "safeMinCny": 43.2,
+      "medianCny": 49.4
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 44.2,
+      "safeMinCny": 43.8,
+      "medianCny": 49.9
     },
     {
       "date": "2026-12-13",
-      "minCny": 42.6,
-      "safeMinCny": 42.7,
-      "medianCny": 48.8
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 43.4,
-      "safeMinCny": 43.3,
-      "medianCny": 49.3
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 44.2,
-      "safeMinCny": 43.8,
-      "medianCny": 49.8
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 44.9,
+      "minCny": 44.8,
       "safeMinCny": 44.3,
       "medianCny": 50.3
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-14",
       "minCny": 45.2,
-      "safeMinCny": 44.6,
+      "safeMinCny": 44.5,
       "medianCny": 50.5
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-15",
       "minCny": 45.3,
       "safeMinCny": 44.6,
-      "medianCny": 50.5
+      "medianCny": 50.6
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-16",
       "minCny": 45,
       "safeMinCny": 44.4,
       "medianCny": 50.4
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-17",
       "minCny": 44.4,
       "safeMinCny": 44,
       "medianCny": 50
     },
     {
-      "date": "2026-12-21",
-      "minCny": 43.7,
+      "date": "2026-12-18",
+      "minCny": 43.6,
       "safeMinCny": 43.4,
       "medianCny": 49.5
     },
     {
-      "date": "2026-12-22",
-      "minCny": 42.8,
+      "date": "2026-12-19",
+      "minCny": 42.7,
       "safeMinCny": 42.8,
-      "medianCny": 48.9
+      "medianCny": 49
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 41.9,
+      "safeMinCny": 42.2,
+      "medianCny": 48.5
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 41.3,
+      "safeMinCny": 41.8,
+      "medianCny": 48.1
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 41,
+      "safeMinCny": 41.5,
+      "medianCny": 47.9
     },
     {
       "date": "2026-12-23",
-      "minCny": 42,
-      "safeMinCny": 42.3,
-      "medianCny": 48.4
+      "minCny": 40.9,
+      "safeMinCny": 41.5,
+      "medianCny": 47.8
     },
     {
       "date": "2026-12-24",
       "minCny": 41.3,
-      "safeMinCny": 41.8,
+      "safeMinCny": 41.7,
       "medianCny": 48
     },
     {
       "date": "2026-12-25",
-      "minCny": 41,
-      "safeMinCny": 41.6,
-      "medianCny": 47.8
+      "minCny": 41.8,
+      "safeMinCny": 42.1,
+      "medianCny": 48.4
     },
     {
       "date": "2026-12-26",
-      "minCny": 41,
-      "safeMinCny": 41.6,
-      "medianCny": 47.8
+      "minCny": 42.8,
+      "safeMinCny": 42.8,
+      "medianCny": 49
     },
     {
       "date": "2026-12-27",
-      "minCny": 41.3,
-      "safeMinCny": 41.8,
-      "medianCny": 48
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 41.9,
-      "safeMinCny": 42.2,
-      "medianCny": 48.3
-    },
-    {
-      "date": "2026-12-29",
       "minCny": 42.84,
       "safeMinCny": 42.84,
       "medianCny": 48.96
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 45.93,
+      "safeMinCny": 45.93,
+      "medianCny": 63
     }
   ]
 }

@@ -4,6 +4,7 @@
   "brandName": "OpenAI",
   "categoryGroup": "gpt",
   "subGroup": "PLUS",
+  "form": "direct",
   "name": "ChatGPT Plus 半价/优惠直充",
   "shortName": "Plus 半价直充",
   "subtitle": "适用于触发官方 50% 挽留/首月优惠资格的账号直充，下单前需确认账号资格",
@@ -13,19 +14,19 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-70",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-51",
       "skuId": "chatgpt-plus-half",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
       "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G53159034",
-      "title": "【资格号充值】半价Plus CDK秒冲🔥24小时自助充值🔥 质保订阅30天",
-      "rawPriceCny": 62.64,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 64.39,
-      "usdtPrice": 9.62,
-      "stock": 15,
+      "merchantUrl": "https://wzyp.cn/item/2ux80q",
+      "title": "「先买号 再来充半价」Plus月卡 菲区卡充 质保30天",
+      "rawPriceCny": 64.9,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 66.85,
+      "usdtPrice": 9.99,
+      "stock": 36,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -40,35 +41,6 @@
           "tone": "safe"
         },
         {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-71",
-      "skuId": "chatgpt-plus-half",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G23045410",
-      "title": "「先买号 再来充半价」Plus月卡 菲区卡充 质保掉订阅 囤卡不可超7天",
-      "rawPriceCny": 63.72,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 65.5,
-      "usdtPrice": 9.79,
-      "stock": 90,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保订阅·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
           "code": "reg_ph",
           "label": "菲区",
           "tone": "neutral"
@@ -78,7 +50,9 @@
           "label": "银行卡充",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-72",
@@ -89,11 +63,11 @@
       "merchantSales": 18500,
       "merchantUrl": "https://www.16688.com.cn/goods/G66310872",
       "title": "G_PT Plus 月卡｜ 菲区官方半价Plus 卡付自助充值卡密 一个月（仅限半价优惠账号）",
-      "rawPriceCny": 63.8,
+      "rawPriceCny": 66.7,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 65.59,
-      "usdtPrice": 9.8,
-      "stock": 46,
+      "landedPriceCny": 68.57,
+      "usdtPrice": 10.25,
+      "stock": 28,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "质保订阅·封号不保",
@@ -117,35 +91,32 @@
           "label": "银行卡充",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-48",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-73",
       "skuId": "chatgpt-plus-half",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
       "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/2ux80q",
-      "title": "「先买号 再来充半价」Plus月卡 菲区卡充 质保30天",
-      "rawPriceCny": 64.9,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 66.85,
-      "usdtPrice": 9.99,
-      "stock": 41,
+      "merchantUrl": "https://www.16688.com.cn/goods/G23045410",
+      "title": "「先买号 再来充半价」Plus月卡 菲区卡充 质保掉订阅 囤卡不可超7天",
+      "rawPriceCny": 67.85,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 69.75,
+      "usdtPrice": 10.43,
+      "stock": 89,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
+      "warrantyLabel": "质保订阅·封号不保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
         {
           "code": "reg_ph",
           "label": "菲区",
@@ -156,22 +127,24 @@
           "label": "银行卡充",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-9",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-7",
       "skuId": "chatgpt-plus-half",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
       "merchantPlatform": "链动小铺",
       "merchantSales": 18500,
       "merchantUrl": "https://wzyp.cn/item/kcj0uy",
-      "title": "【Plus成品号质保30天订阅】OpenAI Plus半价成品号代充独享【支持续费，升级，换绑】",
+      "title": "【Plus成品号质保30天订阅-长效邮箱】OpenAI Plus半价成品号代充独享【支持续费，升级，换绑】",
       "rawPriceCny": 69.44,
       "paymentFeeRate": 0.03,
       "landedPriceCny": 71.52,
       "usdtPrice": 10.69,
-      "stock": 12,
+      "stock": 36,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保30天",
@@ -190,7 +163,9 @@
           "label": "独享",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-chatgpt-plus-half-1000039",
@@ -219,196 +194,405 @@
           "label": "质保30天",
           "tone": "safe"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-74",
+      "skuId": "chatgpt-plus-half",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G80119079",
+      "title": "🔥🔥 【官方直充】Codex【半价Plus】【质保订阅30天】 账号有半价优惠资格才能充！【充值到自己的号】【带官方账单】",
+      "rawPriceCny": 80.4,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 82.65,
+      "usdtPrice": 12.35,
+      "stock": 58,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-half-41",
+      "skuId": "chatgpt-plus-half",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G93200350",
+      "title": "【可开票】菲区半价plus成品号/ 一卡一付有账单 / 质保订阅30天 / 未接手机",
+      "rawPriceCny": 83.02,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 85.34,
+      "usdtPrice": 12.76,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-10",
+      "skuId": "chatgpt-plus-half",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/4gsnyg",
+      "title": "G Plus｜官方帐单 主打稳定 直充半价·独享成品【订阅质保30天】",
+      "rawPriceCny": 82.96,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 85.45,
+      "usdtPrice": 12.77,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-zynexus-ai-chatgpt-plus-half-3-3",
+      "skuId": "chatgpt-plus-half",
+      "merchantId": "zynexus-ai",
+      "merchantName": "AI 代充商城",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://shop.zynexus.top/products/chatgpt-plus-half",
+      "title": "ChatGPT Plus 半价直充（月付，需资格） 菲律宾区 自助卡充 订阅质保31天 带官方账单",
+      "rawPriceCny": 57,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 58.14,
+      "usdtPrice": 8.69,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-chatgpt-plus-half-22-22",
+      "skuId": "chatgpt-plus-half",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-g56749572",
+      "title": "ChatGPT Plus 半价资格官方直充（限带半价资格账号）",
+      "rawPriceCny": 66.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 67.83,
+      "usdtPrice": 10.14,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 6,
-  "inStockCount": 6,
-  "minLandedCny": 64.39,
-  "medianLandedCny": 66.85,
-  "maxLandedCny": 73.44,
-  "minSafeLandedCny": 64.39,
+  "quotesCount": 10,
+  "inStockCount": 8,
+  "outOfStockCount": 2,
+  "filteredBaitCount": 0,
+  "minLandedCny": 66.85,
+  "minRawLandedCny": 66.85,
+  "medianLandedCny": 71.52,
+  "maxLandedCny": 85.45,
+  "minSafeLandedCny": 66.85,
+  "lowestMerchantId": "mengzeshop-liandong",
+  "lowestMerchantName": "梦泽AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "「先买号 再来充半价」Plus月卡 菲区卡充 质保30天",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 66.6,
+      "safeMinCny": 65.9,
+      "medianCny": 67.8
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 67.1,
-      "safeMinCny": 66.4,
-      "medianCny": 68.5
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 67.2,
-      "safeMinCny": 66.5,
-      "medianCny": 68.5
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 67.1,
-      "safeMinCny": 66.4,
-      "medianCny": 68.5
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 66.7,
-      "safeMinCny": 66.1,
-      "medianCny": 68.2
-    },
-    {
-      "date": "2026-12-04",
       "minCny": 66.2,
-      "safeMinCny": 65.8,
-      "medianCny": 67.9
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 65.5,
-      "safeMinCny": 65.3,
+      "safeMinCny": 65.6,
       "medianCny": 67.6
     },
     {
-      "date": "2026-12-06",
-      "minCny": 64.9,
-      "safeMinCny": 64.8,
-      "medianCny": 67.2
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 64.3,
-      "safeMinCny": 64.5,
-      "medianCny": 66.9
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 64,
-      "safeMinCny": 64.2,
-      "medianCny": 66.7
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 63.9,
-      "safeMinCny": 64.2,
-      "medianCny": 66.6
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 64.2,
-      "safeMinCny": 64.3,
-      "medianCny": 66.8
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 64.6,
-      "safeMinCny": 64.6,
-      "medianCny": 67
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 65.2,
-      "safeMinCny": 65.1,
-      "medianCny": 67.4
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 65.9,
-      "safeMinCny": 65.5,
-      "medianCny": 67.7
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 66.4,
-      "safeMinCny": 65.9,
-      "medianCny": 68.1
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 66.8,
-      "safeMinCny": 66.1,
-      "medianCny": 68.3
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 66.9,
-      "safeMinCny": 66.2,
-      "medianCny": 68.3
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 66.7,
-      "safeMinCny": 66.1,
-      "medianCny": 68.2
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 66.2,
-      "safeMinCny": 65.7,
-      "medianCny": 67.9
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 65.4,
-      "safeMinCny": 65.2,
-      "medianCny": 67.5
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 64.6,
-      "safeMinCny": 64.6,
-      "medianCny": 67
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 63.8,
-      "safeMinCny": 64,
-      "medianCny": 66.5
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 63.1,
-      "safeMinCny": 63.5,
-      "medianCny": 66.1
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 62.7,
-      "safeMinCny": 63.2,
-      "medianCny": 65.9
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 62.7,
-      "safeMinCny": 63.2,
-      "medianCny": 65.9
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 62.9,
-      "safeMinCny": 63.4,
-      "medianCny": 66
-    },
-    {
-      "date": "2026-12-26",
-      "minCny": 63.5,
-      "safeMinCny": 63.8,
-      "medianCny": 66.4
-    },
-    {
-      "date": "2026-12-27",
-      "minCny": 64.3,
-      "safeMinCny": 64.3,
-      "medianCny": 66.8
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 65.2,
-      "safeMinCny": 64.9,
+      "date": "2026-12-01",
+      "minCny": 65.6,
+      "safeMinCny": 65.3,
       "medianCny": 67.3
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-02",
+      "minCny": 65,
+      "safeMinCny": 64.8,
+      "medianCny": 66.9
+    },
+    {
+      "date": "2026-12-03",
+      "minCny": 64.4,
+      "safeMinCny": 64.3,
+      "medianCny": 66.5
+    },
+    {
+      "date": "2026-12-04",
+      "minCny": 63.8,
+      "safeMinCny": 64,
+      "medianCny": 66.2
+    },
+    {
+      "date": "2026-12-05",
+      "minCny": 63.5,
+      "safeMinCny": 63.7,
+      "medianCny": 66
+    },
+    {
+      "date": "2026-12-06",
+      "minCny": 63.5,
+      "safeMinCny": 63.7,
+      "medianCny": 66
+    },
+    {
+      "date": "2026-12-07",
+      "minCny": 63.7,
+      "safeMinCny": 63.8,
+      "medianCny": 66.1
+    },
+    {
+      "date": "2026-12-08",
+      "minCny": 64.1,
+      "safeMinCny": 64.1,
+      "medianCny": 66.4
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 64.7,
+      "safeMinCny": 64.6,
+      "medianCny": 66.7
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 65.4,
+      "safeMinCny": 65,
+      "medianCny": 67.1
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 65.9,
+      "safeMinCny": 65.4,
+      "medianCny": 67.4
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 66.3,
+      "safeMinCny": 65.6,
+      "medianCny": 67.6
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 66.4,
+      "safeMinCny": 65.7,
+      "medianCny": 67.6
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 66.2,
+      "safeMinCny": 65.6,
+      "medianCny": 67.5
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 65.7,
+      "safeMinCny": 65.2,
+      "medianCny": 67.2
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 64.9,
+      "safeMinCny": 64.7,
+      "medianCny": 66.8
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 64.1,
+      "safeMinCny": 64.1,
+      "medianCny": 66.3
+    },
+    {
+      "date": "2026-12-18",
+      "minCny": 63.3,
+      "safeMinCny": 63.5,
+      "medianCny": 65.9
+    },
+    {
+      "date": "2026-12-19",
+      "minCny": 62.6,
+      "safeMinCny": 63,
+      "medianCny": 65.5
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 62.2,
+      "safeMinCny": 62.8,
+      "medianCny": 65.3
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 62.2,
+      "safeMinCny": 62.7,
+      "medianCny": 65.2
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 62.5,
+      "safeMinCny": 62.9,
+      "medianCny": 65.4
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 63,
+      "safeMinCny": 63.3,
+      "medianCny": 65.7
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 63.8,
+      "safeMinCny": 63.9,
+      "medianCny": 66.2
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 64.7,
+      "safeMinCny": 64.4,
+      "medianCny": 66.6
+    },
+    {
+      "date": "2026-12-26",
+      "minCny": 63.9,
+      "safeMinCny": 63.9,
+      "medianCny": 66.2
+    },
+    {
+      "date": "2026-12-27",
       "minCny": 64.39,
       "safeMinCny": 64.39,
       "medianCny": 66.85
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 66.85,
+      "safeMinCny": 66.85,
+      "medianCny": 71.52
     }
   ]
 }

@@ -4,13 +4,18 @@ import {
   DEFAULT_USD_CNY_RATE,
   analyzeQuotePitfalls,
   calculateLandedPrice,
+  computeMerchantDirectory,
   convertToUsdt,
+  detectBaitQuote,
+  inferSkuForm,
   round1,
 } from "./pricing.js";
 import type {
   BrandId,
   CatalogSummarySlice,
   MarqueeProduct,
+  MerchantDirectorySlice,
+  MerchantGrade,
   OfficialRegionOffer,
   PriceHistoryPoint,
   RelayProvider,
@@ -62,30 +67,58 @@ export function recomputeSkuMetrics(
     SkuItem,
     | "quotesCount"
     | "inStockCount"
+    | "outOfStockCount"
+    | "filteredBaitCount"
     | "minLandedCny"
+    | "minRawLandedCny"
     | "medianLandedCny"
     | "maxLandedCny"
     | "minSafeLandedCny"
+    | "lowestMerchantId"
+    | "lowestMerchantName"
+    | "lowestMerchantGrade"
+    | "lowestQuoteTitle"
     | "officialCny"
   >,
   fxUsdCny = DEFAULT_USD_CNY_RATE,
   historyOverride?: PriceHistoryPoint[],
+  merchantGrades?: Map<string, MerchantGrade>,
 ): SkuItem {
-  const landedList = base.quotes
-    .map((q) => calculateLandedPrice(q.rawPriceCny, q.paymentFeeRate))
-    .sort((a, b) => a - b);
-  const medianLandedCny = landedList[Math.floor(landedList.length / 2)] ?? 0;
-  const maxLandedCny = landedList[landedList.length - 1] ?? 0;
+  const form = base.form ?? inferSkuForm(base);
+  const officialCny = round1(base.officialUsd * fxUsdCny);
 
-  const quotes: SubscriptionQuote[] = base.quotes
+  // First pass: calculate raw landed prices and rough median on positive prices
+  const rawLanded = base.quotes
+    .map((q) => calculateLandedPrice(q.rawPriceCny, q.paymentFeeRate))
+    .filter((n) => Number.isFinite(n) && n > 0)
+    .sort((a, b) => a - b);
+  const roughMedian = rawLanded[Math.floor(rawLanded.length / 2)] ?? 0;
+
+  const analyzedQuotes: SubscriptionQuote[] = base.quotes
     .map((q) => {
       const landedPriceCny = calculateLandedPrice(q.rawPriceCny, q.paymentFeeRate);
       const usdtPrice = convertToUsdt(landedPriceCny, fxUsdCny);
+      const bait = detectBaitQuote({
+        title: q.title,
+        landedPriceCny,
+        officialCny,
+        medianLandedCny: roughMedian,
+        form,
+      });
       const analysis = analyzeQuotePitfalls({
         title: q.title,
         landedPriceCny,
-        medianLandedCny,
+        medianLandedCny: roughMedian,
       });
+      const grade = merchantGrades?.get(q.merchantId) ?? q.merchantGrade;
+      const tags = [...analysis.tags];
+      if (bait.isBait && !tags.some((t) => t.code === "bait_filtered")) {
+        tags.unshift({
+          code: "bait_filtered",
+          label: bait.reason || "疑似引流价",
+          tone: "risk",
+        });
+      }
       return {
         ...q,
         skuId: base.id,
@@ -93,32 +126,81 @@ export function recomputeSkuMetrics(
         usdtPrice,
         requiresPassword: analysis.requiresPassword,
         firstLoginOnly: analysis.firstLoginOnly,
-        isAnomalyLow: analysis.isAnomalyLow,
-        tags: analysis.tags,
+        isAnomalyLow: analysis.isAnomalyLow || bait.isBait,
+        isBait: bait.isBait,
+        baitReason: bait.reason,
+        merchantGrade: grade,
+        tags: tags.slice(0, 8),
       };
     })
-    .sort((a, b) => a.landedPriceCny - b.landedPriceCny);
+    .sort((a, b) => {
+      const aBait = a.isBait ? 1 : 0;
+      const bBait = b.isBait ? 1 : 0;
+      if (aBait !== bBait) return aBait - bBait;
+      const aOos = a.stock > 0 ? 0 : 1;
+      const bOos = b.stock > 0 ? 0 : 1;
+      if (aOos !== bOos) return aOos - bOos;
+      return a.landedPriceCny - b.landedPriceCny;
+    });
 
-  const inStockQuotes = quotes.filter((q) => q.stock > 0);
-  const pool = inStockQuotes.length ? inStockQuotes : quotes;
-  const safePool = pool.filter((q) => !q.firstLoginOnly && !q.isAnomalyLow);
-  const minLandedCny = pool[0]?.landedPriceCny ?? 0;
+  const nonBaitQuotes = analyzedQuotes.filter((q) => !q.isBait);
+  const cleanLanded = nonBaitQuotes.map((q) => q.landedPriceCny).sort((a, b) => a - b);
+  const medianLandedCny =
+    cleanLanded[Math.floor(cleanLanded.length / 2)] ?? roughMedian;
+  const maxLandedCny =
+    cleanLanded[cleanLanded.length - 1] ?? rawLanded[rawLanded.length - 1] ?? 0;
+
+  const inStockQuotes = analyzedQuotes.filter((q) => q.stock > 0);
+  const outOfStockCount = analyzedQuotes.length - inStockQuotes.length;
+  const filteredBaitCount = analyzedQuotes.filter((q) => q.isBait).length;
+
+  const rawInStock = [...inStockQuotes].sort((a, b) => a.landedPriceCny - b.landedPriceCny);
+  const minRawLandedCny = rawInStock[0]?.landedPriceCny ?? analyzedQuotes[0]?.landedPriceCny ?? 0;
+
+  const cleanInStock = inStockQuotes
+    .filter((q) => !q.isBait && q.merchantGrade !== "D")
+    .sort((a, b) => a.landedPriceCny - b.landedPriceCny);
+  const cleanFallback = nonBaitQuotes
+    .filter((q) => q.merchantGrade !== "D")
+    .sort((a, b) => a.landedPriceCny - b.landedPriceCny);
+  const pool =
+    cleanInStock.length > 0
+      ? cleanInStock
+      : cleanFallback.length > 0
+        ? cleanFallback
+        : rawInStock.length > 0
+          ? rawInStock
+          : analyzedQuotes;
+
+  const safePool = pool.filter(
+    (q) => !q.firstLoginOnly && !q.isAnomalyLow && !q.isBait,
+  );
+  const bestQuote = pool[0];
+  const minLandedCny = bestQuote?.landedPriceCny ?? 0;
   const minSafeLandedCny = safePool[0]?.landedPriceCny ?? minLandedCny;
 
   return {
     ...base,
-    officialCny: round1(base.officialUsd * fxUsdCny),
-    quotesCount: quotes.length,
-    inStockCount: inStockQuotes.length,
+    form,
+    officialCny,
+    quotesCount: analyzedQuotes.length,
+    inStockCount: inStockQuotes.filter((q) => !q.isBait).length,
+    outOfStockCount,
+    filteredBaitCount,
     minLandedCny,
+    minRawLandedCny,
     medianLandedCny,
     maxLandedCny,
     minSafeLandedCny,
+    lowestMerchantId: bestQuote?.merchantId,
+    lowestMerchantName: bestQuote?.merchantName,
+    lowestMerchantGrade: bestQuote?.merchantGrade,
+    lowestQuoteTitle: bestQuote?.title,
     priceHistory30d:
       historyOverride && historyOverride.length > 0
         ? historyOverride
         : generateBaselineHistory(base.id, minLandedCny, minSafeLandedCny, medianLandedCny),
-    quotes,
+    quotes: analyzedQuotes,
   };
 }
 
@@ -1317,15 +1399,24 @@ export function buildSummarySlice(
   fxUsdCny = DEFAULT_USD_CNY_RATE,
 ): CatalogSummarySlice {
   const uniqueMerchants = new Set<string>();
+  let totalQuotesCount = 0;
+  let filteredBaitTotal = 0;
   for (const sku of skusInput) {
+    totalQuotesCount += sku.quotesCount;
+    filteredBaitTotal += sku.filteredBaitCount ?? 0;
     for (const q of sku.quotes) {
-      uniqueMerchants.add(q.merchantId);
+      if (q.dataOrigin !== "demo") {
+        uniqueMerchants.add(q.merchantId);
+      }
     }
   }
   const skuMap = new Map(skusInput.map((s) => [s.id, s]));
   const marquee = MARQUEE_PRODUCTS.map((m) => ({
     ...m,
-    minPriceCny: skuMap.get(m.targetSkuId)?.minSafeLandedCny ?? m.minPriceCny,
+    minPriceCny:
+      skuMap.get(m.targetSkuId)?.minSafeLandedCny ||
+      skuMap.get(m.targetSkuId)?.minLandedCny ||
+      m.minPriceCny,
   }));
 
   return {
@@ -1334,8 +1425,30 @@ export function buildSummarySlice(
     merchantCount: uniqueMerchants.size,
     skuCount: skusInput.length,
     relayCount: relaysInput.length,
+    totalQuotesCount,
+    filteredBaitTotal,
     verifiedMinutesAgo: 2,
     marquee,
     skus: skusInput.map(({ quotes: _quotes, ...meta }) => meta),
+  };
+}
+
+export function buildMerchantDirectorySlice(
+  skusInput: SkuItem[] = SKUS,
+  registryHints?: Map<
+    string,
+    { siteUrl?: string; note?: string; estimatedSales?: number; defaultFeeRate?: number }
+  >,
+): MerchantDirectorySlice {
+  const { entries } = computeMerchantDirectory(skusInput, registryHints);
+  const gradeCounts: Record<MerchantGrade, number> = { A: 0, B: 0, C: 0, D: 0 };
+  for (const e of entries) {
+    gradeCounts[e.grade] += 1;
+  }
+  return {
+    generatedAt: new Date().toISOString(),
+    totalMerchants: entries.length,
+    gradeCounts,
+    items: entries,
   };
 }

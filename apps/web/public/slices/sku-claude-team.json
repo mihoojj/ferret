@@ -4,6 +4,7 @@
   "brandName": "Anthropic",
   "categoryGroup": "claude",
   "subGroup": "TEAM",
+  "form": "direct",
   "name": "Claude Team 团队席位",
   "shortName": "Team 正规席位",
   "subtitle": "更高对话与项目上下文额度，独立账号加入团队空间",
@@ -13,232 +14,250 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "q-cl-team-1",
-      "merchantId": "m-lumen",
-      "merchantName": "拾光数字社",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 31200,
-      "merchantUrl": "https://example.com/lumen-claude-team",
-      "title": "Claude Team 企业正规席位邀请 · 独享 · 免交密码 · 满月全保",
-      "rawPriceCny": 165,
-      "paymentFeeRate": 0.01,
-      "stock": 14,
-      "verifiedMinutesAgo": 8,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "满月全保",
+      "id": "live-dj-maihao-ai-claude-team-42279-46493",
       "skuId": "claude-team",
-      "landedPriceCny": 166.65,
-      "usdtPrice": 24.91,
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/claude-standard-1-25-w3d-p42279",
+      "title": "Claude Team 标准席位｜Pro 会话用量 1.25x｜邮箱邀请｜3天质保",
+      "rawPriceCny": 100,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 102,
+      "usdtPrice": 15.25,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
-      "tags": [
-        {
-          "code": "dual_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "no_password",
-          "label": "免交密码",
-          "tone": "safe"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "dataOrigin": "demo"
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-claude-team-42618-46832",
+      "skuId": "claude-team",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/claude-standard-seat-invite-to-your-email-p42618",
+      "title": "Claude Team 标准席位｜邮箱邀请｜无质保",
+      "rawPriceCny": 118.66,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 121.03,
+      "usdtPrice": 18.09,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 1,
-  "inStockCount": 1,
-  "minLandedCny": 166.65,
-  "medianLandedCny": 166.65,
-  "maxLandedCny": 166.65,
-  "minSafeLandedCny": 166.65,
+  "quotesCount": 2,
+  "inStockCount": 0,
+  "outOfStockCount": 2,
+  "filteredBaitCount": 0,
+  "minLandedCny": 102,
+  "minRawLandedCny": 102,
+  "medianLandedCny": 121.03,
+  "maxLandedCny": 121.03,
+  "minSafeLandedCny": 102,
+  "lowestMerchantId": "maihao-ai",
+  "lowestMerchantName": "Maihao AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "Claude Team 标准席位｜Pro 会话用量 1.25x｜邮箱邀请｜3天质保",
   "priceHistory30d": [
     {
-      "date": "2026-11-30",
-      "minCny": 167.5,
-      "safeMinCny": 167.7,
-      "medianCny": 167.3
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 164.9,
-      "safeMinCny": 165.8,
-      "medianCny": 165.9
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 163.1,
-      "safeMinCny": 164.5,
+      "date": "2026-11-29",
+      "minCny": 163.2,
+      "safeMinCny": 164.6,
       "medianCny": 164.9
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-11-30",
       "minCny": 162.6,
       "safeMinCny": 164.2,
       "medianCny": 164.6
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-01",
       "minCny": 163.3,
       "safeMinCny": 164.7,
       "medianCny": 165
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-02",
       "minCny": 165.2,
       "safeMinCny": 166,
-      "medianCny": 166
+      "medianCny": 166.1
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-03",
       "minCny": 167.9,
-      "safeMinCny": 167.8,
+      "safeMinCny": 167.9,
       "medianCny": 167.5
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-04",
       "minCny": 171,
       "safeMinCny": 170,
       "medianCny": 169.2
     },
     {
-      "date": "2026-12-08",
-      "minCny": 173.8,
+      "date": "2026-12-05",
+      "minCny": 173.9,
       "safeMinCny": 172,
-      "medianCny": 170.7
+      "medianCny": 170.8
     },
     {
-      "date": "2026-12-09",
-      "minCny": 176,
+      "date": "2026-12-06",
+      "minCny": 176.1,
       "safeMinCny": 173.5,
-      "medianCny": 171.9
+      "medianCny": 172
     },
     {
-      "date": "2026-12-10",
-      "minCny": 177.1,
+      "date": "2026-12-07",
+      "minCny": 177.2,
       "safeMinCny": 174.3,
       "medianCny": 172.6
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-08",
       "minCny": 177,
-      "safeMinCny": 174.1,
-      "medianCny": 172.4
+      "safeMinCny": 174.2,
+      "medianCny": 172.5
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 175.5,
+      "safeMinCny": 173.1,
+      "medianCny": 171.7
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 173,
+      "safeMinCny": 171.3,
+      "medianCny": 170.3
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 169.7,
+      "safeMinCny": 169,
+      "medianCny": 168.5
     },
     {
       "date": "2026-12-12",
-      "minCny": 175.5,
-      "safeMinCny": 173.1,
-      "medianCny": 171.6
+      "minCny": 166.3,
+      "safeMinCny": 166.6,
+      "medianCny": 166.6
     },
     {
       "date": "2026-12-13",
-      "minCny": 172.9,
-      "safeMinCny": 171.3,
-      "medianCny": 170.2
+      "minCny": 163.2,
+      "safeMinCny": 164.4,
+      "medianCny": 164.9
     },
     {
       "date": "2026-12-14",
-      "minCny": 169.7,
-      "safeMinCny": 169,
-      "medianCny": 168.4
+      "minCny": 161,
+      "safeMinCny": 162.9,
+      "medianCny": 163.7
     },
     {
       "date": "2026-12-15",
-      "minCny": 166.2,
-      "safeMinCny": 166.5,
-      "medianCny": 166.5
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 163.2,
-      "safeMinCny": 164.4,
-      "medianCny": 164.8
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 161,
-      "safeMinCny": 162.8,
-      "medianCny": 163.6
-    },
-    {
-      "date": "2026-12-18",
       "minCny": 160,
-      "safeMinCny": 162.1,
+      "safeMinCny": 162.2,
       "medianCny": 163.1
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-16",
       "minCny": 160.4,
       "safeMinCny": 162.4,
       "medianCny": 163.3
     },
     {
-      "date": "2026-12-20",
-      "minCny": 162,
-      "safeMinCny": 163.5,
+      "date": "2026-12-17",
+      "minCny": 162.1,
+      "safeMinCny": 163.6,
       "medianCny": 164.2
     },
     {
-      "date": "2026-12-21",
-      "minCny": 164.6,
+      "date": "2026-12-18",
+      "minCny": 164.7,
       "safeMinCny": 165.4,
-      "medianCny": 165.6
+      "medianCny": 165.7
     },
     {
-      "date": "2026-12-22",
-      "minCny": 167.8,
+      "date": "2026-12-19",
+      "minCny": 167.9,
       "safeMinCny": 167.6,
-      "medianCny": 167.3
+      "medianCny": 167.4
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-20",
       "minCny": 171,
-      "safeMinCny": 169.7,
+      "safeMinCny": 169.8,
       "medianCny": 169.1
     },
     {
-      "date": "2026-12-24",
-      "minCny": 173.5,
-      "safeMinCny": 171.5,
+      "date": "2026-12-21",
+      "minCny": 173.6,
+      "safeMinCny": 171.6,
       "medianCny": 170.5
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-22",
       "minCny": 175.1,
-      "safeMinCny": 172.6,
-      "medianCny": 171.3
+      "safeMinCny": 172.7,
+      "medianCny": 171.4
     },
     {
-      "date": "2026-12-26",
-      "minCny": 175.3,
+      "date": "2026-12-23",
+      "minCny": 175.4,
       "safeMinCny": 172.8,
       "medianCny": 171.5
     },
     {
-      "date": "2026-12-27",
-      "minCny": 174.2,
+      "date": "2026-12-24",
+      "minCny": 174.3,
       "safeMinCny": 172,
-      "medianCny": 170.8
+      "medianCny": 170.9
     },
     {
-      "date": "2026-12-28",
-      "minCny": 171.9,
-      "safeMinCny": 170.3,
-      "medianCny": 169.5
+      "date": "2026-12-25",
+      "minCny": 172,
+      "safeMinCny": 170.4,
+      "medianCny": 169.6
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-26",
+      "minCny": 166.7,
+      "safeMinCny": 166.7,
+      "medianCny": 166.7
+    },
+    {
+      "date": "2026-12-27",
       "minCny": 166.65,
       "safeMinCny": 166.65,
       "medianCny": 166.65
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 102,
+      "safeMinCny": 102,
+      "medianCny": 121.03
     }
   ]
 }

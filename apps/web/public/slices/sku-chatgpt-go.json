@@ -4,6 +4,7 @@
   "brandName": "OpenAI",
   "categoryGroup": "gpt",
   "subGroup": "GO",
+  "form": "direct",
   "name": "ChatGPT Go 轻享月付",
   "shortName": "Go 轻享月付",
   "subtitle": "OpenAI 推出的入门轻享订阅档位，适合日常对话与轻度生图",
@@ -13,41 +14,53 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-51",
+      "id": "live-dj-zynexus-ai-chatgpt-go-1-1",
       "skuId": "chatgpt-go",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G70610799",
-      "title": "【卡充】G go 8刀 官充 月卡 【质保订阅30天】",
-      "rawPriceCny": 30.8,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 31.66,
-      "usdtPrice": 4.73,
-      "stock": 10,
+      "merchantId": "zynexus-ai",
+      "merchantName": "AI 代充商城",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://shop.zynexus.top/products/chatgpt-go",
+      "title": "ChatGPT Go 月付直充 自助卡充 订阅质保31天 带官方账单 [Egypt / 埃及 / 埃及區]",
+      "rawPriceCny": 27,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 27.54,
+      "usdtPrice": 4.12,
+      "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         },
         {
           "code": "bank_card",
           "label": "银行卡充",
           "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-52",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-54",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -59,7 +72,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 33.74,
       "usdtPrice": 5.04,
-      "stock": 15,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -83,10 +96,48 @@
           "label": "带账单",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-go-16",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-55",
+      "skuId": "chatgpt-go",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G70610799",
+      "title": "【卡充】G go 8刀 官充 月卡 【质保订阅30天】",
+      "rawPriceCny": 33.04,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 33.97,
+      "usdtPrice": 5.08,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-15",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -127,7 +178,9 @@
           "label": "可开发票",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-chatgpt-go-1000040-0",
@@ -166,10 +219,94 @@
           "label": "银行卡充",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-go-43",
+      "id": "live-cat-mengzeshop-16688-chatgpt-go-56",
+      "skuId": "chatgpt-go",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G40867410",
+      "title": "【官方充值】Codex Go 埃及 CDK 质保订阅30天",
+      "rawPriceCny": 34.16,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 35.12,
+      "usdtPrice": 5.25,
+      "stock": 16,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-go-823-823",
+      "skuId": "chatgpt-go",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-go-recharge-egypt",
+      "title": "ChatGPT Go CDK 充值｜埃及区·1个月｜30天订阅质保",
+      "rawPriceCny": 34.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 35.6,
+      "usdtPrice": 5.32,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-go-46",
       "skuId": "chatgpt-go",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -200,7 +337,9 @@
           "label": "充自己号",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-ld-gpt-alipay-chatgpt-go-4",
@@ -229,21 +368,23 @@
           "label": "银行卡充",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-dj-buygpt-pro-chatgpt-go-19",
+      "id": "live-dj-maihao-ai-chatgpt-go-42257-46470",
       "skuId": "chatgpt-go",
-      "merchantId": "buygpt-pro",
-      "merchantName": "BuyGPT Pro",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
       "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://buygpt.pro/products/chatgptgo",
-      "title": "ChatGPT Go 一个月订阅",
-      "rawPriceCny": 69,
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-go-3-months-p42257",
+      "title": "ChatGPT Go – 3 个月",
+      "rawPriceCny": 38.7,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 70.38,
-      "usdtPrice": 10.52,
+      "landedPriceCny": 39.47,
+      "usdtPrice": 5.9,
       "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -252,10 +393,226 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-dj-payforgpt-chatgpt-go-28",
+      "id": "live-acg-id99cc-chatgpt-go-18631",
+      "skuId": "chatgpt-go",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/18631",
+      "title": "GPT Go 充值月卡卡密(卡付)",
+      "rawPriceCny": 40.7,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 41.51,
+      "usdtPrice": 6.2,
+      "stock": 337,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-chatgpt-go-10-10",
+      "skuId": "chatgpt-go",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-g35217877",
+      "title": "ChatGPT Go 30天官方直充",
+      "rawPriceCny": 42.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 43.66,
+      "usdtPrice": 6.53,
+      "stock": 30,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-id99cc-chatgpt-go-5446",
+      "skuId": "chatgpt-go",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/5446",
+      "title": "GPT Go 充值月卡卡密(IOS印区质保)",
+      "rawPriceCny": 52,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 53.04,
+      "usdtPrice": 7.93,
+      "stock": 90,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-buygpt-pro-chatgpt-go-19-31",
+      "skuId": "chatgpt-go",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/chatgptgo",
+      "title": "ChatGPT Go 一个月订阅 [1 个月 · 卡密自助（质保订阅 30 天）]",
+      "rawPriceCny": 69,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 70.38,
+      "usdtPrice": 10.52,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-id99cc-chatgpt-go-13706",
+      "skuId": "chatgpt-go",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/13706",
+      "title": "ChatGPT GO — 1个月 | 个人账号 | 官方正版",
+      "rawPriceCny": 1003.86,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1023.94,
+      "usdtPrice": 153.06,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-go-42758-46972",
+      "skuId": "chatgpt-go",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-go-1-month-p42758",
+      "title": "ChatGPT GO 1 个月",
+      "rawPriceCny": 28.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 29.48,
+      "usdtPrice": 4.41,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-go-42608-46822",
+      "skuId": "chatgpt-go",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-go-3-months-account-p42608",
+      "title": "ChatGPT Go 3 个月账号",
+      "rawPriceCny": 44.69,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 45.58,
+      "usdtPrice": 6.81,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-payforgpt-chatgpt-go-28-23554",
       "skuId": "chatgpt-go",
       "merchantId": "payforgpt",
       "merchantName": "PayForGPT",
@@ -267,7 +624,7 @@
       "paymentFeeRate": 0,
       "landedPriceCny": 80,
       "usdtPrice": 11.96,
-      "stock": 49,
+      "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -275,196 +632,205 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 53.5,
-  "quotesCount": 8,
-  "inStockCount": 8,
-  "minLandedCny": 31.66,
-  "medianLandedCny": 37.7,
-  "maxLandedCny": 80,
-  "minSafeLandedCny": 31.66,
+  "quotesCount": 18,
+  "inStockCount": 15,
+  "outOfStockCount": 3,
+  "filteredBaitCount": 0,
+  "minLandedCny": 27.54,
+  "minRawLandedCny": 27.54,
+  "medianLandedCny": 38,
+  "maxLandedCny": 1023.94,
+  "minSafeLandedCny": 27.54,
+  "lowestMerchantId": "zynexus-ai",
+  "lowestMerchantName": "AI 代充商城",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "ChatGPT Go 月付直充 自助卡充 订阅质保31天 带官方账单 [Egypt / 埃及 / 埃及區]",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 39.1,
+      "safeMinCny": 38.5,
+      "medianCny": 41.3
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 33.8,
-      "safeMinCny": 33.3,
-      "medianCny": 39.2
+      "minCny": 38.7,
+      "safeMinCny": 38.2,
+      "medianCny": 41
     },
     {
       "date": "2026-12-01",
-      "minCny": 33.9,
-      "safeMinCny": 33.3,
-      "medianCny": 39.2
+      "minCny": 38,
+      "safeMinCny": 37.7,
+      "medianCny": 40.6
     },
     {
       "date": "2026-12-02",
-      "minCny": 33.8,
-      "safeMinCny": 33.2,
-      "medianCny": 39.1
+      "minCny": 37.3,
+      "safeMinCny": 37.2,
+      "medianCny": 40.2
     },
     {
       "date": "2026-12-03",
-      "minCny": 33.4,
-      "safeMinCny": 32.9,
-      "medianCny": 38.9
+      "minCny": 36.6,
+      "safeMinCny": 36.7,
+      "medianCny": 39.8
     },
     {
       "date": "2026-12-04",
-      "minCny": 32.8,
-      "safeMinCny": 32.5,
-      "medianCny": 38.5
+      "minCny": 36,
+      "safeMinCny": 36.3,
+      "medianCny": 39.4
     },
     {
       "date": "2026-12-05",
-      "minCny": 32.2,
-      "safeMinCny": 32.1,
-      "medianCny": 38.1
+      "minCny": 35.7,
+      "safeMinCny": 36,
+      "medianCny": 39.2
     },
     {
       "date": "2026-12-06",
-      "minCny": 31.6,
-      "safeMinCny": 31.7,
-      "medianCny": 37.7
+      "minCny": 35.6,
+      "safeMinCny": 36,
+      "medianCny": 39.2
     },
     {
       "date": "2026-12-07",
-      "minCny": 31.1,
-      "safeMinCny": 31.3,
-      "medianCny": 37.3
+      "minCny": 35.8,
+      "safeMinCny": 36.1,
+      "medianCny": 39.3
     },
     {
       "date": "2026-12-08",
-      "minCny": 30.8,
-      "safeMinCny": 31.1,
-      "medianCny": 37.2
+      "minCny": 36.3,
+      "safeMinCny": 36.5,
+      "medianCny": 39.6
     },
     {
       "date": "2026-12-09",
-      "minCny": 30.7,
-      "safeMinCny": 31.1,
-      "medianCny": 37.1
+      "minCny": 36.9,
+      "safeMinCny": 36.9,
+      "medianCny": 39.9
     },
     {
       "date": "2026-12-10",
-      "minCny": 30.9,
-      "safeMinCny": 31.2,
-      "medianCny": 37.2
+      "minCny": 37.5,
+      "safeMinCny": 37.3,
+      "medianCny": 40.3
     },
     {
       "date": "2026-12-11",
-      "minCny": 31.3,
-      "safeMinCny": 31.5,
-      "medianCny": 37.5
+      "minCny": 38.1,
+      "safeMinCny": 37.8,
+      "medianCny": 40.7
     },
     {
       "date": "2026-12-12",
-      "minCny": 31.8,
-      "safeMinCny": 31.8,
-      "medianCny": 37.8
+      "minCny": 38.6,
+      "safeMinCny": 38,
+      "medianCny": 40.9
     },
     {
       "date": "2026-12-13",
-      "minCny": 32.4,
-      "safeMinCny": 32.2,
-      "medianCny": 38.2
+      "minCny": 38.7,
+      "safeMinCny": 38.2,
+      "medianCny": 41
     },
     {
       "date": "2026-12-14",
-      "minCny": 32.9,
-      "safeMinCny": 32.6,
-      "medianCny": 38.5
+      "minCny": 38.6,
+      "safeMinCny": 38.1,
+      "medianCny": 41
     },
     {
       "date": "2026-12-15",
-      "minCny": 33.3,
-      "safeMinCny": 32.8,
-      "medianCny": 38.8
+      "minCny": 38.3,
+      "safeMinCny": 37.8,
+      "medianCny": 40.8
     },
     {
       "date": "2026-12-16",
-      "minCny": 33.4,
-      "safeMinCny": 32.9,
-      "medianCny": 38.9
+      "minCny": 37.7,
+      "safeMinCny": 37.4,
+      "medianCny": 40.4
     },
     {
       "date": "2026-12-17",
-      "minCny": 33.3,
-      "safeMinCny": 32.9,
-      "medianCny": 38.8
+      "minCny": 37.1,
+      "safeMinCny": 37,
+      "medianCny": 40
     },
     {
       "date": "2026-12-18",
-      "minCny": 33,
-      "safeMinCny": 32.6,
-      "medianCny": 38.6
+      "minCny": 36.4,
+      "safeMinCny": 36.5,
+      "medianCny": 39.6
     },
     {
       "date": "2026-12-19",
-      "minCny": 32.5,
-      "safeMinCny": 32.3,
-      "medianCny": 38.3
+      "minCny": 35.8,
+      "safeMinCny": 36.1,
+      "medianCny": 39.3
     },
     {
       "date": "2026-12-20",
-      "minCny": 32,
-      "safeMinCny": 31.9,
-      "medianCny": 37.9
+      "minCny": 35.4,
+      "safeMinCny": 35.8,
+      "medianCny": 39.1
     },
     {
       "date": "2026-12-21",
-      "minCny": 31.4,
-      "safeMinCny": 31.5,
-      "medianCny": 37.5
+      "minCny": 35.3,
+      "safeMinCny": 35.7,
+      "medianCny": 39
     },
     {
       "date": "2026-12-22",
-      "minCny": 30.9,
-      "safeMinCny": 31.1,
-      "medianCny": 37.2
+      "minCny": 35.4,
+      "safeMinCny": 35.8,
+      "medianCny": 39
     },
     {
       "date": "2026-12-23",
-      "minCny": 30.6,
-      "safeMinCny": 30.9,
-      "medianCny": 37
+      "minCny": 35.8,
+      "safeMinCny": 36.1,
+      "medianCny": 39.3
     },
     {
       "date": "2026-12-24",
-      "minCny": 30.5,
-      "safeMinCny": 30.8,
-      "medianCny": 36.9
+      "minCny": 36.3,
+      "safeMinCny": 36.4,
+      "medianCny": 39.6
     },
     {
       "date": "2026-12-25",
-      "minCny": 30.6,
-      "safeMinCny": 30.9,
-      "medianCny": 37
+      "minCny": 36.9,
+      "safeMinCny": 36.8,
+      "medianCny": 39.9
     },
     {
       "date": "2026-12-26",
-      "minCny": 30.9,
-      "safeMinCny": 31.1,
-      "medianCny": 37.2
+      "minCny": 31.4,
+      "safeMinCny": 31.4,
+      "medianCny": 34.7
     },
     {
       "date": "2026-12-27",
-      "minCny": 31.3,
-      "safeMinCny": 31.4,
-      "medianCny": 37.5
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 31.8,
-      "safeMinCny": 31.8,
-      "medianCny": 37.8
-    },
-    {
-      "date": "2026-12-29",
       "minCny": 31.66,
       "safeMinCny": 31.66,
       "medianCny": 37.7
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 27.54,
+      "safeMinCny": 27.54,
+      "medianCny": 38
     }
   ]
 }

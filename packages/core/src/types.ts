@@ -24,6 +24,10 @@ export type BrandId =
 
 export type PitfallTone = "safe" | "warn" | "risk" | "neutral";
 
+export type SkuForm = "direct" | "account" | "shared" | "cdk" | "tool";
+
+export type MerchantGrade = "A" | "B" | "C" | "D";
+
 export interface PitfallTag {
   code: string;
   label: string;
@@ -51,6 +55,9 @@ export interface SubscriptionQuote {
   requiresPassword: boolean;
   firstLoginOnly: boolean;
   isAnomalyLow: boolean;
+  isBait?: boolean;
+  baitReason?: string;
+  merchantGrade?: MerchantGrade;
   dataOrigin?: "live" | "demo";
   tags: PitfallTag[];
 }
@@ -68,6 +75,7 @@ export interface SkuItem {
   brandName: string;
   categoryGroup: "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra" | "creative";
   subGroup: string;
+  form?: SkuForm;
   name: string;
   shortName: string;
   subtitle: string;
@@ -79,10 +87,17 @@ export interface SkuItem {
   badge?: string;
   quotesCount: number;
   inStockCount: number;
+  outOfStockCount?: number;
+  filteredBaitCount?: number;
   minLandedCny: number;
+  minRawLandedCny?: number;
   medianLandedCny: number;
   maxLandedCny: number;
   minSafeLandedCny: number;
+  lowestMerchantId?: string;
+  lowestMerchantName?: string;
+  lowestMerchantGrade?: MerchantGrade;
+  lowestQuoteTitle?: string;
   priceHistory30d?: PriceHistoryPoint[];
   quotes: SubscriptionQuote[];
 }
@@ -268,12 +283,41 @@ export interface SyncMetaSlice {
   }>;
 }
 
+export interface MerchantDirectoryEntry {
+  id: string;
+  name: string;
+  siteUrl: string;
+  platform: string;
+  grade: MerchantGrade;
+  score: number;
+  skusCount: number;
+  quotesCount: number;
+  inStockCount: number;
+  baitCount: number;
+  minPriceCny: number;
+  categories: string[];
+  forms: SkuForm[];
+  paymentFeeRate: number;
+  verifiedMinutesAgo: number;
+  note?: string;
+  dataOrigin: "live" | "demo";
+}
+
+export interface MerchantDirectorySlice {
+  generatedAt: string;
+  totalMerchants: number;
+  gradeCounts: Record<MerchantGrade, number>;
+  items: MerchantDirectoryEntry[];
+}
+
 export interface CatalogSummarySlice {
   generatedAt: string;
   fxUsdCny: number;
   merchantCount: number;
   skuCount: number;
   relayCount: number;
+  totalQuotesCount?: number;
+  filteredBaitTotal?: number;
   verifiedMinutesAgo: number;
   marquee: MarqueeProduct[];
   skus: Array<Omit<SkuItem, "quotes">>;

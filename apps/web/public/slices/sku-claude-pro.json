@@ -4,6 +4,7 @@
   "brandName": "Anthropic",
   "categoryGroup": "claude",
   "subGroup": "PRO",
+  "form": "direct",
   "name": "Claude Pro 月付直充",
   "shortName": "Claude Pro 直充",
   "subtitle": "Sonnet / Opus 主力编码与写作，支持 Claude Code 基础额度",
@@ -14,41 +15,7 @@
   "badge": "推荐",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-claude-pro-426",
-      "skuId": "claude-pro",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G70939881",
-      "title": "【Gmail邮箱精养尖货】个人Gmail+2FA｜全项目可测｜支持反重力/Claude/OpenAI/Gemini注册订阅(不含会员)｜质保6h",
-      "rawPriceCny": 19.52,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 20.07,
-      "usdtPrice": 3,
-      "stock": 19,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保6小时",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-dj-beibei-shop-claude-pro-c4dbc4cab366c488100c29116",
+      "id": "live-dj-beibei-shop-claude-pro-c4dbc4cab366c488100c29116-0",
       "skuId": "claude-pro",
       "merchantId": "beibei-shop",
       "merchantName": "贝贝 AI 卡网",
@@ -60,24 +27,20 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 102,
       "usdtPrice": 15.25,
-      "stock": 11,
+      "stock": 9,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ]
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-dj-vipai-pro-claude-pro-16",
+      "id": "live-dj-vipai-pro-claude-pro-16-17",
       "skuId": "claude-pro",
       "merchantId": "vipai-pro",
       "merchantName": "VIPAI 卡网",
@@ -97,46 +60,9 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
-    },
-    {
-      "id": "live-bgj-aisourceshop-claude-pro-1000082",
-      "skuId": "claude-pro",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000082",
-      "title": "Claude Pro 官方直充月卡 CDK（iOS 渠道 · 本站自助激活）",
-      "rawPriceCny": 129,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 131.58,
-      "usdtPrice": 19.67,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "官方通道质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ]
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-16688-claude-pro-104",
@@ -147,10 +73,10 @@
       "merchantSales": 18500,
       "merchantUrl": "https://www.16688.com.cn/goods/G80740344",
       "title": "【质保30天订阅】ClaudePRO IOS官方充值 下单记得看说明！！！",
-      "rawPriceCny": 155,
+      "rawPriceCny": 154.98,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 159.34,
-      "usdtPrice": 23.82,
+      "landedPriceCny": 159.32,
+      "usdtPrice": 23.81,
       "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -175,10 +101,12 @@
           "label": "iOS内购",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-claude-pro-121",
+      "id": "live-cat-mengzeshop-16688-claude-pro-120",
       "skuId": "claude-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -204,7 +132,9 @@
           "label": "质保30天",
           "tone": "safe"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-ld-upclaude-claude-pro-0",
@@ -227,10 +157,110 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "C"
     },
     {
-      "id": "live-dj-opengate-shop-claude-pro-93",
+      "id": "live-dj-maihao-ai-claude-pro-43369-47612",
+      "skuId": "claude-pro",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/claude-link-7-days-is-not-available-p43369",
+      "title": "Claude Link 7 天有",
+      "rawPriceCny": 42.38,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 43.23,
+      "usdtPrice": 6.46,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-claude-pro-43153-47372",
+      "skuId": "claude-pro",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/claude-pro-7-days-redeem-link-p43153",
+      "title": "Claude Pro 7 天兑换链接",
+      "rawPriceCny": 42.38,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 43.23,
+      "usdtPrice": 6.46,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-claude-pro-321-321",
+      "skuId": "claude-pro",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-w2-claude-pro-realcard",
+      "title": "Claude Pro 美区官网实卡 UU 远程代充（不异地登录·30天保订阅·封号不保）",
+      "rawPriceCny": 238,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 242.76,
+      "usdtPrice": 36.29,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-claude-pro-93-93",
       "skuId": "claude-pro",
       "merchantId": "opengate-shop",
       "merchantName": "OpenGate 数字卡网",
@@ -242,7 +272,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 273.36,
       "usdtPrice": 40.86,
-      "stock": 99,
+      "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -256,196 +286,321 @@
           "label": "需交密码",
           "tone": "warn"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-claude-pro-423",
+      "skuId": "claude-pro",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G70939881",
+      "title": "【Gmail邮箱精养尖货】个人Gmail+2FA｜全项目可测｜支持反重力/Claude/OpenAI/Gemini注册订阅(不含会员)｜质保6h",
+      "rawPriceCny": 19.52,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 20.07,
+      "usdtPrice": 3,
+      "stock": 24,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保6小时",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-claude-pro-369-369",
+      "skuId": "claude-pro",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-w3-outlook-hand-fresh",
+      "title": "【纯白自用】手工注册纯净微软 Outlook 个人邮箱（Claude/AI友好）",
+      "rawPriceCny": 2.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 2.86,
+      "usdtPrice": 0.43,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-claude-pro-370-370",
+      "skuId": "claude-pro",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-w3-hotmail-hand-fresh",
+      "title": "【纯白自用】手工注册纯净微软 Hotmail 个人邮箱（Claude/AI友好）",
+      "rawPriceCny": 2.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 2.86,
+      "usdtPrice": 0.43,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 8,
-  "inStockCount": 8,
-  "minLandedCny": 20.07,
-  "medianLandedCny": 159.34,
+  "quotesCount": 12,
+  "inStockCount": 5,
+  "outOfStockCount": 6,
+  "filteredBaitCount": 3,
+  "minLandedCny": 102,
+  "minRawLandedCny": 20.07,
+  "medianLandedCny": 159.32,
   "maxLandedCny": 273.36,
-  "minSafeLandedCny": 122.4,
+  "minSafeLandedCny": 102,
+  "lowestMerchantId": "beibei-shop",
+  "lowestMerchantName": "贝贝 AI 卡网",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "Claude 门户验证服务",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 95.8,
+      "safeMinCny": 138,
+      "medianCny": 136.9
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 20.7,
-      "safeMinCny": 125.3,
-      "medianCny": 162.2
+      "minCny": 95.9,
+      "safeMinCny": 138.1,
+      "medianCny": 137
     },
     {
       "date": "2026-12-01",
-      "minCny": 20.9,
-      "safeMinCny": 126.1,
-      "medianCny": 163.1
+      "minCny": 95.7,
+      "safeMinCny": 137.9,
+      "medianCny": 136.8
     },
     {
       "date": "2026-12-02",
-      "minCny": 21,
-      "safeMinCny": 126.7,
-      "medianCny": 163.6
+      "minCny": 95.1,
+      "safeMinCny": 137.2,
+      "medianCny": 136.3
     },
     {
       "date": "2026-12-03",
-      "minCny": 21,
-      "safeMinCny": 126.8,
-      "medianCny": 163.8
+      "minCny": 94.2,
+      "safeMinCny": 136.3,
+      "medianCny": 135.6
     },
     {
       "date": "2026-12-04",
-      "minCny": 21,
-      "safeMinCny": 126.6,
-      "medianCny": 163.5
+      "minCny": 93.1,
+      "safeMinCny": 135.2,
+      "medianCny": 134.7
     },
     {
       "date": "2026-12-05",
-      "minCny": 20.9,
-      "safeMinCny": 126,
-      "medianCny": 162.9
+      "minCny": 92.1,
+      "safeMinCny": 134.2,
+      "medianCny": 133.9
     },
     {
       "date": "2026-12-06",
-      "minCny": 20.7,
-      "safeMinCny": 125.1,
-      "medianCny": 162
+      "minCny": 91.4,
+      "safeMinCny": 133.4,
+      "medianCny": 133.3
     },
     {
       "date": "2026-12-07",
-      "minCny": 20.4,
-      "safeMinCny": 124.1,
-      "medianCny": 161
+      "minCny": 90.9,
+      "safeMinCny": 132.9,
+      "medianCny": 132.9
     },
     {
       "date": "2026-12-08",
-      "minCny": 20.2,
-      "safeMinCny": 123.2,
-      "medianCny": 160.1
+      "minCny": 90.8,
+      "safeMinCny": 132.8,
+      "medianCny": 132.8
     },
     {
       "date": "2026-12-09",
-      "minCny": 20,
-      "safeMinCny": 122.5,
-      "medianCny": 159.3
+      "minCny": 91.1,
+      "safeMinCny": 133.1,
+      "medianCny": 133.1
     },
     {
       "date": "2026-12-10",
-      "minCny": 19.9,
-      "safeMinCny": 122,
-      "medianCny": 158.9
+      "minCny": 91.6,
+      "safeMinCny": 133.6,
+      "medianCny": 133.5
     },
     {
       "date": "2026-12-11",
-      "minCny": 19.9,
-      "safeMinCny": 121.9,
-      "medianCny": 158.8
+      "minCny": 92.4,
+      "safeMinCny": 134.3,
+      "medianCny": 134.1
     },
     {
       "date": "2026-12-12",
-      "minCny": 20,
-      "safeMinCny": 122.2,
-      "medianCny": 159
+      "minCny": 93.1,
+      "safeMinCny": 135.1,
+      "medianCny": 134.7
     },
     {
       "date": "2026-12-13",
-      "minCny": 20.1,
-      "safeMinCny": 122.7,
-      "medianCny": 159.6
+      "minCny": 93.7,
+      "safeMinCny": 135.7,
+      "medianCny": 135.1
     },
     {
       "date": "2026-12-14",
-      "minCny": 20.3,
-      "safeMinCny": 123.4,
-      "medianCny": 160.3
+      "minCny": 94.1,
+      "safeMinCny": 136.1,
+      "medianCny": 135.4
     },
     {
       "date": "2026-12-15",
-      "minCny": 20.4,
-      "safeMinCny": 124,
-      "medianCny": 161
+      "minCny": 94.1,
+      "safeMinCny": 136.1,
+      "medianCny": 135.5
     },
     {
       "date": "2026-12-16",
-      "minCny": 20.6,
-      "safeMinCny": 124.6,
-      "medianCny": 161.5
+      "minCny": 93.8,
+      "safeMinCny": 135.8,
+      "medianCny": 135.2
     },
     {
       "date": "2026-12-17",
-      "minCny": 20.6,
-      "safeMinCny": 124.9,
-      "medianCny": 161.9
+      "minCny": 93.3,
+      "safeMinCny": 135.2,
+      "medianCny": 134.8
     },
     {
       "date": "2026-12-18",
-      "minCny": 20.6,
-      "safeMinCny": 125,
-      "medianCny": 161.9
+      "minCny": 92.5,
+      "safeMinCny": 134.5,
+      "medianCny": 134.2
     },
     {
       "date": "2026-12-19",
-      "minCny": 20.6,
-      "safeMinCny": 124.7,
-      "medianCny": 161.6
+      "minCny": 91.8,
+      "safeMinCny": 133.6,
+      "medianCny": 133.5
     },
     {
       "date": "2026-12-20",
-      "minCny": 20.5,
-      "safeMinCny": 124.2,
-      "medianCny": 161.1
+      "minCny": 91,
+      "safeMinCny": 132.9,
+      "medianCny": 133
     },
     {
       "date": "2026-12-21",
-      "minCny": 20.3,
-      "safeMinCny": 123.5,
-      "medianCny": 160.4
+      "minCny": 90.5,
+      "safeMinCny": 132.4,
+      "medianCny": 132.6
     },
     {
       "date": "2026-12-22",
-      "minCny": 20.1,
-      "safeMinCny": 122.7,
-      "medianCny": 159.6
+      "minCny": 90.3,
+      "safeMinCny": 132.1,
+      "medianCny": 132.4
     },
     {
       "date": "2026-12-23",
-      "minCny": 20,
-      "safeMinCny": 122,
-      "medianCny": 158.9
+      "minCny": 90.3,
+      "safeMinCny": 132.2,
+      "medianCny": 132.4
     },
     {
       "date": "2026-12-24",
-      "minCny": 19.9,
-      "safeMinCny": 121.6,
-      "medianCny": 158.5
+      "minCny": 90.7,
+      "safeMinCny": 132.5,
+      "medianCny": 132.6
     },
     {
       "date": "2026-12-25",
-      "minCny": 19.8,
-      "safeMinCny": 121.3,
-      "medianCny": 158.2
+      "minCny": 91.1,
+      "safeMinCny": 132.9,
+      "medianCny": 133
     },
     {
       "date": "2026-12-26",
-      "minCny": 19.8,
-      "safeMinCny": 121.4,
-      "medianCny": 158.3
+      "minCny": 19.9,
+      "safeMinCny": 131.6,
+      "medianCny": 171.7
     },
     {
       "date": "2026-12-27",
-      "minCny": 19.9,
-      "safeMinCny": 121.6,
-      "medianCny": 158.5
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 20,
-      "safeMinCny": 122.1,
-      "medianCny": 159
-    },
-    {
-      "date": "2026-12-29",
       "minCny": 20.07,
       "safeMinCny": 122.4,
       "medianCny": 159.34
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 102,
+      "safeMinCny": 102,
+      "medianCny": 159.32
     }
   ]
 }

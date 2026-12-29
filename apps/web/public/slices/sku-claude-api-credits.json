@@ -4,6 +4,7 @@
   "brandName": "Anthropic",
   "categoryGroup": "claude",
   "subGroup": "配套与额度",
+  "form": "cdk",
   "name": "Claude API 编程额度卡密",
   "shortName": "Claude API 额度",
   "subtitle": "面向 Claude Code / 终端编码的免封号 API 额度兑换码，按量扣费",
@@ -14,6 +15,87 @@
   "quotes": [
     {
       "id": "live-cat-mengzeshop-16688-claude-api-credits-363",
+      "skuId": "claude-api-credits",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G64848431",
+      "title": "🔥【VIP1主力】Claude API 50M额度 可叠加 Claude Code 30天按余保",
+      "rawPriceCny": 47.57,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 48.9,
+      "usdtPrice": 7.31,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-claude-api-credits-365",
+      "skuId": "claude-api-credits",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G29044262",
+      "title": "👑【VIP2重度大额】Claude API 200M 双协议280K上下文 30天按余保",
+      "rawPriceCny": 127.67,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 131.24,
+      "usdtPrice": 19.62,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-claude-api-credits-366",
+      "skuId": "claude-api-credits",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G86493978",
+      "title": "💎【VIP2旗舰大额】Claude API 500M 双协议280K上下文 30天按余保",
+      "rawPriceCny": 229.59,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 236.02,
+      "usdtPrice": 35.28,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-claude-api-credits-362",
       "skuId": "claude-api-credits",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -35,246 +117,215 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
         }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-claude-api-credits-364",
-      "skuId": "claude-api-credits",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G64848431",
-      "title": "🔥【VIP1主力】Claude API 50M额度 可叠加 Claude Code 30天按余保",
-      "rawPriceCny": 47.57,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 48.9,
-      "usdtPrice": 7.31,
-      "stock": 13,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "售后见详情",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": []
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-claude-api-credits-366",
-      "skuId": "claude-api-credits",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G29044262",
-      "title": "👑【VIP2重度大额】Claude API 200M 双协议280K上下文 30天按余保",
-      "rawPriceCny": 125.43,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 128.94,
-      "usdtPrice": 19.27,
-      "stock": 8,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "售后见详情",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": []
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 3,
+  "quotesCount": 4,
   "inStockCount": 3,
-  "minLandedCny": 23.44,
-  "medianLandedCny": 48.9,
-  "maxLandedCny": 128.94,
-  "minSafeLandedCny": 48.9,
+  "outOfStockCount": 0,
+  "filteredBaitCount": 1,
+  "minLandedCny": 48.9,
+  "minRawLandedCny": 23.44,
+  "medianLandedCny": 131.24,
+  "maxLandedCny": 236.02,
+  "minSafeLandedCny": 131.24,
+  "lowestMerchantId": "mengzeshop-16688",
+  "lowestMerchantName": "Muse海贼团",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "🔥【VIP1主力】Claude API 50M额度 可叠加 Claude Code 30天按余保",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 50.9,
+      "safeMinCny": 50.1,
+      "medianCny": 49.6
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 24.3,
-      "safeMinCny": 50.2,
-      "medianCny": 49.9
+      "minCny": 51.1,
+      "safeMinCny": 50.3,
+      "medianCny": 49.7
     },
     {
       "date": "2026-12-01",
-      "minCny": 24.6,
-      "safeMinCny": 50.7,
-      "medianCny": 50.3
+      "minCny": 51,
+      "safeMinCny": 50.2,
+      "medianCny": 49.7
     },
     {
       "date": "2026-12-02",
-      "minCny": 24.8,
-      "safeMinCny": 51.1,
-      "medianCny": 50.6
+      "minCny": 50.5,
+      "safeMinCny": 49.8,
+      "medianCny": 49.4
     },
     {
       "date": "2026-12-03",
-      "minCny": 24.9,
-      "safeMinCny": 51.2,
-      "medianCny": 50.7
+      "minCny": 49.8,
+      "safeMinCny": 49.3,
+      "medianCny": 49
     },
     {
       "date": "2026-12-04",
-      "minCny": 24.9,
-      "safeMinCny": 51.1,
-      "medianCny": 50.6
+      "minCny": 48.9,
+      "safeMinCny": 48.7,
+      "medianCny": 48.5
     },
     {
       "date": "2026-12-05",
-      "minCny": 24.7,
-      "safeMinCny": 50.8,
-      "medianCny": 50.3
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 24.3,
-      "safeMinCny": 50.3,
-      "medianCny": 49.9
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 23.9,
-      "safeMinCny": 49.6,
-      "medianCny": 49.4
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 23.4,
-      "safeMinCny": 49,
-      "medianCny": 48.9
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 23.1,
-      "safeMinCny": 48.4,
-      "medianCny": 48.5
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 22.8,
+      "minCny": 48,
       "safeMinCny": 48.1,
-      "medianCny": 48.2
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 22.7,
-      "safeMinCny": 47.9,
-      "medianCny": 48.1
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 22.8,
-      "safeMinCny": 48.1,
-      "medianCny": 48.2
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 23.1,
-      "safeMinCny": 48.4,
-      "medianCny": 48.5
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 23.4,
-      "safeMinCny": 49,
-      "medianCny": 48.9
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 23.9,
-      "safeMinCny": 49.6,
-      "medianCny": 49.4
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 24.3,
-      "safeMinCny": 50.1,
-      "medianCny": 49.9
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 24.6,
-      "safeMinCny": 50.6,
-      "medianCny": 50.2
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 24.7,
-      "safeMinCny": 50.8,
-      "medianCny": 50.4
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 24.7,
-      "safeMinCny": 50.8,
-      "medianCny": 50.4
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 24.5,
-      "safeMinCny": 50.5,
-      "medianCny": 50.2
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 24.2,
-      "safeMinCny": 50,
-      "medianCny": 49.8
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 23.7,
-      "safeMinCny": 49.4,
-      "medianCny": 49.2
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 23.3,
-      "safeMinCny": 48.7,
-      "medianCny": 48.7
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 22.8,
-      "safeMinCny": 48,
-      "medianCny": 48.2
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 22.5,
-      "safeMinCny": 47.6,
-      "medianCny": 47.8
-    },
-    {
-      "date": "2026-12-26",
-      "minCny": 22.4,
-      "safeMinCny": 47.3,
-      "medianCny": 47.7
-    },
-    {
-      "date": "2026-12-27",
-      "minCny": 22.4,
-      "safeMinCny": 47.4,
-      "medianCny": 47.7
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 22.6,
-      "safeMinCny": 47.7,
       "medianCny": 48
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-06",
+      "minCny": 47.2,
+      "safeMinCny": 47.6,
+      "medianCny": 47.6
+    },
+    {
+      "date": "2026-12-07",
+      "minCny": 46.7,
+      "safeMinCny": 47.2,
+      "medianCny": 47.3
+    },
+    {
+      "date": "2026-12-08",
+      "minCny": 46.6,
+      "safeMinCny": 47.1,
+      "medianCny": 47.2
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 46.7,
+      "safeMinCny": 47.2,
+      "medianCny": 47.3
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 47.2,
+      "safeMinCny": 47.5,
+      "medianCny": 47.6
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 48,
+      "safeMinCny": 48.1,
+      "medianCny": 48
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 48.9,
+      "safeMinCny": 48.7,
+      "medianCny": 48.5
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 49.7,
+      "safeMinCny": 49.2,
+      "medianCny": 48.9
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 50.3,
+      "safeMinCny": 49.7,
+      "medianCny": 49.3
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 50.7,
+      "safeMinCny": 49.9,
+      "medianCny": 49.5
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 50.6,
+      "safeMinCny": 49.9,
+      "medianCny": 49.5
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 50.2,
+      "safeMinCny": 49.6,
+      "medianCny": 49.2
+    },
+    {
+      "date": "2026-12-18",
+      "minCny": 49.5,
+      "safeMinCny": 49.1,
+      "medianCny": 48.8
+    },
+    {
+      "date": "2026-12-19",
+      "minCny": 48.6,
+      "safeMinCny": 48.4,
+      "medianCny": 48.3
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 47.6,
+      "safeMinCny": 47.8,
+      "medianCny": 47.8
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 46.7,
+      "safeMinCny": 47.1,
+      "medianCny": 47.3
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 46.1,
+      "safeMinCny": 46.7,
+      "medianCny": 47
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 45.8,
+      "safeMinCny": 46.5,
+      "medianCny": 46.8
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 45.9,
+      "safeMinCny": 46.5,
+      "medianCny": 46.8
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 46.3,
+      "safeMinCny": 46.8,
+      "medianCny": 47.1
+    },
+    {
+      "date": "2026-12-26",
+      "minCny": 48,
+      "safeMinCny": 48,
+      "medianCny": 48
+    },
+    {
+      "date": "2026-12-27",
       "minCny": 23.44,
       "safeMinCny": 48.9,
       "medianCny": 48.9
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 48.9,
+      "safeMinCny": 131.24,
+      "medianCny": 131.24
     }
   ]
 }

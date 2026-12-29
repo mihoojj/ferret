@@ -5,6 +5,7 @@ import { Workbench } from "@/components/Workbench";
 import type { TopChannelKey } from "@/components/SiteHeader";
 import {
   loadAllSkuSlices,
+  loadMerchantsSlice,
   loadRegionsSlice,
   loadRelaysSlice,
   loadSkuSlice,
@@ -33,9 +34,10 @@ export default async function PriceDetailPage(context: {
   params: Promise<{ id: string }>;
 }) {
   const { id } = await context.params;
-  const [summary, skus, relaysSlice, regionsSlice] = await Promise.all([
+  const [summary, skus, merchants, relaysSlice, regionsSlice] = await Promise.all([
     loadSummarySlice(),
     loadAllSkuSlices(),
+    loadMerchantsSlice(),
     loadRelaysSlice(),
     loadRegionsSlice(),
   ]);
@@ -50,10 +52,12 @@ export default async function PriceDetailPage(context: {
     <Workbench
       summary={summary}
       skus={skus}
+      merchants={merchants}
       relays={relaysSlice.items}
       regions={regionsSlice.items}
       initialChannel={initialChannel}
       initialSkuId={target.id}
+      initialViewMode="detail"
     />
   );
 }

@@ -233,6 +233,73 @@
       "note": "独立代充站，支持支付宝/微信免密直充 ChatGPT Plus 与 Pro 100 档。"
     },
     {
+      "id": "maihao-ai",
+      "name": "Maihao AI",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://maihao.ai",
+      "feedUrl": "https://maihao.ai/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 14500,
+      "categoryFilter": "gpt|openai|claude|gemini|grok|cursor|perplexity|midjourney|suno|elevenlabs|copilot|windsurf|notion|figma|gamma|gmail|outlook|apple-id|telegram",
+      "note": "基于 Dujiao-Next 的大型海外数字资产与 AI 订阅商城，涵盖直充、成品号与邮箱全品类。"
+    },
+    {
+      "id": "zynexus-ai",
+      "name": "AI 代充商城",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://shop.zynexus.top",
+      "feedUrl": "https://shop.zynexus.top/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 3600,
+      "note": "基于 Dujiao-Next 公开商品 API，覆盖 ChatGPT Go / Plus / Pro 与多规格 AI 订阅。"
+    },
+    {
+      "id": "xykj888",
+      "name": "888 数字资源铺",
+      "adapter": "acgfaka",
+      "enabled": true,
+      "siteUrl": "https://888.xykj888.org",
+      "feedUrl": "https://888.xykj888.org/user/api/index/data",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 11200,
+      "note": "基于异次元发卡公开只读接口，覆盖 AI 成品号、谷歌/微软邮箱、海外 Apple ID 与接码服务。"
+    },
+    {
+      "id": "arcadia-xykj888",
+      "name": "Arcadia 数字站",
+      "adapter": "acgfaka",
+      "enabled": true,
+      "siteUrl": "https://arcadia.xykj888.org",
+      "feedUrl": "https://arcadia.xykj888.org/user/api/index/data",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 6400,
+      "note": "基于异次元发卡公开只读接口，涵盖主流 AI 账号与海外邮箱自动发货。"
+    },
+    {
+      "id": "dadaiguai",
+      "name": "大大怪资源商城",
+      "adapter": "acgfaka",
+      "enabled": true,
+      "siteUrl": "https://lookll.com",
+      "feedUrl": "https://lookll.com/user/api/index/data",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 8900,
+      "note": "基于异次元发卡公开只读接口，主打 AI 独享成品号、海外邮箱与工具配套。"
+    },
+    {
+      "id": "id99cc",
+      "name": "ID99 账号站",
+      "adapter": "acgfaka",
+      "enabled": true,
+      "siteUrl": "https://id99.cc",
+      "feedUrl": "https://id99.cc/user/api/index/data",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 7800,
+      "note": "基于异次元发卡公开只读接口，提供多国 Apple ID、海外邮箱与 AI 成品号现货。"
+    },
+    {
       "id": "demo-openfeed-shop",
       "name": "社区 OpenFeed 接入模板（复制此项并改为 enabled: true）",
       "adapter": "openfeed",

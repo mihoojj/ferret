@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import NumberFlow from "@number-flow/react";
-import { ArrowUpRight, Check, ChevronDown, Scale, ShieldAlert } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, ChevronDown, Scale, ShieldAlert } from "lucide-react";
 import {
   SKU_QUOTA_REFERENCES,
   type OfficialRegionOffer,
@@ -11,6 +11,7 @@ import {
   type SubscriptionQuote,
 } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
+import { GradeBadge } from "./CatalogOverview";
 import { SkuDecisionDeck } from "./SkuDecisionDeck";
 import { buildOutboundUrl } from "@/lib/outbound";
 
@@ -26,6 +27,7 @@ interface QuoteTableProps {
   onSelectSku: (skuId: string) => void;
   onJumpReset: (platform: ResetPlatformKey) => void;
   onOpenRelays: () => void;
+  onBackToCatalog?: () => void;
 }
 
 const RESET_BANNER_COPY: Record<ResetPlatformKey, string> = {
@@ -47,8 +49,11 @@ export function QuoteTable({
   onSelectSku,
   onJumpReset,
   onOpenRelays,
+  onBackToCatalog,
 }: QuoteTableProps) {
   const [onlyInStock, setOnlyInStock] = useState(true);
+  const [excludeBait, setExcludeBait] = useState(true);
+  const [hideGradeD, setHideGradeD] = useState(true);
   const [excludeFirstLogin, setExcludeFirstLogin] = useState(false);
   const [excludePassword, setExcludePassword] = useState(false);
   const [selectedTag, setSelectedTag] = useState<string>("all");
@@ -71,12 +76,14 @@ export function QuoteTable({
   const filteredQuotes = useMemo(() => {
     return sku.quotes.filter((q) => {
       if (onlyInStock && q.stock <= 0) return false;
+      if (excludeBait && q.isBait) return false;
+      if (hideGradeD && q.merchantGrade === "D") return false;
       if (excludeFirstLogin && q.firstLoginOnly) return false;
       if (excludePassword && q.requiresPassword) return false;
       if (selectedTag !== "all" && !q.tags.some((t) => t.label === selectedTag)) return false;
       return true;
     });
-  }, [sku.quotes, onlyInStock, excludeFirstLogin, excludePassword, selectedTag]);
+  }, [sku.quotes, onlyInStock, excludeBait, hideGradeD, excludeFirstLogin, excludePassword, selectedTag]);
 
   // Group duplicate quotes from the same merchant so one store doesn't spam multiple rows
   const groupedMerchants = useMemo(() => {
@@ -115,8 +122,34 @@ export function QuoteTable({
         <div className="mb-3.5 flex flex-wrap items-start justify-between gap-3">
           <div>
             <h1 className="flex flex-wrap items-center gap-2 text-[17px] font-semibold text-[var(--ink-primary)]">
+              {onBackToCatalog ? (
+                <button
+                  type="button"
+                  onClick={onBackToCatalog}
+                  className="inline-flex h-7 items-center gap-1 rounded-md border px-2 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                  style={{
+                    backgroundColor: "var(--bg-surface-2)",
+                    borderColor: "var(--border-subtle)",
+                  }}
+                >
+                  <ArrowLeft className="h-3.5 w-3.5" />
+                  <span>总表</span>
+                </button>
+              ) : null}
               <BrandIcon brand={sku.brand} className="h-[18px] w-[18px] text-[var(--ink-secondary)]" />
               <span>{sku.name}</span>
+              {(sku.filteredBaitCount ?? 0) > 0 ? (
+                <span
+                  className="rounded border px-1.5 py-0.5 font-mono-num text-[11px] font-medium"
+                  style={{
+                    backgroundColor: "var(--qt-accent-soft)",
+                    borderColor: "var(--qt-accent-border)",
+                    color: "var(--qt-accent-ink)",
+                  }}
+                >
+                  已滤引流 {sku.filteredBaitCount} 条
+                </span>
+              ) : null}
             </h1>
             <p className="mt-1 text-[13px] text-[var(--ink-muted)]">{sku.subtitle}</p>
           </div>
@@ -292,8 +325,14 @@ export function QuoteTable({
               <span className="font-mono-num mr-1.5 text-[13px] font-medium text-[var(--ink-primary)]">
                 {filteredQuotes.length} 条报价
               </span>
+              <FilterChip active={excludeBait} onClick={() => setExcludeBait((v) => !v)}>
+                过滤低价引流
+              </FilterChip>
               <FilterChip active={onlyInStock} onClick={() => setOnlyInStock((v) => !v)}>
                 只看有货
+              </FilterChip>
+              <FilterChip active={hideGradeD} onClick={() => setHideGradeD((v) => !v)}>
+                隐藏 D 级店
               </FilterChip>
               <FilterChip active={excludeFirstLogin} onClick={() => setExcludeFirstLogin((v) => !v)}>
                 排除仅保首登
@@ -459,6 +498,7 @@ export function QuoteTable({
                       {!isSubRow ? (
                         <>
                           <div className="flex items-center gap-1.5">
+                            <GradeBadge grade={rowQuote.merchantGrade} />
                             <span className="truncate text-sm font-medium text-[var(--ink-primary)]">
                               {rowQuote.merchantName}
                             </span>

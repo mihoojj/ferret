@@ -4,6 +4,7 @@
   "brandName": "OpenAI",
   "categoryGroup": "gpt",
   "subGroup": "PLUS",
+  "form": "direct",
   "name": "ChatGPT Plus 月付直充",
   "shortName": "Plus 月付直充",
   "subtitle": "给你自己的账号充值 1 个月，聊天记录完整保留",
@@ -14,43 +15,35 @@
   "badge": "最热",
   "quotes": [
     {
-      "id": "live-dj-beibei-shop-chatgpt-plus-cmogvk7z100403ywkbtioa5la",
+      "id": "live-dj-maihao-ai-chatgpt-plus-42728-46942",
       "skuId": "chatgpt-plus",
-      "merchantId": "beibei-shop",
-      "merchantName": "贝贝 AI 卡网",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
       "merchantPlatform": "独角数卡",
-      "merchantSales": 7400,
-      "merchantUrl": "https://bei-bei.shop/products/chatgpt-plus-two",
-      "title": "ChatGPT Plus 月卡｜  菲区官方正规卡充 【秒冲】【同步官方售后】【卡密可囤五天】",
-      "rawPriceCny": 112,
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-plus-ggpay-1-month-p42728",
+      "title": "ChatGPT Plus 1 个月",
+      "rawPriceCny": 55.81,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 114.24,
-      "usdtPrice": 17.08,
-      "stock": 242,
+      "landedPriceCny": 56.93,
+      "usdtPrice": 8.51,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
+      "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-chatgpt-plus-1000038-0",
@@ -94,17 +87,19 @@
           "label": "iOS内购",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-dj-ka8-ai-chatgpt-plus-62",
+      "id": "live-dj-ka8-ai-chatgpt-plus-62-73",
       "skuId": "chatgpt-plus",
       "merchantId": "ka8-ai",
       "merchantName": "卡吧 AI 严选",
       "merchantPlatform": "独角数卡",
       "merchantSales": 12000,
       "merchantUrl": "https://s.ka8.ai/products/ChatGPT-Plus-Direct",
-      "title": "ChatGPT-Plus官方充值-自助链接充值",
+      "title": "ChatGPT-Plus官方充值-自助链接充值 [Philippines / 菲区 / 菲區]",
       "rawPriceCny": 115,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 117.3,
@@ -122,18 +117,25 @@
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-dj-npcdan-store-chatgpt-plus-62",
+      "id": "live-dj-npcdan-store-chatgpt-plus-62-73",
       "skuId": "chatgpt-plus",
       "merchantId": "npcdan-store",
       "merchantName": "NPC蛋蛋卡网",
       "merchantPlatform": "独角数卡",
       "merchantSales": 5800,
       "merchantUrl": "https://npcdan.store/products/ChatGPT-Plus-Direct",
-      "title": "ChatGPT-Plus官方充值-自助链接充值",
+      "title": "ChatGPT-Plus官方充值-自助链接充值 [Philippines / 菲区 / 菲區]",
       "rawPriceCny": 115,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 117.3,
@@ -151,128 +153,18 @@
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-1",
-      "skuId": "chatgpt-plus",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G40928328",
-      "title": "【官方直充 】 菲区plus 月卡|直冲自己账号|质保订阅一个月|🌙 无地区限制 一卡一付 极速秒到 完美修复兑换",
-      "rawPriceCny": 115.56,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 118.8,
-      "usdtPrice": 17.76,
-      "stock": 182,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
         },
         {
           "code": "reg_ph",
           "label": "菲区",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-0",
-      "skuId": "chatgpt-plus",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/jelo1c",
-      "title": "【官方充值】Codex Plus [菲区] CDK 质保订阅30天",
-      "rawPriceCny": 116.07,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 119.55,
-      "usdtPrice": 17.87,
-      "stock": 22,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-75",
-      "skuId": "chatgpt-plus",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G38658951",
-      "title": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码",
-      "rawPriceCny": 117.7,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 121,
-      "usdtPrice": 18.09,
-      "stock": 134,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-17",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-16",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -280,11 +172,11 @@
       "merchantSales": 18500,
       "merchantUrl": "https://www.16688.com.cn/goods/G90782740",
       "title": "GP。T🔥🔥[官网正价直充]菲区Plus1个月 | 质保30天可售后 充到自己账号 | 可开票 账单可查 |24小时秒充",
-      "rawPriceCny": 118.72,
+      "rawPriceCny": 120.84,
       "paymentFeeRate": 0.028,
-      "landedPriceCny": 122.04,
-      "usdtPrice": 18.24,
-      "stock": 4,
+      "landedPriceCny": 124.22,
+      "usdtPrice": 18.57,
+      "stock": 3,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -308,7 +200,122 @@
           "label": "可开发票",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-76",
+      "skuId": "chatgpt-plus",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G76350094",
+      "title": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码",
+      "rawPriceCny": 120.84,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 124.22,
+      "usdtPrice": 18.57,
+      "stock": 82,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-42",
+      "skuId": "chatgpt-plus",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G67301179",
+      "title": "菲区PLUS 【30天质保】（极速到账 / 官方正规流水/可开票）",
+      "rawPriceCny": 121.41,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 124.81,
+      "usdtPrice": 18.66,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-78",
+      "skuId": "chatgpt-plus",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G32544084",
+      "title": "🔥🔥🔥🔥🔥plus官方充值月卡（质保一个月）---24h全自动充值",
+      "rawPriceCny": 121.97,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 125.39,
+      "usdtPrice": 18.74,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-chatgpt-plus-1000038-1",
@@ -319,10 +326,10 @@
       "merchantSales": 9600,
       "merchantUrl": "https://aisourceshop.com/item/1000038",
       "title": "ChatGPT Plus 官方直充月卡（卡充 / 全区 iOS · 保30天订阅） · 渠道2：全区 iOS（不挑号可覆盖）",
-      "rawPriceCny": 128,
+      "rawPriceCny": 126,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 130.56,
-      "usdtPrice": 19.52,
+      "landedPriceCny": 128.52,
+      "usdtPrice": 19.21,
       "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -347,49 +354,43 @@
           "label": "iOS内购",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-dj-beibei-shop-chatgpt-plus-cmomij4u600iejowk7jijzpvm",
+      "id": "live-dj-opengate-shop-chatgpt-plus-11-11",
       "skuId": "chatgpt-plus",
-      "merchantId": "beibei-shop",
-      "merchantName": "贝贝 AI 卡网",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
       "merchantPlatform": "独角数卡",
-      "merchantSales": 7400,
-      "merchantUrl": "https://bei-bei.shop/products/4",
-      "title": "ChatGPT Plus 月卡｜ iOS 官方正规充值【质保30天】【秒冲】【卡密可囤三天】",
-      "rawPriceCny": 130,
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-g94704965",
+      "title": "ChatGPT Plus 30天官方直充 · 稳定版",
+      "rawPriceCny": 131,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 132.6,
-      "usdtPrice": 19.82,
-      "stock": 14,
+      "landedPriceCny": 133.62,
+      "usdtPrice": 19.97,
+      "stock": 49,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
+          "code": "self_account",
+          "label": "充自己号",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-42",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-45",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -435,10 +436,43 @@
           "label": "带账单",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-3",
+      "id": "live-dj-opengate-shop-chatgpt-plus-13-13",
+      "skuId": "chatgpt-plus",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-g32965746",
+      "title": "ChatGPT Plus 30天官方直充 · 精选版",
+      "rawPriceCny": 132,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 134.64,
+      "usdtPrice": 20.13,
+      "stock": 30,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-1",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -450,7 +484,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 135.96,
       "usdtPrice": 20.32,
-      "stock": 56,
+      "stock": 46,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -464,7 +498,9 @@
           "label": "日区",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-ld-agpt-pro-chatgpt-plus-0",
@@ -487,7 +523,9 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-ld-agpt-pro-chatgpt-plus-2",
@@ -510,10 +548,12 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
-      "id": "live-dj-vipai-pro-chatgpt-plus-1",
+      "id": "live-dj-vipai-pro-chatgpt-plus-1-1",
       "skuId": "chatgpt-plus",
       "merchantId": "vipai-pro",
       "merchantName": "VIPAI 卡网",
@@ -539,7 +579,9 @@
           "label": "菲区",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-ld-oachong-chatgpt-plus-0",
@@ -562,10 +604,53 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
-      "id": "live-dj-xxxyan-cc-chatgpt-plus-14",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-50",
+      "skuId": "chatgpt-plus",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/5hduyn",
+      "title": "【官方直充质保30天】 codex Plus 官方充值 【正规ios品质有保障】",
+      "rawPriceCny": 136,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 140.08,
+      "usdtPrice": 20.94,
+      "stock": 569,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-xxxyan-cc-chatgpt-plus-14-14",
       "skuId": "chatgpt-plus",
       "merchantId": "xxxyan-cc",
       "merchantName": "小言 AI 卡网",
@@ -591,108 +676,9 @@
           "label": "卡密兑换",
           "tone": "neutral"
         }
-      ]
-    },
-    {
-      "id": "live-dj-ka8-ai-chatgpt-plus-72",
-      "skuId": "chatgpt-plus",
-      "merchantId": "ka8-ai",
-      "merchantName": "卡吧 AI 严选",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 12000,
-      "merchantUrl": "https://s.ka8.ai/products/ChatGPT-Plus-iOS",
-      "title": "ChatGPT-Plus官方充值-自助卡密充值-iOS渠道",
-      "rawPriceCny": 139.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 142.7,
-      "usdtPrice": 21.33,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-dj-npcdan-store-chatgpt-plus-72",
-      "skuId": "chatgpt-plus",
-      "merchantId": "npcdan-store",
-      "merchantName": "NPC蛋蛋卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 5800,
-      "merchantUrl": "https://npcdan.store/products/ChatGPT-Plus-iOS",
-      "title": "ChatGPT-Plus官方充值-自助卡密充值-iOS渠道",
-      "rawPriceCny": 140,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 142.8,
-      "usdtPrice": 21.35,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-dj-xxxyan-cc-chatgpt-plus-13",
-      "skuId": "chatgpt-plus",
-      "merchantId": "xxxyan-cc",
-      "merchantName": "小言 AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4400,
-      "merchantUrl": "https://xxxyan.cc/products/Chatgpt%20Plus%E4%BA%BA%E5%B7%A5%E4%BB%A3%E5%BC%80%EF%BC%88%E8%B4%A8%E4%BF%9D1%E4%B8%AA%E6%9C%88%EF%BC%89",
-      "title": "Chatgpt Plus人工代开（质保1个月）",
-      "rawPriceCny": 140,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 142.8,
-      "usdtPrice": 21.35,
-      "stock": 28,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": []
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-ld-gpt-plus-ai-chatgpt-plus-0",
@@ -715,10 +701,48 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
-      "id": "live-dj-vipai-pro-chatgpt-plus-10",
+      "id": "live-dj-ka8-ai-chatgpt-plus-62-103",
+      "skuId": "chatgpt-plus",
+      "merchantId": "ka8-ai",
+      "merchantName": "卡吧 AI 严选",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://s.ka8.ai/products/ChatGPT-Plus-Direct",
+      "title": "ChatGPT-Plus官方充值-自助链接充值 [United States / 美区 / 美區]",
+      "rawPriceCny": 149.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 152.9,
+      "usdtPrice": 22.86,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-vipai-pro-chatgpt-plus-10-11",
       "skuId": "chatgpt-plus",
       "merchantId": "vipai-pro",
       "merchantName": "VIPAI 卡网",
@@ -744,10 +768,48 @@
           "label": "iOS内购",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-dj-payforgpt-chatgpt-plus-7",
+      "id": "live-dj-npcdan-store-chatgpt-plus-62-103",
+      "skuId": "chatgpt-plus",
+      "merchantId": "npcdan-store",
+      "merchantName": "NPC蛋蛋卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5800,
+      "merchantUrl": "https://npcdan.store/products/ChatGPT-Plus-Direct",
+      "title": "ChatGPT-Plus官方充值-自助链接充值 [United States / 美区 / 美區]",
+      "rawPriceCny": 152,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 155.04,
+      "usdtPrice": 23.17,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-payforgpt-chatgpt-plus-7-7",
       "skuId": "chatgpt-plus",
       "merchantId": "payforgpt",
       "merchantName": "PayForGPT",
@@ -759,7 +821,7 @@
       "paymentFeeRate": 0,
       "landedPriceCny": 160,
       "usdtPrice": 23.92,
-      "stock": 16,
+      "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -778,59 +840,9 @@
           "label": "菲区",
           "tone": "neutral"
         }
-      ]
-    },
-    {
-      "id": "live-dj-buygpt-pro-chatgpt-plus-2",
-      "skuId": "chatgpt-plus",
-      "merchantId": "buygpt-pro",
-      "merchantName": "BuyGPT Pro",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://buygpt.pro/products/chatgptplus2",
-      "title": "ChatGPT Plus 一个月订阅",
-      "rawPriceCny": 159,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 162.18,
-      "usdtPrice": 24.24,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": []
-    },
-    {
-      "id": "live-ld-ai66-chatgpt-plus-0",
-      "skuId": "chatgpt-plus",
-      "merchantId": "ai66",
-      "merchantName": "Ai66 自助秒充",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6100,
-      "merchantUrl": "https://ai66.org/",
-      "title": "ChatGPT Plus / Pro & Codex 卡密自助代充（免密码 20 秒到账）",
-      "rawPriceCny": 178,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 178,
-      "usdtPrice": 26.61,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-ld-getgpt-pro-chatgpt-plus-0",
@@ -853,7 +865,9 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-ld-gptc-chatgpt-plus-0",
@@ -876,7 +890,9 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-ld-payforchat-chatgpt-plus-0",
@@ -899,196 +915,323 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-plus-42259-46472",
+      "skuId": "chatgpt-plus",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-plus-1-month-apple-pay-gmail-p42259",
+      "title": "ChatGPT Plus1M apple Pay (Gmail)",
+      "rawPriceCny": 47,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 47.94,
+      "usdtPrice": 7.17,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-plus-42286-46500",
+      "skuId": "chatgpt-plus",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-plus-1-month-p42286",
+      "title": "ChatGPT Plus 1 个月",
+      "rawPriceCny": 53.55,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 54.62,
+      "usdtPrice": 8.16,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-plus-42428-46642",
+      "skuId": "chatgpt-plus",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-plus-gpay-1-month-12h-warranty-p42428",
+      "title": "ChatGPT Plus Gpay 1 个月 (1 天质保)",
+      "rawPriceCny": 57.59,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 58.74,
+      "usdtPrice": 8.78,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-xxxyan-cc-chatgpt-plus-13-13",
+      "skuId": "chatgpt-plus",
+      "merchantId": "xxxyan-cc",
+      "merchantName": "小言 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://xxxyan.cc/products/Chatgpt%20Plus%E4%BA%BA%E5%B7%A5%E4%BB%A3%E5%BC%80%EF%BC%88%E8%B4%A8%E4%BF%9D1%E4%B8%AA%E6%9C%88%EF%BC%89",
+      "title": "Chatgpt Plus人工代开（质保1个月）",
+      "rawPriceCny": 140,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 142.8,
+      "usdtPrice": 21.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 28,
-  "inStockCount": 28,
-  "minLandedCny": 114.24,
-  "medianLandedCny": 138.72,
+  "quotesCount": 31,
+  "inStockCount": 27,
+  "outOfStockCount": 4,
+  "filteredBaitCount": 0,
+  "minLandedCny": 56.93,
+  "minRawLandedCny": 56.93,
+  "medianLandedCny": 135.96,
   "maxLandedCny": 189,
-  "minSafeLandedCny": 114.24,
+  "minSafeLandedCny": 115.26,
+  "lowestMerchantId": "maihao-ai",
+  "lowestMerchantName": "Maihao AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "ChatGPT Plus 1 个月",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 74.3,
+      "safeMinCny": 96.2,
+      "medianCny": 99.7
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 120.3,
-      "safeMinCny": 118.8,
-      "medianCny": 142.9
+      "minCny": 73.7,
+      "safeMinCny": 95.7,
+      "medianCny": 99.3
     },
     {
       "date": "2026-12-01",
-      "minCny": 120.5,
-      "safeMinCny": 118.9,
-      "medianCny": 143.1
+      "minCny": 72.9,
+      "safeMinCny": 94.9,
+      "medianCny": 98.7
     },
     {
       "date": "2026-12-02",
-      "minCny": 120.1,
-      "safeMinCny": 118.6,
-      "medianCny": 142.8
+      "minCny": 72,
+      "safeMinCny": 94.1,
+      "medianCny": 98
     },
     {
       "date": "2026-12-03",
-      "minCny": 119.1,
-      "safeMinCny": 117.9,
-      "medianCny": 142.1
+      "minCny": 71.1,
+      "safeMinCny": 93.2,
+      "medianCny": 97.3
     },
     {
       "date": "2026-12-04",
-      "minCny": 117.8,
-      "safeMinCny": 117,
-      "medianCny": 141.2
+      "minCny": 70.4,
+      "safeMinCny": 92.6,
+      "medianCny": 96.8
     },
     {
       "date": "2026-12-05",
-      "minCny": 116.3,
-      "safeMinCny": 115.9,
-      "medianCny": 140.2
+      "minCny": 70,
+      "safeMinCny": 92.2,
+      "medianCny": 96.5
     },
     {
       "date": "2026-12-06",
-      "minCny": 114.9,
-      "safeMinCny": 114.9,
-      "medianCny": 139.3
+      "minCny": 70,
+      "safeMinCny": 92.2,
+      "medianCny": 96.4
     },
     {
       "date": "2026-12-07",
-      "minCny": 113.8,
-      "safeMinCny": 114.1,
-      "medianCny": 138.5
+      "minCny": 70.2,
+      "safeMinCny": 92.4,
+      "medianCny": 96.6
     },
     {
       "date": "2026-12-08",
-      "minCny": 113.1,
-      "safeMinCny": 113.7,
-      "medianCny": 138.1
+      "minCny": 70.8,
+      "safeMinCny": 92.9,
+      "medianCny": 97
     },
     {
       "date": "2026-12-09",
-      "minCny": 113,
-      "safeMinCny": 113.6,
-      "medianCny": 138
+      "minCny": 71.4,
+      "safeMinCny": 93.5,
+      "medianCny": 97.5
     },
     {
       "date": "2026-12-10",
-      "minCny": 113.5,
-      "safeMinCny": 113.9,
-      "medianCny": 138.3
+      "minCny": 72.1,
+      "safeMinCny": 94.1,
+      "medianCny": 98
     },
     {
       "date": "2026-12-11",
-      "minCny": 114.3,
-      "safeMinCny": 114.5,
-      "medianCny": 138.9
+      "minCny": 72.7,
+      "safeMinCny": 94.7,
+      "medianCny": 98.5
     },
     {
       "date": "2026-12-12",
-      "minCny": 115.4,
-      "safeMinCny": 115.2,
-      "medianCny": 139.6
+      "minCny": 73.1,
+      "safeMinCny": 95,
+      "medianCny": 98.8
     },
     {
       "date": "2026-12-13",
-      "minCny": 116.6,
-      "safeMinCny": 116,
-      "medianCny": 140.4
+      "minCny": 73.2,
+      "safeMinCny": 95.1,
+      "medianCny": 98.8
     },
     {
       "date": "2026-12-14",
-      "minCny": 117.5,
-      "safeMinCny": 116.7,
-      "medianCny": 141
+      "minCny": 72.9,
+      "safeMinCny": 94.8,
+      "medianCny": 98.6
     },
     {
       "date": "2026-12-15",
-      "minCny": 118.1,
-      "safeMinCny": 117.1,
-      "medianCny": 141.4
+      "minCny": 72.5,
+      "safeMinCny": 94.4,
+      "medianCny": 98.3
     },
     {
       "date": "2026-12-16",
-      "minCny": 118.2,
-      "safeMinCny": 117.1,
-      "medianCny": 141.4
+      "minCny": 71.8,
+      "safeMinCny": 93.8,
+      "medianCny": 97.8
     },
     {
       "date": "2026-12-17",
-      "minCny": 117.8,
-      "safeMinCny": 116.9,
-      "medianCny": 141.2
+      "minCny": 71.1,
+      "safeMinCny": 93.1,
+      "medianCny": 97.2
     },
     {
       "date": "2026-12-18",
-      "minCny": 117.1,
-      "safeMinCny": 116.3,
-      "medianCny": 140.7
+      "minCny": 70.4,
+      "safeMinCny": 92.5,
+      "medianCny": 96.7
     },
     {
       "date": "2026-12-19",
-      "minCny": 116,
-      "safeMinCny": 115.6,
-      "medianCny": 140
+      "minCny": 69.9,
+      "safeMinCny": 92,
+      "medianCny": 96.3
     },
     {
       "date": "2026-12-20",
-      "minCny": 114.8,
-      "safeMinCny": 114.7,
-      "medianCny": 139.2
+      "minCny": 69.6,
+      "safeMinCny": 91.8,
+      "medianCny": 96.1
     },
     {
       "date": "2026-12-21",
-      "minCny": 113.8,
-      "safeMinCny": 114,
-      "medianCny": 138.5
+      "minCny": 69.6,
+      "safeMinCny": 91.8,
+      "medianCny": 96.1
     },
     {
       "date": "2026-12-22",
-      "minCny": 113,
-      "safeMinCny": 113.4,
-      "medianCny": 137.9
+      "minCny": 69.9,
+      "safeMinCny": 92,
+      "medianCny": 96.3
     },
     {
       "date": "2026-12-23",
-      "minCny": 112.5,
-      "safeMinCny": 113.1,
-      "medianCny": 137.6
+      "minCny": 70.3,
+      "safeMinCny": 92.3,
+      "medianCny": 96.6
     },
     {
       "date": "2026-12-24",
-      "minCny": 112.5,
-      "safeMinCny": 113.1,
-      "medianCny": 137.6
+      "minCny": 70.8,
+      "safeMinCny": 92.8,
+      "medianCny": 97
     },
     {
       "date": "2026-12-25",
-      "minCny": 112.9,
-      "safeMinCny": 113.3,
-      "medianCny": 137.8
+      "minCny": 71.3,
+      "safeMinCny": 93.2,
+      "medianCny": 97.3
     },
     {
       "date": "2026-12-26",
-      "minCny": 113.6,
-      "safeMinCny": 113.8,
-      "medianCny": 138.3
+      "minCny": 115.3,
+      "safeMinCny": 115.3,
+      "medianCny": 121.1
     },
     {
       "date": "2026-12-27",
-      "minCny": 114.4,
-      "safeMinCny": 114.4,
-      "medianCny": 138.8
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 115.2,
-      "safeMinCny": 114.9,
-      "medianCny": 139.3
-    },
-    {
-      "date": "2026-12-29",
       "minCny": 114.24,
       "safeMinCny": 114.24,
       "medianCny": 138.72
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 56.93,
+      "safeMinCny": 115.26,
+      "medianCny": 135.96
     }
   ]
 }

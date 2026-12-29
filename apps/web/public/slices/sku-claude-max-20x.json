@@ -4,6 +4,7 @@
   "brandName": "Anthropic",
   "categoryGroup": "claude",
   "subGroup": "MAX",
+  "form": "direct",
   "name": "Claude Max 20x ($200 档)",
   "shortName": "Max 20x ($200)",
   "subtitle": "全天候高频 Claude Code / Opus 并发工作流",
@@ -44,10 +45,12 @@
           "label": "iOS内购",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-claude-max-20x-122",
+      "id": "live-cat-mengzeshop-16688-claude-max-20x-121",
       "skuId": "claude-max-20x",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -73,7 +76,9 @@
           "label": "质保30天",
           "tone": "safe"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-liandong-claude-max-20x-107",
@@ -107,10 +112,12 @@
           "label": "银行卡充",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-max-20x-124",
+      "id": "live-cat-mengzeshop-liandong-claude-max-20x-123",
       "skuId": "claude-max-20x",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -130,24 +137,87 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-ld-gpt-alipay-claude-max-20x-10",
+      "id": "live-cat-mengzeshop-liandong-claude-max-20x-108",
       "skuId": "claude-max-20x",
-      "merchantId": "gpt-alipay",
-      "merchantName": "GPT·ALI·PAY",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://gpt-alipay.com/products/claude-max-20x-monthly?sku=25",
-      "title": "正规充值 · Claude Ultra（Max 20X）个人账号高配月卡直充与独享成品号，适配重度 Claud",
-      "rawPriceCny": 1950,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 1950,
-      "usdtPrice": 291.48,
-      "stock": 99,
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/wvj9lv",
+      "title": "Claude 20X【质保订阅】卡充代充【实体 ka！！】——封号官方退款可按比例退款（需预定，急单不接！！）",
+      "rawPriceCny": 2245.32,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 2312.68,
+      "usdtPrice": 345.69,
+      "stock": 1081,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保订阅",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-claude-max-20x-42320-46534",
+      "skuId": "claude-max-20x",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/claude-max-20x-p42320",
+      "title": "Claude Max 20x｜自有账号订阅升级",
+      "rawPriceCny": 1520,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1550.4,
+      "usdtPrice": 231.75,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-claude-max-20x-211-211",
+      "skuId": "claude-max-20x",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-exp-98",
+      "title": "Claude Max 20x 官方美区卡付直充 CDK 卡密（24h自助秒充·30天保订阅·封号不保）",
+      "rawPriceCny": 1698,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1731.96,
+      "usdtPrice": 258.89,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -155,25 +225,47 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-dj-buygpt-pro-claude-max-20x-26",
+      "id": "live-dj-beibei-shop-claude-max-20x-cca0e2b4bb730677dc56ed010-0",
       "skuId": "claude-max-20x",
-      "merchantId": "buygpt-pro",
-      "merchantName": "BuyGPT Pro",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
       "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://buygpt.pro/products/claudeultraaccount",
-      "title": "Claude Ultra 成品号（原 Max 20x）",
-      "rawPriceCny": 2999,
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/claude-ultra-account",
+      "title": "Claude Ultra 20X 过K 成品号【质保首登】",
+      "rawPriceCny": 2100,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 3058.98,
-      "usdtPrice": 457.25,
+      "landedPriceCny": 2142,
+      "usdtPrice": 320.18,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
@@ -188,196 +280,205 @@
           "label": "独享",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 6,
+  "quotesCount": 8,
   "inStockCount": 5,
+  "outOfStockCount": 3,
+  "filteredBaitCount": 0,
   "minLandedCny": 1690.85,
-  "medianLandedCny": 1891.08,
-  "maxLandedCny": 3058.98,
+  "minRawLandedCny": 1690.85,
+  "medianLandedCny": 1867.72,
+  "maxLandedCny": 2312.68,
   "minSafeLandedCny": 1690.85,
+  "lowestMerchantId": "mengzeshop-liandong",
+  "lowestMerchantName": "梦泽AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "Claude 20X【质保订阅】（IOS 渠道正价代充）",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 1347,
+      "safeMinCny": 1338.3,
+      "medianCny": 1330.9
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 1720.9,
-      "safeMinCny": 1716,
-      "medianCny": 1911.8
+      "minCny": 1353.5,
+      "safeMinCny": 1342.7,
+      "medianCny": 1334.5
     },
     {
       "date": "2026-12-01",
-      "minCny": 1730.9,
-      "safeMinCny": 1722.9,
-      "medianCny": 1918
+      "minCny": 1356.9,
+      "safeMinCny": 1345,
+      "medianCny": 1336.3
     },
     {
       "date": "2026-12-02",
-      "minCny": 1741.3,
-      "safeMinCny": 1730,
-      "medianCny": 1924.2
+      "minCny": 1356.3,
+      "safeMinCny": 1344.5,
+      "medianCny": 1335.9
     },
     {
       "date": "2026-12-03",
-      "minCny": 1749.7,
-      "safeMinCny": 1735.7,
-      "medianCny": 1929.3
+      "minCny": 1351.4,
+      "safeMinCny": 1340.9,
+      "medianCny": 1333.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 1754.1,
-      "safeMinCny": 1738.7,
-      "medianCny": 1932
+      "minCny": 1342.8,
+      "safeMinCny": 1334.8,
+      "medianCny": 1328.4
     },
     {
       "date": "2026-12-05",
-      "minCny": 1753.3,
-      "safeMinCny": 1738,
-      "medianCny": 1931.4
+      "minCny": 1331.8,
+      "safeMinCny": 1327,
+      "medianCny": 1322.2
     },
     {
       "date": "2026-12-06",
-      "minCny": 1747,
-      "safeMinCny": 1733.4,
-      "medianCny": 1927.4
+      "minCny": 1320.2,
+      "safeMinCny": 1318.7,
+      "medianCny": 1315.8
     },
     {
       "date": "2026-12-07",
-      "minCny": 1735.9,
-      "safeMinCny": 1725.5,
-      "medianCny": 1920.5
+      "minCny": 1309.8,
+      "safeMinCny": 1311.4,
+      "medianCny": 1310.1
     },
     {
       "date": "2026-12-08",
-      "minCny": 1721.6,
-      "safeMinCny": 1715.4,
-      "medianCny": 1911.7
+      "minCny": 1302.7,
+      "safeMinCny": 1306.2,
+      "medianCny": 1306
     },
     {
       "date": "2026-12-09",
-      "minCny": 1706.6,
-      "safeMinCny": 1704.7,
-      "medianCny": 1902.3
+      "minCny": 1299.9,
+      "safeMinCny": 1304.2,
+      "medianCny": 1304.5
     },
     {
       "date": "2026-12-10",
-      "minCny": 1693.2,
-      "safeMinCny": 1695.2,
-      "medianCny": 1894
+      "minCny": 1302,
+      "safeMinCny": 1305.5,
+      "medianCny": 1305.6
     },
     {
       "date": "2026-12-11",
-      "minCny": 1684,
-      "safeMinCny": 1688.6,
-      "medianCny": 1888.3
+      "minCny": 1308.6,
+      "safeMinCny": 1310.1,
+      "medianCny": 1309.1
     },
     {
       "date": "2026-12-12",
-      "minCny": 1680.4,
-      "safeMinCny": 1685.9,
-      "medianCny": 1886
+      "minCny": 1318.5,
+      "safeMinCny": 1316.9,
+      "medianCny": 1314.5
     },
     {
       "date": "2026-12-13",
-      "minCny": 1683.1,
-      "safeMinCny": 1687.7,
-      "medianCny": 1887.6
+      "minCny": 1329.7,
+      "safeMinCny": 1324.6,
+      "medianCny": 1320.6
     },
     {
       "date": "2026-12-14",
-      "minCny": 1691.6,
-      "safeMinCny": 1693.5,
-      "medianCny": 1892.7
+      "minCny": 1340.1,
+      "safeMinCny": 1331.8,
+      "medianCny": 1326.3
     },
     {
       "date": "2026-12-15",
-      "minCny": 1704.4,
-      "safeMinCny": 1702.3,
-      "medianCny": 1900.5
+      "minCny": 1347.5,
+      "safeMinCny": 1336.9,
+      "medianCny": 1330.3
     },
     {
       "date": "2026-12-16",
-      "minCny": 1718.9,
-      "safeMinCny": 1712.3,
-      "medianCny": 1909.4
+      "minCny": 1350.3,
+      "safeMinCny": 1338.7,
+      "medianCny": 1331.8
     },
     {
       "date": "2026-12-17",
-      "minCny": 1732.3,
-      "safeMinCny": 1721.6,
-      "medianCny": 1917.5
+      "minCny": 1347.6,
+      "safeMinCny": 1336.7,
+      "medianCny": 1330.3
     },
     {
       "date": "2026-12-18",
-      "minCny": 1741.9,
-      "safeMinCny": 1728.2,
-      "medianCny": 1923.4
+      "minCny": 1339.5,
+      "safeMinCny": 1330.9,
+      "medianCny": 1325.7
     },
     {
       "date": "2026-12-19",
-      "minCny": 1745.6,
-      "safeMinCny": 1730.6,
-      "medianCny": 1925.5
+      "minCny": 1326.9,
+      "safeMinCny": 1322,
+      "medianCny": 1318.8
     },
     {
       "date": "2026-12-20",
-      "minCny": 1742,
-      "safeMinCny": 1728,
-      "medianCny": 1923.3
+      "minCny": 1311.9,
+      "safeMinCny": 1311.4,
+      "medianCny": 1310.5
     },
     {
       "date": "2026-12-21",
-      "minCny": 1731.5,
-      "safeMinCny": 1720.4,
-      "medianCny": 1916.7
+      "minCny": 1296.8,
+      "safeMinCny": 1300.7,
+      "medianCny": 1302.1
     },
     {
       "date": "2026-12-22",
-      "minCny": 1715.3,
-      "safeMinCny": 1709,
-      "medianCny": 1906.7
+      "minCny": 1284.2,
+      "safeMinCny": 1291.8,
+      "medianCny": 1295.1
     },
     {
       "date": "2026-12-23",
-      "minCny": 1695.9,
-      "safeMinCny": 1695.3,
-      "medianCny": 1894.7
+      "minCny": 1276.1,
+      "safeMinCny": 1286,
+      "medianCny": 1290.6
     },
     {
       "date": "2026-12-24",
-      "minCny": 1676.4,
-      "safeMinCny": 1681.5,
-      "medianCny": 1882.6
+      "minCny": 1273.9,
+      "safeMinCny": 1284.3,
+      "medianCny": 1289.4
     },
     {
       "date": "2026-12-25",
-      "minCny": 1660.1,
-      "safeMinCny": 1669.9,
-      "medianCny": 1872.5
+      "minCny": 1278.1,
+      "safeMinCny": 1287.2,
+      "medianCny": 1291.6
     },
     {
       "date": "2026-12-26",
-      "minCny": 1649.6,
-      "safeMinCny": 1662.4,
-      "medianCny": 1865.9
+      "minCny": 1497.4,
+      "safeMinCny": 1497.4,
+      "medianCny": 1849.6
     },
     {
       "date": "2026-12-27",
-      "minCny": 1646.8,
-      "safeMinCny": 1660.3,
-      "medianCny": 1864.1
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 1652.2,
-      "safeMinCny": 1663.9,
-      "medianCny": 1867.4
+      "minCny": 1497.36,
+      "safeMinCny": 1497.36,
+      "medianCny": 1867.72
     },
     {
       "date": "2026-12-29",
       "minCny": 1690.85,
       "safeMinCny": 1690.85,
-      "medianCny": 1891.08
+      "medianCny": 1867.72
     }
   ]
 }

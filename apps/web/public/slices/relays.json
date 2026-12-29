@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:28:38.942Z",
+  "generatedAt": "2026-12-29T13:47:22.029Z",
   "items": [
     {
       "id": "wishtoapp-api",
@@ -11,7 +11,7 @@
       "gptCnyPerUsd": 0.05,
       "claudeCnyPerUsd": 0.18,
       "geminiCnyPerUsd": 0.23,
-      "ttftMs": 407,
+      "ttftMs": 959,
       "uptime24h": 100,
       "models": [
         "o3 / Codex",
@@ -50,7 +50,7 @@
       "gptCnyPerUsd": 0.05,
       "claudeCnyPerUsd": 0.06,
       "geminiCnyPerUsd": 0.05,
-      "ttftMs": 505,
+      "ttftMs": 981,
       "uptime24h": 100,
       "models": [
         "o3 / Codex",
@@ -89,7 +89,7 @@
       "gptCnyPerUsd": 0.06,
       "claudeCnyPerUsd": 0.15,
       "geminiCnyPerUsd": 0.7,
-      "ttftMs": 451,
+      "ttftMs": 1055,
       "uptime24h": 100,
       "models": [
         "GPT-6 / 5.x",
@@ -124,11 +124,11 @@
       "name": "MartLLM",
       "siteUrl": "https://martllm.com",
       "tier": "官转直连",
-      "cnyPerOfficialUsd": 0.2,
+      "cnyPerOfficialUsd": 0.23,
       "officialRatioLabel": "0.03x 官方",
-      "gptCnyPerUsd": 0.2,
-      "geminiCnyPerUsd": 1.06,
-      "ttftMs": 508,
+      "gptCnyPerUsd": 0.23,
+      "geminiCnyPerUsd": 1.08,
+      "ttftMs": 1140,
       "uptime24h": 100,
       "models": [
         "DeepSeek V4 / R1",
@@ -159,6 +159,45 @@
       "note": "多卖家智能聚合路由（1,400+ 模型），无倍率套路、逐模型自动路由至最低价卖家。"
     },
     {
+      "id": "yisama-api",
+      "name": "YisamaAPI",
+      "siteUrl": "https://api.yisama.asia",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 0.28,
+      "officialRatioLabel": "0.04x 官方",
+      "gptCnyPerUsd": 0.2,
+      "claudeCnyPerUsd": 0.9,
+      "geminiCnyPerUsd": 1,
+      "ttftMs": 1201,
+      "uptime24h": 100,
+      "models": [
+        "GPT-6 / 5.x",
+        "Kimi / GLM",
+        "Gemini 3 / 4",
+        "Claude Opus",
+        "Grok",
+        "Claude Sonnet"
+      ],
+      "paymentMethods": [
+        "支付宝"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "1:1 人民币充值，公开 118 款模型（含满血 Claude 0.9x、不降智 Plus 0.2x 与视频/生图分组）。"
+    },
+    {
       "id": "imixai-api",
       "name": "MixAI",
       "siteUrl": "https://imixai.xyz",
@@ -168,15 +207,15 @@
       "gptCnyPerUsd": 0.12,
       "claudeCnyPerUsd": 0.14,
       "geminiCnyPerUsd": 0.84,
-      "ttftMs": 266,
+      "ttftMs": 1209,
       "uptime24h": 100,
       "models": [
-        "GPT-6 / 5.x",
-        "Kimi / GLM",
-        "Claude Sonnet",
         "Claude Opus",
-        "Gemini 3 / 4",
-        "Grok"
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "DeepSeek V4 / R1",
+        "Kimi / GLM",
+        "Gemini 3 / 4"
       ],
       "paymentMethods": [
         "支付宝",
@@ -199,45 +238,6 @@
       "note": "1:1 人民币计费，公开 89 款模型与 GPT 官 Key / Gemini 主力 / Claude 分组倍率。"
     },
     {
-      "id": "yisama-api",
-      "name": "YisamaAPI",
-      "siteUrl": "https://api.yisama.asia",
-      "tier": "混合渠道",
-      "cnyPerOfficialUsd": 0.55,
-      "officialRatioLabel": "0.08x 官方",
-      "gptCnyPerUsd": 0.2,
-      "claudeCnyPerUsd": 0.9,
-      "geminiCnyPerUsd": 1,
-      "ttftMs": 337,
-      "uptime24h": 100,
-      "models": [
-        "GPT-6 / 5.x",
-        "Gemini 3 / 4",
-        "DeepSeek V4 / R1",
-        "Kimi / GLM",
-        "Grok",
-        "o3 / Codex"
-      ],
-      "paymentMethods": [
-        "支付宝"
-      ],
-      "verifiedMinutesAgo": 1,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "probe_ok",
-          "label": "实时探活在线",
-          "tone": "safe"
-        },
-        {
-          "code": "public_pricing",
-          "label": "公开 /api/pricing",
-          "tone": "neutral"
-        }
-      ],
-      "note": "1:1 人民币充值，公开 118 款模型（含满血 Claude 0.9x、不降智 Plus 0.2x 与视频/生图分组）。"
-    },
-    {
       "id": "chixiaotao-api",
       "name": "恶小梦 API",
       "siteUrl": "https://api.chixiaotao.cn",
@@ -246,12 +246,12 @@
       "officialRatioLabel": "0.09x 官方",
       "gptCnyPerUsd": 0.04,
       "geminiCnyPerUsd": 0.8,
-      "ttftMs": 420,
+      "ttftMs": 1637,
       "uptime24h": 100,
       "models": [
-        "GPT-6 / 5.x",
+        "DeepSeek V4 / R1",
         "Gemini 3 / 4",
-        "DeepSeek V4 / R1"
+        "GPT-6 / 5.x"
       ],
       "paymentMethods": [
         "支付宝"
@@ -273,6 +273,42 @@
       "note": "1:1 人民币计费，主打高缓存 OpenAI OAuth（0.1x）与 Gemini（0.8x）分组，支持公开验真。"
     },
     {
+      "id": "yunwu-api",
+      "name": "云雾 API",
+      "siteUrl": "https://yunwu.ai",
+      "tier": "高并发专线",
+      "cnyPerOfficialUsd": 0.6,
+      "officialRatioLabel": "0.09x 官方",
+      "ttftMs": 1062,
+      "uptime24h": 100,
+      "models": [
+        "Claude Opus",
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4",
+        "DeepSeek V4 / R1"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "高并发企业级聚合中转，支持 36 个官方/特惠模型分组。"
+    },
+    {
       "id": "opengate-api",
       "name": "OpenGate API",
       "siteUrl": "https://api.opengate.stream",
@@ -280,13 +316,13 @@
       "cnyPerOfficialUsd": 0.8,
       "officialRatioLabel": "0.12x 官方",
       "claudeCnyPerUsd": 1.4,
-      "ttftMs": 594,
+      "ttftMs": 1320,
       "uptime24h": 100,
       "models": [
-        "Kimi / GLM",
-        "Claude Opus",
-        "Claude Sonnet",
         "DeepSeek V4 / R1",
+        "Claude Opus",
+        "Kimi / GLM",
+        "Claude Sonnet",
         "Grok"
       ],
       "paymentMethods": [
@@ -310,6 +346,42 @@
       "note": "1:1 人民币直充永不过期，支持 Claude Max / Codex / Gemini / Grok 独立分组。"
     },
     {
+      "id": "newapi-one",
+      "name": "NewAPI One",
+      "siteUrl": "https://newapi.one",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 0.8,
+      "officialRatioLabel": "0.12x 官方",
+      "gptCnyPerUsd": 0.8,
+      "claudeCnyPerUsd": 0.5,
+      "ttftMs": 1263,
+      "uptime24h": 100,
+      "models": [
+        "Claude Opus",
+        "GPT-6 / 5.x",
+        "Claude Sonnet"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "USDT"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "公开 /api/pricing，主打低倍率 Claude / GPT 开发者分组。"
+    },
+    {
       "id": "yuantou-api",
       "name": "源头 API",
       "siteUrl": "https://yuantouapi.com",
@@ -319,15 +391,15 @@
       "gptCnyPerUsd": 0.15,
       "claudeCnyPerUsd": 1.1,
       "geminiCnyPerUsd": 2.4,
-      "ttftMs": 343,
+      "ttftMs": 1245,
       "uptime24h": 100,
       "models": [
-        "GPT-6 / 5.x",
         "Gemini 3 / 4",
         "DeepSeek V4 / R1",
         "Claude Opus",
         "Claude Sonnet",
-        "Kimi / GLM"
+        "Kimi / GLM",
+        "GPT-6 / 5.x"
       ],
       "paymentMethods": [
         "支付宝",
@@ -350,6 +422,81 @@
       "note": "1:1 人民币余额直充，公开 59 款模型，提供 Claude 官转、ccmax 与国产模型特惠分组。"
     },
     {
+      "id": "poloai-api",
+      "name": "PoloAPI",
+      "siteUrl": "https://poloai.top",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 1,
+      "officialRatioLabel": "0.15x 官方",
+      "gptCnyPerUsd": 0.8,
+      "claudeCnyPerUsd": 1,
+      "geminiCnyPerUsd": 0.8,
+      "ttftMs": 989,
+      "uptime24h": 100,
+      "models": [
+        "Gemini 3 / 4",
+        "GPT-6 / 5.x",
+        "Claude Sonnet",
+        "Claude Opus",
+        "Kimi / GLM",
+        "Grok"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "公开 /api/pricing（320+ 模型 · 59 分组），多档官转与折扣分组实时可查。"
+    },
+    {
+      "id": "dmxapi-api",
+      "name": "DMXAPI",
+      "siteUrl": "https://www.dmxapi.cn",
+      "tier": "官转直连",
+      "cnyPerOfficialUsd": 1,
+      "officialRatioLabel": "0.15x 官方",
+      "ttftMs": 176,
+      "uptime24h": 100,
+      "models": [
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4",
+        "DeepSeek V4 / R1"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "国内直连大模型 API 聚合平台，支持开票与高并发稳定调用。"
+    },
+    {
       "id": "aigrocery-api",
       "name": "AI GROCERY API",
       "siteUrl": "https://tokens.aigrocery.store",
@@ -359,15 +506,15 @@
       "gptCnyPerUsd": 0.04,
       "claudeCnyPerUsd": 0.07,
       "geminiCnyPerUsd": 0.61,
-      "ttftMs": 881,
+      "ttftMs": 1704,
       "uptime24h": 100,
       "models": [
-        "Gemini 3 / 4",
         "Claude Opus",
-        "Claude Sonnet",
         "DeepSeek V4 / R1",
-        "Grok",
-        "Kimi / GLM"
+        "Gemini 3 / 4",
+        "Kimi / GLM",
+        "Claude Sonnet",
+        "GPT-6 / 5.x"
       ],
       "paymentMethods": [
         "支付宝",
@@ -388,6 +535,234 @@
         }
       ],
       "note": "公开 /api/pricing（51 分组 · 103 模型），多档 Claude / GPT / 国产模型分组可选。"
+    },
+    {
+      "id": "vveai-api",
+      "name": "V-API",
+      "siteUrl": "https://api.vveai.com",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 1.4,
+      "officialRatioLabel": "0.21x 官方",
+      "ttftMs": 800,
+      "uptime24h": 100,
+      "models": [
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4",
+        "DeepSeek V4 / R1"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "支持 OpenAI / Claude / Gemini 兼容接口，公开实时探活状态。"
+    },
+    {
+      "id": "uiuiapi-api",
+      "name": "UiUiAPI",
+      "siteUrl": "https://sg.uiuiapi.com",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 3.19,
+      "officialRatioLabel": "0.48x 官方",
+      "gptCnyPerUsd": 2.23,
+      "claudeCnyPerUsd": 2.55,
+      "geminiCnyPerUsd": 1.6,
+      "ttftMs": 2206,
+      "uptime24h": 100,
+      "models": [
+        "Kimi / GLM",
+        "Claude Opus",
+        "DeepSeek V4 / R1",
+        "Grok",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "USDT"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "新加坡节点聚合平台，公开 /api/pricing（180+ 模型 · 15 分组）。"
+    },
+    {
+      "id": "aigcbest-api",
+      "name": "钱多多 API",
+      "siteUrl": "https://api2.aigcbest.top",
+      "tier": "高并发专线",
+      "cnyPerOfficialUsd": 3.5,
+      "officialRatioLabel": "0.52x 官方",
+      "gptCnyPerUsd": 3.5,
+      "claudeCnyPerUsd": 2.8,
+      "geminiCnyPerUsd": 3.5,
+      "ttftMs": 852,
+      "uptime24h": 100,
+      "models": [
+        "GPT-6 / 5.x",
+        "Claude Opus",
+        "Kimi / GLM",
+        "Gemini 3 / 4",
+        "o3 / Codex",
+        "DeepSeek V4 / R1"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "公开 /api/pricing（970+ 模型），覆盖全系列 OpenAI / Claude / Gemini / 国产大模型。"
+    },
+    {
+      "id": "laozhang-api",
+      "name": "LaoZhang API",
+      "siteUrl": "https://api.laozhang.ai",
+      "tier": "官转直连",
+      "cnyPerOfficialUsd": 7,
+      "officialRatioLabel": "1.05x 官方",
+      "gptCnyPerUsd": 2.1,
+      "claudeCnyPerUsd": 3.5,
+      "geminiCnyPerUsd": 7,
+      "ttftMs": 1111,
+      "uptime24h": 100,
+      "models": [
+        "Claude Opus",
+        "Claude Sonnet",
+        "DeepSeek V4 / R1",
+        "Gemini 3 / 4",
+        "Kimi / GLM",
+        "GPT-6 / 5.x"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信",
+        "USDT"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "开发者口碑老牌中转站，公开 /api/pricing（250+ 模型 · 11 分组）。"
+    },
+    {
+      "id": "aihubmix-api",
+      "name": "AIHubMix",
+      "siteUrl": "https://aihubmix.com",
+      "tier": "官转直连",
+      "cnyPerOfficialUsd": 7,
+      "officialRatioLabel": "1.05x 官方",
+      "ttftMs": 892,
+      "uptime24h": 100,
+      "models": [
+        "Claude Opus",
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4",
+        "DeepSeek V4 / R1"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信",
+        "国际卡"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "合规企业官转直连平台，高可用 SLA 与全量官方原价计费。"
+    },
+    {
+      "id": "xiaoai-api",
+      "name": "小爱 AI API",
+      "siteUrl": "https://xiaoai.plus",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 7.3,
+      "officialRatioLabel": "1.09x 官方",
+      "ttftMs": 1219,
+      "uptime24h": 100,
+      "models": [
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4",
+        "DeepSeek V4 / R1"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "稳定中文开发者中转站，实时探活在线。"
     }
   ]
 }

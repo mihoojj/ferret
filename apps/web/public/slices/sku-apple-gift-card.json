@@ -1,0 +1,894 @@
+{
+  "id": "apple-gift-card",
+  "brand": "apple",
+  "brandName": "Apple 礼品卡",
+  "categoryGroup": "infra",
+  "subGroup": "账号基建配套",
+  "form": "cdk",
+  "name": "美区 / 日区 / 土区 Apple 礼品卡",
+  "shortName": "海外 Apple 礼品卡",
+  "subtitle": "通过 iOS 内购低风控自充 ChatGPT / Claude / Grok 专用官方礼品卡",
+  "officialUsd": 20,
+  "lowRegionNote": "美/日/土区正规卡密",
+  "billingCycle": "额度包",
+  "quotes": [
+    {
+      "id": "live-acg-id99cc-apple-gift-card-9219",
+      "skuId": "apple-gift-card",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/9219",
+      "title": "iTunes/西班牙苹果礼品卡",
+      "rawPriceCny": 24.15,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 24.63,
+      "usdtPrice": 3.68,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-arcadia-xykj888-apple-gift-card-9219",
+      "skuId": "apple-gift-card",
+      "merchantId": "arcadia-xykj888",
+      "merchantName": "Arcadia 数字站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://arcadia.xykj888.org/item/9219",
+      "title": "iTunes/西班牙苹果礼品卡",
+      "rawPriceCny": 25.2,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 25.7,
+      "usdtPrice": 3.84,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-apple-gift-card-428-428",
+      "skuId": "apple-gift-card",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-w3-apple-gc-jp-1000",
+      "title": "苹果 Apple 日本区 1000 日元官方 App Store 礼品卡",
+      "rawPriceCny": 66.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 68.14,
+      "usdtPrice": 10.19,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-apple-gift-card-429-429",
+      "skuId": "apple-gift-card",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-w3-apple-gc-br-50",
+      "title": "苹果 Apple 巴西区 50 雷亚尔官方 App Store 礼品卡",
+      "rawPriceCny": 89.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 91.6,
+      "usdtPrice": 13.69,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_br",
+          "label": "巴西区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-apple-gift-card-430-430",
+      "skuId": "apple-gift-card",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-w3-apple-gc-no-100",
+      "title": "苹果 Apple 挪威区 100 克朗官方 App Store 礼品卡",
+      "rawPriceCny": 98,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 99.96,
+      "usdtPrice": 14.94,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-apple-gift-card-455-455",
+      "skuId": "apple-gift-card",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-v4-apple-gc-us-20",
+      "title": "苹果 Apple 美国区 $20 官方 App Store 礼品卡（电子兑换码·保到账）",
+      "rawPriceCny": 182,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 185.64,
+      "usdtPrice": 27.75,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-dadaiguai-apple-gift-card-9216",
+      "skuId": "apple-gift-card",
+      "merchantId": "dadaiguai",
+      "merchantName": "大大怪资源商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://lookll.com/item/9216",
+      "title": "iTunes/日本苹果礼品卡",
+      "rawPriceCny": 9.45,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 9.64,
+      "usdtPrice": 1.44,
+      "stock": 71,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-xykj888-apple-gift-card-9216",
+      "skuId": "apple-gift-card",
+      "merchantId": "xykj888",
+      "merchantName": "888 数字资源铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 11200,
+      "merchantUrl": "https://888.xykj888.org/item/9216",
+      "title": "iTunes/日本苹果礼品卡",
+      "rawPriceCny": 9.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.1,
+      "usdtPrice": 1.51,
+      "stock": 71,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-id99cc-apple-gift-card-9216",
+      "skuId": "apple-gift-card",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/9216",
+      "title": "iTunes/日本苹果礼品卡",
+      "rawPriceCny": 10.35,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.56,
+      "usdtPrice": 1.58,
+      "stock": 71,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-arcadia-xykj888-apple-gift-card-9216",
+      "skuId": "apple-gift-card",
+      "merchantId": "arcadia-xykj888",
+      "merchantName": "Arcadia 数字站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://arcadia.xykj888.org/item/9216",
+      "title": "iTunes/日本苹果礼品卡",
+      "rawPriceCny": 10.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 11.02,
+      "usdtPrice": 1.65,
+      "stock": 71,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-dadaiguai-apple-gift-card-9224",
+      "skuId": "apple-gift-card",
+      "merchantId": "dadaiguai",
+      "merchantName": "大大怪资源商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://lookll.com/item/9224",
+      "title": "iTunes/中国苹果礼品卡",
+      "rawPriceCny": 12.6,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 12.85,
+      "usdtPrice": 1.92,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-xykj888-apple-gift-card-9224",
+      "skuId": "apple-gift-card",
+      "merchantId": "xykj888",
+      "merchantName": "888 数字资源铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 11200,
+      "merchantUrl": "https://888.xykj888.org/item/9224",
+      "title": "iTunes/中国苹果礼品卡",
+      "rawPriceCny": 13.2,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 13.46,
+      "usdtPrice": 2.01,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-id99cc-apple-gift-card-9224",
+      "skuId": "apple-gift-card",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/9224",
+      "title": "iTunes/中国苹果礼品卡",
+      "rawPriceCny": 13.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 14.08,
+      "usdtPrice": 2.1,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-arcadia-xykj888-apple-gift-card-9224",
+      "skuId": "apple-gift-card",
+      "merchantId": "arcadia-xykj888",
+      "merchantName": "Arcadia 数字站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://arcadia.xykj888.org/item/9224",
+      "title": "iTunes/中国苹果礼品卡",
+      "rawPriceCny": 14.4,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 14.69,
+      "usdtPrice": 2.2,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-dadaiguai-apple-gift-card-9225",
+      "skuId": "apple-gift-card",
+      "merchantId": "dadaiguai",
+      "merchantName": "大大怪资源商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://lookll.com/item/9225",
+      "title": "iTunes/台湾苹果礼品卡",
+      "rawPriceCny": 15.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 16.07,
+      "usdtPrice": 2.4,
+      "stock": 83,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-xykj888-apple-gift-card-9225",
+      "skuId": "apple-gift-card",
+      "merchantId": "xykj888",
+      "merchantName": "888 数字资源铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 11200,
+      "merchantUrl": "https://888.xykj888.org/item/9225",
+      "title": "iTunes/台湾苹果礼品卡",
+      "rawPriceCny": 16.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 16.83,
+      "usdtPrice": 2.52,
+      "stock": 83,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-id99cc-apple-gift-card-9225",
+      "skuId": "apple-gift-card",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/9225",
+      "title": "iTunes/台湾苹果礼品卡",
+      "rawPriceCny": 17.25,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 17.6,
+      "usdtPrice": 2.63,
+      "stock": 83,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-arcadia-xykj888-apple-gift-card-9225",
+      "skuId": "apple-gift-card",
+      "merchantId": "arcadia-xykj888",
+      "merchantName": "Arcadia 数字站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://arcadia.xykj888.org/item/9225",
+      "title": "iTunes/台湾苹果礼品卡",
+      "rawPriceCny": 18,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 18.36,
+      "usdtPrice": 2.74,
+      "stock": 83,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-dadaiguai-apple-gift-card-9219",
+      "skuId": "apple-gift-card",
+      "merchantId": "dadaiguai",
+      "merchantName": "大大怪资源商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://lookll.com/item/9219",
+      "title": "iTunes/西班牙苹果礼品卡",
+      "rawPriceCny": 22.05,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 22.49,
+      "usdtPrice": 3.36,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-xykj888-apple-gift-card-9219",
+      "skuId": "apple-gift-card",
+      "merchantId": "xykj888",
+      "merchantName": "888 数字资源铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 11200,
+      "merchantUrl": "https://888.xykj888.org/item/9219",
+      "title": "iTunes/西班牙苹果礼品卡",
+      "rawPriceCny": 23.1,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 23.56,
+      "usdtPrice": 3.52,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    }
+  ],
+  "officialCny": 133.8,
+  "quotesCount": 20,
+  "inStockCount": 2,
+  "outOfStockCount": 4,
+  "filteredBaitCount": 14,
+  "minLandedCny": 24.63,
+  "minRawLandedCny": 9.64,
+  "medianLandedCny": 91.6,
+  "maxLandedCny": 185.64,
+  "minSafeLandedCny": 24.63,
+  "lowestMerchantId": "id99cc",
+  "lowestMerchantName": "ID99 账号站",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "iTunes/西班牙苹果礼品卡",
+  "priceHistory30d": [
+    {
+      "date": "2026-11-30",
+      "minCny": 25.8,
+      "safeMinCny": 25.5,
+      "medianCny": 94.1
+    },
+    {
+      "date": "2026-12-01",
+      "minCny": 26.2,
+      "safeMinCny": 25.8,
+      "medianCny": 94.8
+    },
+    {
+      "date": "2026-12-02",
+      "minCny": 26.4,
+      "safeMinCny": 25.9,
+      "medianCny": 95.2
+    },
+    {
+      "date": "2026-12-03",
+      "minCny": 26.4,
+      "safeMinCny": 25.9,
+      "medianCny": 95.2
+    },
+    {
+      "date": "2026-12-04",
+      "minCny": 26.2,
+      "safeMinCny": 25.8,
+      "medianCny": 94.9
+    },
+    {
+      "date": "2026-12-05",
+      "minCny": 25.8,
+      "safeMinCny": 25.5,
+      "medianCny": 94.1
+    },
+    {
+      "date": "2026-12-06",
+      "minCny": 25.3,
+      "safeMinCny": 25.2,
+      "medianCny": 93.1
+    },
+    {
+      "date": "2026-12-07",
+      "minCny": 24.8,
+      "safeMinCny": 24.8,
+      "medianCny": 92.1
+    },
+    {
+      "date": "2026-12-08",
+      "minCny": 24.3,
+      "safeMinCny": 24.5,
+      "medianCny": 91.1
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 24,
+      "safeMinCny": 24.2,
+      "medianCny": 90.3
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 23.8,
+      "safeMinCny": 24.1,
+      "medianCny": 90
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 23.8,
+      "safeMinCny": 24.1,
+      "medianCny": 90
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 24,
+      "safeMinCny": 24.3,
+      "medianCny": 90.5
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 24.4,
+      "safeMinCny": 24.5,
+      "medianCny": 91.2
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 24.9,
+      "safeMinCny": 24.8,
+      "medianCny": 92.2
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 25.3,
+      "safeMinCny": 25.2,
+      "medianCny": 93.1
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 25.8,
+      "safeMinCny": 25.4,
+      "medianCny": 93.9
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 26,
+      "safeMinCny": 25.6,
+      "medianCny": 94.5
+    },
+    {
+      "date": "2026-12-18",
+      "minCny": 26.1,
+      "safeMinCny": 25.7,
+      "medianCny": 94.6
+    },
+    {
+      "date": "2026-12-19",
+      "minCny": 26,
+      "safeMinCny": 25.6,
+      "medianCny": 94.3
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 25.6,
+      "safeMinCny": 25.4,
+      "medianCny": 93.7
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 25.2,
+      "safeMinCny": 25,
+      "medianCny": 92.8
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 24.7,
+      "safeMinCny": 24.7,
+      "medianCny": 91.7
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 24.2,
+      "safeMinCny": 24.3,
+      "medianCny": 90.7
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 23.8,
+      "safeMinCny": 24,
+      "medianCny": 89.9
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 23.5,
+      "safeMinCny": 23.9,
+      "medianCny": 89.4
+    },
+    {
+      "date": "2026-12-26",
+      "minCny": 23.5,
+      "safeMinCny": 23.8,
+      "medianCny": 89.3
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 23.6,
+      "safeMinCny": 23.9,
+      "medianCny": 89.6
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 24,
+      "safeMinCny": 24.2,
+      "medianCny": 90.3
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 24.63,
+      "safeMinCny": 24.63,
+      "medianCny": 91.6
+    }
+  ]
+}

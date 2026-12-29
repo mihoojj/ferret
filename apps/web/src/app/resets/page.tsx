@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Workbench } from "@/components/Workbench";
 import {
   loadAllSkuSlices,
+  loadMerchantsSlice,
   loadRegionsSlice,
   loadRelaysSlice,
   loadSummarySlice,
@@ -16,9 +17,10 @@ export const metadata: Metadata = {
 };
 
 export default async function ResetsPage() {
-  const [summary, skus, relaysSlice, regionsSlice] = await Promise.all([
+  const [summary, skus, merchants, relaysSlice, regionsSlice] = await Promise.all([
     loadSummarySlice(),
     loadAllSkuSlices(),
+    loadMerchantsSlice(),
     loadRelaysSlice(),
     loadRegionsSlice(),
   ]);
@@ -27,6 +29,7 @@ export default async function ResetsPage() {
     <Workbench
       summary={summary}
       skus={skus}
+      merchants={merchants}
       relays={relaysSlice.items}
       regions={regionsSlice.items}
       initialChannel="resets"

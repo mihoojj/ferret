@@ -38,10 +38,19 @@ export function matchSubscriptionSku(
   if (brand === "sms" || /接码|短信验证|收码/.test(title)) {
     return "gpt-sms-verify";
   }
-  if (brand === "mail" || /gmail|outlook|protonmail|海外邮箱|谷歌邮箱|微软邮箱/i.test(title)) {
-    if (!/plus|pro|claude|gemini|grok|apple\s*id/i.test(title)) {
+  if (brand === "mail" || /outlook|hotmail|微软邮箱/i.test(title)) {
+    if (!/plus|pro|claude|gemini|grok|apple\s*id|facebook|instagram/i.test(title)) {
+      if (/outlook|hotmail|微软/i.test(title)) return "outlook-mail";
       return "overseas-email";
     }
+  }
+  if (/gmail|protonmail|海外邮箱|谷歌邮箱/i.test(title)) {
+    if (!/plus|pro|claude|gemini|grok|apple\s*id|facebook|instagram|ads|接码/i.test(title)) {
+      return "overseas-email";
+    }
+  }
+  if (/apple\s*礼品卡|苹果\s*礼品卡|app\s*store.*礼品卡|itunes\s*礼品卡/i.test(title)) {
+    return "apple-gift-card";
   }
   if (/apple\s*id|苹果\s*id|美区\s*id|土区\s*id|日区\s*id/i.test(title)) {
     return "us-apple-id";
@@ -58,7 +67,11 @@ export function matchSubscriptionSku(
 
   // ── Muse & Video / Audio / Design tools ────────────────────────────
   if (brand === "muse" || /\bmuse\b/i.test(title)) {
+    if (/助力|邀请|积分包|boost/i.test(title)) return "muse-boost";
     return "muse-account";
+  }
+  if (/deepseek.*api|openai.*api.*额度|官方\s*api\s*额度/i.test(title)) {
+    return "deepseek-api";
   }
   if (/veo\s*3|veo3/i.test(title)) {
     return "google-veo3";
@@ -131,6 +144,7 @@ export function matchSubscriptionSku(
     !/三合一|grok|gr0k|free|白号|普号|日卡|周卡|天卡|体验|次卡/i.test(title) &&
     (price === 0 || price >= 45)
   ) {
+    if (isAccount) return "cursor-pro-account";
     return "cursor-pro";
   }
 
@@ -143,9 +157,11 @@ export function matchSubscriptionSku(
     if (/免费|白号|普通号|普号/.test(title) && (price === 0 || price < 40)) {
       return "claude-free-account";
     }
+    if (/max/i.test(text) && isAccount && (price === 0 || price >= 350)) return "claude-max-account";
     if (/20x|max\s*200/i.test(text) && (price === 0 || price >= 700)) return "claude-max-20x";
     if (/max|5x|100\s*(刀|\$)/i.test(text) && (price === 0 || price >= 350)) return "claude-max-5x";
     if (/team/i.test(text)) return "claude-team";
+    if (/cdk|卡密|兑换码/i.test(title) && !isAccount) return "claude-pro-cdk";
     if (isAccount) return "claude-pro-account";
     return "claude-pro";
   }
@@ -153,6 +169,7 @@ export function matchSubscriptionSku(
   // ── Google Gemini / Antigravity ────────────────────────────────────
   if (brand === "gemini" || /gemini|antigravity|反重力|google\s*(one|ai)/i.test(text)) {
     if (/ultra.*(家庭组|拼车|车位)/i.test(title)) return "gemini-ultra-family";
+    if (/ultra.*(cdk|卡密|成品号)/i.test(title)) return "gemini-ultra-cdk";
     if (/ultra.*5x|5x.*ultra/i.test(text)) return "gemini-ai-ultra-5x";
     if (/ultra|20x|30tb/i.test(text)) return "gemini-ai-ultra";
     if (/家庭组|拼车|车位|5人组/i.test(text)) return "gemini-ai-pro-family";
@@ -162,6 +179,7 @@ export function matchSubscriptionSku(
     if (/ai\s*plus|\bplus\b/i.test(plan) || /google\s*ai\s*plus/i.test(title)) {
       return "google-ai-plus";
     }
+    if (/cdk|卡密|激活码/i.test(title) && !isAccount) return "gemini-pro-cdk";
     if (isAccount) return "gemini-ai-pro-account";
     return "gemini-ai-pro";
   }
@@ -174,12 +192,18 @@ export function matchSubscriptionSku(
     if (/grok\s*plus|gr0k\s*plus|gro\s*plus|8\$/i.test(title) || plan === "plus") {
       return "grok-plus";
     }
+    if (/cdk|卡密|兑换码/i.test(title) && !isAccount) return "grok-cdk";
+    if (isAccount) return "grok-account";
     return "supergrok";
   }
 
   // ── OpenAI / ChatGPT / Codex ───────────────────────────────────────
   if (brand === "openai" || /chatgpt|gpt|codex|openai/i.test(text)) {
     if (/codex.*(额度|积分|250|500|1000|2000|2500)|额度.*codex|点数.*credits|credits.*充值/i.test(title)) {
+      if (/2500/.test(title)) return "codex-points-2500";
+      if (/1000/.test(title)) return "codex-points-1000";
+      if (/500/.test(title)) return "codex-points-500";
+      if (/250/.test(title)) return "codex-points-250";
       return "codex-credits";
     }
     if (/pro\s*50x|500\s*(刀|usd|\$)/i.test(text) && (price === 0 || price >= 1800)) {
@@ -214,11 +238,20 @@ export function matchSubscriptionSku(
     if (isShort || (price > 0 && price < 45)) {
       return "chatgpt-plus-short";
     }
-    if (/年卡|年付|12个月|包年|半年|季度/i.test(title) || price > 320) {
+    if (/年卡|年付|12个月|包年|半年|季度/i.test(title) && (price === 0 || price >= 280)) {
+      return "chatgpt-plus-year";
+    }
+    if (price > 320) {
       return null;
     }
     if (isAccount) {
       return "chatgpt-plus-account";
+    }
+    if (/续费|老号专充/i.test(title)) {
+      return "chatgpt-plus-renew";
+    }
+    if (/cdk|卡密|激活码|兑换码/i.test(title)) {
+      return "chatgpt-plus-cdk";
     }
     if (/plus|codex/i.test(text)) {
       return "chatgpt-plus";

@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -7,11 +7,14 @@ import {
   RELAY_PROVIDERS,
   RelayRegistrySchema,
   SKUS,
+  buildMerchantDirectorySlice,
   buildSummarySlice,
+  computeMerchantDirectory,
   recomputeSkuMetrics,
   round2,
 } from "@ferret/core";
 import type { RelayProvider, SkuItem, SubscriptionQuote, SyncMetaSlice } from "@ferret/core";
+import { fetchAcgFakaQuotes } from "../adapters/acgfaka.js";
 import { fetchBigejiaQuotes } from "../adapters/bigejia.js";
 import { fetchDujiaoPublicQuotes } from "../adapters/dujiao.js";
 import { applyFxRatesToRegions, fetchLiveFxRates } from "../adapters/fx-rate.js";
@@ -74,15 +77,26 @@ async function main() {
     note: `USD/CNY=${fx.usdCny} (${fx.source})`,
   });
 
-  // 2. Load community merchant registry & fetch enabled feeds concurrently
+  // 2. Load community merchant registry & fetch enabled feeds concurrently (pool of 8)
   const liveQuotesBySku = new Map<string, SubscriptionQuote[]>();
+  const registryHints = new Map<
+    string,
+    { siteUrl?: string; note?: string; estimatedSales?: number; defaultFeeRate?: number }
+  >();
   let liveMerchantsSynced = 0;
 
   const merchantRegRaw = await readJsonSafe(path.join(repoRoot, "registry/merchants.json"));
   const merchantReg = MerchantRegistrySchema.safeParse(merchantRegRaw);
 
   if (merchantReg.success) {
+    const enabledEntries = [];
     for (const entry of merchantReg.data.merchants) {
+      registryHints.set(entry.id, {
+        siteUrl: entry.siteUrl,
+        note: entry.note,
+        estimatedSales: entry.estimatedSales,
+        defaultFeeRate: entry.defaultFeeRate,
+      });
       if (!entry.enabled) {
         adapterSummary.push({
           sourceId: entry.id,
@@ -92,67 +106,85 @@ async function main() {
           latencyMs: 0,
           note: "registry 中未启用（enabled: false）",
         });
-        continue;
-      }
-
-      const t0 = performance.now();
-      let quotes: SubscriptionQuote[] = [];
-      let ok = false;
-      let note: string | undefined;
-
-      if (entry.adapter === "openfeed") {
-        const report = await fetchAndValidateOpenFeedUrl(entry.feedUrl, {
-          fxUsdCny: fx.usdCny,
-        });
-        quotes = openFeedReportToQuotes(report, entry.estimatedSales, entry.affParam);
-        ok = report.ok && quotes.length > 0;
-        note = report.errors[0] || `解析 ${quotes.length} 条`;
-      } else if (entry.adapter === "dujiao") {
-        const res = await fetchDujiaoPublicQuotes(entry, { fxUsdCny: fx.usdCny });
-        quotes = res.quotes;
-        ok = res.ok && quotes.length > 0;
-        note = res.note;
-      } else if (entry.adapter === "bigejia") {
-        const res = await fetchBigejiaQuotes(entry, { fxUsdCny: fx.usdCny });
-        quotes = res.quotes;
-        ok = res.ok && quotes.length > 0;
-        note = res.note;
-      } else if (entry.adapter === "public-catalog") {
-        const res = await fetchPublicCatalogQuotes(entry, { fxUsdCny: fx.usdCny });
-        quotes = res.quotes;
-        ok = res.ok && quotes.length > 0;
-        note = res.note;
-      } else if (entry.adapter === "jsonld") {
-        const res = await fetchJsonLdQuotes(entry, { fxUsdCny: fx.usdCny });
-        quotes = res.quotes;
-        ok = res.ok && quotes.length > 0;
-        note = res.note;
-      }
-
-      if (ok) {
-        liveMerchantsSynced += 1;
-        for (const q of quotes) {
-          const list = liveQuotesBySku.get(q.skuId) ?? [];
-          list.push(q);
-          liveQuotesBySku.set(q.skuId, list);
-        }
-        adapterSummary.push({
-          sourceId: entry.id,
-          adapter: entry.adapter,
-          status: "ok",
-          itemsCount: quotes.length,
-          latencyMs: Math.round(performance.now() - t0),
-          note,
-        });
       } else {
-        adapterSummary.push({
-          sourceId: entry.id,
-          adapter: entry.adapter,
-          status: "error",
-          itemsCount: 0,
-          latencyMs: Math.round(performance.now() - t0),
-          note: note || "未解析到匹配商品",
-        });
+        enabledEntries.push(entry);
+      }
+    }
+
+    const CONCURRENCY = 8;
+    for (let idx = 0; idx < enabledEntries.length; idx += CONCURRENCY) {
+      const batch = enabledEntries.slice(idx, idx + CONCURRENCY);
+      const batchResults = await Promise.all(
+        batch.map(async (entry) => {
+          const t0 = performance.now();
+          let quotes: SubscriptionQuote[] = [];
+          let ok = false;
+          let note: string | undefined;
+
+          if (entry.adapter === "openfeed") {
+            const report = await fetchAndValidateOpenFeedUrl(entry.feedUrl, {
+              fxUsdCny: fx.usdCny,
+            });
+            quotes = openFeedReportToQuotes(report, entry.estimatedSales, entry.affParam);
+            ok = report.ok && quotes.length > 0;
+            note = report.errors[0] || `解析 ${quotes.length} 条`;
+          } else if (entry.adapter === "dujiao") {
+            const res = await fetchDujiaoPublicQuotes(entry, { fxUsdCny: fx.usdCny });
+            quotes = res.quotes;
+            ok = res.ok && quotes.length > 0;
+            note = res.note;
+          } else if (entry.adapter === "acgfaka") {
+            const res = await fetchAcgFakaQuotes(entry, { fxUsdCny: fx.usdCny });
+            quotes = res.quotes;
+            ok = res.ok && quotes.length > 0;
+            note = res.note;
+          } else if (entry.adapter === "bigejia") {
+            const res = await fetchBigejiaQuotes(entry, { fxUsdCny: fx.usdCny });
+            quotes = res.quotes;
+            ok = res.ok && quotes.length > 0;
+            note = res.note;
+          } else if (entry.adapter === "public-catalog") {
+            const res = await fetchPublicCatalogQuotes(entry, { fxUsdCny: fx.usdCny });
+            quotes = res.quotes;
+            ok = res.ok && quotes.length > 0;
+            note = res.note;
+          } else if (entry.adapter === "jsonld") {
+            const res = await fetchJsonLdQuotes(entry, { fxUsdCny: fx.usdCny });
+            quotes = res.quotes;
+            ok = res.ok && quotes.length > 0;
+            note = res.note;
+          }
+
+          return { entry, quotes, ok, note, latencyMs: Math.round(performance.now() - t0) };
+        }),
+      );
+
+      for (const { entry, quotes, ok, note, latencyMs } of batchResults) {
+        if (ok) {
+          liveMerchantsSynced += 1;
+          for (const q of quotes) {
+            const list = liveQuotesBySku.get(q.skuId) ?? [];
+            list.push(q);
+            liveQuotesBySku.set(q.skuId, list);
+          }
+          adapterSummary.push({
+            sourceId: entry.id,
+            adapter: entry.adapter,
+            status: "ok",
+            itemsCount: quotes.length,
+            latencyMs,
+            note,
+          });
+        } else {
+          adapterSummary.push({
+            sourceId: entry.id,
+            adapter: entry.adapter,
+            status: "error",
+            itemsCount: 0,
+            latencyMs,
+            note: note || "未解析到匹配商品",
+          });
+        }
       }
     }
   }
@@ -244,17 +276,12 @@ async function main() {
       ? liveRelays.sort((a, b) => a.cnyPerOfficialUsd - b.cnyPerOfficialUsd)
       : RELAY_PROVIDERS.map((r) => ({ ...r, dataOrigin: "demo" as const }));
 
-  // 4. Recompute SKUs: live quotes REPLACE demo quotes on any SKU with live coverage
+  // 4. Two-pass hydration: 100% real verified quotes only (zero fake example.com seeds)
   let skusWithLiveQuotes = 0;
-  const hydratedSkus: SkuItem[] = SKUS.map((seedSku) => {
+  const pass1Skus: SkuItem[] = SKUS.map((seedSku) => {
     const rawLive = liveQuotesBySku.get(seedSku.id) ?? [];
-    const liveQuotes = capQuotesPerMerchant(rawLive, 3);
-    const hasLive = liveQuotes.length > 0;
-    if (hasLive) skusWithLiveQuotes += 1;
-
-    const chosenQuotes: SubscriptionQuote[] = hasLive
-      ? liveQuotes
-      : seedSku.quotes.map((q) => ({ ...q, dataOrigin: "demo" as const }));
+    const liveQuotes = capQuotesPerMerchant(rawLive, 4);
+    if (liveQuotes.length > 0) skusWithLiveQuotes += 1;
 
     return recomputeSkuMetrics(
       {
@@ -263,6 +290,7 @@ async function main() {
         brandName: seedSku.brandName,
         categoryGroup: seedSku.categoryGroup,
         subGroup: seedSku.subGroup,
+        form: seedSku.form,
         name: seedSku.name,
         shortName: seedSku.shortName,
         subtitle: seedSku.subtitle,
@@ -271,11 +299,38 @@ async function main() {
         resetPlatformRef: seedSku.resetPlatformRef,
         billingCycle: seedSku.billingCycle,
         badge: seedSku.badge,
-        quotes: chosenQuotes,
+        quotes: liveQuotes,
       },
       fx.usdCny,
     );
   });
+
+  // Compute transparent A/B/C/D public-signal grades and re-score SKUs (excluding D-grade from min price)
+  const { gradeByMerchantId } = computeMerchantDirectory(pass1Skus, registryHints);
+  const hydratedSkus: SkuItem[] = pass1Skus.map((sku) =>
+    recomputeSkuMetrics(
+      {
+        id: sku.id,
+        brand: sku.brand,
+        brandName: sku.brandName,
+        categoryGroup: sku.categoryGroup,
+        subGroup: sku.subGroup,
+        form: sku.form,
+        name: sku.name,
+        shortName: sku.shortName,
+        subtitle: sku.subtitle,
+        officialUsd: sku.officialUsd,
+        lowRegionNote: sku.lowRegionNote,
+        resetPlatformRef: sku.resetPlatformRef,
+        billingCycle: sku.billingCycle,
+        badge: sku.badge,
+        quotes: sku.quotes,
+      },
+      fx.usdCny,
+      undefined,
+      gradeByMerchantId,
+    ),
+  );
 
   // 5. Persist into SQLite & load canonical 30d history back
   store.upsertCatalogSnapshot(hydratedSkus, mergedRelays, startedAt);
@@ -296,6 +351,7 @@ async function main() {
   // 6. Apply live FX to Official Regions & write static JSON slices
   const updatedRegions = applyFxRatesToRegions(OFFICIAL_REGIONS, fx);
   const summary = buildSummarySlice(finalSkus, mergedRelays, fx.usdCny);
+  const merchantDirectory = buildMerchantDirectorySlice(finalSkus, registryHints);
   const syncMeta: SyncMetaSlice = {
     generatedAt: summary.generatedAt,
     fxUsdCny: fx.usdCny,
@@ -307,7 +363,21 @@ async function main() {
   };
 
   await mkdir(slicesDir, { recursive: true });
+  // Remove stale orphan sku-*.json slices not in canonical SKUS
+  const validSkuFiles = new Set(finalSkus.map((s) => `sku-${s.id}.json`));
+  const existingFiles = await readdir(slicesDir).catch(() => [] as string[]);
+  for (const f of existingFiles) {
+    if (f.startsWith("sku-") && f.endsWith(".json") && !validSkuFiles.has(f)) {
+      await unlink(path.join(slicesDir, f)).catch(() => {});
+    }
+  }
+
   await writeFile(path.join(slicesDir, "summary.json"), JSON.stringify(summary, null, 2), "utf8");
+  await writeFile(
+    path.join(slicesDir, "merchants.json"),
+    JSON.stringify(merchantDirectory, null, 2),
+    "utf8",
+  );
   await writeFile(
     path.join(slicesDir, "relays.json"),
     JSON.stringify({ generatedAt: summary.generatedAt, items: mergedRelays }, null, 2),
@@ -325,7 +395,7 @@ async function main() {
   }
 
   console.log(
-    `[ferret:sync] OK | FX USD/CNY=${fx.usdCny} (${fx.source}) | SKUs=${finalSkus.length} (live=${skusWithLiveQuotes}) | Relays=${mergedRelays.length} (live=${liveRelaysProbed}) | LiveFeeds=${liveMerchantsSynced} | DB=data/ferret.db | Slices=${finalSkus.length + 4}`,
+    `[ferret:sync] OK | FX USD/CNY=${fx.usdCny} (${fx.source}) | SKUs=${finalSkus.length} (live=${skusWithLiveQuotes}) | Quotes=${summary.totalQuotesCount ?? 0} (baitFiltered=${summary.filteredBaitTotal ?? 0}) | Shops=${merchantDirectory.totalMerchants} (A:${merchantDirectory.gradeCounts.A} B:${merchantDirectory.gradeCounts.B} C:${merchantDirectory.gradeCounts.C} D:${merchantDirectory.gradeCounts.D}) | Relays=${mergedRelays.length} (live=${liveRelaysProbed}) | LiveFeeds=${liveMerchantsSynced}`,
   );
 }
 

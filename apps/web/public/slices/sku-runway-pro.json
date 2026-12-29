@@ -4,6 +4,7 @@
   "brandName": "Runway",
   "categoryGroup": "infra",
   "subGroup": "视频与音频",
+  "form": "direct",
   "name": "Runway AI 视频会员",
   "shortName": "Runway 视频",
   "subtitle": "Gen-4 AI 视频生成专业订阅，支持月卡积分与年付兑换码",
@@ -12,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-runway-pro-331",
+      "id": "live-cat-mengzeshop-liandong-runway-pro-330",
       "skuId": "runway-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -24,7 +25,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 226.6,
       "usdtPrice": 33.87,
-      "stock": 9,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保2天",
@@ -38,7 +39,9 @@
           "label": "异常低价预警",
           "tone": "risk"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-runway-pro-1000010-0",
@@ -77,10 +80,12 @@
           "label": "独享",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-runway-pro-356",
+      "id": "live-cat-mengzeshop-liandong-runway-pro-355",
       "skuId": "runway-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -88,11 +93,11 @@
       "merchantSales": 18500,
       "merchantUrl": "https://wzyp.cn/item/qxd9vc",
       "title": "Runway Max 1个月（速刷成品号）",
-      "rawPriceCny": 373.12,
+      "rawPriceCny": 394.24,
       "paymentFeeRate": 0.03,
-      "landedPriceCny": 384.31,
-      "usdtPrice": 57.45,
-      "stock": 100,
+      "landedPriceCny": 406.07,
+      "usdtPrice": 60.7,
+      "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(10分钟)",
@@ -106,10 +111,12 @@
           "label": "独享",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-runway-pro-333",
+      "id": "live-cat-mengzeshop-liandong-runway-pro-332",
       "skuId": "runway-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -140,7 +147,9 @@
           "label": "独享",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-runway-pro-1000010-1",
@@ -174,196 +183,230 @@
           "label": "独享",
           "tone": "neutral"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-runway-pro-324",
+      "skuId": "runway-pro",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/60isy4",
+      "title": "RunwayML Max充值码，视频AI，对应95美元一个月的Max订阅",
+      "rawPriceCny": 638,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 657.14,
+      "usdtPrice": 98.23,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 234.2,
-  "quotesCount": 5,
-  "inStockCount": 5,
+  "quotesCount": 6,
+  "inStockCount": 6,
+  "outOfStockCount": 0,
+  "filteredBaitCount": 0,
   "minLandedCny": 226.6,
-  "medianLandedCny": 384.31,
-  "maxLandedCny": 507.96,
+  "minRawLandedCny": 226.6,
+  "medianLandedCny": 438.37,
+  "maxLandedCny": 657.14,
   "minSafeLandedCny": 293.76,
+  "lowestMerchantId": "mengzeshop-liandong",
+  "lowestMerchantName": "梦泽AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "Runway 9k6积分（质保2天，拿到手尽快使用！）",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 220.8,
+      "safeMinCny": 377.2,
+      "medianCny": 504.1
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 229.4,
-      "safeMinCny": 297,
-      "medianCny": 387.4
+      "minCny": 219.5,
+      "safeMinCny": 375.6,
+      "medianCny": 502.4
     },
     {
       "date": "2026-12-01",
-      "minCny": 225.7,
-      "safeMinCny": 293.6,
-      "medianCny": 383.9
+      "minCny": 219.8,
+      "safeMinCny": 375.9,
+      "medianCny": 502.8
     },
     {
       "date": "2026-12-02",
-      "minCny": 222.9,
-      "safeMinCny": 291.1,
-      "medianCny": 381.3
+      "minCny": 221.7,
+      "safeMinCny": 378.1,
+      "medianCny": 505.1
     },
     {
       "date": "2026-12-03",
-      "minCny": 221.6,
-      "safeMinCny": 289.9,
-      "medianCny": 380.1
+      "minCny": 224.8,
+      "safeMinCny": 381.8,
+      "medianCny": 509
     },
     {
       "date": "2026-12-04",
-      "minCny": 221.9,
-      "safeMinCny": 290.1,
-      "medianCny": 380.4
+      "minCny": 228.6,
+      "safeMinCny": 386.3,
+      "medianCny": 513.7
     },
     {
       "date": "2026-12-05",
-      "minCny": 223.8,
-      "safeMinCny": 291.8,
-      "medianCny": 382.1
+      "minCny": 232.5,
+      "safeMinCny": 390.9,
+      "medianCny": 518.5
     },
     {
       "date": "2026-12-06",
-      "minCny": 227,
-      "safeMinCny": 294.7,
-      "medianCny": 385
+      "minCny": 235.7,
+      "safeMinCny": 394.6,
+      "medianCny": 522.5
     },
     {
       "date": "2026-12-07",
-      "minCny": 230.9,
-      "safeMinCny": 298.2,
-      "medianCny": 388.6
+      "minCny": 237.7,
+      "safeMinCny": 397,
+      "medianCny": 525
     },
     {
       "date": "2026-12-08",
-      "minCny": 234.8,
-      "safeMinCny": 301.7,
-      "medianCny": 392.3
+      "minCny": 238.1,
+      "safeMinCny": 397.4,
+      "medianCny": 525.4
     },
     {
       "date": "2026-12-09",
-      "minCny": 238,
-      "safeMinCny": 304.6,
-      "medianCny": 395.3
+      "minCny": 236.8,
+      "safeMinCny": 395.8,
+      "medianCny": 523.8
     },
     {
       "date": "2026-12-10",
-      "minCny": 240,
-      "safeMinCny": 306.4,
-      "medianCny": 397.1
+      "minCny": 233.9,
+      "safeMinCny": 392.4,
+      "medianCny": 520.2
     },
     {
       "date": "2026-12-11",
-      "minCny": 240.4,
-      "safeMinCny": 306.7,
-      "medianCny": 397.5
+      "minCny": 229.9,
+      "safeMinCny": 387.6,
+      "medianCny": 515.2
     },
     {
       "date": "2026-12-12",
-      "minCny": 239.1,
-      "safeMinCny": 305.5,
-      "medianCny": 396.2
+      "minCny": 225.4,
+      "safeMinCny": 382.3,
+      "medianCny": 509.6
     },
     {
       "date": "2026-12-13",
-      "minCny": 236.2,
-      "safeMinCny": 302.9,
-      "medianCny": 393.5
+      "minCny": 221.2,
+      "safeMinCny": 377.2,
+      "medianCny": 504.3
     },
     {
       "date": "2026-12-14",
-      "minCny": 232.2,
-      "safeMinCny": 299.2,
-      "medianCny": 389.7
+      "minCny": 217.8,
+      "safeMinCny": 373.2,
+      "medianCny": 500.1
     },
     {
       "date": "2026-12-15",
-      "minCny": 227.6,
-      "safeMinCny": 295.1,
-      "medianCny": 385.5
+      "minCny": 215.9,
+      "safeMinCny": 370.9,
+      "medianCny": 497.7
     },
     {
       "date": "2026-12-16",
-      "minCny": 223.4,
-      "safeMinCny": 291.1,
-      "medianCny": 381.5
+      "minCny": 215.8,
+      "safeMinCny": 370.7,
+      "medianCny": 497.5
     },
     {
       "date": "2026-12-17",
-      "minCny": 220,
-      "safeMinCny": 288,
-      "medianCny": 378.3
+      "minCny": 217.3,
+      "safeMinCny": 372.5,
+      "medianCny": 499.4
     },
     {
       "date": "2026-12-18",
-      "minCny": 218,
-      "safeMinCny": 286.3,
-      "medianCny": 376.5
+      "minCny": 220.4,
+      "safeMinCny": 376.1,
+      "medianCny": 503.2
     },
     {
       "date": "2026-12-19",
-      "minCny": 217.9,
-      "safeMinCny": 286.1,
-      "medianCny": 376.3
+      "minCny": 224.4,
+      "safeMinCny": 380.8,
+      "medianCny": 508.1
     },
     {
       "date": "2026-12-20",
-      "minCny": 219.5,
-      "safeMinCny": 287.5,
-      "medianCny": 377.8
+      "minCny": 228.6,
+      "safeMinCny": 385.8,
+      "medianCny": 513.4
     },
     {
       "date": "2026-12-21",
-      "minCny": 222.6,
-      "safeMinCny": 290.3,
-      "medianCny": 380.7
+      "minCny": 232.4,
+      "safeMinCny": 390.2,
+      "medianCny": 518
     },
     {
       "date": "2026-12-22",
-      "minCny": 226.6,
-      "safeMinCny": 293.9,
-      "medianCny": 384.4
+      "minCny": 235,
+      "safeMinCny": 393.3,
+      "medianCny": 521.3
     },
     {
       "date": "2026-12-23",
-      "minCny": 230.9,
-      "safeMinCny": 297.8,
-      "medianCny": 388.4
+      "minCny": 236,
+      "safeMinCny": 394.4,
+      "medianCny": 522.5
     },
     {
       "date": "2026-12-24",
-      "minCny": 234.7,
-      "safeMinCny": 301.2,
-      "medianCny": 391.9
+      "minCny": 235.1,
+      "safeMinCny": 393.4,
+      "medianCny": 521.4
     },
     {
       "date": "2026-12-25",
-      "minCny": 237.3,
-      "safeMinCny": 303.6,
-      "medianCny": 394.3
+      "minCny": 232.6,
+      "safeMinCny": 390.3,
+      "medianCny": 518.2
     },
     {
       "date": "2026-12-26",
-      "minCny": 238.3,
-      "safeMinCny": 304.4,
-      "medianCny": 395.3
+      "minCny": 224.4,
+      "safeMinCny": 380.6,
+      "medianCny": 508
     },
     {
       "date": "2026-12-27",
-      "minCny": 237.4,
-      "safeMinCny": 303.6,
-      "medianCny": 394.5
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 234.9,
-      "safeMinCny": 301.3,
-      "medianCny": 392
+      "minCny": 226.6,
+      "safeMinCny": 384.31,
+      "medianCny": 438.37
     },
     {
       "date": "2026-12-29",
       "minCny": 226.6,
       "safeMinCny": 293.76,
-      "medianCny": 384.31
+      "medianCny": 438.37
     }
   ]
 }

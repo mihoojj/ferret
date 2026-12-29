@@ -3,12 +3,14 @@
 import { useEffect, useMemo, useState } from "react";
 import type {
   CatalogSummarySlice,
+  MerchantDirectorySlice,
   OfficialRegionOffer,
   RelayProvider,
   ResetPlatformKey,
   SkuItem,
   SubscriptionQuote,
 } from "@ferret/core";
+import { CatalogOverview, type PrimaryViewMode } from "./CatalogOverview";
 import { CommandSearch } from "./CommandSearch";
 import { CompactHero } from "./CompactHero";
 import { CompareDrawer, type PinnedCompareItem } from "./CompareDrawer";
@@ -35,10 +37,13 @@ const CHANNEL_SIDEBAR_TITLE: Record<
 interface WorkbenchProps {
   summary: CatalogSummarySlice;
   skus: SkuItem[];
+  merchants: MerchantDirectorySlice;
   relays: RelayProvider[];
   regions: OfficialRegionOffer[];
   initialChannel?: TopChannelKey;
   initialSkuId?: string;
+  initialViewMode?: PrimaryViewMode;
+  initialBrandFilter?: string;
 }
 
 function isBrandChannel(
@@ -85,10 +90,13 @@ function channelToPath(ch: TopChannelKey): string {
 export function Workbench({
   summary,
   skus,
+  merchants,
   relays,
   regions,
   initialChannel = "gpt",
   initialSkuId,
+  initialViewMode,
+  initialBrandFilter,
 }: WorkbenchProps) {
   const defaultSku =
     (initialSkuId ? skus.find((s) => s.id === initialSkuId) : undefined) ??
@@ -99,6 +107,12 @@ export function Workbench({
 
   const [theme, setTheme] = useState<"dark" | "light">("dark");
   const [channel, setChannel] = useState<TopChannelKey>(initialChannel);
+  const [viewMode, setViewMode] = useState<PrimaryViewMode>(
+    initialViewMode ?? (initialSkuId ? "detail" : "catalog"),
+  );
+  const [brandFilter, setBrandFilter] = useState<string>(
+    initialBrandFilter ?? (initialSkuId ? (isBrandChannel(initialChannel) ? initialChannel : "all") : "all"),
+  );
   const [activeSkuId, setActiveSkuId] = useState<string>(defaultSku.id);
   const [resetPlatform, setResetPlatform] = useState<ResetPlatformKey>("codex");
   const [currency, setCurrency] = useState<"CNY" | "USDT">("CNY");
@@ -135,6 +149,8 @@ export function Workbench({
         const ch = RADAR_SLUG_TO_CHANNEL[slug];
         if (ch && isBrandChannel(ch)) {
           setChannel(ch);
+          setBrandFilter(ch);
+          setViewMode("catalog");
           const first = skus.find((s) => s.categoryGroup === ch);
           if (first) setActiveSkuId(first.id);
         }
@@ -144,10 +160,14 @@ export function Workbench({
         if (found) {
           const ch = found.categoryGroup === "creative" ? "infra" : found.categoryGroup;
           setChannel(ch);
+          setBrandFilter(ch);
           setActiveSkuId(found.id);
+          setViewMode("detail");
         }
       } else {
         setChannel("gpt");
+        setBrandFilter("all");
+        setViewMode("catalog");
         if (skus[0]) setActiveSkuId(skus[0].id);
       }
     };
@@ -178,6 +198,8 @@ export function Workbench({
   const handleSelectChannel = (next: TopChannelKey) => {
     setChannel(next);
     if (isBrandChannel(next)) {
+      setBrandFilter(next);
+      if (viewMode === "merchants") setViewMode("catalog");
       const firstMatch = skus.find((s) => s.categoryGroup === next);
       if (firstMatch) setActiveSkuId(firstMatch.id);
     }
@@ -189,8 +211,24 @@ export function Workbench({
     if (target) {
       const ch = target.categoryGroup === "creative" ? "infra" : target.categoryGroup;
       setChannel(ch);
+      setBrandFilter(ch);
       setActiveSkuId(target.id);
+      setViewMode("detail");
       pushPath(`/price/${target.id}`);
+    }
+  };
+
+  const handleChangeBrandFilter = (next: string) => {
+    setBrandFilter(next);
+    if (next === "all") {
+      setChannel("gpt");
+      pushPath("/");
+    } else if (isBrandChannel(next as TopChannelKey)) {
+      const ch = next as "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra";
+      setChannel(ch);
+      const firstMatch = skus.find((s) => s.categoryGroup === ch);
+      if (firstMatch) setActiveSkuId(firstMatch.id);
+      pushPath(channelToPath(ch));
     }
   };
 
@@ -257,100 +295,124 @@ export function Workbench({
         onOpenResets={() => jumpToReset("codex")}
       />
 
-      {/* Exact v3 Full-Width Workspace (1560px) */}
+      {/* Exact v3 Full-Width Workspace (1560px) — Option 1: 3-View Radar (Catalog Default / Detail / Merchants) */}
       <main id="workbench" className="mx-auto w-full max-w-[1560px] flex-1 px-4 pt-5 pb-10 sm:px-6 lg:px-8">
         {isBrandChannel(channel) ? (
-          <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[232px_minmax(0,1fr)]">
-            {/* Left Sticky SKU Tree with SEO-crawlable <a> links + instant client switch */}
-            <aside
-              aria-label="当前品牌规格列表"
-              className="no-scrollbar rounded-xl border px-2.5 py-3 lg:sticky lg:top-[106px] lg:max-h-[calc(100vh-124px)] lg:overflow-y-auto"
-              style={{
-                backgroundColor: "var(--bg-surface-1)",
-                borderColor: "var(--border-subtle)",
+          <div className="flex flex-col gap-4">
+            <CatalogOverview
+              summary={summary}
+              skus={skus}
+              merchants={merchants}
+              viewMode={viewMode}
+              onChangeViewMode={(next) => {
+                setViewMode(next);
+                if (next === "catalog" && brandFilter === "all") pushPath("/");
               }}
-            >
-              <div
-                className="mb-2 flex items-center justify-between border-b px-2.5 pb-2 text-xs font-medium text-[var(--ink-muted)]"
-                style={{ borderColor: "var(--border-subtle)" }}
-              >
-                <span>
-                  {CHANNEL_SIDEBAR_TITLE[channel]} · {channelSkus.length}
-                </span>
-                <span>底价</span>
-              </div>
-
-              <div className="space-y-1.5">
-                {groupedChannelSkus.map(([subGroup, items]) => (
-                  <div key={subGroup}>
-                    <div className="px-2.5 pt-2 pb-1 text-[11px] font-semibold tracking-wider text-[var(--ink-muted)]">
-                      {subGroup}
-                    </div>
-                    <div className="flex flex-col gap-0.5">
-                      {items.map((item) => {
-                        const selected = item.id === activeSku.id;
-                        return (
-                          <a
-                            key={item.id}
-                            href={`/price/${item.id}`}
-                            onClick={(e) => {
-                              e.preventDefault();
-                              handleSelectSku(item.id);
-                            }}
-                            className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-[7px] border px-2.5 py-2 text-left text-[13.5px] transition-colors"
-                            style={
-                              selected
-                                ? {
-                                    backgroundColor: "var(--bg-surface-2)",
-                                    borderColor: "var(--border-subtle)",
-                                    color: "var(--ink-primary)",
-                                    fontWeight: 500,
-                                  }
-                                : {
-                                    backgroundColor: "transparent",
-                                    borderColor: "transparent",
-                                    color: "var(--ink-secondary)",
-                                  }
-                            }
-                          >
-                            {selected ? (
-                              <span
-                                className="absolute top-1.5 bottom-1.5 left-0 w-[2px] rounded-r"
-                                style={{ backgroundColor: "var(--brand-primary)" }}
-                              />
-                            ) : null}
-                            <span className="truncate">{item.shortName}</span>
-                            <span
-                              className="font-mono-num shrink-0 text-xs"
-                              style={{
-                                color: selected ? "var(--brand-glow)" : "var(--ink-muted)",
-                              }}
-                            >
-                              ¥{item.minLandedCny.toFixed(1)}
-                            </span>
-                          </a>
-                        );
-                      })}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </aside>
-
-            {/* Right Quote Pane + Bottom Decision Deck */}
-            <QuoteTable
-              sku={activeSku}
-              allSkus={skus}
-              regions={regions}
-              fxUsdCny={summary.fxUsdCny}
-              currency={currency}
-              onChangeCurrency={setCurrency}
-              compareIds={compareIds}
-              onToggleCompare={handleToggleCompare}
+              brandFilter={brandFilter}
+              onChangeBrandFilter={handleChangeBrandFilter}
               onSelectSku={jumpToSku}
-              onJumpReset={jumpToReset}
-              onOpenRelays={() => handleSelectChannel("relays")}
+              activeSkuName={activeSku.shortName}
+              activeSkuQuotesCount={activeSku.quotesCount}
             />
+
+            {viewMode === "detail" ? (
+              <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[232px_minmax(0,1fr)]">
+                {/* Left Sticky SKU Tree with SEO-crawlable <a> links + instant client switch */}
+                <aside
+                  aria-label="当前品牌规格列表"
+                  className="no-scrollbar rounded-xl border px-2.5 py-3 lg:sticky lg:top-[106px] lg:max-h-[calc(100vh-124px)] lg:overflow-y-auto"
+                  style={{
+                    backgroundColor: "var(--bg-surface-1)",
+                    borderColor: "var(--border-subtle)",
+                  }}
+                >
+                  <div
+                    className="mb-2 flex items-center justify-between border-b px-2.5 pb-2 text-xs font-medium text-[var(--ink-muted)]"
+                    style={{ borderColor: "var(--border-subtle)" }}
+                  >
+                    <span>
+                      {CHANNEL_SIDEBAR_TITLE[channel]} · {channelSkus.length}
+                    </span>
+                    <span>底价</span>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    {groupedChannelSkus.map(([subGroup, items]) => (
+                      <div key={subGroup}>
+                        <div className="px-2.5 pt-2 pb-1 text-[11px] font-semibold tracking-wider text-[var(--ink-muted)]">
+                          {subGroup}
+                        </div>
+                        <div className="flex flex-col gap-0.5">
+                          {items.map((item) => {
+                            const selected = item.id === activeSku.id;
+                            return (
+                              <a
+                                key={item.id}
+                                href={`/price/${item.id}`}
+                                onClick={(e) => {
+                                  e.preventDefault();
+                                  handleSelectSku(item.id);
+                                }}
+                                className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-[7px] border px-2.5 py-2 text-left text-[13.5px] transition-colors"
+                                style={
+                                  selected
+                                    ? {
+                                        backgroundColor: "var(--bg-surface-2)",
+                                        borderColor: "var(--border-subtle)",
+                                        color: "var(--ink-primary)",
+                                        fontWeight: 500,
+                                      }
+                                    : {
+                                        backgroundColor: "transparent",
+                                        borderColor: "transparent",
+                                        color: "var(--ink-secondary)",
+                                      }
+                                }
+                              >
+                                {selected ? (
+                                  <span
+                                    className="absolute top-1.5 bottom-1.5 left-0 w-[2px] rounded-r"
+                                    style={{ backgroundColor: "var(--brand-primary)" }}
+                                  />
+                                ) : null}
+                                <span className="truncate">{item.shortName}</span>
+                                <span
+                                  className="font-mono-num shrink-0 text-xs"
+                                  style={{
+                                    color: selected ? "var(--brand-glow)" : "var(--ink-muted)",
+                                  }}
+                                >
+                                  {item.minLandedCny > 0 ? `¥${item.minLandedCny.toFixed(1)}` : "—"}
+                                </span>
+                              </a>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </aside>
+
+                {/* Right Quote Pane + Bottom Decision Deck */}
+                <QuoteTable
+                  sku={activeSku}
+                  allSkus={skus}
+                  regions={regions}
+                  fxUsdCny={summary.fxUsdCny}
+                  currency={currency}
+                  onChangeCurrency={setCurrency}
+                  compareIds={compareIds}
+                  onToggleCompare={handleToggleCompare}
+                  onSelectSku={jumpToSku}
+                  onJumpReset={jumpToReset}
+                  onOpenRelays={() => handleSelectChannel("relays")}
+                  onBackToCatalog={() => {
+                    setViewMode("catalog");
+                    if (brandFilter === "all") pushPath("/");
+                  }}
+                />
+              </div>
+            ) : null}
           </div>
         ) : null}
 

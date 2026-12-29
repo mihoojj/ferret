@@ -1,0 +1,810 @@
+{
+  "id": "grok-cdk",
+  "brand": "grok",
+  "brandName": "xAI",
+  "categoryGroup": "grok",
+  "subGroup": "GROK",
+  "form": "cdk",
+  "name": "SuperGrok 自助充值卡密 CDK",
+  "shortName": "Grok 卡密 CDK",
+  "subtitle": "免交 X / Grok 账密自助激活 SuperGrok 订阅",
+  "officialUsd": 30,
+  "lowRegionNote": "自助卡密直充",
+  "resetPlatformRef": "grok",
+  "billingCycle": "月付",
+  "quotes": [
+    {
+      "id": "live-acg-dadaiguai-grok-cdk-5446",
+      "skuId": "grok-cdk",
+      "merchantId": "dadaiguai",
+      "merchantName": "大大怪资源商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://lookll.com/item/5446",
+      "title": "GPT Go 充值月卡卡密(IOS印区质保)",
+      "rawPriceCny": 42,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 42.84,
+      "usdtPrice": 6.4,
+      "stock": 90,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-xykj888-grok-cdk-5446",
+      "skuId": "grok-cdk",
+      "merchantId": "xykj888",
+      "merchantName": "888 数字资源铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 11200,
+      "merchantUrl": "https://888.xykj888.org/item/5446",
+      "title": "GPT Go 充值月卡卡密(IOS印区质保)",
+      "rawPriceCny": 44,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 44.88,
+      "usdtPrice": 6.71,
+      "stock": 90,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-arcadia-xykj888-grok-cdk-18631",
+      "skuId": "grok-cdk",
+      "merchantId": "arcadia-xykj888",
+      "merchantName": "Arcadia 数字站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://arcadia.xykj888.org/item/18631",
+      "title": "GPT Go 充值月卡卡密(卡付)",
+      "rawPriceCny": 44.4,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 45.29,
+      "usdtPrice": 6.77,
+      "stock": 337,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-arcadia-xykj888-grok-cdk-5446",
+      "skuId": "grok-cdk",
+      "merchantId": "arcadia-xykj888",
+      "merchantName": "Arcadia 数字站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://arcadia.xykj888.org/item/5446",
+      "title": "GPT Go 充值月卡卡密(IOS印区质保)",
+      "rawPriceCny": 48,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 48.96,
+      "usdtPrice": 7.32,
+      "stock": 90,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-dadaiguai-grok-cdk-5445",
+      "skuId": "grok-cdk",
+      "merchantId": "dadaiguai",
+      "merchantName": "大大怪资源商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://lookll.com/item/5445",
+      "title": "ChatGPT Plus 菲区代充卡密",
+      "rawPriceCny": 124.95,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 127.45,
+      "usdtPrice": 19.05,
+      "stock": 243,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-xykj888-grok-cdk-5445",
+      "skuId": "grok-cdk",
+      "merchantId": "xykj888",
+      "merchantName": "888 数字资源铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 11200,
+      "merchantUrl": "https://888.xykj888.org/item/5445",
+      "title": "ChatGPT Plus 菲区代充卡密",
+      "rawPriceCny": 130.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 133.52,
+      "usdtPrice": 19.96,
+      "stock": 243,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-arcadia-xykj888-grok-cdk-5445",
+      "skuId": "grok-cdk",
+      "merchantId": "arcadia-xykj888",
+      "merchantName": "Arcadia 数字站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://arcadia.xykj888.org/item/5445",
+      "title": "ChatGPT Plus 菲区代充卡密",
+      "rawPriceCny": 142.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 145.66,
+      "usdtPrice": 21.77,
+      "stock": 243,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-dadaiguai-grok-cdk-5452",
+      "skuId": "grok-cdk",
+      "merchantId": "dadaiguai",
+      "merchantName": "大大怪资源商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://lookll.com/item/5452",
+      "title": "GPT PLUS 充值卡密(IOS美区质保)",
+      "rawPriceCny": 142.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 145.66,
+      "usdtPrice": 21.77,
+      "stock": 121,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-xykj888-grok-cdk-5452",
+      "skuId": "grok-cdk",
+      "merchantId": "xykj888",
+      "merchantName": "888 数字资源铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 11200,
+      "merchantUrl": "https://888.xykj888.org/item/5452",
+      "title": "GPT PLUS 充值卡密(IOS美区质保)",
+      "rawPriceCny": 149.6,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 152.59,
+      "usdtPrice": 22.81,
+      "stock": 121,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-arcadia-xykj888-grok-cdk-5452",
+      "skuId": "grok-cdk",
+      "merchantId": "arcadia-xykj888",
+      "merchantName": "Arcadia 数字站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://arcadia.xykj888.org/item/5452",
+      "title": "GPT PLUS 充值卡密(IOS美区质保)",
+      "rawPriceCny": 163.2,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 166.46,
+      "usdtPrice": 24.88,
+      "stock": 121,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-grok-cdk-4891-4891",
+      "skuId": "grok-cdk",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/grok-premium-standard-us-cdk-1-month",
+      "title": "Grok Premium 标准月付 CDK 充值｜美区·1个月｜30天订阅质保 [1 month / 1个月 / 1個月]",
+      "rawPriceCny": 210.53,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 214.74,
+      "usdtPrice": 32.1,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-grok-cdk-217",
+      "skuId": "grok-cdk",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G81511467",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 224,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 230.27,
+      "usdtPrice": 34.42,
+      "stock": 136,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-id99cc-grok-cdk-34232",
+      "skuId": "grok-cdk",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/34232",
+      "title": "Grok Super直充卡密-旧版订阅（3个月，非新版3合1）",
+      "rawPriceCny": 299.2,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 305.18,
+      "usdtPrice": 45.62,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-dadaiguai-grok-cdk-18631",
+      "skuId": "grok-cdk",
+      "merchantId": "dadaiguai",
+      "merchantName": "大大怪资源商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://lookll.com/item/18631",
+      "title": "GPT Go 充值月卡卡密(卡付)",
+      "rawPriceCny": 38.85,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 39.63,
+      "usdtPrice": 5.92,
+      "stock": 337,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-xykj888-grok-cdk-18631",
+      "skuId": "grok-cdk",
+      "merchantId": "xykj888",
+      "merchantName": "888 数字资源铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 11200,
+      "merchantUrl": "https://888.xykj888.org/item/18631",
+      "title": "GPT Go 充值月卡卡密(卡付)",
+      "rawPriceCny": 40.7,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 41.51,
+      "usdtPrice": 6.2,
+      "stock": 337,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
+    }
+  ],
+  "officialCny": 200.7,
+  "quotesCount": 15,
+  "inStockCount": 13,
+  "outOfStockCount": 0,
+  "filteredBaitCount": 2,
+  "minLandedCny": 42.84,
+  "minRawLandedCny": 39.63,
+  "medianLandedCny": 145.66,
+  "maxLandedCny": 305.18,
+  "minSafeLandedCny": 127.45,
+  "lowestMerchantId": "dadaiguai",
+  "lowestMerchantName": "大大怪资源商城",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "GPT Go 充值月卡卡密(IOS印区质保)",
+  "priceHistory30d": [
+    {
+      "date": "2026-11-30",
+      "minCny": 42.7,
+      "safeMinCny": 127.5,
+      "medianCny": 145.6
+    },
+    {
+      "date": "2026-12-01",
+      "minCny": 42.8,
+      "safeMinCny": 127.7,
+      "medianCny": 145.8
+    },
+    {
+      "date": "2026-12-02",
+      "minCny": 43.1,
+      "safeMinCny": 128.2,
+      "medianCny": 146.2
+    },
+    {
+      "date": "2026-12-03",
+      "minCny": 43.4,
+      "safeMinCny": 129,
+      "medianCny": 146.9
+    },
+    {
+      "date": "2026-12-04",
+      "minCny": 43.8,
+      "safeMinCny": 129.8,
+      "medianCny": 147.7
+    },
+    {
+      "date": "2026-12-05",
+      "minCny": 44.2,
+      "safeMinCny": 130.6,
+      "medianCny": 148.4
+    },
+    {
+      "date": "2026-12-06",
+      "minCny": 44.5,
+      "safeMinCny": 131.1,
+      "medianCny": 148.9
+    },
+    {
+      "date": "2026-12-07",
+      "minCny": 44.6,
+      "safeMinCny": 131.4,
+      "medianCny": 149.1
+    },
+    {
+      "date": "2026-12-08",
+      "minCny": 44.5,
+      "safeMinCny": 131.2,
+      "medianCny": 149
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 44.3,
+      "safeMinCny": 130.7,
+      "medianCny": 148.5
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 44,
+      "safeMinCny": 130,
+      "medianCny": 147.9
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 43.5,
+      "safeMinCny": 129.1,
+      "medianCny": 147.1
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 43.1,
+      "safeMinCny": 128.2,
+      "medianCny": 146.3
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 42.8,
+      "safeMinCny": 127.5,
+      "medianCny": 145.7
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 42.6,
+      "safeMinCny": 127,
+      "medianCny": 145.2
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 42.5,
+      "safeMinCny": 126.9,
+      "medianCny": 145.1
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 42.6,
+      "safeMinCny": 127.1,
+      "medianCny": 145.3
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 42.8,
+      "safeMinCny": 127.5,
+      "medianCny": 145.7
+    },
+    {
+      "date": "2026-12-18",
+      "minCny": 43.1,
+      "safeMinCny": 128.1,
+      "medianCny": 146.2
+    },
+    {
+      "date": "2026-12-19",
+      "minCny": 43.4,
+      "safeMinCny": 128.7,
+      "medianCny": 146.7
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 43.6,
+      "safeMinCny": 129.2,
+      "medianCny": 147.2
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 43.8,
+      "safeMinCny": 129.5,
+      "medianCny": 147.5
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 43.8,
+      "safeMinCny": 129.5,
+      "medianCny": 147.5
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 43.7,
+      "safeMinCny": 129.3,
+      "medianCny": 147.3
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 43.4,
+      "safeMinCny": 128.8,
+      "medianCny": 146.8
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 43.1,
+      "safeMinCny": 128.1,
+      "medianCny": 146.2
+    },
+    {
+      "date": "2026-12-26",
+      "minCny": 42.8,
+      "safeMinCny": 127.4,
+      "medianCny": 145.6
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 42.5,
+      "safeMinCny": 126.8,
+      "medianCny": 145.1
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 42.3,
+      "safeMinCny": 126.3,
+      "medianCny": 144.7
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 42.84,
+      "safeMinCny": 127.45,
+      "medianCny": 145.66
+    }
+  ]
+}

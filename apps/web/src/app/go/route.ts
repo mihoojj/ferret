@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { loadAllSkuSlices, loadRelaysSlice } from "@/lib/slices";
+import { loadAllSkuSlices, loadMerchantsSlice, loadRelaysSlice } from "@/lib/slices";
 import { upstashPipeline } from "@/lib/upstash";
 
 export const runtime = "nodejs";
@@ -35,7 +35,11 @@ async function getAllowedHostnames(): Promise<Set<string>> {
 
   for (const url of Object.values(PARTNER_DEFAULTS)) addUrl(url);
 
-  const [allSkus, relays] = await Promise.all([loadAllSkuSlices(), loadRelaysSlice()]);
+  const [allSkus, relays, merchants] = await Promise.all([
+    loadAllSkuSlices(),
+    loadRelaysSlice(),
+    loadMerchantsSlice(),
+  ]);
   for (const sku of allSkus) {
     for (const q of sku.quotes) {
       addUrl(q.merchantUrl);
@@ -43,6 +47,9 @@ async function getAllowedHostnames(): Promise<Set<string>> {
   }
   for (const r of relays.items) {
     addUrl(r.siteUrl);
+  }
+  for (const m of merchants.items) {
+    addUrl(m.siteUrl);
   }
 
   // Also allow hosts explicitly configured in private FERRET_AFFILIATE_MAP

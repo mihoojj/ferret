@@ -4,6 +4,7 @@ import { Workbench } from "@/components/Workbench";
 import type { TopChannelKey } from "@/components/SiteHeader";
 import {
   loadAllSkuSlices,
+  loadMerchantsSlice,
   loadRegionsSlice,
   loadRelaysSlice,
   loadSummarySlice,
@@ -64,9 +65,10 @@ export default async function RadarBrandPage(context: {
   const meta = RADAR_META[brand];
   if (!meta) notFound();
 
-  const [summary, skus, relaysSlice, regionsSlice] = await Promise.all([
+  const [summary, skus, merchants, relaysSlice, regionsSlice] = await Promise.all([
     loadSummarySlice(),
     loadAllSkuSlices(),
+    loadMerchantsSlice(),
     loadRelaysSlice(),
     loadRegionsSlice(),
   ]);
@@ -75,9 +77,12 @@ export default async function RadarBrandPage(context: {
     <Workbench
       summary={summary}
       skus={skus}
+      merchants={merchants}
       relays={relaysSlice.items}
       regions={regionsSlice.items}
       initialChannel={meta.channel}
+      initialViewMode="catalog"
+      initialBrandFilter={meta.channel}
     />
   );
 }

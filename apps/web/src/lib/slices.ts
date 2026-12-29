@@ -4,11 +4,13 @@ import {
   OFFICIAL_REGIONS,
   RELAY_PROVIDERS,
   SKUS,
+  buildMerchantDirectorySlice,
   buildSummarySlice,
   getSkuById,
 } from "@ferret/core";
 import type {
   CatalogSummarySlice,
+  MerchantDirectorySlice,
   OfficialRegionOffer,
   RelayProvider,
   SkuItem,
@@ -29,6 +31,11 @@ async function readSliceJson<T>(filename: string): Promise<T | null> {
 export async function loadSummarySlice(): Promise<CatalogSummarySlice> {
   const fromDisk = await readSliceJson<CatalogSummarySlice>("summary.json");
   return fromDisk ?? buildSummarySlice();
+}
+
+export async function loadMerchantsSlice(): Promise<MerchantDirectorySlice> {
+  const fromDisk = await readSliceJson<MerchantDirectorySlice>("merchants.json");
+  return fromDisk ?? buildMerchantDirectorySlice();
 }
 
 export async function loadRelaysSlice(): Promise<{ generatedAt: string; items: RelayProvider[] }> {

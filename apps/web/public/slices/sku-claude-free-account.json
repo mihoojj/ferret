@@ -4,6 +4,7 @@
   "brandName": "Anthropic",
   "categoryGroup": "claude",
   "subGroup": "配套与额度",
+  "form": "account",
   "name": "Claude 免费注册成品号",
   "shortName": "Claude 免费号",
   "subtitle": "已过海外手机验证的纯净 Claude 普通账号，可直接用于自充升级 Pro/Max",
@@ -13,7 +14,7 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-claude-free-account-143",
+      "id": "live-cat-mengzeshop-liandong-claude-free-account-144",
       "skuId": "claude-free-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -25,7 +26,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 2.58,
       "usdtPrice": 0.39,
-      "stock": 109,
+      "stock": 108,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
@@ -39,10 +40,12 @@
           "label": "异常低价预警",
           "tone": "risk"
         }
-      ]
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-free-account-144",
+      "id": "live-cat-mengzeshop-liandong-claude-free-account-145",
       "skuId": "claude-free-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -54,7 +57,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 4.64,
       "usdtPrice": 0.69,
-      "stock": 10,
+      "stock": 50,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
@@ -62,10 +65,12 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-free-account-145",
+      "id": "live-cat-mengzeshop-liandong-claude-free-account-146",
       "skuId": "claude-free-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -77,7 +82,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 5.15,
       "usdtPrice": 0.77,
-      "stock": 30,
+      "stock": 26,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
@@ -85,27 +90,144 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": []
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-claude-free-account-128",
+      "skuId": "claude-free-account",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/gghzp8",
+      "title": "claude 波兰邮箱onet.pl混合域名普号",
+      "rawPriceCny": 5.6,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 5.77,
+      "usdtPrice": 0.86,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-claude-free-account-100-100",
+      "skuId": "claude-free-account",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-exp-106",
+      "title": "Claude Free 美国家宽纯净普号（已删辅邮可直绑·仅保首登·封号不保）",
+      "rawPriceCny": 9.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10,
+      "usdtPrice": 1.49,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": true,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "first_login_only",
+          "label": "仅保首登",
+          "tone": "warn"
+        },
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-opengate-shop-claude-free-account-325-325",
+      "skuId": "claude-free-account",
+      "merchantId": "opengate-shop",
+      "merchantName": "OpenGate 数字卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://shop.opengate.stream/products/og-w2-claude-gmx-free",
+      "title": "Claude Free 欧洲 GMX.es 小众邮箱普号（带SK·仅保首登·封号不保）",
+      "rawPriceCny": 14.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 15.1,
+      "usdtPrice": 2.26,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": true,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "first_login_only",
+          "label": "仅保首登",
+          "tone": "warn"
+        },
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 13.4,
-  "quotesCount": 3,
-  "inStockCount": 3,
+  "quotesCount": 6,
+  "inStockCount": 4,
+  "outOfStockCount": 2,
+  "filteredBaitCount": 0,
   "minLandedCny": 2.58,
-  "medianLandedCny": 4.64,
-  "maxLandedCny": 5.15,
+  "minRawLandedCny": 2.58,
+  "medianLandedCny": 5.77,
+  "maxLandedCny": 15.1,
   "minSafeLandedCny": 4.64,
+  "lowestMerchantId": "mengzeshop-liandong",
+  "lowestMerchantName": "梦泽AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "claude 微软邮箱普号",
   "priceHistory30d": [
     {
-      "date": "2026-11-30",
-      "minCny": 2.6,
+      "date": "2026-11-29",
+      "minCny": 2.7,
       "safeMinCny": 4.7,
       "medianCny": 4.7
     },
     {
+      "date": "2026-11-30",
+      "minCny": 2.7,
+      "safeMinCny": 4.8,
+      "medianCny": 4.7
+    },
+    {
       "date": "2026-12-01",
-      "minCny": 2.6,
-      "safeMinCny": 4.7,
+      "minCny": 2.7,
+      "safeMinCny": 4.8,
       "medianCny": 4.7
     },
     {
@@ -118,43 +240,43 @@
       "date": "2026-12-03",
       "minCny": 2.7,
       "safeMinCny": 4.8,
-      "medianCny": 4.8
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-04",
       "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.8
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-05",
       "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.8
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-06",
-      "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.8
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-07",
-      "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-08",
-      "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-09",
       "minCny": 2.6,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-10",
@@ -170,37 +292,37 @@
     },
     {
       "date": "2026-12-12",
-      "minCny": 2.5,
+      "minCny": 2.6,
       "safeMinCny": 4.6,
       "medianCny": 4.6
     },
     {
       "date": "2026-12-13",
-      "minCny": 2.5,
+      "minCny": 2.6,
       "safeMinCny": 4.6,
       "medianCny": 4.6
     },
     {
       "date": "2026-12-14",
-      "minCny": 2.5,
-      "safeMinCny": 4.6,
+      "minCny": 2.6,
+      "safeMinCny": 4.7,
       "medianCny": 4.6
     },
     {
       "date": "2026-12-15",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.7,
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-16",
-      "minCny": 2.6,
+      "minCny": 2.7,
       "safeMinCny": 4.7,
       "medianCny": 4.7
     },
     {
       "date": "2026-12-17",
-      "minCny": 2.6,
+      "minCny": 2.7,
       "safeMinCny": 4.7,
       "medianCny": 4.7
     },
@@ -213,68 +335,62 @@
     {
       "date": "2026-12-19",
       "minCny": 2.7,
-      "safeMinCny": 4.8,
+      "safeMinCny": 4.7,
       "medianCny": 4.7
     },
     {
       "date": "2026-12-20",
-      "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-21",
-      "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-22",
       "minCny": 2.6,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-23",
       "minCny": 2.6,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "safeMinCny": 4.5,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-24",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.5,
+      "safeMinCny": 4.5,
+      "medianCny": 4.5
     },
     {
       "date": "2026-12-25",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.5,
+      "safeMinCny": 4.5,
+      "medianCny": 4.5
     },
     {
       "date": "2026-12-26",
-      "minCny": 2.5,
+      "minCny": 2.6,
       "safeMinCny": 4.6,
       "medianCny": 4.6
     },
     {
       "date": "2026-12-27",
-      "minCny": 2.5,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 2.5,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.58,
+      "safeMinCny": 4.64,
+      "medianCny": 4.64
     },
     {
       "date": "2026-12-29",
       "minCny": 2.58,
       "safeMinCny": 4.64,
-      "medianCny": 4.64
+      "medianCny": 5.77
     }
   ]
 }

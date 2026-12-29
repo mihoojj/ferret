@@ -4,6 +4,7 @@
   "brandName": "Google Veo",
   "categoryGroup": "gemini",
   "subGroup": "ULTRA & VEO",
+  "form": "cdk",
   "name": "Google Veo3 视频积分成品号",
   "shortName": "Google Veo3 积分",
   "subtitle": "自带 45K+ Flow / Veo3 视频生成积分的独享号，AI 视频创作者高频刚需",
@@ -12,30 +13,122 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "q-ref-veo3",
-      "merchantId": "m-ferret-ref",
-      "merchantName": "社区参考价",
-      "merchantPlatform": "待认领",
-      "merchantSales": 0,
-      "merchantUrl": "https://github.com/mihoojj/ferret/issues/new?template=merchant-onboarding.yml",
-      "title": "Google Veo3 45K 视频积分独享号 · 自动秒发",
-      "rawPriceCny": 68,
-      "paymentFeeRate": 0,
-      "stock": 10,
-      "verifiedMinutesAgo": 30,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
+      "id": "live-dj-maihao-ai-google-veo3-43378-47621",
       "skuId": "google-veo3",
-      "landedPriceCny": 68,
-      "usdtPrice": 10.16,
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/veo-3-ultra-45k-credits-p43378",
+      "title": "Veo 3 Ultra — 45K 积分",
+      "rawPriceCny": 25.25,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 25.76,
+      "usdtPrice": 3.85,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-google-veo3-43376-47619",
+      "skuId": "google-veo3",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/veo-3-ultra-30-days-unlimited-credit-p43376",
+      "title": "Veo 3 Ultra 30 天 — 无限额度",
+      "rawPriceCny": 45.92,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 46.84,
+      "usdtPrice": 7,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-google-veo3-42721-46935",
+      "skuId": "google-veo3",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/veo3-ultra-0-credits-slot-1-month-p42721",
+      "title": "VEO3 Ultra 0 积分名额 1 个月",
+      "rawPriceCny": 146.52,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 149.45,
+      "usdtPrice": 22.34,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-google-veo3-41991-46056",
+      "skuId": "google-veo3",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/tunvnmmo-125",
+      "title": "Veo 3 成品号｜4.5万积分｜1个月｜限1台设备｜25天质保",
+      "rawPriceCny": 23.32,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 23.79,
+      "usdtPrice": 3.56,
+      "stock": 15,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
       "tags": [
         {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_25d",
+          "label": "质保25天",
+          "tone": "safe"
         },
         {
           "code": "exclusive",
@@ -43,196 +136,205 @@
           "tone": "neutral"
         }
       ],
-      "dataOrigin": "demo"
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 1,
-  "inStockCount": 1,
-  "minLandedCny": 68,
-  "medianLandedCny": 68,
-  "maxLandedCny": 68,
-  "minSafeLandedCny": 68,
+  "quotesCount": 4,
+  "inStockCount": 0,
+  "outOfStockCount": 3,
+  "filteredBaitCount": 1,
+  "minLandedCny": 25.76,
+  "minRawLandedCny": 23.79,
+  "medianLandedCny": 46.84,
+  "maxLandedCny": 149.45,
+  "minSafeLandedCny": 46.84,
+  "lowestMerchantId": "maihao-ai",
+  "lowestMerchantName": "Maihao AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "Veo 3 Ultra — 45K 积分",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 60.5,
+      "safeMinCny": 60.2,
+      "medianCny": 60
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 68.8,
-      "safeMinCny": 68.7,
-      "medianCny": 68.5
+      "minCny": 60.8,
+      "safeMinCny": 60.4,
+      "medianCny": 60.1
     },
     {
       "date": "2026-12-01",
-      "minCny": 69.1,
-      "safeMinCny": 68.9,
-      "medianCny": 68.7
+      "minCny": 61.1,
+      "safeMinCny": 60.6,
+      "medianCny": 60.3
     },
     {
       "date": "2026-12-02",
-      "minCny": 69.5,
-      "safeMinCny": 69.2,
-      "medianCny": 68.9
+      "minCny": 61.2,
+      "safeMinCny": 60.7,
+      "medianCny": 60.3
     },
     {
       "date": "2026-12-03",
-      "minCny": 69.8,
-      "safeMinCny": 69.4,
-      "medianCny": 69.1
+      "minCny": 61.1,
+      "safeMinCny": 60.7,
+      "medianCny": 60.3
     },
     {
       "date": "2026-12-04",
-      "minCny": 70.1,
-      "safeMinCny": 69.6,
-      "medianCny": 69.2
+      "minCny": 61,
+      "safeMinCny": 60.5,
+      "medianCny": 60.2
     },
     {
       "date": "2026-12-05",
-      "minCny": 70.3,
-      "safeMinCny": 69.7,
-      "medianCny": 69.3
+      "minCny": 60.6,
+      "safeMinCny": 60.3,
+      "medianCny": 60
     },
     {
       "date": "2026-12-06",
-      "minCny": 70.2,
-      "safeMinCny": 69.7,
-      "medianCny": 69.3
+      "minCny": 60.2,
+      "safeMinCny": 60,
+      "medianCny": 59.8
     },
     {
       "date": "2026-12-07",
-      "minCny": 70,
-      "safeMinCny": 69.5,
-      "medianCny": 69.2
+      "minCny": 59.8,
+      "safeMinCny": 59.7,
+      "medianCny": 59.6
     },
     {
       "date": "2026-12-08",
-      "minCny": 69.6,
-      "safeMinCny": 69.3,
-      "medianCny": 69
+      "minCny": 59.4,
+      "safeMinCny": 59.4,
+      "medianCny": 59.4
     },
     {
       "date": "2026-12-09",
-      "minCny": 69.2,
-      "safeMinCny": 68.9,
-      "medianCny": 68.7
+      "minCny": 59.2,
+      "safeMinCny": 59.3,
+      "medianCny": 59.2
     },
     {
       "date": "2026-12-10",
-      "minCny": 68.7,
-      "safeMinCny": 68.6,
-      "medianCny": 68.4
+      "minCny": 59.1,
+      "safeMinCny": 59.2,
+      "medianCny": 59.2
     },
     {
       "date": "2026-12-11",
-      "minCny": 68.3,
-      "safeMinCny": 68.3,
-      "medianCny": 68.2
+      "minCny": 59.2,
+      "safeMinCny": 59.3,
+      "medianCny": 59.3
     },
     {
       "date": "2026-12-12",
-      "minCny": 68,
-      "safeMinCny": 68.1,
-      "medianCny": 68
+      "minCny": 59.5,
+      "safeMinCny": 59.5,
+      "medianCny": 59.4
     },
     {
       "date": "2026-12-13",
-      "minCny": 67.9,
-      "safeMinCny": 68,
-      "medianCny": 68
+      "minCny": 59.8,
+      "safeMinCny": 59.7,
+      "medianCny": 59.6
     },
     {
       "date": "2026-12-14",
-      "minCny": 68,
-      "safeMinCny": 68.1,
-      "medianCny": 68.1
+      "minCny": 60.2,
+      "safeMinCny": 60,
+      "medianCny": 59.8
     },
     {
       "date": "2026-12-15",
-      "minCny": 68.3,
-      "safeMinCny": 68.3,
-      "medianCny": 68.2
+      "minCny": 60.5,
+      "safeMinCny": 60.2,
+      "medianCny": 59.9
     },
     {
       "date": "2026-12-16",
-      "minCny": 68.7,
-      "safeMinCny": 68.6,
-      "medianCny": 68.4
+      "minCny": 60.7,
+      "safeMinCny": 60.3,
+      "medianCny": 60
     },
     {
       "date": "2026-12-17",
-      "minCny": 69.2,
-      "safeMinCny": 68.9,
-      "medianCny": 68.7
+      "minCny": 60.6,
+      "safeMinCny": 60.2,
+      "medianCny": 60
     },
     {
       "date": "2026-12-18",
-      "minCny": 69.5,
-      "safeMinCny": 69.1,
-      "medianCny": 68.9
+      "minCny": 60.4,
+      "safeMinCny": 60.1,
+      "medianCny": 59.9
     },
     {
       "date": "2026-12-19",
-      "minCny": 69.7,
-      "safeMinCny": 69.2,
-      "medianCny": 68.9
+      "minCny": 60,
+      "safeMinCny": 59.8,
+      "medianCny": 59.7
     },
     {
       "date": "2026-12-20",
-      "minCny": 69.6,
-      "safeMinCny": 69.2,
-      "medianCny": 68.9
+      "minCny": 59.6,
+      "safeMinCny": 59.5,
+      "medianCny": 59.4
     },
     {
       "date": "2026-12-21",
-      "minCny": 69.4,
-      "safeMinCny": 69,
-      "medianCny": 68.8
+      "minCny": 59,
+      "safeMinCny": 59.1,
+      "medianCny": 59.1
     },
     {
       "date": "2026-12-22",
-      "minCny": 69,
-      "safeMinCny": 68.7,
-      "medianCny": 68.6
+      "minCny": 58.6,
+      "safeMinCny": 58.8,
+      "medianCny": 58.9
     },
     {
       "date": "2026-12-23",
-      "minCny": 68.4,
-      "safeMinCny": 68.3,
-      "medianCny": 68.2
+      "minCny": 58.2,
+      "safeMinCny": 58.5,
+      "medianCny": 58.7
     },
     {
       "date": "2026-12-24",
-      "minCny": 67.8,
-      "safeMinCny": 67.9,
-      "medianCny": 67.9
+      "minCny": 58.1,
+      "safeMinCny": 58.4,
+      "medianCny": 58.6
     },
     {
       "date": "2026-12-25",
-      "minCny": 67.3,
-      "safeMinCny": 67.5,
-      "medianCny": 67.6
+      "minCny": 58.2,
+      "safeMinCny": 58.5,
+      "medianCny": 58.7
     },
     {
       "date": "2026-12-26",
-      "minCny": 66.9,
-      "safeMinCny": 67.2,
-      "medianCny": 67.4
-    },
-    {
-      "date": "2026-12-27",
-      "minCny": 66.8,
-      "safeMinCny": 67.1,
-      "medianCny": 67.3
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 66.9,
-      "safeMinCny": 67.2,
-      "medianCny": 67.4
-    },
-    {
-      "date": "2026-12-29",
       "minCny": 68,
       "safeMinCny": 68,
       "medianCny": 68
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 59.16,
+      "safeMinCny": 59.16,
+      "medianCny": 59.16
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 25.76,
+      "safeMinCny": 46.84,
+      "medianCny": 46.84
     }
   ]
 }
