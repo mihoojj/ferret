@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T16:16:24.363Z",
-  "totalMerchants": 69,
+  "generatedAt": "2026-12-29T16:25:54.926Z",
+  "totalMerchants": 70,
   "gradeCounts": {
-    "A": 35,
+    "A": 36,
     "B": 29,
     "C": 5,
     "D": 0
@@ -75,7 +75,7 @@
       "skusCount": 40,
       "quotesCount": 113,
       "inStockCount": 113,
-      "baitCount": 8,
+      "baitCount": 9,
       "minPriceCny": 0.1,
       "categories": [
         "ChatGPT",
@@ -157,6 +157,34 @@
       "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
       "note": "基于 Dujiao-Next 公开接口，覆盖 ChatGPT Plus / Pro、Claude、Gemini 等主流成品号与直充。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "aisou-pro",
+      "name": "Aisou 智充",
+      "siteUrl": "https://aisou.pro",
+      "platform": "异次元发卡",
+      "grade": "A",
+      "score": 97,
+      "skusCount": 18,
+      "quotesCount": 34,
+      "inStockCount": 30,
+      "baitCount": 1,
+      "minPriceCny": 5.61,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Muse"
+      ],
+      "forms": [
+        "direct",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于异次元发卡公开接口，主打 ChatGPT Plus 菲区代充卡密与 AI 订阅。",
       "dataOrigin": "live"
     },
     {
@@ -259,9 +287,9 @@
       "grade": "A",
       "score": 96,
       "skusCount": 34,
-      "quotesCount": 102,
-      "inStockCount": 102,
-      "baitCount": 19,
+      "quotesCount": 101,
+      "inStockCount": 101,
+      "baitCount": 18,
       "minPriceCny": 0.1,
       "categories": [
         "ChatGPT",
@@ -290,8 +318,8 @@
       "grade": "A",
       "score": 96,
       "skusCount": 26,
-      "quotesCount": 58,
-      "inStockCount": 52,
+      "quotesCount": 59,
+      "inStockCount": 53,
       "baitCount": 5,
       "minPriceCny": 0.03,
       "categories": [
@@ -343,35 +371,6 @@
       "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
       "note": "基于 Dujiao-Next 公开商品 API，20+ 商品覆盖主流 AI 订阅与成品号。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "aisou-pro",
-      "name": "Aisou 智充",
-      "siteUrl": "https://aisou.pro",
-      "platform": "异次元发卡",
-      "grade": "A",
-      "score": 96,
-      "skusCount": 22,
-      "quotesCount": 41,
-      "inStockCount": 37,
-      "baitCount": 3,
-      "minPriceCny": 5.61,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Grok",
-        "Muse"
-      ],
-      "forms": [
-        "direct",
-        "cdk",
-        "tool"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于异次元发卡公开接口，主打 ChatGPT Plus 菲区代充卡密与 AI 订阅。",
       "dataOrigin": "live"
     },
     {
@@ -464,6 +463,36 @@
       "dataOrigin": "live"
     },
     {
+      "id": "shopcloudrise",
+      "name": "云启 CloudRise",
+      "siteUrl": "https://shopcloudrise.com",
+      "platform": "独角数卡",
+      "grade": "A",
+      "score": 95,
+      "skusCount": 11,
+      "quotesCount": 33,
+      "inStockCount": 31,
+      "baitCount": 5,
+      "minPriceCny": 0.42,
+      "categories": [
+        "Grok",
+        "Perplexity",
+        "ElevenLabs",
+        "接码",
+        "Gamma",
+        "邮箱"
+      ],
+      "forms": [
+        "direct",
+        "tool",
+        "cdk"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于 Dujiao-Next 公开商品 API，1,500+ 全品类 AI 订阅直充与账号现货。",
+      "dataOrigin": "live"
+    },
+    {
       "id": "16688-kotori",
       "name": "小鸟 AI",
       "siteUrl": "https://www.16688.com.cn/shop/KOTORI",
@@ -527,6 +556,37 @@
       "dataOrigin": "live"
     },
     {
+      "id": "16688-s989312",
+      "name": "open 科技",
+      "siteUrl": "https://www.16688.com.cn/shop/S989312",
+      "platform": "16688发卡",
+      "grade": "A",
+      "score": 94,
+      "skusCount": 33,
+      "quotesCount": 51,
+      "inStockCount": 43,
+      "baitCount": 7,
+      "minPriceCny": 0.02,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor",
+        "Grok",
+        "Perplexity"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台高分大店（89 款 / 72 在售），主打低价 Gemini Pro / GPT iOS 官方直充。",
+      "dataOrigin": "live"
+    },
+    {
       "id": "beibei-shop",
       "name": "贝贝 AI 卡网",
       "siteUrl": "https://bei-bei.shop",
@@ -555,68 +615,6 @@
       "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
       "note": "基于 Dujiao-Next 公开商品 API，涵盖 ChatGPT Plus 菲区直充、成品号与多款 AI 订阅现货。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "id99cc",
-      "name": "ID99 账号站",
-      "siteUrl": "https://id99.cc",
-      "platform": "异次元发卡",
-      "grade": "A",
-      "score": 93,
-      "skusCount": 24,
-      "quotesCount": 58,
-      "inStockCount": 53,
-      "baitCount": 13,
-      "minPriceCny": 0.13,
-      "categories": [
-        "ChatGPT",
-        "Gemini",
-        "Grok",
-        "Perplexity",
-        "ElevenLabs",
-        "接码"
-      ],
-      "forms": [
-        "direct",
-        "tool",
-        "cdk",
-        "account"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于异次元发卡公开只读接口，提供多国 Apple ID、海外邮箱与 AI 成品号现货。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "16688-s989312",
-      "name": "open 科技",
-      "siteUrl": "https://www.16688.com.cn/shop/S989312",
-      "platform": "16688发卡",
-      "grade": "A",
-      "score": 93,
-      "skusCount": 33,
-      "quotesCount": 50,
-      "inStockCount": 41,
-      "baitCount": 7,
-      "minPriceCny": 0.02,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Cursor",
-        "Grok",
-        "Perplexity"
-      ],
-      "forms": [
-        "direct",
-        "account",
-        "cdk",
-        "tool"
-      ],
-      "paymentFeeRate": 0.025,
-      "verifiedMinutesAgo": 1,
-      "note": "16688 平台高分大店（89 款 / 72 在售），主打低价 Gemini Pro / GPT iOS 官方直充。",
       "dataOrigin": "live"
     },
     {
@@ -660,7 +658,7 @@
       "score": 92,
       "skusCount": 34,
       "quotesCount": 77,
-      "inStockCount": 63,
+      "inStockCount": 62,
       "baitCount": 14,
       "minPriceCny": 0.03,
       "categories": [
@@ -681,6 +679,37 @@
       "paymentFeeRate": 0.025,
       "verifiedMinutesAgo": 1,
       "note": "16688 平台热门综合 AI 店铺（172 款商品 / 136 在售），覆盖主流直充与成品号。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "id99cc",
+      "name": "ID99 账号站",
+      "siteUrl": "https://id99.cc",
+      "platform": "异次元发卡",
+      "grade": "A",
+      "score": 92,
+      "skusCount": 24,
+      "quotesCount": 58,
+      "inStockCount": 53,
+      "baitCount": 14,
+      "minPriceCny": 0.13,
+      "categories": [
+        "ChatGPT",
+        "Gemini",
+        "Grok",
+        "Perplexity",
+        "ElevenLabs",
+        "接码"
+      ],
+      "forms": [
+        "direct",
+        "tool",
+        "cdk",
+        "account"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于异次元发卡公开只读接口，提供多国 Apple ID、海外邮箱与 AI 成品号现货。",
       "dataOrigin": "live"
     },
     {
@@ -902,7 +931,7 @@
       "score": 88,
       "skusCount": 24,
       "quotesCount": 67,
-      "inStockCount": 42,
+      "inStockCount": 43,
       "baitCount": 14,
       "minPriceCny": 0.04,
       "categories": [
@@ -960,7 +989,7 @@
       "score": 86,
       "skusCount": 43,
       "quotesCount": 134,
-      "inStockCount": 69,
+      "inStockCount": 70,
       "baitCount": 25,
       "minPriceCny": 0.02,
       "categories": [
@@ -1216,7 +1245,7 @@
       "score": 86,
       "skusCount": 25,
       "quotesCount": 78,
-      "inStockCount": 36,
+      "inStockCount": 37,
       "baitCount": 11,
       "minPriceCny": 0.04,
       "categories": [
@@ -1247,7 +1276,7 @@
       "score": 85,
       "skusCount": 53,
       "quotesCount": 162,
-      "inStockCount": 94,
+      "inStockCount": 95,
       "baitCount": 48,
       "minPriceCny": 0.02,
       "categories": [

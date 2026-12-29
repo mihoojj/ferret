@@ -5,7 +5,6 @@ import NumberFlow from "@number-flow/react";
 import { ArrowUpRight, Check, ChevronDown, Scale, ShieldAlert } from "lucide-react";
 import {
   SKU_QUOTA_REFERENCES,
-  type MerchantGrade,
   type OfficialRegionOffer,
   type ResetPlatformKey,
   type SkuItem,
@@ -14,46 +13,6 @@ import {
 import { BrandIcon } from "./BrandIcons";
 import { SkuDecisionDeck } from "./SkuDecisionDeck";
 import { buildOutboundUrl } from "@/lib/outbound";
-
-function GradeBadge({ grade }: { grade?: MerchantGrade }) {
-  if (!grade) return null;
-  const styles: Record<MerchantGrade, { bg: string; border: string; color: string; title: string }> = {
-    A: {
-      bg: "var(--qt-accent-soft)",
-      border: "var(--qt-accent-border)",
-      color: "var(--qt-accent-ink)",
-      title: "A 级 · 商品丰富、现货率高、引流少（公开信号评估，非担保）",
-    },
-    B: {
-      bg: "var(--bg-surface-2)",
-      border: "var(--border-subtle)",
-      color: "var(--ink-secondary)",
-      title: "B 级 · 货源较全、状态稳定（公开信号评估，非担保）",
-    },
-    C: {
-      bg: "var(--qt-warn-bg)",
-      border: "var(--qt-warn-border)",
-      color: "var(--qt-warn-ink)",
-      title: "C 级 · 商品偏少或现货不稳定，建议小额试单",
-    },
-    D: {
-      bg: "var(--qt-risk-bg)",
-      border: "var(--qt-risk-border)",
-      color: "var(--qt-risk-ink)",
-      title: "D 级 · 缺货或引流比例偏高，默认已折叠",
-    },
-  };
-  const s = styles[grade];
-  return (
-    <span
-      title={s.title}
-      className="inline-flex h-[18px] min-w-[18px] items-center justify-center rounded border px-1 font-mono-num text-[10.5px] font-semibold"
-      style={{ backgroundColor: s.bg, borderColor: s.border, color: s.color }}
-    >
-      {grade}
-    </span>
-  );
-}
 
 interface QuoteTableProps {
   sku: SkuItem;
@@ -91,7 +50,6 @@ export function QuoteTable({
 }: QuoteTableProps) {
   const [onlyInStock, setOnlyInStock] = useState(true);
   const [excludeBait, setExcludeBait] = useState(true);
-  const [hideGradeD, setHideGradeD] = useState(true);
   const [excludeFirstLogin, setExcludeFirstLogin] = useState(false);
   const [excludePassword, setExcludePassword] = useState(false);
   const [selectedTag, setSelectedTag] = useState<string>("all");
@@ -115,13 +73,12 @@ export function QuoteTable({
     return sku.quotes.filter((q) => {
       if (onlyInStock && q.stock <= 0) return false;
       if (excludeBait && q.isBait) return false;
-      if (hideGradeD && q.merchantGrade === "D") return false;
       if (excludeFirstLogin && q.firstLoginOnly) return false;
       if (excludePassword && q.requiresPassword) return false;
       if (selectedTag !== "all" && !q.tags.some((t) => t.label === selectedTag)) return false;
       return true;
     });
-  }, [sku.quotes, onlyInStock, excludeBait, hideGradeD, excludeFirstLogin, excludePassword, selectedTag]);
+  }, [sku.quotes, onlyInStock, excludeBait, excludeFirstLogin, excludePassword, selectedTag]);
 
   // Group duplicate quotes from the same merchant so one store doesn't spam multiple rows
   const groupedMerchants = useMemo(() => {
@@ -355,9 +312,6 @@ export function QuoteTable({
               <FilterChip active={onlyInStock} onClick={() => setOnlyInStock((v) => !v)}>
                 只看有货
               </FilterChip>
-              <FilterChip active={hideGradeD} onClick={() => setHideGradeD((v) => !v)}>
-                隐藏 D 级店
-              </FilterChip>
               <FilterChip active={excludeFirstLogin} onClick={() => setExcludeFirstLogin((v) => !v)}>
                 排除仅保首登
               </FilterChip>
@@ -522,7 +476,6 @@ export function QuoteTable({
                       {!isSubRow ? (
                         <>
                           <div className="flex items-center gap-1.5">
-                            <GradeBadge grade={rowQuote.merchantGrade} />
                             <span className="truncate text-sm font-medium text-[var(--ink-primary)]">
                               {rowQuote.merchantName}
                             </span>

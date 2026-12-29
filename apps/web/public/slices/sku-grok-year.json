@@ -388,48 +388,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-acg-aisou-pro-grok-year-74",
-      "skuId": "grok-year",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/74",
-      "title": "X-Twitter Premium  自助充值年卡（ 旧版 ）",
-      "rawPriceCny": 315,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 321.3,
-      "usdtPrice": 48.03,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-maidangxie-grok-year-G74919542",
       "skuId": "grok-year",
       "merchantId": "16688-maidangxie",
@@ -743,12 +701,12 @@
     }
   ],
   "officialCny": 642.2,
-  "quotesCount": 16,
+  "quotesCount": 15,
   "inStockCount": 9,
   "outOfStockCount": 0,
-  "filteredBaitCount": 7,
+  "filteredBaitCount": 6,
   "minLandedCny": 707.63,
-  "minRawLandedCny": 321.3,
+  "minRawLandedCny": 593.34,
   "medianLandedCny": 2309.3,
   "maxLandedCny": 2665,
   "minSafeLandedCny": 2140.53,

@@ -70,18 +70,32 @@ export async function fetchShop16688Quotes(
   const endpoint = `${apiUrl.origin}${apiUrl.pathname}`;
 
   try {
-    const res = await fetch(endpoint, {
-      method: "POST",
-      headers: {
-        Accept: "application/json",
-        "Content-Type": "application/json",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-        Referer: entry.siteUrl,
-      },
-      body: JSON.stringify({ shop_no: shopNo }),
-      signal: AbortSignal.timeout(timeoutMs),
-    });
+    let res: Response | null = null;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      if (attempt > 0) {
+        await new Promise((r) => setTimeout(r, 450 * attempt + Math.floor(Math.random() * 250)));
+      }
+      try {
+        res = await fetch(endpoint, {
+          method: "POST",
+          headers: {
+            Accept: "application/json",
+            "Content-Type": "application/json",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+            Referer: entry.siteUrl,
+          },
+          body: JSON.stringify({ shop_no: shopNo }),
+          signal: AbortSignal.timeout(timeoutMs),
+        });
+        if (res.status !== 429 && res.status !== 503 && res.status !== 502) break;
+      } catch (e) {
+        if (attempt === 2) throw e;
+      }
+    }
 
+    if (!res) {
+      return { ok: false, quotes: [], note: "请求超时" };
+    }
     if (res.status === 403 || res.status === 429 || res.status === 503) {
       return { ok: false, quotes: [], note: `HTTP ${res.status}（受限跳过）` };
     }

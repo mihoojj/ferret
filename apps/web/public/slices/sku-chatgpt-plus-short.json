@@ -151,7 +151,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 3.65,
       "usdtPrice": 0.55,
-      "stock": 1305,
+      "stock": 1304,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -379,7 +379,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 43.56,
       "usdtPrice": 6.51,
-      "stock": 10,
+      "stock": 9,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -396,6 +396,88 @@
         {
           "code": "has_2fa",
           "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-freelife-chatgpt-plus-short-G73840475",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "16688-freelife",
+      "merchantName": "Free-life AI小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6900,
+      "merchantUrl": "https://www.16688.com.cn/shop/s412526",
+      "title": "Plus 成品 精品12.14 老号 还剩15天到17天 稳定 独享 双质保15天 codex已绑 张密2FA",
+      "rawPriceCny": 45.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 46.64,
+      "usdtPrice": 6.97,
+      "stock": 112,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s989312-chatgpt-plus-short-G60414082",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "Plus 成品 精品12.14 老号 还剩15天到17天 稳定 独享 双质保15天 codex已绑 张密2FA",
+      "rawPriceCny": 45.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 46.64,
+      "usdtPrice": 6.97,
+      "stock": 112,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ],
@@ -495,7 +577,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-short-88",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-short-89",
       "skuId": "chatgpt-plus-short",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -3394,13 +3476,13 @@
     }
   ],
   "officialCny": 33.5,
-  "quotesCount": 91,
-  "inStockCount": 18,
+  "quotesCount": 93,
+  "inStockCount": 20,
   "outOfStockCount": 26,
   "filteredBaitCount": 56,
   "minLandedCny": 2.15,
   "minRawLandedCny": 0.03,
-  "medianLandedCny": 22.55,
+  "medianLandedCny": 24.8,
   "maxLandedCny": 145.84,
   "minSafeLandedCny": 2.15,
   "lowestMerchantId": "16688-aizuidijia",
@@ -3586,7 +3668,7 @@
       "date": "2026-12-29",
       "minCny": 2.15,
       "safeMinCny": 2.15,
-      "medianCny": 22.55
+      "medianCny": 24.8
     }
   ]
 }

@@ -61,7 +61,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.23,
       "usdtPrice": 0.03,
-      "stock": 4977,
+      "stock": 4908,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -92,7 +92,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.42,
       "usdtPrice": 0.06,
-      "stock": 36143,
+      "stock": 36121,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -123,7 +123,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.42,
       "usdtPrice": 0.06,
-      "stock": 19361,
+      "stock": 19387,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -252,7 +252,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.82,
       "usdtPrice": 0.12,
-      "stock": 1892,
+      "stock": 1888,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -381,7 +381,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1.88,
       "usdtPrice": 0.28,
-      "stock": 156,
+      "stock": 151,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -503,6 +503,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-shopcloudrise-gpt-sms-verify-6567-6563",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/protonmail-accounts-standard",
+      "title": "ProtonMail 账号 | 标准版 | 无需短信验证",
+      "rawPriceCny": 3.06,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.12,
+      "usdtPrice": 0.47,
+      "stock": 487,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-gpt-sms-verify-436",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
@@ -519,6 +550,37 @@
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "无质保/不退换",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-shopcloudrise-gpt-sms-verify-6987-6983",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/facebook-accounts-cookies-included-sms-verified-uidpasswordcookies-registered-from-mix-ip",
+      "title": "Facebook 账号 | 含 Cookies | 已通过短信验证 | UID+密码+Cookies | 由全新 ID 注册",
+      "rawPriceCny": 3.47,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.54,
+      "usdtPrice": 0.53,
+      "stock": 47,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
@@ -552,14 +614,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -613,7 +670,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 4.08,
       "usdtPrice": 0.61,
-      "stock": 60,
+      "stock": 59,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -662,6 +719,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-shopcloudrise-gpt-sms-verify-5656-5652",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/upstream-1-4344-1794989371635",
+      "title": "Odnoklassniki 账号 | 性别混合 | 已通过短信验证 | 已通过邮箱验证 | 不包含邮箱 | 资料部分填写。使用俄罗斯注册 ip。",
+      "rawPriceCny": 4.08,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 4.16,
+      "usdtPrice": 0.62,
+      "stock": 80,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-yufenggpt-gpt-sms-verify-21",
       "skuId": "gpt-sms-verify",
       "merchantId": "yufenggpt",
@@ -683,6 +765,37 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-shopcloudrise-gpt-sms-verify-6535-6531",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/upstream-1-3895-1795189670083",
+      "title": "高质量 Yahoo 账号 | +1 短信验证 | 包含 2FA | 已添加备用邮箱 | 随机性别 | 从混合 IP 注册",
+      "rawPriceCny": 5.1,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 5.2,
+      "usdtPrice": 0.78,
+      "stock": 33,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1469,15 +1582,15 @@
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 49,
-  "inStockCount": 43,
+  "quotesCount": 53,
+  "inStockCount": 47,
   "outOfStockCount": 6,
   "filteredBaitCount": 0,
   "minLandedCny": 0.05,
   "minRawLandedCny": 0.05,
-  "medianLandedCny": 5.87,
+  "medianLandedCny": 5.55,
   "maxLandedCny": 146.63,
-  "minSafeLandedCny": 3.86,
+  "minSafeLandedCny": 3.67,
   "lowestMerchantId": "morimm-shop",
   "lowestMerchantName": "MoriMM 卡网",
   "lowestMerchantGrade": "A",
@@ -1660,8 +1773,8 @@
     {
       "date": "2026-12-29",
       "minCny": 0.05,
-      "safeMinCny": 3.86,
-      "medianCny": 5.87
+      "safeMinCny": 3.67,
+      "medianCny": 5.55
     }
   ]
 }

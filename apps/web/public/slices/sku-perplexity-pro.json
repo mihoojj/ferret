@@ -112,7 +112,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 7.93,
       "usdtPrice": 1.19,
-      "stock": 1,
+      "stock": 13,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -140,6 +140,43 @@
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-shopcloudrise-perplexity-pro-7078-7074",
+      "skuId": "perplexity-pro",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/perplexity-ai-account-high-quality-email-verified-ready-to-use",
+      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证 | 即开即用",
+      "rawPriceCny": 10.2,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.4,
+      "usdtPrice": 1.55,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-id99cc-perplexity-pro-21144",
@@ -214,6 +251,43 @@
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-shopcloudrise-perplexity-pro-5949-5945",
+      "skuId": "perplexity-pro",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/perplexity-ai-account-high-quality-email-verified",
+      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证",
+      "rawPriceCny": 22.44,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 22.89,
+      "usdtPrice": 3.42,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-id99cc-perplexity-pro-17754",
@@ -384,11 +458,6 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -397,10 +466,10 @@
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 11,
+  "quotesCount": 13,
   "inStockCount": 1,
   "outOfStockCount": 3,
-  "filteredBaitCount": 8,
+  "filteredBaitCount": 10,
   "minLandedCny": 315.12,
   "minRawLandedCny": 7.93,
   "medianLandedCny": 518.65,

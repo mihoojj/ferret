@@ -483,37 +483,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-acg-aisou-pro-supergrok-108",
-      "skuId": "supergrok",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/108",
-      "title": "Grok·X·Cursor 三合一订阅 Premium 减免33%优惠月卡",
-      "rawPriceCny": 134,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 136.68,
-      "usdtPrice": 20.43,
-      "stock": 34,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-bgj-peipeiai-cc-supergrok-ld-w4mrd8",
       "skuId": "supergrok",
       "merchantId": "peipeiai-cc",
@@ -562,7 +531,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 198.9,
       "usdtPrice": 29.73,
-      "stock": 1,
+      "stock": 101,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -592,31 +561,6 @@
           "tone": "neutral"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-aisou-pro-supergrok-81",
-      "skuId": "supergrok",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/81",
-      "title": "Grok·X·Cursor 三合一订阅 Premium 月卡",
-      "rawPriceCny": 198,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 201.96,
-      "usdtPrice": 30.19,
-      "stock": 41,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1717,37 +1661,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-acg-aisou-pro-supergrok-37",
-      "skuId": "supergrok",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/37",
-      "title": "Grok Super直充卡密-旧版订阅（3个月，非新版3合1）",
-      "rawPriceCny": 260,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 265.2,
-      "usdtPrice": 39.64,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-acg-sff05-top-supergrok-5571",
       "skuId": "supergrok",
       "merchantId": "sff05-top",
@@ -2485,6 +2398,43 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-dj-shopcloudrise-supergrok-5945-5941",
+      "skuId": "supergrok",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/grok-ai-account-quality-checked-include-email",
+      "title": "Grok AI 账号 | 已质检 | 含邮箱",
+      "rawPriceCny": 24.48,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 24.97,
+      "usdtPrice": 3.73,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-id99cc-supergrok-17748",
       "skuId": "supergrok",
       "merchantId": "id99cc",
@@ -2519,43 +2469,6 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-aisou-pro-supergrok-14",
-      "skuId": "supergrok",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/14",
-      "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
-      "rawPriceCny": 50,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 51,
-      "usdtPrice": 7.62,
-      "stock": 207,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
     },
     {
@@ -2641,6 +2554,43 @@
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-shopcloudrise-supergrok-5954-0",
+      "skuId": "supergrok",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/upstream-1-3968-1794991483966",
+      "title": "Grok AI 账号 | 即开即用 | 由 email@outlook.com/hotmail.com 邮箱验证，邮箱已验证并包含（邮箱可用） | 账号使用 MIX IP 注册。",
+      "rawPriceCny": 4.68,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 4.77,
+      "usdtPrice": 0.71,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-jzai1688-supergrok-31-90",
@@ -2775,10 +2725,10 @@
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 77,
-  "inStockCount": 56,
-  "outOfStockCount": 8,
-  "filteredBaitCount": 16,
+  "quotesCount": 75,
+  "inStockCount": 53,
+  "outOfStockCount": 9,
+  "filteredBaitCount": 17,
   "minLandedCny": 69.19,
   "minRawLandedCny": 0.41,
   "medianLandedCny": 225.5,

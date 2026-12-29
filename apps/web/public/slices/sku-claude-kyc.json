@@ -428,7 +428,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-115",
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-116",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -469,7 +469,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-141",
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-142",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -608,6 +608,52 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-110",
+      "skuId": "claude-kyc",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/lfw5fr",
+      "title": "🪐 Claude Pro $20｜(现货美区) 已过KYC成品号｜💎 一人一号｜⚡秒发货｜🛡️ 订阅质保30天丨首登",
+      "rawPriceCny": 364,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 374.92,
+      "usdtPrice": 56.04,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-ld-claude360-claude-kyc-0",
       "skuId": "claude-kyc",
       "merchantId": "claude360",
@@ -637,52 +683,6 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-100",
-      "skuId": "claude-kyc",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/6jwlwa",
-      "title": "Claude 成品号，已过kyc，质保订阅和首登，不质保封号，可开发票)",
-      "rawPriceCny": 435.68,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 448.75,
-      "usdtPrice": 67.08,
-      "stock": 24,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "保订阅28天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "live-ld-claude360-claude-kyc-1",

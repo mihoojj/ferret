@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 26.52,
       "usdtPrice": 3.96,
-      "stock": 385,
+      "stock": 880,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -797,21 +797,21 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-aizuidijia-chatgpt-go-G93678737",
+      "id": "live-16688-16688-aizuidijia-chatgpt-go-G82969107",
       "skuId": "chatgpt-go",
       "merchantId": "16688-aizuidijia",
       "merchantName": "AI低价源头铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 13500,
       "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "GP,T Codex GO会员充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【官方自助卡充】",
-      "rawPriceCny": 29.1,
+      "title": "🔥🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
+      "rawPriceCny": 29,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 29.83,
-      "usdtPrice": 4.46,
-      "stock": 76,
+      "landedPriceCny": 29.73,
+      "usdtPrice": 4.44,
+      "stock": 59,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -841,6 +841,11 @@
         {
           "code": "receipt",
           "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -1284,6 +1289,62 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-pingtouge-chatgpt-go-G30946473",
+      "skuId": "chatgpt-go",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "🔥🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
+      "rawPriceCny": 30.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 31.01,
+      "usdtPrice": 4.64,
+      "stock": 59,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-zhushi-chatgpt-go-G31604667",
       "skuId": "chatgpt-go",
       "merchantId": "16688-zhushi",
@@ -1390,6 +1451,62 @@
         {
           "code": "self_account",
           "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s394476-chatgpt-go-G95323925",
+      "skuId": "chatgpt-go",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "🔥🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
+      "rawPriceCny": 30.53,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 31.29,
+      "usdtPrice": 4.68,
+      "stock": 59,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -1523,62 +1640,6 @@
         {
           "code": "receipt",
           "label": "带账单",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-s394476-chatgpt-go-G95323925",
-      "skuId": "chatgpt-go",
-      "merchantId": "16688-s394476",
-      "merchantName": "AI 技术源头秒发",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8100,
-      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
-      "title": "🔥🔥【官网正价直充】GO会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】Codex支持未用卡密退款plus",
-      "rawPriceCny": 30.64,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 31.41,
-      "usdtPrice": 4.7,
-      "stock": 59,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "官方通道质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        },
-        {
-          "code": "receipt",
-          "label": "带账单",
-          "tone": "neutral"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -3359,52 +3420,6 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-pingtouge-chatgpt-go-G19158523",
-      "skuId": "chatgpt-go",
-      "merchantId": "16688-pingtouge",
-      "merchantName": "平头哥 AI 源头直供",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
-      "title": "G_PT/GO 埃及正价CDK卡付自助充值卡密 一个月（质保订阅）24小时自助充值【正规卡充值】",
-      "rawPriceCny": 30.36,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 31.12,
-      "usdtPrice": 4.65,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_eg",
-          "label": "埃及区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-16688-16688-xai-chatgpt-go-G11489997",
       "skuId": "chatgpt-go",
       "merchantId": "16688-xai",
@@ -3652,8 +3667,8 @@
   ],
   "officialCny": 53.5,
   "quotesCount": 91,
-  "inStockCount": 79,
-  "outOfStockCount": 12,
+  "inStockCount": 80,
+  "outOfStockCount": 11,
   "filteredBaitCount": 0,
   "minLandedCny": 26.52,
   "minRawLandedCny": 26.52,
