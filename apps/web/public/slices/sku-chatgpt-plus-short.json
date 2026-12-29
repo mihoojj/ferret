@@ -32,6 +32,37 @@
       "warrantyLabel": "售后见详情",
       "requiresPassword": false,
       "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-fk-10886-chatgpt-plus-short-38",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "fk-10886",
+      "merchantName": "10886 发卡",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2600,
+      "merchantUrl": "https://fk.10886.xyz/item/38",
+      "title": "微软 GPT 普号【10 月号】",
+      "rawPriceCny": 4,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 4.08,
+      "usdtPrice": 0.61,
+      "stock": 979,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
@@ -60,6 +91,123 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-web3chirou-chatgpt-plus-short-471",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/471",
+      "title": "ChatGPT普号   offilive邮箱 高质量手工注册老号",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
+      "stock": 1972,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-burstpro-ai-chatgpt-plus-short-15-37",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "burstpro-ai",
+      "merchantName": "BurstPro AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://burstpro-ai.online/products/ChatGPT-UPI",
+      "title": "GPT UPI提链 ⚠️ 無掃碼渠道請勿下單！ [50x UPI Chain Access Key / UPI提链卡密50次CDK]",
+      "rawPriceCny": 12,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 12.24,
+      "usdtPrice": 1.83,
+      "stock": 26,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-web3chirou-chatgpt-plus-short-425",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/425",
+      "title": "Chatgpt普号 firstmail邮箱手工 25年9月注册 无使用痕迹",
+      "rawPriceCny": 15,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 15.3,
+      "usdtPrice": 2.29,
+      "stock": 91,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-shopcardai-chatgpt-plus-short-33",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "shopcardai",
+      "merchantName": "ShopCard AI",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://shopcardai.click/item/33",
+      "title": "GO 卡付自助充值卡密 到期使用 不可覆盖(同步官方售后）",
+      "rawPriceCny": 30,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 30.6,
+      "usdtPrice": 4.57,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -142,6 +290,31 @@
           "tone": "neutral"
         }
       ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-qzweb-cloud-chatgpt-plus-short-130-139",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "qzweb-cloud",
+      "merchantName": "QZWeb AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.qzweb.cloud/products/codex-150-ph",
+      "title": "Codex 150 点数充值",
+      "rawPriceCny": 39.84,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 40.64,
+      "usdtPrice": 6.07,
+      "stock": 9956,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -238,7 +411,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-short-86",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-short-87",
       "skuId": "chatgpt-plus-short",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -338,9 +511,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -363,9 +542,51 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-burstpro-ai-chatgpt-plus-short-15-36",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "burstpro-ai",
+      "merchantName": "BurstPro AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://burstpro-ai.online/products/ChatGPT-UPI",
+      "title": "GPT UPI提链 ⚠️ 無掃碼渠道請勿下單！ [10x UPI Chain Access Key / UPI提链卡密10次CDK]",
+      "rawPriceCny": 3,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.06,
+      "usdtPrice": 0.46,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -401,6 +622,68 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-ellaix-shop-chatgpt-plus-short-288",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "ellaix-shop",
+      "merchantName": "EllaiX 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4600,
+      "merchantUrl": "https://ellaixshop.com/item/288",
+      "title": "Codex 150 点数充值｜菲律宾",
+      "rawPriceCny": 5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 5.1,
+      "usdtPrice": 0.76,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-acg-zhanghao66-chatgpt-plus-short-213",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "zhanghao66",
+      "merchantName": "账号 66 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://zhanghao66.com/item/213",
+      "title": "GPT专属邮箱普号|非日抛，适合个人长期使用 | 美国家宽注册 | 质保首登|稳定|带快速取件地址",
+      "rawPriceCny": 5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 5.1,
+      "usdtPrice": 0.76,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-opengate-shop-chatgpt-plus-short-204-204",
       "skuId": "chatgpt-plus-short",
       "merchantId": "opengate-shop",
@@ -422,6 +705,124 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-gptplus-top-chatgpt-plus-short-213",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "gptplus-top",
+      "merchantName": "GPTPlus 严选",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://gptplus.top/item/213",
+      "title": "GPT专属邮箱普号|非日抛，适合个人长期使用 | 美国家宽注册 | 质保首登|稳定|带快速取件地址",
+      "rawPriceCny": 6,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 6.12,
+      "usdtPrice": 0.91,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-shopcardai-chatgpt-plus-short-51",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "shopcardai",
+      "merchantName": "ShopCard AI",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://shopcardai.click/item/51",
+      "title": "Chat GPT套餐升级额度（1张卡密对应1U额度，亲先查询升级所需额度后进行购买）",
+      "rawPriceCny": 6.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 6.94,
+      "usdtPrice": 1.04,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-burstpro-ai-chatgpt-plus-short-3-11",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "burstpro-ai",
+      "merchantName": "BurstPro AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://burstpro-ai.online/products/gptplus",
+      "title": "🔹Plus Pro 成品號🔥支持CpaMC、Sub2api-Json [Microsoft email with RT and JSON files works normally. / 微軟信箱 代RT 附Json]",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-burstpro-ai-chatgpt-plus-short-13-45",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "burstpro-ai",
+      "merchantName": "BurstPro AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://burstpro-ai.online/products/ChatGPT-TopUp",
+      "title": "ChatGPT PLUS、PRO 5X、PRO 20X、PRO 50X 一个月 正价直冲 CDK自助充值 [New account (if you don't have an account, you can purchase one together with a CDK). / 新帳號(沒有帳號的可以搭配CDK一起拍)]",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -455,6 +856,109 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-ellaix-shop-chatgpt-plus-short-5",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "ellaix-shop",
+      "merchantName": "EllaiX 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 10732,
+      "merchantUrl": "https://ellaixshop.com/item/5",
+      "title": "ChatGPT Plus 新老号（到期）开通 质保一个月",
+      "rawPriceCny": 15.83,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 16.15,
+      "usdtPrice": 2.41,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-acg-ellaix-shop-chatgpt-plus-short-110",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "ellaix-shop",
+      "merchantName": "EllaiX 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4600,
+      "merchantUrl": "https://ellaixshop.com/item/110",
+      "title": "ChatGPT Plus 兑换码｜渠道三（埃及）",
+      "rawPriceCny": 17.12,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 17.46,
+      "usdtPrice": 2.61,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-acg-ellaix-shop-chatgpt-plus-short-93",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "ellaix-shop",
+      "merchantName": "EllaiX 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4600,
+      "merchantUrl": "https://ellaixshop.com/item/93",
+      "title": "ChatGPT Plus 新老号（到期）开通 质保一个月｜渠道四（美区）",
+      "rawPriceCny": 20.77,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 21.19,
+      "usdtPrice": 3.17,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-id99cc-chatgpt-plus-short-13687",
@@ -684,6 +1188,43 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-fk-10886-chatgpt-plus-short-23",
+      "skuId": "chatgpt-plus-short",
+      "merchantId": "fk-10886",
+      "merchantName": "10886 发卡",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2600,
+      "merchantUrl": "https://fk.10886.xyz/item/23",
+      "title": "Mail 邮箱【无法使用GPT】",
+      "rawPriceCny": 0.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.51,
+      "usdtPrice": 0.08,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-ka8-ai-chatgpt-plus-short-60-106",
       "skuId": "chatgpt-plus-short",
       "merchantId": "ka8-ai",
@@ -783,6 +1324,11 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -791,15 +1337,15 @@
     }
   ],
   "officialCny": 33.5,
-  "quotesCount": 22,
-  "inStockCount": 8,
-  "outOfStockCount": 8,
-  "filteredBaitCount": 9,
+  "quotesCount": 39,
+  "inStockCount": 14,
+  "outOfStockCount": 19,
+  "filteredBaitCount": 10,
   "minLandedCny": 2.54,
   "minRawLandedCny": 0.2,
-  "medianLandedCny": 10.86,
+  "medianLandedCny": 10.2,
   "maxLandedCny": 145.84,
-  "minSafeLandedCny": 2.54,
+  "minSafeLandedCny": 4.08,
   "lowestMerchantId": "mengzeshop-liandong",
   "lowestMerchantName": "梦泽AI",
   "lowestMerchantGrade": "A",
@@ -982,8 +1528,8 @@
     {
       "date": "2026-12-29",
       "minCny": 2.54,
-      "safeMinCny": 2.54,
-      "medianCny": 10.86
+      "safeMinCny": 4.08,
+      "medianCny": 10.2
     }
   ]
 }

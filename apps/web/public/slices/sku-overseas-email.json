@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 1507,
+      "stock": 957,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保7天",
@@ -92,7 +92,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.29,
       "usdtPrice": 0.04,
-      "stock": 81092,
+      "stock": 80320,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -123,7 +123,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.32,
       "usdtPrice": 0.05,
-      "stock": 81092,
+      "stock": 80320,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -154,7 +154,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.32,
       "usdtPrice": 0.05,
-      "stock": 81092,
+      "stock": 80320,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -185,7 +185,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.34,
       "usdtPrice": 0.05,
-      "stock": 81092,
+      "stock": 80320,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -314,15 +314,20 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 3.9,
       "usdtPrice": 0.58,
-      "stock": 247,
+      "stock": 241,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -351,9 +356,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -370,15 +381,20 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 4.25,
       "usdtPrice": 0.64,
-      "stock": 247,
+      "stock": 241,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -401,15 +417,20 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 4.25,
       "usdtPrice": 0.64,
-      "stock": 247,
+      "stock": 241,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -438,9 +459,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -463,9 +490,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -482,15 +515,20 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 4.61,
       "usdtPrice": 0.69,
-      "stock": 247,
+      "stock": 241,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -719,7 +757,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 7.17,
       "usdtPrice": 1.07,
-      "stock": 47,
+      "stock": 17,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保首登(12小时)",
@@ -766,6 +804,37 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-aictk-shop-overseas-email-31-35",
+      "skuId": "overseas-email",
+      "merchantId": "aictk-shop",
+      "merchantName": "AICTK 严选",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 2700,
+      "merchantUrl": "https://shop.aictk.shop/products/1222",
+      "title": "2026 随机地区谷歌邮箱｜独享号 [2026 随机地区谷歌邮箱独享号]",
+      "rawPriceCny": 9.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.1,
+      "usdtPrice": 1.51,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-cat-mengzeshop-16688-overseas-email-409",
@@ -839,6 +908,37 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-flyai-shop-overseas-email-84-85",
+      "skuId": "overseas-email",
+      "merchantId": "flyai-shop",
+      "merchantName": "FlyAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4800,
+      "merchantUrl": "https://flyai.qzz.io/products/gmail-random-region-2fa",
+      "title": "【高质量随机地区】Gmail 个人谷歌邮箱｜带2FA",
+      "rawPriceCny": 12,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 12.24,
+      "usdtPrice": 1.83,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -941,6 +1041,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-ld-xiaoheiwan-overseas-email-10",
+      "skuId": "overseas-email",
+      "merchantId": "xiaoheiwan",
+      "merchantName": "小黑丸 AI",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/f1e7b83a-29db-4130-9ece-4a935e7e9f1b",
+      "title": "个人谷歌Gmail邮箱 · 2025-2026年/2FA登录",
+      "rawPriceCny": 28,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 28,
+      "usdtPrice": 4.19,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-maihao-ai-overseas-email-42200-46413",
       "skuId": "overseas-email",
       "merchantId": "maihao-ai",
@@ -962,6 +1093,377 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-zhanghao66-overseas-email-1078",
+      "skuId": "overseas-email",
+      "merchantId": "zhanghao66",
+      "merchantName": "账号 66 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://zhanghao66.com/item/1078",
+      "title": "Gmail 邮箱 · 无2FA | 新号 · 干净 · 高质量",
+      "rawPriceCny": 6.43,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 6.56,
+      "usdtPrice": 0.98,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-zhanghao66-overseas-email-1079",
+      "skuId": "overseas-email",
+      "merchantId": "zhanghao66",
+      "merchantName": "账号 66 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://zhanghao66.com/item/1079",
+      "title": "Gmail 邮箱 · 有2FA | 新号 · 干净号 · 混合IP",
+      "rawPriceCny": 6.57,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 6.7,
+      "usdtPrice": 1,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-morimm-shop-overseas-email-62-68",
+      "skuId": "overseas-email",
+      "merchantId": "morimm-shop",
+      "merchantName": "MoriMM 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4100,
+      "merchantUrl": "https://morimm.com/products/gg_mail",
+      "title": "谷歌邮箱 新号 带2fa 随机地区 质保首登",
+      "rawPriceCny": 8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 8.16,
+      "usdtPrice": 1.22,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-zhanghao66-overseas-email-1077",
+      "skuId": "overseas-email",
+      "merchantId": "zhanghao66",
+      "merchantName": "账号 66 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://zhanghao66.com/item/1077",
+      "title": "Gmail 邮箱 · 无2FA | 新号 · 发信/社媒可用 · 存活久",
+      "rawPriceCny": 8.04,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 8.2,
+      "usdtPrice": 1.23,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-zhanghao66-overseas-email-1082",
+      "skuId": "overseas-email",
+      "merchantId": "zhanghao66",
+      "merchantName": "账号 66 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 6400,
+      "merchantUrl": "https://zhanghao66.com/item/1082",
+      "title": "Gmail 邮箱 · 有2FA | 越南10天老号 · 适合YouTube/群发",
+      "rawPriceCny": 8.71,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 8.88,
+      "usdtPrice": 1.33,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-fk-10886-overseas-email-9",
+      "skuId": "overseas-email",
+      "merchantId": "fk-10886",
+      "merchantName": "10886 发卡",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2600,
+      "merchantUrl": "https://fk.10886.xyz/item/9",
+      "title": "【美区gmail邮箱不带 2fa 格式：邮箱----密码----辅助邮箱】",
+      "rawPriceCny": 8.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 8.98,
+      "usdtPrice": 1.34,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-web3chirou-overseas-email-254",
+      "skuId": "overseas-email",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/254",
+      "title": "【Google个人邮箱】Gmail+开通YouTube油管   2020-2024邮箱   2FA",
+      "rawPriceCny": 9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 9.18,
+      "usdtPrice": 1.37,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-gptplus-top-overseas-email-1079",
+      "skuId": "overseas-email",
+      "merchantId": "gptplus-top",
+      "merchantName": "GPTPlus 严选",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://gptplus.top/item/1079",
+      "title": "Gmail 邮箱 · 有2FA | 新号 · 干净号 · 混合IP",
+      "rawPriceCny": 9.21,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 9.39,
+      "usdtPrice": 1.4,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-gptplus-top-overseas-email-1078",
+      "skuId": "overseas-email",
+      "merchantId": "gptplus-top",
+      "merchantName": "GPTPlus 严选",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://gptplus.top/item/1078",
+      "title": "Gmail 邮箱 · 无2FA | 新号 · 干净 · 高质量",
+      "rawPriceCny": 9.52,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 9.71,
+      "usdtPrice": 1.45,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-web3chirou-overseas-email-66",
+      "skuId": "overseas-email",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/66",
+      "title": "【Google个人邮箱】随机地区2006-2019【高权重】gmail老邮箱",
+      "rawPriceCny": 9.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.1,
+      "usdtPrice": 1.51,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-gptplus-top-overseas-email-1077",
+      "skuId": "overseas-email",
+      "merchantId": "gptplus-top",
+      "merchantName": "GPTPlus 严选",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://gptplus.top/item/1077",
+      "title": "Gmail 邮箱 · 无2FA | 新号 · 发信/社媒可用 · 存活久",
+      "rawPriceCny": 10.78,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 11,
+      "usdtPrice": 1.64,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-gptplus-top-overseas-email-1082",
+      "skuId": "overseas-email",
+      "merchantId": "gptplus-top",
+      "merchantName": "GPTPlus 严选",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://gptplus.top/item/1082",
+      "title": "Gmail 邮箱 · 有2FA | 越南10天老号 · 适合YouTube/群发",
+      "rawPriceCny": 12.33,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 12.58,
+      "usdtPrice": 1.88,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1000,6 +1502,31 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-ccdawang-win-overseas-email-55-65",
+      "skuId": "overseas-email",
+      "merchantId": "ccdawang-win",
+      "merchantName": "CC大王 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 2400,
+      "merchantUrl": "https://ccdawang.win/products/gugeyoux",
+      "title": "史诗级老谷歌邮箱（任何国家通用） [2006-2016]",
+      "rawPriceCny": 19.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 20.3,
+      "usdtPrice": 3.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "C"
     },
     {
       "id": "live-dj-opengate-shop-overseas-email-39-39",
@@ -1146,15 +1673,15 @@
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 38,
-  "inStockCount": 32,
-  "outOfStockCount": 6,
+  "quotesCount": 54,
+  "inStockCount": 35,
+  "outOfStockCount": 19,
   "filteredBaitCount": 0,
   "minLandedCny": 0.1,
   "minRawLandedCny": 0.1,
-  "medianLandedCny": 5.12,
+  "medianLandedCny": 7.17,
   "maxLandedCny": 35.7,
-  "minSafeLandedCny": 3.9,
+  "minSafeLandedCny": 4.69,
   "lowestMerchantId": "mengzeshop-liandong",
   "lowestMerchantName": "梦泽AI",
   "lowestMerchantGrade": "A",
@@ -1337,8 +1864,8 @@
     {
       "date": "2026-12-29",
       "minCny": 0.1,
-      "safeMinCny": 3.9,
-      "medianCny": 5.12
+      "safeMinCny": 4.69,
+      "medianCny": 7.17
     }
   ]
 }

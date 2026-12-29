@@ -25,6 +25,7 @@ export default async function HomePage() {
       merchants={merchants}
       relays={relaysSlice.items}
       regions={regionsSlice.items}
+      initialChannel="all"
       initialViewMode="catalog"
       initialBrandFilter="all"
     />

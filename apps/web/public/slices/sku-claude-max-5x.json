@@ -15,6 +15,42 @@
   "badge": "开发者",
   "quotes": [
     {
+      "id": "live-acg-aisou-pro-claude-max-5x-86",
+      "skuId": "claude-max-5x",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/86",
+      "title": "Claude Max 5X 充值月卡 (美区卡付)",
+      "rawPriceCny": 720,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 734.4,
+      "usdtPrice": 109.78,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-claude-max-5x-102",
       "skuId": "claude-max-5x",
       "merchantId": "mengzeshop-liandong",
@@ -154,6 +190,68 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-tehuio-shop-claude-max-5x-33",
+      "skuId": "claude-max-5x",
+      "merchantId": "tehuio-shop",
+      "merchantName": "特惠 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2800,
+      "merchantUrl": "https://tehuio.com/item/33",
+      "title": "Claude Max 100刀 手工代充1个月【 ios 正规充值】",
+      "rawPriceCny": 1600,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1632,
+      "usdtPrice": 243.95,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-taootp-shop-claude-max-5x-33",
+      "skuId": "claude-max-5x",
+      "merchantId": "taootp-shop",
+      "merchantName": "TaoOTP AI 铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2300,
+      "merchantUrl": "https://gugugugagaga.taootp.com/item/33",
+      "title": "Claude Max 100刀 手工代充1个月【 ios 正规充值】",
+      "rawPriceCny": 1920,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1958.4,
+      "usdtPrice": 292.74,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-opengate-shop-claude-max-5x-141-141",
       "skuId": "claude-max-5x",
       "merchantId": "opengate-shop",
@@ -246,6 +344,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-web3chirou-claude-max-5x-230",
+      "skuId": "claude-max-5x",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/230",
+      "title": "Claude MAX 5X 月卡｜IOS官方正规UID直冲 【秒冲】【质保订阅30天】",
+      "rawPriceCny": 850,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 867,
+      "usdtPrice": 129.6,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-opengate-shop-claude-max-5x-209-209",
       "skuId": "claude-max-5x",
       "merchantId": "opengate-shop",
@@ -298,19 +432,19 @@
     }
   ],
   "officialCny": 669,
-  "quotesCount": 8,
-  "inStockCount": 4,
-  "outOfStockCount": 4,
+  "quotesCount": 12,
+  "inStockCount": 7,
+  "outOfStockCount": 5,
   "filteredBaitCount": 0,
-  "minLandedCny": 844.31,
-  "minRawLandedCny": 844.31,
+  "minLandedCny": 734.4,
+  "minRawLandedCny": 734.4,
   "medianLandedCny": 875.16,
-  "maxLandedCny": 1256.3,
-  "minSafeLandedCny": 844.31,
-  "lowestMerchantId": "mengzeshop-liandong",
-  "lowestMerchantName": "梦泽AI",
+  "maxLandedCny": 1958.4,
+  "minSafeLandedCny": 734.4,
+  "lowestMerchantId": "aisou-pro",
+  "lowestMerchantName": "Aisou 智充",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Claude 5X【质保订阅】（IOS 渠道正价代充）",
+  "lowestQuoteTitle": "Claude Max 5X 充值月卡 (美区卡付)",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -488,8 +622,8 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 844.31,
-      "safeMinCny": 844.31,
+      "minCny": 734.4,
+      "safeMinCny": 734.4,
       "medianCny": 875.16
     }
   ]

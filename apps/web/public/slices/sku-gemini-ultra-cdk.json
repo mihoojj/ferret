@@ -14,6 +14,88 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-acg-aisou-pro-gemini-ultra-cdk-105",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "rawPriceCny": 620,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 632.4,
+      "usdtPrice": 94.53,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-qzweb-cloud-gemini-ultra-cdk-142-151",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "qzweb-cloud",
+      "merchantName": "QZWeb AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.qzweb.cloud/products/gemini-ultra-5x-cdk",
+      "title": "Gemini Ultra 5x 月卡｜CDK 直充（人工发卡） [Ultra 5x · 1 个月 · CDK 直充]",
+      "rawPriceCny": 640,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 652.8,
+      "usdtPrice": 97.58,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-ld-gpt-alipay-gemini-ultra-cdk-1",
       "skuId": "gemini-ultra-cdk",
       "merchantId": "gpt-alipay",
@@ -32,9 +114,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "self_account",
           "label": "充自己号",
@@ -63,9 +150,14 @@
       "warrantyLabel": "保订阅30天·封号不保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -104,9 +196,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "reg_tr",
           "label": "土区",
@@ -145,9 +242,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "reg_tr",
           "label": "土区",
@@ -186,9 +288,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "reg_tr",
           "label": "土区",
@@ -227,9 +334,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -268,9 +380,14 @@
       "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -325,6 +442,78 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-aisou-pro-gemini-ultra-cdk-106",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/106",
+      "title": "Gemini 20X Ultra 充值卡密(iOS土区质保)",
+      "rawPriceCny": 1288,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1313.76,
+      "usdtPrice": 196.38,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-qzweb-cloud-gemini-ultra-cdk-143-152",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "qzweb-cloud",
+      "merchantName": "QZWeb AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.qzweb.cloud/products/gemini-ultra-20x-cdk",
+      "title": "Gemini Ultra 20x 月卡｜CDK 直充（人工发卡） [Ultra 20x · 1 个月 · CDK 直充]",
+      "rawPriceCny": 1320,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1346.4,
+      "usdtPrice": 201.26,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -486,6 +675,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-web3chirou-gemini-ultra-cdk-709",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/709",
+      "title": "Gemini Ultra 20X 代充｜1个月iOS 自助充值卡密",
+      "rawPriceCny": 1560,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1591.2,
+      "usdtPrice": 237.85,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-maihao-ai-gemini-ultra-cdk-42929-47148",
       "skuId": "gemini-ultra-cdk",
       "merchantId": "maihao-ai",
@@ -504,9 +729,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -687,19 +917,19 @@
     }
   ],
   "officialCny": 1672.5,
-  "quotesCount": 17,
-  "inStockCount": 12,
+  "quotesCount": 22,
+  "inStockCount": 17,
   "outOfStockCount": 5,
   "filteredBaitCount": 0,
-  "minLandedCny": 695,
-  "minRawLandedCny": 695,
-  "medianLandedCny": 863.23,
+  "minLandedCny": 632.4,
+  "minRawLandedCny": 632.4,
+  "medianLandedCny": 1313.76,
   "maxLandedCny": 1793.28,
-  "minSafeLandedCny": 695,
-  "lowestMerchantId": "gpt-alipay",
-  "lowestMerchantName": "GPT·ALI·PAY",
+  "minSafeLandedCny": 863.23,
+  "lowestMerchantId": "aisou-pro",
+  "lowestMerchantName": "Aisou 智充",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "正规充值 · Gemini Ultra 5X（20TB）本人号月卡及独享成品号。Gemini 与反重力各享最高",
+  "lowestQuoteTitle": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -877,9 +1107,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 695,
-      "safeMinCny": 695,
-      "medianCny": 863.23
+      "minCny": 632.4,
+      "safeMinCny": 863.23,
+      "medianCny": 1313.76
     }
   ]
 }

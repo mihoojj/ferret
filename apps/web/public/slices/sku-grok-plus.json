@@ -95,6 +95,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-whh985-shop-grok-plus-25-59",
+      "skuId": "grok-plus",
+      "merchantId": "whh985-shop",
+      "merchantName": "WHH985 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://shop.whh985.com/products/grok",
+      "title": "【官方充值】卡充 Grok CDK [Grok Plus 月卡]",
+      "rawPriceCny": 55,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 56.1,
+      "usdtPrice": 8.39,
+      "stock": 298,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-grok-plus-209",
       "skuId": "grok-plus",
       "merchantId": "mengzeshop-liandong",
@@ -357,6 +398,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-aivora-cn-grok-plus-157-206",
+      "skuId": "grok-plus",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/grok-plus-cursor-monthly",
+      "title": "Grok Plus｜充值续费【月卡·含Cursor】 [Monthly / 月卡 / 月卡]",
+      "rawPriceCny": 69.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 71.3,
+      "usdtPrice": 10.66,
+      "stock": 16,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-grok-plus-201",
       "skuId": "grok-plus",
       "merchantId": "mengzeshop-liandong",
@@ -525,6 +591,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-bgj-12gpt-com-grok-plus-grok-plus",
+      "skuId": "grok-plus",
+      "merchantId": "12gpt-com",
+      "merchantName": "12GPT 卡网",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 4900,
+      "merchantUrl": "https://12gpt.com/grok#plan-plus",
+      "title": "Grok Plus 1个月 统一账号代充",
+      "rawPriceCny": 63.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 65.03,
+      "usdtPrice": 9.72,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "D"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-grok-plus-248",
       "skuId": "grok-plus",
       "merchantId": "mengzeshop-16688",
@@ -563,9 +654,9 @@
     }
   ],
   "officialCny": 53.5,
-  "quotesCount": 17,
-  "inStockCount": 12,
-  "outOfStockCount": 4,
+  "quotesCount": 20,
+  "inStockCount": 14,
+  "outOfStockCount": 5,
   "filteredBaitCount": 1,
   "minLandedCny": 30.19,
   "minRawLandedCny": 0.51,

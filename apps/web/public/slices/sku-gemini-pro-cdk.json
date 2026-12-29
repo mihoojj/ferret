@@ -14,6 +14,47 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-dj-whh985-shop-gemini-pro-cdk-38-65",
+      "skuId": "gemini-pro-cdk",
+      "merchantId": "whh985-shop",
+      "merchantName": "WHH985 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://shop.whh985.com/products/gemini-ios",
+      "title": "【官方充值】Gemini iOS 渠道CDK [Gemini pro 月卡]",
+      "rawPriceCny": 120,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 122.4,
+      "usdtPrice": 18.3,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-opengate-shop-gemini-pro-cdk-32-32",
       "skuId": "gemini-pro-cdk",
       "merchantId": "opengate-shop",
@@ -48,6 +89,114 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-whh985-shop-gemini-pro-cdk-36-55",
+      "skuId": "gemini-pro-cdk",
+      "merchantId": "whh985-shop",
+      "merchantName": "WHH985 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://shop.whh985.com/products/gemini",
+      "title": "【官方充值】Gemini 卡冲 CDK [Gemini pro 月卡]",
+      "rawPriceCny": 130,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 132.6,
+      "usdtPrice": 19.82,
+      "stock": 170,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-aisou-pro-gemini-pro-cdk-100",
+      "skuId": "gemini-pro-cdk",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/100",
+      "title": "Gemini Pro 充值卡密(iOS土区质保)",
+      "rawPriceCny": 130,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 132.6,
+      "usdtPrice": 19.82,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-qzweb-cloud-gemini-pro-cdk-141-150",
+      "skuId": "gemini-pro-cdk",
+      "merchantId": "qzweb-cloud",
+      "merchantName": "QZWeb AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.qzweb.cloud/products/gemini-pro-cdk",
+      "title": "Gemini Pro 月卡｜CDK 直充（人工发卡） [Pro · 1 个月 · CDK 直充]",
+      "rawPriceCny": 135,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 137.7,
+      "usdtPrice": 20.58,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -265,6 +414,89 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-whh985-shop-gemini-pro-cdk-36-80",
+      "skuId": "gemini-pro-cdk",
+      "merchantId": "whh985-shop",
+      "merchantName": "WHH985 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://shop.whh985.com/products/gemini",
+      "title": "【官方充值】Gemini 卡冲 CDK [Gemini Pro 年卡]",
+      "rawPriceCny": 1210,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1234.2,
+      "usdtPrice": 184.48,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-whh985-shop-gemini-pro-cdk-36-58",
+      "skuId": "gemini-pro-cdk",
+      "merchantId": "whh985-shop",
+      "merchantName": "WHH985 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://shop.whh985.com/products/gemini",
+      "title": "【官方充值】Gemini 卡冲 CDK [Gemini plus 月卡]",
+      "rawPriceCny": 35,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 35.7,
+      "usdtPrice": 5.34,
+      "stock": 28,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-maihao-ai-gemini-pro-cdk-42565-46779",
       "skuId": "gemini-pro-cdk",
       "merchantId": "maihao-ai",
@@ -473,22 +705,64 @@
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-google7676-gemini-pro-cdk-15",
+      "skuId": "gemini-pro-cdk",
+      "merchantId": "google7676",
+      "merchantName": "Google7676 铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5777,
+      "merchantUrl": "https://google7676.top/item/15",
+      "title": "Gemini Pro 3个月CDK充值包绑卡",
+      "rawPriceCny": 30,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 30.6,
+      "usdtPrice": 4.57,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "C"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 11,
-  "inStockCount": 6,
-  "outOfStockCount": 5,
-  "filteredBaitCount": 5,
-  "minLandedCny": 128.52,
-  "minRawLandedCny": 128.52,
-  "medianLandedCny": 167.08,
-  "maxLandedCny": 181,
-  "minSafeLandedCny": 128.52,
-  "lowestMerchantId": "opengate-shop",
-  "lowestMerchantName": "OpenGate 数字卡网",
+  "quotesCount": 18,
+  "inStockCount": 11,
+  "outOfStockCount": 6,
+  "filteredBaitCount": 7,
+  "minLandedCny": 122.4,
+  "minRawLandedCny": 35.7,
+  "medianLandedCny": 153.15,
+  "maxLandedCny": 1234.2,
+  "minSafeLandedCny": 122.4,
+  "lowestMerchantId": "whh985-shop",
+  "lowestMerchantName": "WHH985 AI 铺",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Gemini Pro 独享30天官方代充（iOS卡密自助·30天掉订包赔）",
+  "lowestQuoteTitle": "【官方充值】Gemini iOS 渠道CDK [Gemini pro 月卡]",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -666,9 +940,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 128.52,
-      "safeMinCny": 128.52,
-      "medianCny": 167.08
+      "minCny": 122.4,
+      "safeMinCny": 122.4,
+      "medianCny": 153.15
     }
   ]
 }

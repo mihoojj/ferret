@@ -14,6 +14,47 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-dj-whh985-shop-gemini-ai-ultra-38-67",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "whh985-shop",
+      "merchantName": "WHH985 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://shop.whh985.com/products/gemini-ios",
+      "title": "【官方充值】Gemini iOS 渠道CDK [Gemini ultra20x 月卡]",
+      "rawPriceCny": 1300,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1326,
+      "usdtPrice": 198.21,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-beibei-shop-gemini-ai-ultra-cb30ff82595864c689c5a203a-0",
       "skuId": "gemini-ai-ultra",
       "merchantId": "beibei-shop",
@@ -26,7 +67,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 1377,
       "usdtPrice": 205.83,
-      "stock": 2,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -44,6 +85,37 @@
           "code": "ios_iap",
           "label": "iOS内购",
           "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-flyai-shop-gemini-ai-ultra-86-87",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "flyai-shop",
+      "merchantName": "FlyAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4800,
+      "merchantUrl": "https://flyai.qzz.io/products/gemini-google-ai-ultra-20x-1m",
+      "title": "Gemini Google AI Ultra 20x（200美元档） 1个月｜个人号官网直充｜自助开通【质保30天】",
+      "rawPriceCny": 1350,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1377,
+      "usdtPrice": 205.83,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         }
       ],
       "isBait": false,
@@ -75,6 +147,129 @@
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-whh985-shop-gemini-ai-ultra-36-57",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "whh985-shop",
+      "merchantName": "WHH985 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://shop.whh985.com/products/gemini",
+      "title": "【官方充值】Gemini 卡冲 CDK [Gemini ultra20x 月卡]",
+      "rawPriceCny": 1400,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1428,
+      "usdtPrice": 213.45,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-fk-10886-gemini-ai-ultra-44",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "fk-10886",
+      "merchantName": "10886 发卡",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2600,
+      "merchantUrl": "https://fk.10886.xyz/item/44",
+      "title": "美区 Gemini AI Ultra 20x 月付",
+      "rawPriceCny": 1400,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1428,
+      "usdtPrice": 213.45,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-yufenggpt-gemini-ai-ultra-16",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "yufenggpt",
+      "merchantName": "御风 GPT 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://yufenggpt.com/item/16",
+      "title": "Gemini Ultra 20x→充到自己号上",
+      "rawPriceCny": 1400,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1428,
+      "usdtPrice": 213.45,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-aivora-cn-gemini-ai-ultra-172-227",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/gemini-ultra-20x-ios-monthly",
+      "title": "Gemini Ultra 20x｜iOS 充值【月卡】 [iOS Top-up · Monthly / iOS 原号充值 · 月卡 / iOS 原號充值 · 月卡]",
+      "rawPriceCny": 1490,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1519.8,
+      "usdtPrice": 227.17,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -398,6 +593,78 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-dj-maihao-ai-gemini-ai-ultra-42617-46831",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/antigravity-x20-ultra-full-quota-used-for-slot-only-slot-1-month-p42617",
+      "title": "Antigravity x20 Ultra 全额配额仅供名额使用 名额 1 个月",
+      "rawPriceCny": 488.19,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 497.95,
+      "usdtPrice": 74.43,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-morimm-shop-gemini-ai-ultra-68-80",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "morimm-shop",
+      "merchantName": "MoriMM 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4100,
+      "merchantUrl": "https://morimm.com/products/Gemini_ultra20x",
+      "title": "【iOS】Gemini Ultra 20x 月卡iOS官方代充 质保订阅",
+      "rawPriceCny": 1280,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1305.6,
+      "usdtPrice": 195.16,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-opengate-shop-gemini-ai-ultra-34-34",
       "skuId": "gemini-ai-ultra",
       "merchantId": "opengate-shop",
@@ -468,6 +735,68 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-aisou-pro-gemini-ai-ultra-104",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/104",
+      "title": "Gemini Ultra 20X 美区正价充值月卡",
+      "rawPriceCny": 1390,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1417.8,
+      "usdtPrice": 211.93,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-12gpt-com-gemini-ai-ultra-gemini-ultra20x",
+      "skuId": "gemini-ai-ultra",
+      "merchantId": "12gpt-com",
+      "merchantName": "12GPT 卡网",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 4900,
+      "merchantUrl": "https://12gpt.com/gemini#gemini-plan-ultra20x",
+      "title": "Gemini Ultra 20x 月卡 官方 iOS 代充",
+      "rawPriceCny": 1500,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1530,
+      "usdtPrice": 228.7,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "D"
     },
     {
       "id": "live-dj-payforgpt-gemini-ai-ultra-31-23557",
@@ -707,59 +1036,22 @@
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-maihao-ai-gemini-ai-ultra-42617-46831",
-      "skuId": "gemini-ai-ultra",
-      "merchantId": "maihao-ai",
-      "merchantName": "Maihao AI",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 14500,
-      "merchantUrl": "https://maihao.ai/products/antigravity-x20-ultra-full-quota-used-for-slot-only-slot-1-month-p42617",
-      "title": "Antigravity x20 Ultra 全额配额仅供名额使用 名额 1 个月",
-      "rawPriceCny": 488.19,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 497.95,
-      "usdtPrice": 74.43,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
     }
   ],
   "officialCny": 1672.4,
-  "quotesCount": 21,
-  "inStockCount": 11,
-  "outOfStockCount": 10,
-  "filteredBaitCount": 3,
-  "minLandedCny": 1377,
-  "minRawLandedCny": 1377,
-  "medianLandedCny": 1616.63,
+  "quotesCount": 30,
+  "inStockCount": 17,
+  "outOfStockCount": 13,
+  "filteredBaitCount": 2,
+  "minLandedCny": 1326,
+  "minRawLandedCny": 1326,
+  "medianLandedCny": 1526.58,
   "maxLandedCny": 1935.3,
-  "minSafeLandedCny": 1377,
-  "lowestMerchantId": "beibei-shop",
-  "lowestMerchantName": "贝贝 AI 卡网",
+  "minSafeLandedCny": 1326,
+  "lowestMerchantId": "whh985-shop",
+  "lowestMerchantName": "WHH985 AI 铺",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Gemini Ultra 20X 月卡｜iOS 官方正规充值｜【质保订阅】",
+  "lowestQuoteTitle": "【官方充值】Gemini iOS 渠道CDK [Gemini ultra20x 月卡]",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -937,9 +1229,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 1377,
-      "safeMinCny": 1377,
-      "medianCny": 1616.63
+      "minCny": 1326,
+      "safeMinCny": 1326,
+      "medianCny": 1526.58
     }
   ]
 }

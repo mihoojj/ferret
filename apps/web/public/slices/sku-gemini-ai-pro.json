@@ -14,6 +14,37 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-dj-aivora-cn-gemini-ai-pro-176-233",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/gemini-plus-us-monthly",
+      "title": "Gemini Plus｜充值续费【月卡】 [U.S. Top-up · Monthly / 月卡 / 美區原號充值 · 月卡]",
+      "rawPriceCny": 49,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 49.98,
+      "usdtPrice": 7.47,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-ld-gpt-alipay-gemini-ai-pro-0",
       "skuId": "gemini-ai-pro",
       "merchantId": "gpt-alipay",
@@ -43,6 +74,42 @@
         {
           "code": "bank_card",
           "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-morimm-shop-gemini-ai-pro-15-15",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "morimm-shop",
+      "merchantName": "MoriMM 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4100,
+      "merchantUrl": "https://morimm.com/products/gemini_pro",
+      "title": "Gemini Pro 5TB月卡 iOS正价代充  质保订阅",
+      "rawPriceCny": 120,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 122.4,
+      "usdtPrice": 18.3,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
           "tone": "neutral"
         }
       ],
@@ -124,7 +191,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 125.5,
       "usdtPrice": 18.76,
-      "stock": 49,
+      "stock": 47,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -178,6 +245,93 @@
           "code": "ios_iap",
           "label": "iOS内购",
           "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-morimm-shop-gemini-ai-pro-72-85",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "morimm-shop",
+      "merchantName": "MoriMM 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4100,
+      "merchantUrl": "https://morimm.com/products/gmm_pro",
+      "title": "Gemini Pro 5TB 正规卡付代充",
+      "rawPriceCny": 130,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 132.6,
+      "usdtPrice": 19.82,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-yufenggpt-gemini-ai-pro-28",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "yufenggpt",
+      "merchantName": "御风 GPT 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4400,
+      "merchantUrl": "https://yufenggpt.com/item/28",
+      "title": "Gemini pro→充值自己号上",
+      "rawPriceCny": 130,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 132.6,
+      "usdtPrice": 19.82,
+      "stock": 16,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-flyai-shop-gemini-ai-pro-88-89",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "flyai-shop",
+      "merchantName": "FlyAI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4800,
+      "merchantUrl": "https://flyai.qzz.io/products/gemini-google-ai-pro-1m",
+      "title": "Gemini Pro 月卡（Google AI Pro）｜个人号直充｜自助开通【质保30天】",
+      "rawPriceCny": 135,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 137.7,
+      "usdtPrice": 20.58,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         }
       ],
       "isBait": false,
@@ -276,6 +430,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-aivora-cn-gemini-ai-pro-170-225",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/gemini-pro-ios-monthly",
+      "title": "Gemini Pro｜iOS 充值【月卡】 [iOS Top-up · Monthly / iOS 原号充值 · 月卡 / iOS 原號充值 · 月卡]",
+      "rawPriceCny": 139,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 141.78,
+      "usdtPrice": 21.19,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-167",
       "skuId": "gemini-ai-pro",
       "merchantId": "mengzeshop-liandong",
@@ -305,6 +490,37 @@
         {
           "code": "reg_ph",
           "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-fk-10886-gemini-ai-pro-42",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "fk-10886",
+      "merchantName": "10886 发卡",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2600,
+      "merchantUrl": "https://fk.10886.xyz/item/42",
+      "title": "美区 Gemini AI Pro 月付",
+      "rawPriceCny": 140,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 142.8,
+      "usdtPrice": 21.35,
+      "stock": 97,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
           "tone": "neutral"
         }
       ],
@@ -379,6 +595,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-ld-chonggrok-gemini-ai-pro-2",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "chonggrok",
+      "merchantName": "ChongGrok",
+      "merchantPlatform": "独立站",
+      "merchantSales": 3800,
+      "merchantUrl": "https://chonggrok.com/gemini",
+      "title": "Gemini Pro · ChongGrok 站内热选 Gemini 充值方案：Pro 月会员 199 元/月，Ultra",
+      "rawPriceCny": 199,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 199,
+      "usdtPrice": 29.75,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-ld-gemini360-gemini-ai-pro-0",
       "skuId": "gemini-ai-pro",
       "merchantId": "gemini360",
@@ -402,6 +643,37 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-acg-web3chirou-gemini-ai-pro-706",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/706",
+      "title": "Gemini 5x代充 iOS渠道",
+      "rawPriceCny": 733,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 747.66,
+      "usdtPrice": 111.76,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-buygpt-pro-gemini-ai-pro-9-12",
@@ -441,6 +713,42 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 40.7,
       "usdtPrice": 6.08,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-aisou-pro-gemini-ai-pro-102",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/102",
+      "title": "Gemini Plus 美区正价充值月卡",
+      "rawPriceCny": 68,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 69.36,
+      "usdtPrice": 10.37,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -650,6 +958,68 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-aisou-pro-gemini-ai-pro-101",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/101",
+      "title": "Gemini Pro 美区正价充值月卡",
+      "rawPriceCny": 140,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 142.8,
+      "usdtPrice": 21.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-12gpt-com-gemini-ai-pro-gemini-pro",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "12gpt-com",
+      "merchantName": "12GPT 卡网",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 4900,
+      "merchantUrl": "https://12gpt.com/gemini#gemini-plan-pro",
+      "title": "Gemini Pro 月卡 官方 iOS 代充",
+      "rawPriceCny": 145,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 147.9,
+      "usdtPrice": 22.11,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "D"
+    },
+    {
       "id": "live-dj-zynexus-ai-gemini-ai-pro-16-24",
       "skuId": "gemini-ai-pro",
       "merchantId": "zynexus-ai",
@@ -674,6 +1044,37 @@
         {
           "code": "reg_us",
           "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-web3chirou-gemini-ai-pro-705",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/705",
+      "title": "Gemini  pro   月代充 iOS渠道",
+      "rawPriceCny": 150,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 153,
+      "usdtPrice": 22.87,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
           "tone": "neutral"
         }
       ],
@@ -1009,7 +1410,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 14.51,
       "usdtPrice": 2.17,
-      "stock": 926,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1078,6 +1479,48 @@
         {
           "code": "auto_deliver",
           "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-fk-10886-gemini-ai-pro-41",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "fk-10886",
+      "merchantName": "10886 发卡",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2600,
+      "merchantUrl": "https://fk.10886.xyz/item/41",
+      "title": "美区 Gemini AI Plus 月付",
+      "rawPriceCny": 39,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 39.78,
+      "usdtPrice": 5.95,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
           "tone": "neutral"
         }
       ],
@@ -1197,6 +1640,80 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-google7676-gemini-ai-pro-9",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "google7676",
+      "merchantName": "Google7676 铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7483,
+      "merchantUrl": "https://google7676.top/item/9",
+      "title": "Gemini Pro 3-12个月Pro 随机22-26年邮箱",
+      "rawPriceCny": 34,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 34.68,
+      "usdtPrice": 5.18,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "C"
+    },
+    {
+      "id": "live-acg-google7676-gemini-ai-pro-29",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "google7676",
+      "merchantName": "Google7676 铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2100,
+      "merchantUrl": "https://google7676.top/item/29",
+      "title": "Gemini Pro 3-12个月Pro 包能用Flow",
+      "rawPriceCny": 35,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 35.7,
+      "usdtPrice": 5.34,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "C"
+    },
+    {
       "id": "live-dj-zynexus-ai-gemini-ai-pro-15-23",
       "skuId": "gemini-ai-pro",
       "merchantId": "zynexus-ai",
@@ -1240,19 +1757,19 @@
     }
   ],
   "officialCny": 133.7,
-  "quotesCount": 35,
-  "inStockCount": 12,
-  "outOfStockCount": 18,
-  "filteredBaitCount": 9,
-  "minLandedCny": 87,
+  "quotesCount": 51,
+  "inStockCount": 21,
+  "outOfStockCount": 24,
+  "filteredBaitCount": 12,
+  "minLandedCny": 49.98,
   "minRawLandedCny": 10.32,
   "medianLandedCny": 141.78,
   "maxLandedCny": 1732.98,
   "minSafeLandedCny": 87,
-  "lowestMerchantId": "gpt-alipay",
-  "lowestMerchantName": "GPT·ALI·PAY",
+  "lowestMerchantId": "aivora-cn",
+  "lowestMerchantName": "Aivora 卡网",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Google AI Pro Gemini Pro 月卡充值 新号专享 · Gemini Pro（5TB）本人号月卡、年卡及独享成品号。新号专享月卡仅限符合条件的新 Goo",
+  "lowestQuoteTitle": "Gemini Plus｜充值续费【月卡】 [U.S. Top-up · Monthly / 月卡 / 美區原號充值 · 月卡]",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -1430,7 +1947,7 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 87,
+      "minCny": 49.98,
       "safeMinCny": 87,
       "medianCny": 141.78
     }

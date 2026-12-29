@@ -14,6 +14,73 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-dj-burstpro-ai-claude-pro-cdk-17-41",
+      "skuId": "claude-pro-cdk",
+      "merchantId": "burstpro-ai",
+      "merchantName": "BurstPro AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://burstpro-ai.online/products/claude-TopUp",
+      "title": "claude克劳德 Pro、Max 5X、Max 20X 一个月 正价直冲 CDK自助充值 [Pro / 正价Pro]",
+      "rawPriceCny": 140,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 142.8,
+      "usdtPrice": 21.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-web3chirou-claude-pro-cdk-261",
+      "skuId": "claude-pro-cdk",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/261",
+      "title": "Claude Pro IOS自助卡密",
+      "rawPriceCny": 158,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 161.16,
+      "usdtPrice": 24.09,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-opengate-shop-claude-pro-cdk-207-207",
       "skuId": "claude-pro-cdk",
       "merchantId": "opengate-shop",
@@ -66,19 +133,19 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 1,
+  "quotesCount": 3,
   "inStockCount": 0,
-  "outOfStockCount": 1,
+  "outOfStockCount": 3,
   "filteredBaitCount": 0,
-  "minLandedCny": 181.56,
-  "minRawLandedCny": 181.56,
-  "medianLandedCny": 181.56,
+  "minLandedCny": 142.8,
+  "minRawLandedCny": 142.8,
+  "medianLandedCny": 161.16,
   "maxLandedCny": 181.56,
-  "minSafeLandedCny": 181.56,
-  "lowestMerchantId": "opengate-shop",
-  "lowestMerchantName": "OpenGate 数字卡网",
+  "minSafeLandedCny": 142.8,
+  "lowestMerchantId": "burstpro-ai",
+  "lowestMerchantName": "BurstPro AI",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Claude Pro 官方美区卡付直充 CDK 卡密（24h自助秒充·30天保订阅·封号不保）",
+  "lowestQuoteTitle": "claude克劳德 Pro、Max 5X、Max 20X 一个月 正价直冲 CDK自助充值 [Pro / 正价Pro]",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -256,9 +323,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 181.56,
-      "safeMinCny": 181.56,
-      "medianCny": 181.56
+      "minCny": 142.8,
+      "safeMinCny": 142.8,
+      "medianCny": 161.16
     }
   ]
 }

@@ -12,17 +12,273 @@
   "lowRegionNote": "老号专充 · 保留完整上下文",
   "resetPlatformRef": "codex",
   "billingCycle": "月付",
-  "quotes": [],
+  "quotes": [
+    {
+      "id": "live-acg-tehuio-shop-chatgpt-plus-renew-2",
+      "skuId": "chatgpt-plus-renew",
+      "merchantId": "tehuio-shop",
+      "merchantName": "特惠 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7373,
+      "merchantUrl": "https://tehuio.com/item/2",
+      "title": "GPT续费一个月卡密不可囤（卡付）仅适用免费状态升级，不能覆盖会员",
+      "rawPriceCny": 125,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 127.5,
+      "usdtPrice": 19.06,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-aivora-cn-chatgpt-plus-renew-2-2",
+      "skuId": "chatgpt-plus-renew",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/chong-zhi-xu-fei-yue-ka-1",
+      "title": "ChatGPT Plus｜充值续费【月卡】 [Bank card · Recommended / 卡付（银行卡）｜推荐 / 卡付（銀行卡）｜推薦]",
+      "rawPriceCny": 129.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 132.5,
+      "usdtPrice": 19.81,
+      "stock": 125,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-aivora-cn-chatgpt-plus-renew-2-249",
+      "skuId": "chatgpt-plus-renew",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/chong-zhi-xu-fei-yue-ka-1",
+      "title": "ChatGPT Plus｜充值续费【月卡】 [iOS channel · Replaces current plan / iOS 渠道｜可覆盖 / iOS 渠道｜可覆蓋]",
+      "rawPriceCny": 139.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 142.7,
+      "usdtPrice": 21.33,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-tehuio-shop-chatgpt-plus-renew-30",
+      "skuId": "chatgpt-plus-renew",
+      "merchantId": "tehuio-shop",
+      "merchantName": "特惠 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7348,
+      "merchantUrl": "https://tehuio.com/item/30",
+      "title": "【秒冲】GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+      "rawPriceCny": 140,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 142.8,
+      "usdtPrice": 21.35,
+      "stock": 20,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-taootp-shop-chatgpt-plus-renew-2",
+      "skuId": "chatgpt-plus-renew",
+      "merchantId": "taootp-shop",
+      "merchantName": "TaoOTP AI 铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7373,
+      "merchantUrl": "https://gugugugagaga.taootp.com/item/2",
+      "title": "GPT续费一个月卡密不可囤（卡付）仅适用免费状态升级，不能覆盖会员",
+      "rawPriceCny": 150,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 153,
+      "usdtPrice": 22.87,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-taootp-shop-chatgpt-plus-renew-30",
+      "skuId": "chatgpt-plus-renew",
+      "merchantId": "taootp-shop",
+      "merchantName": "TaoOTP AI 铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7348,
+      "merchantUrl": "https://gugugugagaga.taootp.com/item/30",
+      "title": "【秒冲】GPT续费一个月卡密《质保订阅不质保封号》可囤 安卓ios均支持",
+      "rawPriceCny": 182,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 185.64,
+      "usdtPrice": 27.75,
+      "stock": 20,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-ellaix-shop-chatgpt-plus-renew-7",
+      "skuId": "chatgpt-plus-renew",
+      "merchantId": "ellaix-shop",
+      "merchantName": "EllaiX 商城",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4600,
+      "merchantUrl": "https://ellaixshop.com/item/7",
+      "title": "ChatGPT Pro200未到期续费绑卡｜自动发码",
+      "rawPriceCny": 145,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 147.9,
+      "usdtPrice": 22.11,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    }
+  ],
   "officialCny": 133.8,
-  "quotesCount": 0,
-  "inStockCount": 0,
-  "outOfStockCount": 0,
+  "quotesCount": 7,
+  "inStockCount": 6,
+  "outOfStockCount": 1,
   "filteredBaitCount": 0,
-  "minLandedCny": 0,
-  "minRawLandedCny": 0,
-  "medianLandedCny": 0,
-  "maxLandedCny": 0,
-  "minSafeLandedCny": 0,
+  "minLandedCny": 127.5,
+  "minRawLandedCny": 127.5,
+  "medianLandedCny": 142.8,
+  "maxLandedCny": 185.64,
+  "minSafeLandedCny": 127.5,
+  "lowestMerchantId": "tehuio-shop",
+  "lowestMerchantName": "特惠 AI 卡网",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "GPT续费一个月卡密不可囤（卡付）仅适用免费状态升级，不能覆盖会员",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -200,9 +456,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 0,
-      "safeMinCny": 0,
-      "medianCny": 0
+      "minCny": 127.5,
+      "safeMinCny": 127.5,
+      "medianCny": 142.8
     }
   ]
 }

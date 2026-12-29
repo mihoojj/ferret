@@ -13,35 +13,61 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-copilot-pro-249",
+      "id": "live-acg-tehuio-shop-copilot-pro-57",
       "skuId": "copilot-pro",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/my9c87",
-      "title": "【IOS渠道】GitHub 系列 Copilot Pro会员【质保订阅30天】",
-      "rawPriceCny": 107.36,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 110.58,
-      "usdtPrice": 16.53,
-      "stock": 97,
+      "merchantId": "tehuio-shop",
+      "merchantName": "特惠 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2800,
+      "merchantUrl": "https://tehuio.com/item/57",
+      "title": "GitHub Copilot Max CDK",
+      "rawPriceCny": 718,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 732.36,
+      "usdtPrice": 109.47,
+      "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-taootp-shop-copilot-pro-57",
+      "skuId": "copilot-pro",
+      "merchantId": "taootp-shop",
+      "merchantName": "TaoOTP AI 铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 2300,
+      "merchantUrl": "https://gugugugagaga.taootp.com/item/57",
+      "title": "GitHub Copilot Max CDK",
+      "rawPriceCny": 718,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 732.36,
+      "usdtPrice": 109.47,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
-          "code": "ios_iap",
-          "label": "iOS内购",
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -84,22 +110,69 @@
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-copilot-pro-249",
+      "skuId": "copilot-pro",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/my9c87",
+      "title": "【IOS渠道】GitHub 系列 Copilot Pro会员【质保订阅30天】",
+      "rawPriceCny": 107.36,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 110.58,
+      "usdtPrice": 16.53,
+      "stock": 97,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 2,
-  "inStockCount": 1,
-  "outOfStockCount": 0,
-  "filteredBaitCount": 1,
-  "minLandedCny": 110.58,
+  "quotesCount": 4,
+  "inStockCount": 0,
+  "outOfStockCount": 2,
+  "filteredBaitCount": 2,
+  "minLandedCny": 732.36,
   "minRawLandedCny": 6.44,
-  "medianLandedCny": 110.58,
-  "maxLandedCny": 110.58,
-  "minSafeLandedCny": 110.58,
-  "lowestMerchantId": "mengzeshop-liandong",
-  "lowestMerchantName": "梦泽AI",
+  "medianLandedCny": 732.36,
+  "maxLandedCny": 732.36,
+  "minSafeLandedCny": 732.36,
+  "lowestMerchantId": "tehuio-shop",
+  "lowestMerchantName": "特惠 AI 卡网",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【IOS渠道】GitHub 系列 Copilot Pro会员【质保订阅30天】",
+  "lowestQuoteTitle": "GitHub Copilot Max CDK",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -277,9 +350,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 110.58,
-      "safeMinCny": 110.58,
-      "medianCny": 110.58
+      "minCny": 732.36,
+      "safeMinCny": 732.36,
+      "medianCny": 732.36
     }
   ]
 }

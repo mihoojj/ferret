@@ -80,7 +80,14 @@ const RADAR_SLUG_TO_CHANNEL: Record<string, TopChannelKey> = {
   tools: "infra",
 };
 
+function isCatalogChannel(
+  ch: TopChannelKey,
+): ch is "all" | "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra" {
+  return ch === "all" || isBrandChannel(ch);
+}
+
 function channelToPath(ch: TopChannelKey): string {
+  if (ch === "all") return "/";
   if (ch === "relays") return "/relays";
   if (ch === "regions") return "/regions";
   if (ch === "resets") return "/resets";
@@ -109,9 +116,6 @@ export function Workbench({
   const [channel, setChannel] = useState<TopChannelKey>(initialChannel);
   const [viewMode, setViewMode] = useState<PrimaryViewMode>(
     initialViewMode ?? (initialSkuId ? "detail" : "catalog"),
-  );
-  const [brandFilter, setBrandFilter] = useState<string>(
-    initialBrandFilter ?? (initialSkuId ? (isBrandChannel(initialChannel) ? initialChannel : "all") : "all"),
   );
   const [activeSkuId, setActiveSkuId] = useState<string>(defaultSku.id);
   const [resetPlatform, setResetPlatform] = useState<ResetPlatformKey>("codex");
@@ -149,7 +153,6 @@ export function Workbench({
         const ch = RADAR_SLUG_TO_CHANNEL[slug];
         if (ch && isBrandChannel(ch)) {
           setChannel(ch);
-          setBrandFilter(ch);
           setViewMode("catalog");
           const first = skus.find((s) => s.categoryGroup === ch);
           if (first) setActiveSkuId(first.id);
@@ -160,13 +163,11 @@ export function Workbench({
         if (found) {
           const ch = found.categoryGroup === "creative" ? "infra" : found.categoryGroup;
           setChannel(ch);
-          setBrandFilter(ch);
           setActiveSkuId(found.id);
           setViewMode("detail");
         }
       } else {
-        setChannel("gpt");
-        setBrandFilter("all");
+        setChannel("all");
         setViewMode("catalog");
         if (skus[0]) setActiveSkuId(skus[0].id);
       }
@@ -197,8 +198,9 @@ export function Workbench({
 
   const handleSelectChannel = (next: TopChannelKey) => {
     setChannel(next);
-    if (isBrandChannel(next)) {
-      setBrandFilter(next);
+    if (next === "all") {
+      setViewMode("catalog");
+    } else if (isBrandChannel(next)) {
       if (viewMode === "merchants") setViewMode("catalog");
       const firstMatch = skus.find((s) => s.categoryGroup === next);
       if (firstMatch) setActiveSkuId(firstMatch.id);
@@ -211,30 +213,19 @@ export function Workbench({
     if (target) {
       const ch = target.categoryGroup === "creative" ? "infra" : target.categoryGroup;
       setChannel(ch);
-      setBrandFilter(ch);
       setActiveSkuId(target.id);
       setViewMode("detail");
       pushPath(`/price/${target.id}`);
     }
   };
 
-  const handleChangeBrandFilter = (next: string) => {
-    setBrandFilter(next);
-    if (next === "all") {
-      setChannel("gpt");
-      pushPath("/");
-    } else if (isBrandChannel(next as TopChannelKey)) {
-      const ch = next as "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra";
-      setChannel(ch);
-      const firstMatch = skus.find((s) => s.categoryGroup === ch);
-      if (firstMatch) setActiveSkuId(firstMatch.id);
-      pushPath(channelToPath(ch));
-    }
-  };
+  const activeBrandChannel: "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra" =
+    isBrandChannel(channel) ? channel : "gpt";
 
   const channelSkus = useMemo(() => {
-    if (!isBrandChannel(channel)) return [];
-    return skus.filter((s) => s.categoryGroup === channel);
+    if (!isCatalogChannel(channel)) return [];
+    if (channel === "all") return skus;
+    return skus.filter((s) => (s.categoryGroup === "creative" ? "infra" : s.categoryGroup) === channel);
   }, [skus, channel]);
 
   const groupedChannelSkus = useMemo(() => {
@@ -297,7 +288,7 @@ export function Workbench({
 
       {/* Exact v3 Full-Width Workspace (1560px) — Option 1: 3-View Radar (Catalog Default / Detail / Merchants) */}
       <main id="workbench" className="mx-auto w-full max-w-[1560px] flex-1 px-4 pt-5 pb-10 sm:px-6 lg:px-8">
-        {isBrandChannel(channel) ? (
+        {isCatalogChannel(channel) ? (
           <div className="flex flex-col gap-4">
             <CatalogOverview
               summary={summary}
@@ -306,10 +297,9 @@ export function Workbench({
               viewMode={viewMode}
               onChangeViewMode={(next) => {
                 setViewMode(next);
-                if (next === "catalog" && brandFilter === "all") pushPath("/");
+                if (next === "catalog" && channel === "all") pushPath("/");
               }}
-              brandFilter={brandFilter}
-              onChangeBrandFilter={handleChangeBrandFilter}
+              brandFilter={initialBrandFilter && channel === initialChannel ? initialBrandFilter : channel}
               onSelectSku={jumpToSku}
               activeSkuName={activeSku.shortName}
               activeSkuQuotesCount={activeSku.quotesCount}
@@ -331,7 +321,7 @@ export function Workbench({
                     style={{ borderColor: "var(--border-subtle)" }}
                   >
                     <span>
-                      {CHANNEL_SIDEBAR_TITLE[channel]} · {channelSkus.length}
+                      {channel === "all" ? "全部规格" : CHANNEL_SIDEBAR_TITLE[activeBrandChannel]} · {channelSkus.length}
                     </span>
                     <span>底价</span>
                   </div>
@@ -408,7 +398,7 @@ export function Workbench({
                   onOpenRelays={() => handleSelectChannel("relays")}
                   onBackToCatalog={() => {
                     setViewMode("catalog");
-                    if (brandFilter === "all") pushPath("/");
+                    if (channel === "all") pushPath("/");
                   }}
                 />
               </div>

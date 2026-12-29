@@ -22,21 +22,10 @@ interface CatalogOverviewProps {
   viewMode: PrimaryViewMode;
   onChangeViewMode: (next: PrimaryViewMode) => void;
   brandFilter: string; // "all" | "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra"
-  onChangeBrandFilter: (next: string) => void;
   onSelectSku: (skuId: string) => void;
   activeSkuName?: string;
   activeSkuQuotesCount?: number;
 }
-
-const BRAND_PILLS: Array<{ key: string; label: string }> = [
-  { key: "all", label: "全部平台" },
-  { key: "gpt", label: "ChatGPT / Codex" },
-  { key: "claude", label: "Claude" },
-  { key: "gemini", label: "Gemini / 反重力" },
-  { key: "coding", label: "Cursor & 编程" },
-  { key: "grok", label: "Grok" },
-  { key: "infra", label: "创作与配套" },
-];
 
 const FORM_PILLS: Array<{ key: "all" | SkuForm; label: string }> = [
   { key: "all", label: "全部形态" },
@@ -100,7 +89,6 @@ export function CatalogOverview({
   viewMode,
   onChangeViewMode,
   brandFilter,
-  onChangeBrandFilter,
   onSelectSku,
   activeSkuQuotesCount = 0,
 }: CatalogOverviewProps) {
@@ -338,91 +326,58 @@ export function CatalogOverview({
       {viewMode === "catalog" ? (
         <>
           <div
-            className="flex flex-col gap-2.5 rounded-xl border px-4 py-3"
+            className="flex flex-wrap items-center gap-1.5 rounded-xl border px-4 py-2.5"
             style={{
               backgroundColor: "var(--bg-surface-1)",
               borderColor: "var(--border-subtle)",
             }}
           >
-            <div className="flex flex-wrap items-center gap-1.5">
-              <span className="min-w-[56px] text-xs text-[var(--ink-muted)]">平台分类</span>
-              {BRAND_PILLS.map((p) => {
-                const active = brandFilter === p.key;
-                return (
-                  <button
-                    key={p.key}
-                    type="button"
-                    onClick={() => onChangeBrandFilter(p.key)}
-                    className="rounded-md border px-2.5 py-1 text-xs transition-colors"
-                    style={
-                      active
-                        ? {
-                            backgroundColor: "var(--bg-surface-2)",
-                            borderColor: "var(--border-strong)",
-                            color: "var(--ink-primary)",
-                            fontWeight: 600,
-                          }
-                        : {
-                            backgroundColor: "transparent",
-                            borderColor: "transparent",
-                            color: "var(--ink-secondary)",
-                          }
-                    }
-                  >
-                    {p.label}
-                  </button>
-                );
-              })}
-            </div>
+            <span className="min-w-[56px] text-xs text-[var(--ink-muted)]">商品形态</span>
+            {FORM_PILLS.map((p) => {
+              const active = formFilter === p.key;
+              return (
+                <button
+                  key={p.key}
+                  type="button"
+                  onClick={() => setFormFilter(p.key)}
+                  className="rounded-md border px-2.5 py-1 text-xs transition-colors"
+                  style={
+                    active
+                      ? {
+                          backgroundColor: "var(--bg-surface-2)",
+                          borderColor: "var(--border-strong)",
+                          color: "var(--ink-primary)",
+                          fontWeight: 600,
+                        }
+                      : {
+                          backgroundColor: "transparent",
+                          borderColor: "transparent",
+                          color: "var(--ink-secondary)",
+                        }
+                  }
+                >
+                  {p.label}
+                </button>
+              );
+            })}
 
-            <div className="flex flex-wrap items-center gap-1.5">
-              <span className="min-w-[56px] text-xs text-[var(--ink-muted)]">商品形态</span>
-              {FORM_PILLS.map((p) => {
-                const active = formFilter === p.key;
-                return (
-                  <button
-                    key={p.key}
-                    type="button"
-                    onClick={() => setFormFilter(p.key)}
-                    className="rounded-md border px-2.5 py-1 text-xs transition-colors"
-                    style={
-                      active
-                        ? {
-                            backgroundColor: "var(--bg-surface-2)",
-                            borderColor: "var(--border-strong)",
-                            color: "var(--ink-primary)",
-                            fontWeight: 600,
-                          }
-                        : {
-                            backgroundColor: "transparent",
-                            borderColor: "transparent",
-                            color: "var(--ink-secondary)",
-                          }
-                    }
-                  >
-                    {p.label}
-                  </button>
-                );
-              })}
+            <span className="mx-1 hidden h-3.5 w-px sm:inline-block" style={{ backgroundColor: "var(--border-subtle)" }} />
 
-              <span className="mx-1 hidden h-3.5 w-px sm:inline-block" style={{ backgroundColor: "var(--border-subtle)" }} />
-
-              <TogglePill
-                active={filterBait}
-                onClick={() => setFilterBait((v) => !v)}
-                label="过滤低价引流"
-              />
-              <TogglePill
-                active={onlyInStock}
-                onClick={() => setOnlyInStock((v) => !v)}
-                label="只看有货"
-              />
-              <TogglePill
-                active={hideGradeD}
-                onClick={() => setHideGradeD((v) => !v)}
-                label="隐藏 D 级店"
-              />
-            </div>
+            <TogglePill
+              active={filterBait}
+              onClick={() => setFilterBait((v) => !v)}
+              label="过滤低价引流"
+            />
+            <TogglePill
+              active={onlyInStock}
+              onClick={() => setOnlyInStock((v) => !v)}
+              label="只看有货"
+            />
+            <TogglePill
+              active={hideGradeD}
+              onClick={() => setHideGradeD((v) => !v)}
+              label="隐藏 D 级店"
+            />
           </div>
 
           <div

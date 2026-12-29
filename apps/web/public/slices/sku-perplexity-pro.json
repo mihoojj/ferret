@@ -497,6 +497,38 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-ld-chonggrok-perplexity-pro-3",
+      "skuId": "perplexity-pro",
+      "merchantId": "chonggrok",
+      "merchantName": "ChongGrok",
+      "merchantPlatform": "独立站",
+      "merchantSales": 3800,
+      "merchantUrl": "https://chonggrok.com/perplexity",
+      "title": "Perplexity Pro · Perplexity Pro 国内充值协助，支持支付宝、微信付款，无需海外信用卡；为已有 Per",
+      "rawPriceCny": 149,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 149,
+      "usdtPrice": 22.27,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-maihao-ai-perplexity-pro-42270-46484",
       "skuId": "perplexity-pro",
       "merchantId": "maihao-ai",
@@ -530,10 +562,10 @@
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 15,
+  "quotesCount": 16,
   "inStockCount": 1,
   "outOfStockCount": 3,
-  "filteredBaitCount": 12,
+  "filteredBaitCount": 13,
   "minLandedCny": 315.12,
   "minRawLandedCny": 7.93,
   "medianLandedCny": 375.36,

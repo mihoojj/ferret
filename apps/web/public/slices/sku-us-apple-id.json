@@ -403,9 +403,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -428,9 +434,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -453,9 +465,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -478,9 +496,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -722,6 +746,37 @@
           "label": "iOS内购",
           "tone": "neutral"
         },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-ld-xiaoheiwan-us-apple-id-9",
+      "skuId": "us-apple-id",
+      "merchantId": "xiaoheiwan",
+      "merchantName": "小黑丸 AI",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/8290d137-e437-4610-9ae4-4da87f59fac0",
+      "title": "全球苹果 ID 独享号/下载号 · 各区苹果 Apple ID",
+      "rawPriceCny": 15,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 15,
+      "usdtPrice": 2.24,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
           "code": "exclusive",
           "label": "独享",
@@ -1304,15 +1359,15 @@
     }
   ],
   "officialCny": 20.1,
-  "quotesCount": 39,
-  "inStockCount": 33,
+  "quotesCount": 40,
+  "inStockCount": 34,
   "outOfStockCount": 6,
   "filteredBaitCount": 0,
   "minLandedCny": 5.61,
   "minRawLandedCny": 5.61,
-  "medianLandedCny": 10.2,
+  "medianLandedCny": 13.6,
   "maxLandedCny": 30.5,
-  "minSafeLandedCny": 6.63,
+  "minSafeLandedCny": 10.2,
   "lowestMerchantId": "xykj888",
   "lowestMerchantName": "888 数字资源铺",
   "lowestMerchantGrade": "A",
@@ -1495,8 +1550,8 @@
     {
       "date": "2026-12-29",
       "minCny": 5.61,
-      "safeMinCny": 6.63,
-      "medianCny": 10.2
+      "safeMinCny": 10.2,
+      "medianCny": 13.6
     }
   ]
 }

@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 2.58,
       "usdtPrice": 0.39,
-      "stock": 108,
+      "stock": 107,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
@@ -63,9 +63,15 @@
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -88,9 +94,15 @@
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -113,9 +125,46 @@
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-ld-xiaoheiwan-claude-free-account-5",
+      "skuId": "claude-free-account",
+      "merchantId": "xiaoheiwan",
+      "merchantName": "小黑丸 AI",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/4a8ba3bc-f038-4540-becb-b0af95726918",
+      "title": "Claude.ai 网页版普号｜长效微软邮箱｜官网可直登｜首登质保",
+      "rawPriceCny": 19.9,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 19.9,
+      "usdtPrice": 2.97,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": true,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "first_login_only",
+          "label": "仅保首登",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -161,6 +210,56 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-web3chirou-claude-free-account-449",
+      "skuId": "claude-free-account",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/449",
+      "title": "手搓克劳德Claude普号 Mail 邮箱 超高质量家宽注册",
+      "rawPriceCny": 12,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 12.24,
+      "usdtPrice": 1.83,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-web3chirou-claude-free-account-222",
+      "skuId": "claude-free-account",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/222",
+      "title": "手搓克劳德 Claude普号  谷歌邮箱老号注册Claude普号-&gt;超高质量家宽注册",
+      "rawPriceCny": 14,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 14.28,
+      "usdtPrice": 2.13,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-opengate-shop-claude-free-account-325-325",
       "skuId": "claude-free-account",
       "merchantId": "opengate-shop",
@@ -198,15 +297,15 @@
     }
   ],
   "officialCny": 13.4,
-  "quotesCount": 6,
-  "inStockCount": 4,
-  "outOfStockCount": 2,
+  "quotesCount": 9,
+  "inStockCount": 5,
+  "outOfStockCount": 4,
   "filteredBaitCount": 0,
   "minLandedCny": 2.58,
   "minRawLandedCny": 2.58,
-  "medianLandedCny": 5.77,
-  "maxLandedCny": 15.1,
-  "minSafeLandedCny": 4.64,
+  "medianLandedCny": 10,
+  "maxLandedCny": 19.9,
+  "minSafeLandedCny": 2.58,
   "lowestMerchantId": "mengzeshop-liandong",
   "lowestMerchantName": "梦泽AI",
   "lowestMerchantGrade": "A",
@@ -389,8 +488,8 @@
     {
       "date": "2026-12-29",
       "minCny": 2.58,
-      "safeMinCny": 4.64,
-      "medianCny": 5.77
+      "safeMinCny": 2.58,
+      "medianCny": 10
     }
   ]
 }
