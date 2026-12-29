@@ -533,6 +533,138 @@
       "note": "基于 Dujiao-Next 公开商品 API，覆盖 ChatGPT Go / Plus / Pro 与多规格 AI 订阅。"
     },
     {
+      "id": "16688-s814032",
+      "name": "源头AI充值一站式",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S814032",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S814032",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 12500,
+      "note": "16688 平台全品类大店（238 款 / 174 在售），覆盖 Claude / Gemini / 反重力 / Grok 年付 / GPT。"
+    },
+    {
+      "id": "16688-kotori",
+      "name": "小鸟 AI",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=KOTORI",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 8900,
+      "note": "16688 平台热门综合店（116 款 / 78 在售），主打 Gemini / 反重力 / Claude / Copilot Max 与 GPT。"
+    },
+    {
+      "id": "16688-s644467",
+      "name": "天青优质 AI",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S644467",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S644467",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 5200,
+      "note": "16688 平台高有货率店铺（25/28 在售），主打 Gemini / GPT iOS 正规月卡直充。"
+    },
+    {
+      "id": "16688-s382980",
+      "name": "an 的小铺",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S382980",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S382980",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 3800,
+      "note": "16688 平台精选 AI 订阅店铺（22 款商品）。"
+    },
+    {
+      "id": "16688-s959881",
+      "name": "AI 百宝箱",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S959881",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S959881",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 4100,
+      "note": "16688 平台高现货率小店（12/16 在售），覆盖主流 AI 订阅与账号。"
+    },
+    {
+      "id": "16688-s242694",
+      "name": "YY 数字商城",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S242694",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S242694",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 4500,
+      "note": "16688 平台 100% 现货率店铺（13/13 在售），主打 GPT Plus 自助卡密兑换。"
+    },
+    {
+      "id": "16688-s351467",
+      "name": "AI 梦龙源头店",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S351467",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S351467",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 4200,
+      "note": "16688 平台保证金源头店，覆盖主流 AI 会员卡密与直充。"
+    },
+    {
+      "id": "16688-maple1189",
+      "name": "MaplePass 源头直供",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/MAPLE1189",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=MAPLE1189",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 3600,
+      "note": "16688 平台 100% 现货率源头店（7/7 在售），主打 AI 订阅直供。"
+    },
+    {
+      "id": "16688-s222705",
+      "name": "星绘 AI 小店",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S222705",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S222705",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 2400,
+      "note": "16688 平台 AI 订阅小店。"
+    },
+    {
+      "id": "playcar-vip",
+      "name": "PlayCar AI 铺",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://shop.playcar.vip",
+      "feedUrl": "https://shop.playcar.vip/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 4800,
+      "note": "基于 Dujiao-Next 公开商品 API，覆盖主流 AI 订阅与发卡。"
+    },
+    {
+      "id": "knave-asia",
+      "name": "Knave AI 铺",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://knave.asia",
+      "feedUrl": "https://knave.asia/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 4300,
+      "note": "基于 Dujiao-Next 公开商品 API，覆盖精选 AI 会员直充与卡密。"
+    },
+    {
+      "id": "jzai1688",
+      "name": "九州 AI 1688",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://jzai1688.com",
+      "feedUrl": "https://jzai1688.com/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 5600,
+      "note": "基于 Dujiao-Next 公开商品 API，20+ 商品覆盖主流 AI 订阅与成品号。"
+    },
+    {
       "id": "demo-openfeed-shop",
       "name": "社区 OpenFeed 接入模板（复制此项并改为 enabled: true）",
       "adapter": "openfeed",

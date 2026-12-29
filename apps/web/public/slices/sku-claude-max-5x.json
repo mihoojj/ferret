@@ -87,6 +87,42 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s814032-claude-max-5x-G52765411",
+      "skuId": "claude-max-5x",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【卡冲官方充值】Claude max5x （质保订阅）",
+      "rawPriceCny": 727.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 745.38,
+      "usdtPrice": 111.42,
+      "stock": 75,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-freelife-claude-max-5x-G42922983",
       "skuId": "claude-max-5x",
       "merchantId": "16688-freelife",
@@ -264,7 +300,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-changhong-claude-max-5x-G73411786",
@@ -570,6 +606,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-kotori-claude-max-5x-G19517154",
+      "skuId": "claude-max-5x",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "Claude Team 1.25x",
+      "rawPriceCny": 400,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 410,
+      "usdtPrice": 61.29,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-xai-claude-max-5x-G99913739",
       "skuId": "claude-max-5x",
       "merchantId": "16688-xai",
@@ -595,6 +662,47 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-playcar-vip-claude-max-5x-80-123",
+      "skuId": "claude-max-5x",
+      "merchantId": "playcar-vip",
+      "merchantName": "PlayCar AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4800,
+      "merchantUrl": "https://shop.playcar.vip/products/jk-claude-max-5x-monthly",
+      "title": "【官方直充】Claude Max 5X 月卡｜卡密自助充值【质保订阅】",
+      "rawPriceCny": 720,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 734.4,
+      "usdtPrice": 109.78,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -742,7 +850,43 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-kotori-claude-max-5x-G51126198",
+      "skuId": "claude-max-5x",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "Claude Max 5X 充值月卡 (美区卡付)",
+      "rawPriceCny": 830,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 850.75,
+      "usdtPrice": 127.17,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-maihao-ai-claude-max-5x-42319-46533",
@@ -839,7 +983,53 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-kotori-claude-max-5x-G40602142",
+      "skuId": "claude-max-5x",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "claude pro 【IOS带账单】Claude 5x 官方充值月卡 (正规实付，质保订阅30天)+20 可给苹果的id",
+      "rawPriceCny": 850,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 871.25,
+      "usdtPrice": 130.23,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lccd-claude-max-5x-G43113616",
@@ -914,6 +1104,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s351467-claude-max-5x-G93868464",
+      "skuId": "claude-max-5x",
+      "merchantId": "16688-s351467",
+      "merchantName": "AI 梦龙源头店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S351467",
+      "title": "Claude Max 5x 【IOS渠道正价直充】质保订阅 ~30天",
+      "rawPriceCny": 980,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1004.5,
+      "usdtPrice": 150.15,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lccd-claude-max-5x-G70285346",
       "skuId": "claude-max-5x",
       "merchantId": "16688-lccd",
@@ -940,9 +1166,9 @@
     }
   ],
   "officialCny": 669,
-  "quotesCount": 27,
-  "inStockCount": 15,
-  "outOfStockCount": 12,
+  "quotesCount": 33,
+  "inStockCount": 16,
+  "outOfStockCount": 17,
   "filteredBaitCount": 0,
   "minLandedCny": 734.4,
   "minRawLandedCny": 734.4,

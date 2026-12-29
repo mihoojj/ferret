@@ -31,9 +31,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -62,9 +67,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -72,7 +82,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-qiyue-virtual-card-G16199016",
@@ -93,9 +103,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -118,7 +133,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 19.17,
       "usdtPrice": 2.87,
-      "stock": 14,
+      "stock": 13,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -129,18 +144,68 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-kotori-virtual-card-G94820042",
+      "skuId": "virtual-card",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "Muse【质保首登】310亿成品(都绑卡了 超级无敌稳定！)商品描述和说明一定要看！",
+      "rawPriceCny": 19.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 19.99,
+      "usdtPrice": 2.99,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-virtual-card-G56227322",
+      "skuId": "virtual-card",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "Muse丨过年龄专用卡丨虚拟卡丨一刀卡丨质保5小时，人工一对一指导",
+      "rawPriceCny": 17.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 18.04,
+      "usdtPrice": 2.7,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 13.4,
-  "quotesCount": 4,
-  "inStockCount": 4,
-  "outOfStockCount": 0,
+  "quotesCount": 6,
+  "inStockCount": 5,
+  "outOfStockCount": 1,
   "filteredBaitCount": 0,
   "minLandedCny": 2.24,
   "minRawLandedCny": 2.24,
-  "medianLandedCny": 2.55,
-  "maxLandedCny": 19.17,
-  "minSafeLandedCny": 2.24,
+  "medianLandedCny": 18.04,
+  "maxLandedCny": 19.99,
+  "minSafeLandedCny": 19.17,
   "lowestMerchantId": "16688-lccd",
   "lowestMerchantName": "奶小崽专卖小铺",
   "lowestMerchantGrade": "B",
@@ -323,8 +388,8 @@
     {
       "date": "2026-12-29",
       "minCny": 2.24,
-      "safeMinCny": 2.24,
-      "medianCny": 2.55
+      "safeMinCny": 19.17,
+      "medianCny": 18.04
     }
   ]
 }

@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-kiro-pro-255",
+      "id": "live-cat-mengzeshop-liandong-kiro-pro-256",
       "skuId": "kiro-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -119,7 +119,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-kiro-pro-265",
+      "id": "live-cat-mengzeshop-liandong-kiro-pro-266",
       "skuId": "kiro-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -144,7 +144,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-kiro-pro-264",
+      "id": "live-cat-mengzeshop-liandong-kiro-pro-265",
       "skuId": "kiro-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -169,7 +169,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-kiro-pro-259",
+      "id": "live-cat-mengzeshop-liandong-kiro-pro-260",
       "skuId": "kiro-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -190,6 +190,37 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-kiro-pro-G14566739",
+      "skuId": "kiro-pro",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "Kiro Pro 随机1000-1500额度 质保首登  账密2fa交付",
+      "rawPriceCny": 141.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 145.29,
+      "usdtPrice": 21.72,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -250,6 +281,67 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s814032-kiro-pro-G62338970",
+      "skuId": "kiro-pro",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "Kiro一年 学生教育账号，新渠道保证不限流！！！ 1000额度/月 质保24小时  实测非常稳定",
+      "rawPriceCny": 157.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 161.44,
+      "usdtPrice": 24.13,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-kiro-pro-G60028690",
+      "skuId": "kiro-pro",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【Kiro Pro 领万分】1000 Credits/月｜账密+2FA/JSON｜首登质保",
+      "rawPriceCny": 178.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 182.96,
+      "usdtPrice": 27.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": true,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "first_login_only",
+          "label": "仅保首登",
+          "tone": "warn"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-kiro-pro-G75167799",
       "skuId": "kiro-pro",
       "merchantId": "16688-aizuidijia",
@@ -262,6 +354,37 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 196.8,
       "usdtPrice": 29.42,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-kiro-pro-G68530175",
+      "skuId": "kiro-pro",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【1年】Kiro 学生教育账号， 1000额度/月 质保首登（账密2fa/Json）",
+      "rawPriceCny": 194.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 199.11,
+      "usdtPrice": 29.76,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -309,10 +432,10 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-kiro-pro-253",
+      "id": "live-cat-mengzeshop-16688-kiro-pro-254",
       "skuId": "kiro-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -324,7 +447,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.66,
       "usdtPrice": 0.1,
-      "stock": 171,
+      "stock": 109,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保首登(10分钟)",
@@ -361,7 +484,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.66,
       "usdtPrice": 0.1,
-      "stock": 171,
+      "stock": 109,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -398,7 +521,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.66,
       "usdtPrice": 0.1,
-      "stock": 171,
+      "stock": 109,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -435,7 +558,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.72,
       "usdtPrice": 0.11,
-      "stock": 171,
+      "stock": 109,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -472,7 +595,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.75,
       "usdtPrice": 0.11,
-      "stock": 171,
+      "stock": 109,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -498,9 +621,9 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 16,
+  "quotesCount": 20,
   "inStockCount": 7,
-  "outOfStockCount": 4,
+  "outOfStockCount": 8,
   "filteredBaitCount": 5,
   "minLandedCny": 112.53,
   "minRawLandedCny": 0.66,

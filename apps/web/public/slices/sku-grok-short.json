@@ -73,7 +73,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lufei-grok-short-G61110955",
@@ -104,88 +104,14 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lccd-grok-short-G31275698",
-      "skuId": "grok-short",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "普号 gro AI 短效 微软邮箱 账密 SSO  支持 web/build/con ole",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-xai-grok-short-G72635139",
-      "skuId": "grok-short",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "普号 gro AI 短效 微软邮箱 账密 SSO  支持 web/build/con ole",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 33.5,
-  "quotesCount": 5,
+  "quotesCount": 3,
   "inStockCount": 0,
-  "outOfStockCount": 5,
-  "filteredBaitCount": 2,
+  "outOfStockCount": 3,
+  "filteredBaitCount": 0,
   "minLandedCny": 21.99,
   "minRawLandedCny": 21.99,
   "medianLandedCny": 21.99,

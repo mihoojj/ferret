@@ -14,6 +14,47 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-dj-jzai1688-chatgpt-team-39-64",
+      "skuId": "chatgpt-team",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/ChatGPT%20Team",
+      "title": "【官方充值】ChatGPT Team- 席位-卡充渠道(质保订阅） [标准席位x2]",
+      "rawPriceCny": 298,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 303.96,
+      "usdtPrice": 45.43,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-whh985-shop-chatgpt-team-37-63",
       "skuId": "chatgpt-team",
       "merchantId": "whh985-shop",
@@ -153,22 +194,63 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-jzai1688-chatgpt-team-39-68",
+      "skuId": "chatgpt-team",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/ChatGPT%20Team",
+      "title": "【官方充值】ChatGPT Team- 席位-卡充渠道(质保订阅） [标准席位x1]",
+      "rawPriceCny": 149,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 151.98,
+      "usdtPrice": 22.72,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 5,
-  "inStockCount": 1,
-  "outOfStockCount": 4,
+  "quotesCount": 7,
+  "inStockCount": 2,
+  "outOfStockCount": 5,
   "filteredBaitCount": 0,
-  "minLandedCny": 304.98,
-  "minRawLandedCny": 304.98,
-  "medianLandedCny": 49.46,
+  "minLandedCny": 303.96,
+  "minRawLandedCny": 303.96,
+  "medianLandedCny": 63,
   "maxLandedCny": 304.98,
-  "minSafeLandedCny": 304.98,
-  "lowestMerchantId": "whh985-shop",
-  "lowestMerchantName": "WHH985 AI 铺",
+  "minSafeLandedCny": 303.96,
+  "lowestMerchantId": "jzai1688",
+  "lowestMerchantName": "九州 AI 1688",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【官方充值】ChatGPT Team- 席位-卡充渠道(质保订阅） [普通席位*2]",
+  "lowestQuoteTitle": "【官方充值】ChatGPT Team- 席位-卡充渠道(质保订阅） [标准席位x2]",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -346,9 +428,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 304.98,
-      "safeMinCny": 304.98,
-      "medianCny": 49.46
+      "minCny": 303.96,
+      "safeMinCny": 303.96,
+      "medianCny": 63
     }
   ]
 }

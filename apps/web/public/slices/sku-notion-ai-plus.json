@@ -74,7 +74,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-zhushi-notion-ai-plus-G34412579",
@@ -202,7 +202,39 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-kotori-notion-ai-plus-G90983910",
+      "skuId": "notion-ai-plus",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "Notion Business 商业版｜3个月订阅激活链接 | 可使用Opus 5.5 |",
+      "rawPriceCny": 6.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 6.41,
+      "usdtPrice": 0.96,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lccd-notion-ai-plus-G73503414",
@@ -266,7 +298,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-zhushi-notion-ai-plus-G27961760",
@@ -302,13 +334,13 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 9,
+  "quotesCount": 10,
   "inStockCount": 0,
   "outOfStockCount": 3,
-  "filteredBaitCount": 9,
+  "filteredBaitCount": 10,
   "minLandedCny": 5.37,
   "minRawLandedCny": 5.37,
-  "medianLandedCny": 5.89,
+  "medianLandedCny": 6.41,
   "maxLandedCny": 10.03,
   "minSafeLandedCny": 5.37,
   "lowestMerchantId": "16688-maidangxie",
@@ -494,7 +526,7 @@
       "date": "2026-12-29",
       "minCny": 5.37,
       "safeMinCny": 5.37,
-      "medianCny": 5.89
+      "medianCny": 6.41
     }
   ]
 }

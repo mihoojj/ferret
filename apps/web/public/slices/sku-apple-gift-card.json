@@ -13,37 +13,6 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-acg-id99cc-apple-gift-card-9219",
-      "skuId": "apple-gift-card",
-      "merchantId": "id99cc",
-      "merchantName": "ID99 账号站",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 7800,
-      "merchantUrl": "https://id99.cc/item/9219",
-      "title": "iTunes/西班牙苹果礼品卡",
-      "rawPriceCny": 24.15,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 24.63,
-      "usdtPrice": 3.68,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-dj-shopcloudrise-apple-gift-card-7056-7052",
       "skuId": "apple-gift-card",
       "merchantId": "shopcloudrise",
@@ -204,6 +173,145 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s814032-apple-gift-card-G26527306",
+      "skuId": "apple-gift-card",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【日本区】苹果App Store礼品卡 1000 日元",
+      "rawPriceCny": 54.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 55.97,
+      "usdtPrice": 8.37,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-apple-gift-card-G40148723",
+      "skuId": "apple-gift-card",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【巴西区】苹果App Store礼品卡 50 雷亚尔",
+      "rawPriceCny": 75.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 77.49,
+      "usdtPrice": 11.58,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_br",
+          "label": "巴西区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-apple-gift-card-G86094066",
+      "skuId": "apple-gift-card",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【土耳其区】苹果App Store礼品卡 500TL",
+      "rawPriceCny": 78.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 80.72,
+      "usdtPrice": 12.07,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-apple-gift-card-G57733816",
+      "skuId": "apple-gift-card",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【挪威区】苹果App Store礼品卡 100 克朗",
+      "rawPriceCny": 81.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 83.95,
+      "usdtPrice": 12.55,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-id99cc-apple-gift-card-9216",
       "skuId": "apple-gift-card",
       "merchantId": "id99cc",
@@ -318,22 +426,59 @@
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-id99cc-apple-gift-card-9219",
+      "skuId": "apple-gift-card",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/9219",
+      "title": "iTunes/西班牙苹果礼品卡",
+      "rawPriceCny": 24.15,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 24.63,
+      "usdtPrice": 3.68,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 9,
-  "inStockCount": 6,
-  "outOfStockCount": 0,
-  "filteredBaitCount": 3,
-  "minLandedCny": 24.63,
+  "quotesCount": 13,
+  "inStockCount": 5,
+  "outOfStockCount": 4,
+  "filteredBaitCount": 4,
+  "minLandedCny": 67.52,
   "minRawLandedCny": 10.56,
-  "medianLandedCny": 155.96,
+  "medianLandedCny": 83.95,
   "maxLandedCny": 254.8,
   "minSafeLandedCny": 67.52,
-  "lowestMerchantId": "id99cc",
-  "lowestMerchantName": "ID99 账号站",
+  "lowestMerchantId": "shopcloudrise",
+  "lowestMerchantName": "云启 CloudRise",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "iTunes/西班牙苹果礼品卡",
+  "lowestQuoteTitle": "🇫🇷 Apple 礼品卡 5 欧元 | 法国区 | App Store、iTunes 与 Apple 账户数字代码",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -511,9 +656,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 24.63,
+      "minCny": 67.52,
       "safeMinCny": 67.52,
-      "medianCny": 155.96
+      "medianCny": 83.95
     }
   ]
 }

@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.02,
       "usdtPrice": 0,
-      "stock": 10668,
+      "stock": 10658,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -97,7 +97,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.03,
       "usdtPrice": 0,
-      "stock": 10668,
+      "stock": 10658,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -169,7 +169,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.03,
       "usdtPrice": 0,
-      "stock": 10668,
+      "stock": 10658,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -205,7 +205,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.03,
       "usdtPrice": 0,
-      "stock": 10668,
+      "stock": 10658,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -277,7 +277,79 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.03,
       "usdtPrice": 0,
-      "stock": 10668,
+      "stock": 10658,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-residential-ip-G67579412",
+      "skuId": "residential-ip",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "G free普号 |icloud | AT | 2FA | 一号一住宅ip | 未接🐴| 可定制",
+      "rawPriceCny": 0.03,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.03,
+      "usdtPrice": 0,
+      "stock": 10658,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-residential-ip-G65196947",
+      "skuId": "residential-ip",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "G free普号 | 2FA| AT | 生图 | 一号一住宅ip | 未接🐴 | 可定制",
+      "rawPriceCny": 0.03,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.03,
+      "usdtPrice": 0,
+      "stock": 4309,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -337,6 +409,31 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s242694-residential-ip-G74496620",
+      "skuId": "residential-ip",
+      "merchantId": "16688-s242694",
+      "merchantName": "YY 数字商城",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S242694",
+      "title": "带邮箱Plus半价IC资格账号，试用1-3个月随机(不是 成品Plus!!!) 住宅IP注册",
+      "rawPriceCny": 1.23,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.26,
+      "usdtPrice": 0.19,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-maidangxie-residential-ip-G46385754",
       "skuId": "residential-ip",
       "merchantId": "16688-maidangxie",
@@ -349,7 +446,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.36,
       "usdtPrice": 0.2,
-      "stock": 2942,
+      "stock": 2936,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -385,7 +482,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.38,
       "usdtPrice": 0.21,
-      "stock": 2942,
+      "stock": 2936,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -406,7 +503,43 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-residential-ip-G17465220",
+      "skuId": "residential-ip",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "质保3H【新批次】Muse成品号|10亿token 纯美区住宅ip新方法独立注册 支持账密登录 质保首登 质保期内封号包补",
+      "rawPriceCny": 1.43,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.47,
+      "usdtPrice": 0.22,
+      "stock": 2936,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-pifa-residential-ip-G11227619",
@@ -421,7 +554,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.57,
       "usdtPrice": 0.23,
-      "stock": 2942,
+      "stock": 2936,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -457,7 +590,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.57,
       "usdtPrice": 0.23,
-      "stock": 2942,
+      "stock": 2936,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -481,7 +614,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-residential-ip-279",
+      "id": "live-cat-mengzeshop-16688-residential-ip-283",
       "skuId": "residential-ip",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -493,7 +626,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 1.58,
       "usdtPrice": 0.24,
-      "stock": 2951,
+      "stock": 2937,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保3小时",
@@ -529,7 +662,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.58,
       "usdtPrice": 0.24,
-      "stock": 2942,
+      "stock": 2936,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -550,7 +683,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-freelife-residential-ip-G68089269",
@@ -565,7 +698,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.58,
       "usdtPrice": 0.24,
-      "stock": 2942,
+      "stock": 2936,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -601,7 +734,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.58,
       "usdtPrice": 0.24,
-      "stock": 2942,
+      "stock": 2936,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -637,7 +770,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.62,
       "usdtPrice": 0.24,
-      "stock": 114,
+      "stock": 113,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -668,7 +801,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.69,
       "usdtPrice": 0.25,
-      "stock": 114,
+      "stock": 113,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -685,6 +818,37 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s814032-residential-ip-G85524671",
+      "skuId": "residential-ip",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "（源头）Plus半价资格号（质保1小时）未接， iCloud邮箱-带邮箱链接（不保证链接一定有效），试用1-3月不等（不是成品Plus！！！）无代充（账密2fa发货），一号一住宅IP",
+      "rawPriceCny": 1.65,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.69,
+      "usdtPrice": 0.25,
+      "stock": 113,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-id99cc-residential-ip-13712",
@@ -730,7 +894,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.93,
       "usdtPrice": 0.29,
-      "stock": 114,
+      "stock": 113,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -746,7 +910,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-freelife-residential-ip-G88250470",
@@ -761,7 +925,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.93,
       "usdtPrice": 0.29,
-      "stock": 114,
+      "stock": 113,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -792,7 +956,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.93,
       "usdtPrice": 0.29,
-      "stock": 114,
+      "stock": 113,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -839,7 +1003,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-zhushi-residential-ip-G67873587",
@@ -1135,31 +1299,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-residential-ip-140",
-      "skuId": "residential-ip",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/6lsuva",
-      "title": "限时秒杀！！超高品质2-4年老gmail+Claude成品账号（老gmail邮箱，美住宅IP，纯手搓注册）",
-      "rawPriceCny": 49.34,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 50.82,
-      "usdtPrice": 7.6,
-      "stock": 12,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保首登(1小时)",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-dj-maihao-ai-residential-ip-6145-6145",
       "skuId": "residential-ip",
       "merchantId": "maihao-ai",
@@ -1260,7 +1399,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lufei-residential-ip-G93639166",
@@ -1291,7 +1430,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lufei-residential-ip-G47048351",
@@ -1322,7 +1461,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-maidangxie-residential-ip-G18340659",
@@ -1394,7 +1533,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-zhushi-residential-ip-G40868068",
@@ -1506,15 +1645,15 @@
     }
   ],
   "officialCny": 33.5,
-  "quotesCount": 44,
-  "inStockCount": 35,
+  "quotesCount": 48,
+  "inStockCount": 39,
   "outOfStockCount": 9,
   "filteredBaitCount": 0,
   "minLandedCny": 0.02,
   "minRawLandedCny": 0.02,
-  "medianLandedCny": 1.93,
+  "medianLandedCny": 1.69,
   "maxLandedCny": 71.94,
-  "minSafeLandedCny": 1.36,
+  "minSafeLandedCny": 1.26,
   "lowestMerchantId": "16688-lccd",
   "lowestMerchantName": "奶小崽专卖小铺",
   "lowestMerchantGrade": "B",
@@ -1697,8 +1836,8 @@
     {
       "date": "2026-12-29",
       "minCny": 0.02,
-      "safeMinCny": 1.36,
-      "medianCny": 1.93
+      "safeMinCny": 1.26,
+      "medianCny": 1.69
     }
   ]
 }

@@ -14,67 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-acg-aisou-pro-supergrok-14",
-      "skuId": "supergrok",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/14",
-      "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
-      "rawPriceCny": 50,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 51,
-      "usdtPrice": 7.62,
-      "stock": 207,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-aizuidijia-supergrok-G79893223",
-      "skuId": "supergrok",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "【墨西哥区】Gro-K Plus 正价月卡｜自助充值｜30天订阅保障",
-      "rawPriceCny": 55.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 56.89,
-      "usdtPrice": 8.5,
-      "stock": 9,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-aizuidijia-supergrok-G12184464",
       "skuId": "supergrok",
       "merchantId": "16688-aizuidijia",
@@ -93,9 +32,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -118,9 +63,46 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-kotori-supergrok-G46052020",
+      "skuId": "supergrok",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "Gro·X·Cursor 三合一订阅 Plus 月卡",
+      "rawPriceCny": 70,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 71.75,
+      "usdtPrice": 10.72,
+      "stock": 42,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -143,11 +125,48 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-supergrok-G86097749",
+      "skuId": "supergrok",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Gro·X·Cursor 三合一订阅 Plus 月卡",
+      "rawPriceCny": 71.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.29,
+      "usdtPrice": 10.96,
+      "stock": 42,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-ld-chonggrok-supergrok-0",
@@ -168,9 +187,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "shared",
           "label": "拼车共享",
@@ -199,12 +223,99 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lufei-supergrok-G32013528",
+      "skuId": "supergrok",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "Gro·X·Cursor 三合一订阅 Plus 月卡",
+      "rawPriceCny": 81.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 83.28,
+      "usdtPrice": 12.45,
+      "stock": 42,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-jzai1688-supergrok-31-80",
+      "skuId": "supergrok",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/Gork%20Plus",
+      "title": "【官方充值】美区 卡充-Grok-全档位- CDK [Grok Premium半价优惠独享]",
+      "rawPriceCny": 115,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 117.3,
+      "usdtPrice": 17.53,
+      "stock": 41,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         },
         {
@@ -235,9 +346,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -260,9 +377,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -285,9 +408,61 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-jzai1688-supergrok-31-46",
+      "skuId": "supergrok",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/Gork%20Plus",
+      "title": "【官方充值】美区 卡充-Grok-全档位- CDK [Grok Premium / Grok Premium / Grok Premium / Grok Premium / Grok Premium / Grok Premium]",
+      "rawPriceCny": 195,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 198.9,
+      "usdtPrice": 29.73,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -358,19 +533,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-aizuidijia-supergrok-G88821683",
+      "id": "live-16688-16688-maidangxie-supergrok-G25822023",
       "skuId": "supergrok",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "【旧版本】Gro-k-Super  30刀1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票",
-      "rawPriceCny": 206,
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 204,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 211.15,
-      "usdtPrice": 31.56,
-      "stock": 10,
+      "landedPriceCny": 209.1,
+      "usdtPrice": 31.26,
+      "stock": 135,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -380,18 +555,387 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         },
         {
-          "code": "dual_warranty",
-          "label": "满月全保",
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-freelife-supergrok-G47911206",
+      "skuId": "supergrok",
+      "merchantId": "16688-freelife",
+      "merchantName": "Free-life AI小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6900,
+      "merchantUrl": "https://www.16688.com.cn/shop/s412526",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 206,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 211.15,
+      "usdtPrice": 31.56,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-nnnn-supergrok-G61582966",
+      "skuId": "supergrok",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 206.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 211.35,
+      "usdtPrice": 31.59,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-supergrok-G73952656",
+      "skuId": "supergrok",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【官方充值】卡充Gr0K Premium 30$质保30天订阅",
+      "rawPriceCny": 207,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 212.18,
+      "usdtPrice": 31.72,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "invoice",
-          "label": "可开发票",
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-supergrok-G11271217",
+      "skuId": "supergrok",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 216,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 221.4,
+      "usdtPrice": 33.09,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lccd-supergrok-G25019844",
+      "skuId": "supergrok",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【官方充值】卡充Gr0K Premium 30$质保30天订阅",
+      "rawPriceCny": 216,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 221.4,
+      "usdtPrice": 33.09,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-xai-supergrok-G15002181",
+      "skuId": "supergrok",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 220,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 225.5,
+      "usdtPrice": 33.71,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-changhong-supergrok-G91523804",
+      "skuId": "supergrok",
+      "merchantId": "16688-changhong",
+      "merchantName": "长虹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S981397",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 220,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 225.5,
+      "usdtPrice": 33.71,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-qiyue-supergrok-G67907568",
+      "skuId": "supergrok",
+      "merchantId": "16688-qiyue",
+      "merchantName": "七月AI服务商",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S329009",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 220,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 225.5,
+      "usdtPrice": 33.71,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-supergrok-G92331397",
+      "skuId": "supergrok",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 220,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 225.5,
+      "usdtPrice": 33.71,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -721,6 +1265,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-aizuidijia-supergrok-G83728039",
+      "skuId": "supergrok",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【新版官充】Gr0k Premium 月卡充值【质保订阅30天】",
+      "rawPriceCny": 237,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 242.93,
+      "usdtPrice": 36.31,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-supergrok-208",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-liandong",
@@ -752,19 +1332,60 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-nnnn-supergrok-G43561115",
+      "id": "live-16688-16688-lufei-supergrok-G26841849",
       "skuId": "supergrok",
-      "merchantId": "16688-nnnn",
-      "merchantName": "小河君 AI",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 8400,
-      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
-      "title": "【官充】Gro Premium 4x 30刀 月卡 【质保订阅30天】",
-      "rawPriceCny": 239.2,
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 250,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 245.18,
-      "usdtPrice": 36.65,
-      "stock": 2,
+      "landedPriceCny": 256.25,
+      "usdtPrice": 38.3,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-supergrok-G62003773",
+      "skuId": "supergrok",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "【新版官充】Gr0k Premium 月卡充值【质保订阅30天】",
+      "rawPriceCny": 253,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 259.33,
+      "usdtPrice": 38.76,
+      "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -777,6 +1398,11 @@
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -931,6 +1557,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-lufei-supergrok-G50371458",
+      "skuId": "supergrok",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "Gro·X·Cursor 三合一订阅 Premium 半价优惠月卡",
+      "rawPriceCny": 293.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 301.09,
+      "usdtPrice": 45.01,
+      "stock": 46,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-sff05-top-supergrok-440",
       "skuId": "supergrok",
       "merchantId": "sff05-top",
@@ -962,19 +1613,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-aizuidijia-supergrok-G32561901",
+      "id": "live-dj-jzai1688-supergrok-31-59",
       "skuId": "supergrok",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "gro super 速刷一天质保首登",
-      "rawPriceCny": 52.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 53.81,
-      "usdtPrice": 8.04,
-      "stock": 0,
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/Gork%20Plus",
+      "title": "【官方充值】美区 卡充-Grok-全档位- CDK [Grok Supe / Grok Supe / Grok Supe / Grok Supe / Grok Supe / Grok Supe]",
+      "rawPriceCny": 650,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 663,
+      "usdtPrice": 99.1,
+      "stock": 17,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -982,7 +1633,28 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1049,6 +1721,47 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-lccd-supergrok-G57896569",
+      "skuId": "supergrok",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【正规官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 222.48,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 228.04,
+      "usdtPrice": 34.09,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-beibei-shop-supergrok-cmphzpoon000jq9wkcgmv3uyz-0",
       "skuId": "supergrok",
       "merchantId": "beibei-shop",
@@ -1077,6 +1790,43 @@
         }
       ],
       "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-supergrok-G15854365",
+      "skuId": "supergrok",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "Gork 普号 自产邮箱注册 可开通plus 不用担心被找回",
+      "rawPriceCny": 0.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.51,
+      "usdtPrice": 0.08,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
       "merchantGrade": "A"
     },
     {
@@ -1302,19 +2052,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lccd-supergrok-G76500251",
+      "id": "live-acg-aisou-pro-supergrok-14",
       "skuId": "supergrok",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "Gro-free普号【sub2api账号+密码+sso格式+rt格式】可用Gro Build 4.6/4.7(不流口水)可以转换CPA格式/cockpit-tools格式；CPA（无额度显示）可以直接使用非号异常，掉rt授权手动登录，大量可补，质保首登 失效可补",
-      "rawPriceCny": 0.02,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.02,
-      "usdtPrice": 0,
-      "stock": 0,
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/14",
+      "title": "Grok·X·Cursor 三合一订阅 Plus 月卡",
+      "rawPriceCny": 50,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 51,
+      "usdtPrice": 7.62,
+      "stock": 207,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1325,7 +2075,7 @@
       "tags": [
         {
           "code": "bait_filtered",
-          "label": "极低引流标价",
+          "label": "偏离中位价过低",
           "tone": "risk"
         },
         {
@@ -1335,452 +2085,8 @@
         }
       ],
       "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-zhushi-supergrok-G22602148",
-      "skuId": "supergrok",
-      "merchantId": "16688-zhushi",
-      "merchantName": "珠世AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 7600,
-      "merchantUrl": "https://www.16688.com.cn/shop/S265669",
-      "title": "Gro-free普号【sub2api账号+密码+sso格式+rt格式】可用Gro Build 4.6/4.7(不流口水)可以转换CPA格式/cockpit-tools格式；CPA（无额度显示）可以直接使用非号异常，掉rt授权手动登录，大量可补，质保首登 失效可补",
-      "rawPriceCny": 0.03,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.03,
-      "usdtPrice": 0,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-maidangxie-supergrok-G32586538",
-      "skuId": "supergrok",
-      "merchantId": "16688-maidangxie",
-      "merchantName": "麦当蟹AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8200,
-      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
-      "title": "Gro-free普号【sub2api账号+密码+sso格式+rt格式】可用Gro Build 4.6/4.7(不流口水)可以转换CPA格式/cockpit-tools格式；CPA（无额度显示）可以直接使用非号异常，掉rt授权手动登录，大量可补，质保首登 失效可补",
-      "rawPriceCny": 0.03,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.03,
-      "usdtPrice": 0,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lccd-supergrok-G22120612",
-      "skuId": "supergrok",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "Gro-free普号【Gro2API账号+密码+sso】（今天新出）",
-      "rawPriceCny": 0.04,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.04,
-      "usdtPrice": 0.01,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lufei-supergrok-G85802269",
-      "skuId": "supergrok",
-      "merchantId": "16688-lufei",
-      "merchantName": "路飞AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9800,
-      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "title": "Gro-free普号【Gro2API账号+密码+sso】（今天新出）",
-      "rawPriceCny": 0.05,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.05,
-      "usdtPrice": 0.01,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-maidangxie-supergrok-G65040482",
-      "skuId": "supergrok",
-      "merchantId": "16688-maidangxie",
-      "merchantName": "麦当蟹AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8200,
-      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
-      "title": "Gro-free普号【Gro2API账号+密码+sso】（今天新出）",
-      "rawPriceCny": 0.05,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.05,
-      "usdtPrice": 0.01,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lufei-supergrok-G65406162",
-      "skuId": "supergrok",
-      "merchantId": "16688-lufei",
-      "merchantName": "路飞AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9800,
-      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "title": "Gro-free普号【Gro2API账号+密码+sso】质保24（今天新出）",
-      "rawPriceCny": 0.06,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.06,
-      "usdtPrice": 0.01,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lccd-supergrok-G80545046",
-      "skuId": "supergrok",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "gro AI 长效微软邮箱 账密 SSO 不支持gro build、支持web/console",
-      "rawPriceCny": 0.44,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.45,
-      "usdtPrice": 0.07,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-xai-supergrok-G10146728",
-      "skuId": "supergrok",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "gro AI 长效微软邮箱 账密 SSO 不支持gro build、支持web/console",
-      "rawPriceCny": 0.44,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.45,
-      "usdtPrice": 0.07,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lccd-supergrok-G71627604",
-      "skuId": "supergrok",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "普号 gro AI 长效 微软邮箱 账密 SSO  支持 web/build/con ole",
-      "rawPriceCny": 0.47,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.48,
-      "usdtPrice": 0.07,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-xai-supergrok-G32048326",
-      "skuId": "supergrok",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "普号 gro AI 长效 微软邮箱 账密 SSO  支持 web/build/con ole",
-      "rawPriceCny": 0.47,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.48,
-      "usdtPrice": 0.07,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lufei-supergrok-G19698284",
-      "skuId": "supergrok",
-      "merchantId": "16688-lufei",
-      "merchantName": "路飞AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9800,
-      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "title": "gro AI 长效微软邮箱 账密 SSO 不支持gro build、支持web/console",
-      "rawPriceCny": 0.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.51,
-      "usdtPrice": 0.08,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lufei-supergrok-G67034371",
-      "skuId": "supergrok",
-      "merchantId": "16688-lufei",
-      "merchantName": "路飞AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9800,
-      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "title": "普号 gro AI 长效 微软邮箱 账密 SSO  支持 web/build/con ole",
-      "rawPriceCny": 0.54,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.55,
-      "usdtPrice": 0.08,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-shopcloudrise-supergrok-5954-0",
@@ -1820,18 +2126,18 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-xai-supergrok-G52998883",
+      "id": "live-dj-jzai1688-supergrok-31-90",
       "skuId": "supergrok",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "gro AI 长效微软邮箱 Super gro 10~15天 7.18开号，cli周限40刀，可用4.5",
-      "rawPriceCny": 24.19,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 24.79,
-      "usdtPrice": 3.71,
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/Gork%20Plus",
+      "title": "【官方充值】美区 卡充-Grok-全档位- CDK [试用账号权益]",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -1850,11 +2156,31 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
         }
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-maihao-ai-supergrok-42900-47119",
@@ -1869,43 +2195,6 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 26.95,
       "usdtPrice": 4.03,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-xai-supergrok-G93504027",
-      "skuId": "supergrok",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "[批发] Gro-free普号可用Gro Build 4.6/4.7(不流口水)可以转换CPA等格式",
-      "rawPriceCny": 28.6,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 29.32,
-      "usdtPrice": 4.38,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -1969,19 +2258,19 @@
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 59,
-  "inStockCount": 31,
-  "outOfStockCount": 22,
-  "filteredBaitCount": 24,
-  "minLandedCny": 51,
-  "minRawLandedCny": 2.03,
-  "medianLandedCny": 229.5,
-  "maxLandedCny": 371.28,
-  "minSafeLandedCny": 51,
-  "lowestMerchantId": "aisou-pro",
-  "lowestMerchantName": "Aisou 智充",
+  "quotesCount": 63,
+  "inStockCount": 47,
+  "outOfStockCount": 8,
+  "filteredBaitCount": 12,
+  "minLandedCny": 69.19,
+  "minRawLandedCny": 0.51,
+  "medianLandedCny": 225.5,
+  "maxLandedCny": 663,
+  "minSafeLandedCny": 198.9,
+  "lowestMerchantId": "16688-aizuidijia",
+  "lowestMerchantName": "AI低价源头铺",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Grok·X·Cursor 三合一订阅 Plus 月卡",
+  "lowestQuoteTitle": "Gro·X·Cursor 三合一订阅 Plus 月卡",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -2159,9 +2448,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 51,
-      "safeMinCny": 51,
-      "medianCny": 229.5
+      "minCny": 69.19,
+      "safeMinCny": 198.9,
+      "medianCny": 225.5
     }
   ]
 }

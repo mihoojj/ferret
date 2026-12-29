@@ -14,6 +14,47 @@
   "billingCycle": "年付",
   "quotes": [
     {
+      "id": "live-dj-jzai1688-chatgpt-plus-year-15-16",
+      "skuId": "chatgpt-plus-year",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/ChatGPT%20plus%2012",
+      "title": "【官方充值】ChatGPT PLUS 年卡- 全区-iOS渠道-（质保订阅）",
+      "rawPriceCny": 1180,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1203.6,
+      "usdtPrice": 179.91,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-whh985-shop-chatgpt-plus-year-12-14",
       "skuId": "chatgpt-plus-year",
       "merchantId": "whh985-shop",
@@ -137,7 +178,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-year-50",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-year-49",
       "skuId": "chatgpt-plus-year",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -447,23 +488,23 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 1605.6,
-  "quotesCount": 11,
-  "inStockCount": 9,
+  "quotesCount": 12,
+  "inStockCount": 10,
   "outOfStockCount": 2,
   "filteredBaitCount": 0,
-  "minLandedCny": 1254.6,
-  "minRawLandedCny": 1254.6,
+  "minLandedCny": 1203.6,
+  "minRawLandedCny": 1203.6,
   "medianLandedCny": 1369.69,
   "maxLandedCny": 1785,
-  "minSafeLandedCny": 1254.6,
-  "lowestMerchantId": "whh985-shop",
-  "lowestMerchantName": "WHH985 AI 铺",
+  "minSafeLandedCny": 1203.6,
+  "lowestMerchantId": "jzai1688",
+  "lowestMerchantName": "九州 AI 1688",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【美区 IOS】GPT PLUS 年卡 CDK（囤五天不退）",
+  "lowestQuoteTitle": "【官方充值】ChatGPT PLUS 年卡- 全区-iOS渠道-（质保订阅）",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -641,8 +682,8 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 1254.6,
-      "safeMinCny": 1254.6,
+      "minCny": 1203.6,
+      "safeMinCny": 1203.6,
       "medianCny": 1369.69
     }
   ]

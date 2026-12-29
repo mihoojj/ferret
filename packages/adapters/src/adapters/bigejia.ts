@@ -15,16 +15,17 @@ const SKU_MAP = new Map(SKUS.map((s) => [s.id, s]));
  * Only excludes store admin items (agency upgrades, difference top-ups, test listings).
  */
 const EXCLUDE_ADMIN_PATTERN =
-  /代理|合伙人|补差价|续费链接专拍|测试商品|通用余额充值兑换码|体验充值码|标准充值码|编程主力码|进阶充值码|团队大额码|尊享批发码|国内镜像|镜像站|镜像月卡|镜像账号|共享镜像|公益镜像|中转镜像|无限助手/i;
+  /代理|合伙人|补差价|续费链接专拍|测试商品|通用余额充值兑换码|体验充值码|标准充值码|编程主力码|进阶充值码|团队大额码|尊享批发码|国内镜像|镜像站|镜像月卡|镜像账号|共享镜像|公益镜像|中转镜像|无限助手|环境配置方案|一图流|教程文档/i;
 
 function normalizeObfuscatedTitle(raw: string): string {
   return raw
     .replace(/chat\s*gp[,.\s*·|_-]?t/gi, "ChatGPT")
     .replace(/\bg[,.\s*·|_-]?p[,.\s*·|_-]?t\b/gi, "GPT")
+    .replace(/\bgt[-_.\s]?p\b/gi, "GPT")
     .replace(/gp[,.\s*·|_-]t/gi, "GPT")
     .replace(/c[,.\s*·|_-]?laude/gi, "Claude")
     .replace(/gem[,.\s*·|_-]?ini/gi, "Gemini")
-    .replace(/gr[,.\s*·|_-]?[o0*]k?/gi, "Grok")
+    .replace(/\bgork\b|gr[,.\s*·|_-]?[o0*]k|gro[·*]/gi, "Grok")
     .replace(/cur[,.\s*·|_-]?sor/gi, "Cursor")
     .replace(/cod[,.\s*·|_-]?ex/gi, "Codex");
 }
@@ -58,8 +59,8 @@ export function matchSubscriptionSku(
       return "overseas-email";
     }
   }
-  if (/gmail|protonmail|海外邮箱|谷歌邮箱/i.test(title)) {
-    if (!/plus|pro|claude|gemini|grok|apple\s*id|facebook|instagram|ads|接码/i.test(title)) {
+  if (/gmail|protonmail|gmx邮箱|雅虎邮箱|yahoo\.com|onet\.pl|波兰邮箱|海外邮箱|谷歌邮箱/i.test(title)) {
+    if (!/plus|pro\b|ultra|max\b|apple\s*id|facebook|instagram|ads|接码/i.test(title)) {
       return "overseas-email";
     }
   }
@@ -141,6 +142,9 @@ export function matchSubscriptionSku(
   if (/windsurf/i.test(title)) {
     return "windsurf-pro";
   }
+  if (/copilot\s*max|copilot.*100\s*(?:刀|\$)/i.test(title)) {
+    return "copilot-max";
+  }
   if (/copilot\s*pro\+/i.test(title)) {
     return "copilot-pro-plus";
   }
@@ -155,19 +159,26 @@ export function matchSubscriptionSku(
   }
   if (
     /\bcursor\b/i.test(title) &&
-    /pro|会员|订阅|直充|代充|月卡|年卡|独享成品/i.test(title) &&
-    !/三合一|grok|gr0k|free|白号|普号|普通账?号|日卡|周卡|天卡|体验|次卡/i.test(title) &&
-    (price === 0 || price >= 45)
+    !/三合一|grok|gr0k|蓝v|推\.?特/i.test(title)
   ) {
-    if (isAccount) return "cursor-pro-account";
-    return "cursor-pro";
+    if (/拼车|共享|合租|日卡|周卡|天卡|体验|次卡/i.test(title) || (price > 0 && price < 45 && /pro|会员|订阅/i.test(title))) {
+      return "cursor-shared";
+    }
+    if (
+      /pro|会员|订阅|直充|代充|月卡|年卡|独享成品/i.test(title) &&
+      !/free|白号|普号|普通账?号/i.test(title) &&
+      (price === 0 || price >= 45)
+    ) {
+      if (isAccount) return "cursor-pro-account";
+      return "cursor-pro";
+    }
   }
 
   // ── Anthropic / Claude ─────────────────────────────────────────────
   if (brand === "claude" || /claude/i.test(text)) {
     if (/kyc|实名|persona|portal|门户验证|门户认证|验证服务/i.test(title)) return "claude-kyc";
     if (
-      /api\s*(编程)?额度|token\s*cdk|api\s*\$?\d+|中转|满血中转|api.*(美元|刀)/i.test(title) ||
+      /api\s*(编程)?额度|token\s*cdk|api\s*\$?\d+|中转|满血中转|api.*(美元|刀)|\$100\s*api/i.test(title) ||
       brand === "api"
     ) {
       return "claude-api-credits";
@@ -175,27 +186,52 @@ export function matchSubscriptionSku(
     if (/免费|白号|普通账?号|普号|空号|未订阅/.test(title) && (price === 0 || price < 60)) {
       return "claude-free-account";
     }
+    if (/(?:20x|max\s*200|ultra\s*20x)/i.test(text) && isAccount && (price === 0 || price >= 700)) {
+      return "claude-max-20x-account";
+    }
     if (/max/i.test(text) && isAccount && (price === 0 || price >= 350)) return "claude-max-account";
     if (/20x|max\s*200/i.test(text) && (price === 0 || price >= 700)) return "claude-max-20x";
     if (/max|5x|100\s*(刀|\$)/i.test(text) && (price === 0 || price >= 350)) return "claude-max-5x";
     if (/team/i.test(text)) return "claude-team";
+    if (/年卡|年付|12个月|包年|年费/i.test(title) && (price === 0 || price >= 600)) {
+      return "claude-pro-year";
+    }
     if (isAccount) return "claude-pro-account";
     return "claude-pro";
   }
 
   // ── Google Gemini / Antigravity ────────────────────────────────────
   if (brand === "gemini" || /gemini|antigravity|反重力|google\s*(one|ai)/i.test(text)) {
+    if (/反重力.*(?:白号|普号|资格|不带\s*pro)|(?:白号|普号|不带\s*pro).*反重力/i.test(title)) {
+      return "antigravity-free";
+    }
+    if (/学生|教育|edu|学生权益/i.test(title)) {
+      return "gemini-student";
+    }
     if (/ultra.*(家庭组|拼车|车位)/i.test(title)) return "gemini-ultra-family";
     if (/ultra.*(?:5x|100\s*(?:刀|\$)|\$\s*100)|(?:5x|100\s*(?:刀|\$)|\$\s*100).*ultra/i.test(text)) {
       return "gemini-ai-ultra-5x";
     }
-    if (/ultra|20x|30tb/i.test(text)) return "gemini-ai-ultra";
+    if (/ultra|20x|30tb/i.test(text) && !/单人\s*pro\s*席位|1x/i.test(title)) return "gemini-ai-ultra";
     if (/家庭组|拼车|车位|5人组/i.test(text)) return "gemini-ai-pro-family";
-    if (/反重力|antigravity/i.test(text) && !/不包反重力|无反重力/.test(title)) {
+    if (
+      /反重力|antigravity/i.test(text) &&
+      !/不包反重力|无反重力|反重力已封禁|不可用反重力|不带\s*pro/i.test(title)
+    ) {
       return "antigravity-pro";
+    }
+    if (/3个月|6个月|12个月|年卡|年付|季卡|半年|一年/i.test(title) && !/学生|教育/i.test(title)) {
+      return "gemini-pro-year";
     }
     if (/ai\s*plus|\bplus\b/i.test(plan) || /google\s*ai\s*plus|gemini\s*plus/i.test(title)) {
       return "google-ai-plus";
+    }
+    if (
+      isShort ||
+      /反重力已封禁|不可用反重力|不质保订阅|保\d+[hH小时]首登|保1H|保2H/i.test(title) ||
+      (isAccount && price > 0 && price < 55)
+    ) {
+      return "gemini-pro-short";
     }
     if (isAccount) return "gemini-ai-pro-account";
     return "gemini-ai-pro";
@@ -203,6 +239,9 @@ export function matchSubscriptionSku(
 
   // ── xAI / Grok ─────────────────────────────────────────────────────
   if (brand === "grok" || /grok|gr0k/i.test(text)) {
+    if (/年费|年卡|年付|一年订阅|12个月/i.test(title) && (price === 0 || price >= 300)) {
+      return "grok-year";
+    }
     if (isShort && (price === 0 || price < 30)) return "grok-short";
     if (/heavy|ultra|200\s*(刀|\$)|300\s*(刀|\$)/i.test(text)) return "supergrok-heavy";
     if (/\bsuper\b/i.test(title) && price >= 400) return "grok-super-100";

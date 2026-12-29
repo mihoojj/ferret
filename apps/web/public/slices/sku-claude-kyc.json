@@ -312,56 +312,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-133",
-      "skuId": "claude-kyc",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/xfzaa1",
-      "title": "claude普通账号（gmail）（已过kyc persona）",
-      "rawPriceCny": 128.8,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 132.66,
-      "usdtPrice": 19.83,
-      "stock": 4,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-142",
-      "skuId": "claude-kyc",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/4bqlg4",
-      "title": "claude 普号已过 kyc gmail 邮箱",
-      "rawPriceCny": 184.8,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 190.34,
-      "usdtPrice": 28.45,
-      "stock": 7,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-cat-mengzeshop-liandong-claude-kyc-115",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
@@ -434,6 +384,52 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-101",
+      "skuId": "claude-kyc",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/k9unm5",
+      "title": "Claude 成品号，免kyc，质保订阅和首登，不质保封号，可开发票)",
+      "rawPriceCny": 352.8,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 363.38,
+      "usdtPrice": 54.32,
+      "stock": 71,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "保订阅28天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-lccd-claude-kyc-G32981760",
       "skuId": "claude-kyc",
       "merchantId": "16688-lccd",
@@ -494,6 +490,52 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-100",
+      "skuId": "claude-kyc",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/6jwlwa",
+      "title": "Claude 成品号，已过kyc，质保订阅和首登，不质保封号，可开发票)",
+      "rawPriceCny": 435.68,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 448.75,
+      "usdtPrice": 67.08,
+      "stock": 24,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "保订阅28天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-ld-claude360-claude-kyc-1",

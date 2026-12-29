@@ -92,7 +92,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.42,
       "usdtPrice": 0.06,
-      "stock": 36148,
+      "stock": 36147,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -123,7 +123,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.42,
       "usdtPrice": 0.06,
-      "stock": 19243,
+      "stock": 19299,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -173,7 +173,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-431",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-433",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -209,7 +209,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-432",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-434",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -240,7 +240,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-437",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-439",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -252,7 +252,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.82,
       "usdtPrice": 0.12,
-      "stock": 1910,
+      "stock": 1902,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -271,7 +271,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-457",
+      "id": "live-cat-mengzeshop-liandong-gpt-sms-verify-460",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -302,7 +302,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-451",
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-454",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -332,6 +332,37 @@
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-knave-asia-gpt-sms-verify-133-139",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "knave-asia",
+      "merchantName": "Knave AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://knave.asia/products/codex-phone-verify-intl",
+      "title": "Codex / ChatGPT 随机国家接码 [1-Use Card / 1次卡 / 1次卡]",
+      "rawPriceCny": 1.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1.84,
+      "usdtPrice": 0.28,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
       ],
       "isBait": false,
@@ -405,6 +436,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-jzai1688-gpt-sms-verify-8-8",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/codex",
+      "title": "codex接码一次（美国实体卡） 超高质量",
+      "rawPriceCny": 3,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.06,
+      "usdtPrice": 0.46,
+      "stock": 72,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-shopcloudrise-gpt-sms-verify-6567-6563",
       "skuId": "gpt-sms-verify",
       "merchantId": "shopcloudrise",
@@ -436,7 +503,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-433",
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-435",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -485,20 +552,45 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-knave-asia-gpt-sms-verify-134-140",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "knave-asia",
+      "merchantName": "Knave AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://knave.asia/products/codex-phone-verify-us",
+      "title": "Codex / ChatGPT 美国实卡接码 [1-Use Card / 1次卡 / 1次卡]",
+      "rawPriceCny": 3.6,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.67,
+      "usdtPrice": 0.55,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-428",
+      "id": "live-cat-mengzeshop-16688-gpt-sms-verify-430",
       "skuId": "gpt-sms-verify",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -964,6 +1056,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-knave-asia-gpt-sms-verify-133-141",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "knave-asia",
+      "merchantName": "Knave AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://knave.asia/products/codex-phone-verify-intl",
+      "title": "Codex / ChatGPT 随机国家接码 [10-Use Card / 10次卡 / 10次卡]",
+      "rawPriceCny": 15,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 15.3,
+      "usdtPrice": 2.29,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-gpt-sms-verify-G37073589",
       "skuId": "gpt-sms-verify",
       "merchantId": "16688-aizuidijia",
@@ -985,6 +1102,37 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-knave-asia-gpt-sms-verify-134-142",
+      "skuId": "gpt-sms-verify",
+      "merchantId": "knave-asia",
+      "merchantName": "Knave AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://knave.asia/products/codex-phone-verify-us",
+      "title": "Codex / ChatGPT 美国实卡接码 [10-Use Card / 10次卡 / 10次卡]",
+      "rawPriceCny": 32,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 32.64,
+      "usdtPrice": 4.88,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1086,99 +1234,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-freelife-gpt-sms-verify-G37434764",
-      "skuId": "gpt-sms-verify",
-      "merchantId": "16688-freelife",
-      "merchantName": "Free-life AI小店",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 6900,
-      "merchantUrl": "https://www.16688.com.cn/shop/s412526",
-      "title": "Antigravity 包反重力 pro 成品号 支持5.5+4.0 带rt凭证 需过自拍验证或短信验证【保1H首登】",
-      "rawPriceCny": 120,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 123,
-      "usdtPrice": 18.39,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-lccd-gpt-sms-verify-G94589567",
-      "skuId": "gpt-sms-verify",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "Antigravity 包反重力 pro 成品号 支持5.5+4.0 带rt凭证 需过自拍验证或短信验证【保1H首登】",
-      "rawPriceCny": 126.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 129.66,
-      "usdtPrice": 19.38,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-zhushi-gpt-sms-verify-G62854108",
-      "skuId": "gpt-sms-verify",
-      "merchantId": "16688-zhushi",
-      "merchantName": "珠世AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 7600,
-      "merchantUrl": "https://www.16688.com.cn/shop/S265669",
-      "title": "Antigravity 包反重力 pro 成品号 支持5.5+4.0 带rt凭证 需过自拍验证或短信验证【保1H首登】",
-      "rawPriceCny": 126.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 129.66,
-      "usdtPrice": 19.38,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-acg-web3chirou-gpt-sms-verify-448",
       "skuId": "gpt-sms-verify",
       "merchantId": "web3chirou",
@@ -1213,37 +1268,6 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-xai-gpt-sms-verify-G40762229",
-      "skuId": "gpt-sms-verify",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "Antigravity 包反重力 pro 成品号 支持5.5+4.0 带rt凭证 需过自拍验证或短信验证【保1H首登】",
-      "rawPriceCny": 137.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 140.94,
-      "usdtPrice": 21.07,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-gpt-sms-verify-43136-47355",
@@ -1390,15 +1414,15 @@
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 46,
-  "inStockCount": 41,
+  "quotesCount": 47,
+  "inStockCount": 42,
   "outOfStockCount": 5,
   "filteredBaitCount": 0,
   "minLandedCny": 0.05,
   "minRawLandedCny": 0.05,
-  "medianLandedCny": 5.55,
-  "maxLandedCny": 140.94,
-  "minSafeLandedCny": 3.86,
+  "medianLandedCny": 5.2,
+  "maxLandedCny": 132.6,
+  "minSafeLandedCny": 3.54,
   "lowestMerchantId": "morimm-shop",
   "lowestMerchantName": "MoriMM 卡网",
   "lowestMerchantGrade": "A",
@@ -1581,8 +1605,8 @@
     {
       "date": "2026-12-29",
       "minCny": 0.05,
-      "safeMinCny": 3.86,
-      "medianCny": 5.55
+      "safeMinCny": 3.54,
+      "medianCny": 5.2
     }
   ]
 }

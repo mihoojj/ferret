@@ -14,42 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-grok-account-242",
-      "skuId": "grok-account",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G32137245",
-      "title": "可生成视频 G.rok Premium+Cursor（G.rok build）+G.rok bot 独享成品号周卡7天 $30/档 原SuperG.rok 质保12小时",
-      "rawPriceCny": 34.1,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 35.05,
-      "usdtPrice": 5.24,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "质保12小时",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-maidangxie-grok-account-G20714452",
       "skuId": "grok-account",
       "merchantId": "16688-maidangxie",
@@ -57,7 +21,7 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 8200,
       "merchantUrl": "https://www.16688.com.cn/shop/S445214",
-      "title": "Gr0k Premium 4X | Gr0k Bot | 8倍额度 | 14天独享成品号",
+      "title": "Gr0k Premium 4X | Gr0k Bot | Gr0k Build | 8倍额度 | 14天独享成品号",
       "rawPriceCny": 49.46,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 50.7,
@@ -88,7 +52,7 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 16000,
       "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "Gr0k Premium 4X | Gr0k Bot | 8倍额度 | 14天独享成品号",
+      "title": "Gr0k Premium 4X | Gr0k Bot | Gr0k Build | 8倍额度 | 14天独享成品号",
       "rawPriceCny": 49.5,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 50.74,
@@ -112,7 +76,38 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-16688-grok-account-245",
+      "id": "live-16688-16688-kotori-grok-account-G35361812",
+      "skuId": "grok-account",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "Gr0k Premium 4X | Gr0k Bot | Gr0k Build | 8倍额度 | 14天独享成品号",
+      "rawPriceCny": 50,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 51.25,
+      "usdtPrice": 7.66,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-grok-account-246",
       "skuId": "grok-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -124,7 +119,38 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 56.44,
       "usdtPrice": 8.44,
-      "stock": 13,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "无质保/不退换",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-grok-account-244",
+      "skuId": "grok-account",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/dsjqoc",
+      "title": "Gr0k Premium 4X | Gr0k Bot | 8倍额度 | 14天独享成品号",
+      "rawPriceCny": 54.9,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 56.55,
+      "usdtPrice": 8.45,
+      "stock": 5,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "无质保/不退换",
@@ -184,7 +210,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-grok-account-246",
+      "id": "live-cat-mengzeshop-liandong-grok-account-247",
       "skuId": "grok-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -209,38 +235,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-aizuidijia-grok-account-G52650579",
-      "skuId": "grok-account",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "gro premium+cursor Pro十四天仅质保一天成品号",
-      "rawPriceCny": 57.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 58.94,
-      "usdtPrice": 8.81,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-grok-account-247",
+      "id": "live-cat-mengzeshop-liandong-grok-account-248",
       "skuId": "grok-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -252,7 +247,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.02,
       "usdtPrice": 0,
-      "stock": 17788,
+      "stock": 17786,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -279,18 +274,18 @@
   ],
   "officialCny": 200.7,
   "quotesCount": 8,
-  "inStockCount": 6,
-  "outOfStockCount": 1,
+  "inStockCount": 7,
+  "outOfStockCount": 0,
   "filteredBaitCount": 1,
-  "minLandedCny": 35.05,
+  "minLandedCny": 50.7,
   "minRawLandedCny": 0.02,
   "medianLandedCny": 56.44,
   "maxLandedCny": 339.89,
   "minSafeLandedCny": 50.7,
-  "lowestMerchantId": "mengzeshop-16688",
-  "lowestMerchantName": "Muse海贼团",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "可生成视频 G.rok Premium+Cursor（G.rok build）+G.rok bot 独享成品号周卡7天 $30/档 原SuperG.rok 质保12小时",
+  "lowestMerchantId": "16688-maidangxie",
+  "lowestMerchantName": "麦当蟹AI",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "Gr0k Premium 4X | Gr0k Bot | Gr0k Build | 8倍额度 | 14天独享成品号",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -468,7 +463,7 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 35.05,
+      "minCny": 50.7,
       "safeMinCny": 50.7,
       "medianCny": 56.44
     }

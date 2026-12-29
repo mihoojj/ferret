@@ -90,6 +90,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-jzai1688-opencode-pro-42-82",
+      "skuId": "opencode-pro",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/opencode%20go",
+      "title": "opencode官方充值卡密 [opencode plus 月卡]",
+      "rawPriceCny": 275,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 280.5,
+      "usdtPrice": 41.93,
+      "stock": 492,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-bgj-aisourceshop-opencode-pro-1000004-1",
       "skuId": "opencode-pro",
       "merchantId": "aisourceshop",
@@ -171,13 +207,60 @@
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-jzai1688-opencode-pro-42-81",
+      "skuId": "opencode-pro",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/opencode%20go",
+      "title": "opencode官方充值卡密 [opencode go 月卡]",
+      "rawPriceCny": 72,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 73.44,
+      "usdtPrice": 10.98,
+      "stock": 39,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 4,
-  "inStockCount": 3,
+  "quotesCount": 6,
+  "inStockCount": 4,
   "outOfStockCount": 0,
-  "filteredBaitCount": 1,
+  "filteredBaitCount": 2,
   "minLandedCny": 89.76,
   "minRawLandedCny": 73.44,
   "medianLandedCny": 280.5,

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T15:28:41.634Z",
-  "totalMerchants": 48,
+  "generatedAt": "2026-12-29T15:45:18.217Z",
+  "totalMerchants": 60,
   "gradeCounts": {
-    "A": 26,
-    "B": 19,
-    "C": 3,
+    "A": 34,
+    "B": 22,
+    "C": 4,
     "D": 0
   },
   "items": [
@@ -15,7 +15,7 @@
       "platform": "独角数卡",
       "grade": "A",
       "score": 99,
-      "skusCount": 19,
+      "skusCount": 20,
       "quotesCount": 40,
       "inStockCount": 40,
       "baitCount": 1,
@@ -44,7 +44,7 @@
       "platform": "独角数卡",
       "grade": "A",
       "score": 99,
-      "skusCount": 12,
+      "skusCount": 14,
       "quotesCount": 19,
       "inStockCount": 19,
       "baitCount": 0,
@@ -72,10 +72,10 @@
       "platform": "链动小铺",
       "grade": "A",
       "score": 98,
-      "skusCount": 39,
-      "quotesCount": 112,
-      "inStockCount": 112,
-      "baitCount": 11,
+      "skusCount": 40,
+      "quotesCount": 113,
+      "inStockCount": 113,
+      "baitCount": 9,
       "minPriceCny": 0.1,
       "categories": [
         "ChatGPT",
@@ -125,35 +125,6 @@
       "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
       "note": "基于异次元发卡公开接口，3,300+ 商品覆盖 GPT Pro / Plus、Claude、Grok、Gemini 源头货。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "aisou-pro",
-      "name": "Aisou 智充",
-      "siteUrl": "https://aisou.pro",
-      "platform": "异次元发卡",
-      "grade": "A",
-      "score": 97,
-      "skusCount": 21,
-      "quotesCount": 40,
-      "inStockCount": 36,
-      "baitCount": 1,
-      "minPriceCny": 5.61,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Grok",
-        "Muse"
-      ],
-      "forms": [
-        "direct",
-        "cdk",
-        "tool"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于异次元发卡公开接口，主打 ChatGPT Plus 菲区代充卡密与 AI 订阅。",
       "dataOrigin": "live"
     },
     {
@@ -249,6 +220,38 @@
       "dataOrigin": "live"
     },
     {
+      "id": "16688-freelife",
+      "name": "Free-life AI小店",
+      "siteUrl": "https://www.16688.com.cn/shop/s412526",
+      "platform": "16688发卡",
+      "grade": "A",
+      "score": 96,
+      "skusCount": 26,
+      "quotesCount": 59,
+      "inStockCount": 54,
+      "baitCount": 5,
+      "minPriceCny": 0.03,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Grok",
+        "反重力",
+        "Muse"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "shared",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台高现货率小店（有货率 83%），ChatGPT Plus 直充价格具竞争力。",
+      "dataOrigin": "live"
+    },
+    {
       "id": "aisourceshop",
       "name": "AI源头批发站",
       "siteUrl": "https://aisourceshop.com",
@@ -276,6 +279,98 @@
       "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
       "note": "商家主动公开的标准 bigejia.v1 JSON 接口，支持支付宝（2%）与 0% 手续费 USDT 自动秒发。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "jzai1688",
+      "name": "九州 AI 1688",
+      "siteUrl": "https://jzai1688.com",
+      "platform": "独角数卡",
+      "grade": "A",
+      "score": 96,
+      "skusCount": 22,
+      "quotesCount": 50,
+      "inStockCount": 44,
+      "baitCount": 4,
+      "minPriceCny": 3.06,
+      "categories": [
+        "ChatGPT",
+        "Gemini",
+        "Grok",
+        "反重力",
+        "接码",
+        "Cursor"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于 Dujiao-Next 公开商品 API，20+ 商品覆盖主流 AI 订阅与成品号。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "aivora-cn",
+      "name": "Aivora 卡网",
+      "siteUrl": "https://aivora.cn",
+      "platform": "独角数卡",
+      "grade": "A",
+      "score": 96,
+      "skusCount": 24,
+      "quotesCount": 43,
+      "inStockCount": 43,
+      "baitCount": 7,
+      "minPriceCny": 6.02,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor",
+        "Grok",
+        "接码"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool",
+        "shared"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于 Dujiao-Next 公开接口，覆盖 ChatGPT Plus / Pro、Claude、Gemini 等主流成品号与直充。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "aisou-pro",
+      "name": "Aisou 智充",
+      "siteUrl": "https://aisou.pro",
+      "platform": "异次元发卡",
+      "grade": "A",
+      "score": 96,
+      "skusCount": 22,
+      "quotesCount": 41,
+      "inStockCount": 37,
+      "baitCount": 3,
+      "minPriceCny": 5.61,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Grok",
+        "Muse"
+      ],
+      "forms": [
+        "direct",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于异次元发卡公开接口，主打 ChatGPT Plus 菲区代充卡密与 AI 订阅。",
       "dataOrigin": "live"
     },
     {
@@ -344,18 +439,18 @@
       "platform": "16688发卡",
       "grade": "A",
       "score": 95,
-      "skusCount": 33,
-      "quotesCount": 103,
-      "inStockCount": 103,
-      "baitCount": 21,
+      "skusCount": 34,
+      "quotesCount": 102,
+      "inStockCount": 102,
+      "baitCount": 20,
       "minPriceCny": 0.1,
       "categories": [
         "ChatGPT",
         "Claude",
         "Gemini",
-        "Cursor",
         "Grok",
-        "反重力"
+        "反重力",
+        "接码"
       ],
       "forms": [
         "direct",
@@ -369,109 +464,15 @@
       "dataOrigin": "live"
     },
     {
-      "id": "16688-freelife",
-      "name": "Free-life AI小店",
-      "siteUrl": "https://www.16688.com.cn/shop/s412526",
-      "platform": "16688发卡",
-      "grade": "A",
-      "score": 95,
-      "skusCount": 23,
-      "quotesCount": 52,
-      "inStockCount": 46,
-      "baitCount": 6,
-      "minPriceCny": 0.03,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "反重力",
-        "接码",
-        "Muse"
-      ],
-      "forms": [
-        "direct",
-        "account",
-        "shared",
-        "cdk",
-        "tool"
-      ],
-      "paymentFeeRate": 0.025,
-      "verifiedMinutesAgo": 1,
-      "note": "16688 平台高现货率小店（有货率 83%），ChatGPT Plus 直充价格具竞争力。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "aivora-cn",
-      "name": "Aivora 卡网",
-      "siteUrl": "https://aivora.cn",
-      "platform": "独角数卡",
-      "grade": "A",
-      "score": 95,
-      "skusCount": 23,
-      "quotesCount": 39,
-      "inStockCount": 39,
-      "baitCount": 8,
-      "minPriceCny": 6.02,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Cursor",
-        "Grok",
-        "接码"
-      ],
-      "forms": [
-        "direct",
-        "account",
-        "cdk",
-        "tool"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于 Dujiao-Next 公开接口，覆盖 ChatGPT Plus / Pro、Claude、Gemini 等主流成品号与直充。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "beibei-shop",
-      "name": "贝贝 AI 卡网",
-      "siteUrl": "https://bei-bei.shop",
-      "platform": "独角数卡",
-      "grade": "A",
-      "score": 95,
-      "skusCount": 19,
-      "quotesCount": 29,
-      "inStockCount": 22,
-      "baitCount": 0,
-      "minPriceCny": 4.08,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Grok",
-        "反重力",
-        "接码"
-      ],
-      "forms": [
-        "direct",
-        "account",
-        "cdk",
-        "tool"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于 Dujiao-Next 公开商品 API，涵盖 ChatGPT Plus 菲区直充、成品号与多款 AI 订阅现货。",
-      "dataOrigin": "live"
-    },
-    {
       "id": "shopcloudrise",
       "name": "云启 CloudRise",
       "siteUrl": "https://shopcloudrise.com",
       "platform": "独角数卡",
       "grade": "A",
-      "score": 94,
+      "score": 95,
       "skusCount": 11,
       "quotesCount": 33,
-      "inStockCount": 30,
+      "inStockCount": 31,
       "baitCount": 5,
       "minPriceCny": 0.42,
       "categories": [
@@ -493,16 +494,110 @@
       "dataOrigin": "live"
     },
     {
+      "id": "beibei-shop",
+      "name": "贝贝 AI 卡网",
+      "siteUrl": "https://bei-bei.shop",
+      "platform": "独角数卡",
+      "grade": "A",
+      "score": 95,
+      "skusCount": 19,
+      "quotesCount": 29,
+      "inStockCount": 22,
+      "baitCount": 0,
+      "minPriceCny": 4.08,
+      "categories": [
+        "ChatGPT",
+        "Gemini",
+        "Grok",
+        "接码",
+        "Claude",
+        "反重力"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于 Dujiao-Next 公开商品 API，涵盖 ChatGPT Plus 菲区直充、成品号与多款 AI 订阅现货。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-kotori",
+      "name": "小鸟 AI",
+      "siteUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "platform": "16688发卡",
+      "grade": "A",
+      "score": 94,
+      "skusCount": 29,
+      "quotesCount": 56,
+      "inStockCount": 44,
+      "baitCount": 4,
+      "minPriceCny": 12.81,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Grok",
+        "反重力",
+        "Notion"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台热门综合店（116 款 / 78 在售），主打 Gemini / 反重力 / Claude / Copilot Max 与 GPT。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-changhong",
+      "name": "长虹AI",
+      "siteUrl": "https://www.16688.com.cn/shop/S981397",
+      "platform": "16688发卡",
+      "grade": "A",
+      "score": 94,
+      "skusCount": 26,
+      "quotesCount": 53,
+      "inStockCount": 40,
+      "baitCount": 3,
+      "minPriceCny": 3.84,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Grok",
+        "反重力",
+        "Muse"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool",
+        "shared"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台综合 AI 账号与订阅卡密店铺（100+ 商品）。",
+      "dataOrigin": "live"
+    },
+    {
       "id": "16688-nnnn",
       "name": "小河君 AI",
       "siteUrl": "https://www.16688.com.cn/shop/NNNN",
       "platform": "16688发卡",
       "grade": "A",
       "score": 93,
-      "skusCount": 30,
-      "quotesCount": 71,
-      "inStockCount": 60,
-      "baitCount": 13,
+      "skusCount": 34,
+      "quotesCount": 77,
+      "inStockCount": 64,
+      "baitCount": 14,
       "minPriceCny": 0.03,
       "categories": [
         "ChatGPT",
@@ -525,34 +620,35 @@
       "dataOrigin": "live"
     },
     {
-      "id": "16688-changhong",
-      "name": "长虹AI",
-      "siteUrl": "https://www.16688.com.cn/shop/S981397",
+      "id": "16688-s814032",
+      "name": "源头AI充值一站式",
+      "siteUrl": "https://www.16688.com.cn/shop/S814032",
       "platform": "16688发卡",
       "grade": "A",
-      "score": 93,
-      "skusCount": 20,
-      "quotesCount": 45,
-      "inStockCount": 32,
-      "baitCount": 2,
-      "minPriceCny": 3.84,
+      "score": 92,
+      "skusCount": 31,
+      "quotesCount": 81,
+      "inStockCount": 61,
+      "baitCount": 11,
+      "minPriceCny": 0.03,
       "categories": [
         "ChatGPT",
         "Claude",
         "Gemini",
-        "Cursor",
+        "Grok",
         "反重力",
-        "Grok"
+        "Kiro"
       ],
       "forms": [
         "direct",
+        "shared",
         "account",
         "cdk",
         "tool"
       ],
       "paymentFeeRate": 0.025,
       "verifiedMinutesAgo": 1,
-      "note": "16688 平台综合 AI 账号与订阅卡密店铺（100+ 商品）。",
+      "note": "16688 平台全品类大店（238 款 / 174 在售），覆盖 Claude / Gemini / 反重力 / Grok 年付 / GPT。",
       "dataOrigin": "live"
     },
     {
@@ -562,7 +658,7 @@
       "platform": "异次元发卡",
       "grade": "A",
       "score": 92,
-      "skusCount": 23,
+      "skusCount": 24,
       "quotesCount": 58,
       "inStockCount": 53,
       "baitCount": 14,
@@ -578,7 +674,8 @@
       "forms": [
         "direct",
         "tool",
-        "cdk"
+        "cdk",
+        "account"
       ],
       "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
@@ -591,17 +688,17 @@
       "siteUrl": "https://www.16688.com.cn/shop/S329009",
       "platform": "16688发卡",
       "grade": "A",
-      "score": 91,
-      "skusCount": 15,
-      "quotesCount": 30,
-      "inStockCount": 26,
+      "score": 92,
+      "skusCount": 17,
+      "quotesCount": 32,
+      "inStockCount": 27,
       "baitCount": 7,
       "minPriceCny": 0.04,
       "categories": [
         "ChatGPT",
         "Claude",
         "Gemini",
-        "反重力",
+        "Grok",
         "Muse",
         "工具"
       ],
@@ -617,16 +714,42 @@
       "dataOrigin": "live"
     },
     {
+      "id": "gpt-alipay",
+      "name": "GPT·ALI·PAY",
+      "siteUrl": "https://gpt-alipay.com",
+      "platform": "独立站",
+      "grade": "A",
+      "score": 92,
+      "skusCount": 10,
+      "quotesCount": 11,
+      "inStockCount": 11,
+      "baitCount": 0,
+      "minPriceCny": 38,
+      "categories": [
+        "ChatGPT",
+        "Gemini",
+        "Claude"
+      ],
+      "forms": [
+        "direct",
+        "account"
+      ],
+      "paymentFeeRate": 0,
+      "verifiedMinutesAgo": 1,
+      "note": "独立第三方商店，支持支付宝直充与独享成品号，已开放公开 JSON-LD 商品结构。",
+      "dataOrigin": "live"
+    },
+    {
       "id": "16688-aizuidijia",
       "name": "AI低价源头铺",
       "siteUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
       "platform": "16688发卡",
       "grade": "A",
-      "score": 90,
-      "skusCount": 39,
-      "quotesCount": 130,
-      "inStockCount": 88,
-      "baitCount": 21,
+      "score": 91,
+      "skusCount": 42,
+      "quotesCount": 140,
+      "inStockCount": 95,
+      "baitCount": 19,
       "minPriceCny": 0.03,
       "categories": [
         "ChatGPT",
@@ -654,11 +777,11 @@
       "siteUrl": "https://www.16688.com.cn/shop/S854674",
       "platform": "16688发卡",
       "grade": "A",
-      "score": 90,
-      "skusCount": 25,
-      "quotesCount": 71,
+      "score": 91,
+      "skusCount": 27,
+      "quotesCount": 75,
       "inStockCount": 52,
-      "baitCount": 15,
+      "baitCount": 9,
       "minPriceCny": 0.04,
       "categories": [
         "ChatGPT",
@@ -677,6 +800,33 @@
       "paymentFeeRate": 0.025,
       "verifiedMinutesAgo": 1,
       "note": "16688 平台批发向 AI 货源铺（160+ 商品），支持自动发卡。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-s644467",
+      "name": "天青优质 AI",
+      "siteUrl": "https://www.16688.com.cn/shop/S644467",
+      "platform": "16688发卡",
+      "grade": "A",
+      "score": 91,
+      "skusCount": 8,
+      "quotesCount": 19,
+      "inStockCount": 18,
+      "baitCount": 0,
+      "minPriceCny": 0.02,
+      "categories": [
+        "ChatGPT",
+        "Gemini",
+        "邮箱"
+      ],
+      "forms": [
+        "direct",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台高有货率店铺（25/28 在售），主打 Gemini / GPT iOS 正规月卡直充。",
       "dataOrigin": "live"
     },
     {
@@ -711,29 +861,120 @@
       "dataOrigin": "live"
     },
     {
-      "id": "gpt-alipay",
-      "name": "GPT·ALI·PAY",
-      "siteUrl": "https://gpt-alipay.com",
-      "platform": "独立站",
+      "id": "16688-lufei",
+      "name": "路飞AI",
+      "siteUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "platform": "16688发卡",
       "grade": "A",
-      "score": 88,
-      "skusCount": 9,
-      "quotesCount": 11,
-      "inStockCount": 11,
-      "baitCount": 0,
-      "minPriceCny": 38,
+      "score": 89,
+      "skusCount": 34,
+      "quotesCount": 88,
+      "inStockCount": 63,
+      "baitCount": 20,
+      "minPriceCny": 0.09,
       "categories": [
         "ChatGPT",
+        "Claude",
         "Gemini",
-        "Claude"
+        "Grok",
+        "反重力",
+        "Notion"
       ],
       "forms": [
         "direct",
-        "account"
+        "account",
+        "cdk",
+        "tool",
+        "shared"
       ],
-      "paymentFeeRate": 0,
+      "paymentFeeRate": 0.025,
       "verifiedMinutesAgo": 1,
-      "note": "独立第三方商店，支持支付宝直充与独享成品号，已开放公开 JSON-LD 商品结构。",
+      "note": "16688 平台高库存率大店（530+ 商品，有货率 >70%），主打主流 AI 会员与编程工具。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "knave-asia",
+      "name": "Knave AI 铺",
+      "siteUrl": "https://knave.asia",
+      "platform": "独角数卡",
+      "grade": "A",
+      "score": 88,
+      "skusCount": 8,
+      "quotesCount": 16,
+      "inStockCount": 15,
+      "baitCount": 1,
+      "minPriceCny": 1.84,
+      "categories": [
+        "ChatGPT",
+        "接码",
+        "Gemini"
+      ],
+      "forms": [
+        "direct",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于 Dujiao-Next 公开商品 API，覆盖精选 AI 会员直充与卡密。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-xai",
+      "name": "XAI 全品类超市",
+      "siteUrl": "https://www.16688.com.cn/shop/S209643",
+      "platform": "16688发卡",
+      "grade": "A",
+      "score": 87,
+      "skusCount": 43,
+      "quotesCount": 134,
+      "inStockCount": 72,
+      "baitCount": 25,
+      "minPriceCny": 0.02,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Grok",
+        "反重力",
+        "Cursor"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "shared",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台全品类低价 AI 超市（790+ 商品），支持 24h 自动发卡。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-s242694",
+      "name": "YY 数字商城",
+      "siteUrl": "https://www.16688.com.cn/shop/S242694",
+      "platform": "16688发卡",
+      "grade": "A",
+      "score": 86,
+      "skusCount": 8,
+      "quotesCount": 12,
+      "inStockCount": 12,
+      "baitCount": 1,
+      "minPriceCny": 1.26,
+      "categories": [
+        "ChatGPT",
+        "工具"
+      ],
+      "forms": [
+        "direct",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台 100% 现货率店铺（13/13 在售），主打 GPT Plus 自助卡密兑换。",
       "dataOrigin": "live"
     },
     {
@@ -795,24 +1036,24 @@
       "platform": "16688发卡",
       "grade": "B",
       "score": 89,
-      "skusCount": 32,
-      "quotesCount": 77,
-      "inStockCount": 62,
-      "baitCount": 24,
+      "skusCount": 37,
+      "quotesCount": 84,
+      "inStockCount": 69,
+      "baitCount": 23,
       "minPriceCny": 0.03,
       "categories": [
         "ChatGPT",
         "Claude",
         "Gemini",
-        "Cursor",
         "Grok",
-        "反重力"
+        "反重力",
+        "Notion"
       ],
       "forms": [
         "direct",
-        "shared",
         "account",
         "cdk",
+        "shared",
         "tool"
       ],
       "paymentFeeRate": 0.025,
@@ -827,7 +1068,7 @@
       "platform": "独角数卡",
       "grade": "B",
       "score": 89,
-      "skusCount": 11,
+      "skusCount": 12,
       "quotesCount": 26,
       "inStockCount": 12,
       "baitCount": 0,
@@ -846,55 +1087,24 @@
       "dataOrigin": "live"
     },
     {
-      "id": "16688-lufei",
-      "name": "路飞AI",
-      "siteUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "platform": "16688发卡",
-      "grade": "B",
-      "score": 86,
-      "skusCount": 31,
-      "quotesCount": 84,
-      "inStockCount": 54,
-      "baitCount": 23,
-      "minPriceCny": 0.09,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Cursor",
-        "Grok",
-        "反重力"
-      ],
-      "forms": [
-        "direct",
-        "account",
-        "cdk",
-        "tool"
-      ],
-      "paymentFeeRate": 0.025,
-      "verifiedMinutesAgo": 1,
-      "note": "16688 平台高库存率大店（530+ 商品，有货率 >70%），主打主流 AI 会员与编程工具。",
-      "dataOrigin": "live"
-    },
-    {
       "id": "16688-zhushi",
       "name": "珠世AI",
       "siteUrl": "https://www.16688.com.cn/shop/S265669",
       "platform": "16688发卡",
       "grade": "B",
-      "score": 85,
-      "skusCount": 23,
-      "quotesCount": 70,
-      "inStockCount": 33,
+      "score": 86,
+      "skusCount": 25,
+      "quotesCount": 78,
+      "inStockCount": 37,
       "baitCount": 11,
       "minPriceCny": 0.04,
       "categories": [
         "ChatGPT",
         "Claude",
         "Gemini",
-        "Grok",
         "反重力",
-        "Notion"
+        "Notion",
+        "Muse"
       ],
       "forms": [
         "direct",
@@ -908,16 +1118,16 @@
       "dataOrigin": "live"
     },
     {
-      "id": "16688-xai",
-      "name": "XAI 全品类超市",
-      "siteUrl": "https://www.16688.com.cn/shop/S209643",
+      "id": "16688-lccd",
+      "name": "奶小崽专卖小铺",
+      "siteUrl": "https://www.16688.com.cn/shop/LCCD",
       "platform": "16688发卡",
       "grade": "B",
-      "score": 84,
-      "skusCount": 40,
-      "quotesCount": 126,
-      "inStockCount": 61,
-      "baitCount": 30,
+      "score": 85,
+      "skusCount": 57,
+      "quotesCount": 162,
+      "inStockCount": 98,
+      "baitCount": 49,
       "minPriceCny": 0.02,
       "categories": [
         "ChatGPT",
@@ -925,39 +1135,7 @@
         "Gemini",
         "Grok",
         "反重力",
-        "Cursor"
-      ],
-      "forms": [
-        "direct",
-        "shared",
-        "account",
-        "cdk",
-        "tool"
-      ],
-      "paymentFeeRate": 0.025,
-      "verifiedMinutesAgo": 1,
-      "note": "16688 平台全品类低价 AI 超市（790+ 商品），支持 24h 自动发卡。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "16688-lccd",
-      "name": "奶小崽专卖小铺",
-      "siteUrl": "https://www.16688.com.cn/shop/LCCD",
-      "platform": "16688发卡",
-      "grade": "B",
-      "score": 83,
-      "skusCount": 51,
-      "quotesCount": 148,
-      "inStockCount": 85,
-      "baitCount": 48,
-      "minPriceCny": 0.02,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Gemini",
-        "Cursor",
-        "Grok",
-        "反重力"
+        "Suno"
       ],
       "forms": [
         "direct",
@@ -972,16 +1150,41 @@
       "dataOrigin": "live"
     },
     {
+      "id": "playcar-vip",
+      "name": "PlayCar AI 铺",
+      "siteUrl": "https://shop.playcar.vip",
+      "platform": "独角数卡",
+      "grade": "B",
+      "score": 85,
+      "skusCount": 11,
+      "quotesCount": 12,
+      "inStockCount": 5,
+      "baitCount": 1,
+      "minPriceCny": 29.58,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "forms": [
+        "direct"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于 Dujiao-Next 公开商品 API，覆盖主流 AI 订阅与发卡。",
+      "dataOrigin": "live"
+    },
+    {
       "id": "maihao-ai",
       "name": "Maihao AI",
       "siteUrl": "https://maihao.ai",
       "platform": "独角数卡",
       "grade": "B",
-      "score": 83,
-      "skusCount": 34,
-      "quotesCount": 97,
-      "inStockCount": 38,
-      "baitCount": 21,
+      "score": 82,
+      "skusCount": 36,
+      "quotesCount": 100,
+      "inStockCount": 40,
+      "baitCount": 27,
       "minPriceCny": 4.75,
       "categories": [
         "ChatGPT",
@@ -1001,6 +1204,31 @@
       "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
       "note": "基于 Dujiao-Next 的大型海外数字资产与 AI 订阅商城，涵盖直充、成品号与邮箱全品类。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-s959881",
+      "name": "AI 百宝箱",
+      "siteUrl": "https://www.16688.com.cn/shop/S959881",
+      "platform": "16688发卡",
+      "grade": "B",
+      "score": 70,
+      "skusCount": 5,
+      "quotesCount": 11,
+      "inStockCount": 7,
+      "baitCount": 0,
+      "minPriceCny": 69.73,
+      "categories": [
+        "ChatGPT"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台高现货率小店（12/16 在售），覆盖主流 AI 订阅与账号。",
       "dataOrigin": "live"
     },
     {
@@ -1048,6 +1276,82 @@
       "paymentFeeRate": 0,
       "verifiedMinutesAgo": 1,
       "note": "独立站，主打 ChatGPT / Codex Plus & Pro 拍卡自助原号直充，公开 JSON-LD 报价。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-s351467",
+      "name": "AI 梦龙源头店",
+      "siteUrl": "https://www.16688.com.cn/shop/S351467",
+      "platform": "16688发卡",
+      "grade": "B",
+      "score": 67,
+      "skusCount": 6,
+      "quotesCount": 9,
+      "inStockCount": 3,
+      "baitCount": 0,
+      "minPriceCny": 28.7,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "forms": [
+        "direct"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台保证金源头店，覆盖主流 AI 会员卡密与直充。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-s382980",
+      "name": "an 的小铺",
+      "siteUrl": "https://www.16688.com.cn/shop/S382980",
+      "platform": "16688发卡",
+      "grade": "B",
+      "score": 67,
+      "skusCount": 6,
+      "quotesCount": 7,
+      "inStockCount": 4,
+      "baitCount": 1,
+      "minPriceCny": 0.02,
+      "categories": [
+        "ChatGPT",
+        "反重力",
+        "Grok",
+        "Gemini",
+        "邮箱"
+      ],
+      "forms": [
+        "direct",
+        "tool"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台精选 AI 订阅店铺（22 款商品）。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "16688-maple1189",
+      "name": "MaplePass 源头直供",
+      "siteUrl": "https://www.16688.com.cn/shop/MAPLE1189",
+      "platform": "16688发卡",
+      "grade": "B",
+      "score": 67,
+      "skusCount": 3,
+      "quotesCount": 4,
+      "inStockCount": 4,
+      "baitCount": 0,
+      "minPriceCny": 29.21,
+      "categories": [
+        "ChatGPT"
+      ],
+      "forms": [
+        "direct"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台 100% 现货率源头店（7/7 在售），主打 AI 订阅直供。",
       "dataOrigin": "live"
     },
     {
@@ -1334,14 +1638,37 @@
       "dataOrigin": "live"
     },
     {
+      "id": "16688-ai668",
+      "name": "CDK668 源头出货",
+      "siteUrl": "https://www.16688.com.cn/shop/AI668",
+      "platform": "16688发卡",
+      "grade": "C",
+      "score": 53,
+      "skusCount": 2,
+      "quotesCount": 2,
+      "inStockCount": 1,
+      "baitCount": 0,
+      "minPriceCny": 107.86,
+      "categories": [
+        "ChatGPT"
+      ],
+      "forms": [
+        "direct"
+      ],
+      "paymentFeeRate": 0.025,
+      "verifiedMinutesAgo": 1,
+      "note": "16688 平台源头出货店，提供低价精选 AI 充值卡密。",
+      "dataOrigin": "live"
+    },
+    {
       "id": "16688-miaozai",
       "name": "科技喵仔 AI",
       "siteUrl": "https://www.16688.com.cn/shop/S840147",
       "platform": "16688发卡",
       "grade": "C",
-      "score": 51,
+      "score": 48,
       "skusCount": 2,
-      "quotesCount": 2,
+      "quotesCount": 3,
       "inStockCount": 2,
       "baitCount": 1,
       "minPriceCny": 107.86,

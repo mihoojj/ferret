@@ -81,6 +81,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s814032-claude-max-20x-G75370178",
+      "skuId": "claude-max-20x",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【卡冲官方充值】Claude max20x",
+      "rawPriceCny": 1457.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1493.68,
+      "usdtPrice": 223.27,
+      "stock": 14,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-freelife-claude-max-20x-G10534661",
       "skuId": "claude-max-20x",
       "merchantId": "16688-freelife",
@@ -244,47 +275,6 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-aizuidijia-claude-max-20x-G28107254",
-      "skuId": "claude-max-20x",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "Claude ultra 20X成品号，正价订阅，质保订阅和首登，不质保封号",
-      "rawPriceCny": 1590,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1629.75,
-      "usdtPrice": 243.61,
-      "stock": 30,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-liandong-claude-max-20x-103",
@@ -487,6 +477,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-playcar-vip-claude-max-20x-81-124",
+      "skuId": "claude-max-20x",
+      "merchantId": "playcar-vip",
+      "merchantName": "PlayCar AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4800,
+      "merchantUrl": "https://shop.playcar.vip/products/jk-claude-max-20x-monthly",
+      "title": "【官方直充】Claude Max 20X 月卡｜卡密自助充值【质保订阅】",
+      "rawPriceCny": 1400,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1428,
+      "usdtPrice": 213.45,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-maihao-ai-claude-max-20x-42320-46534",
       "skuId": "claude-max-20x",
       "merchantId": "maihao-ai",
@@ -648,7 +679,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-aizuidijia-claude-max-20x-G90564882",
@@ -720,7 +751,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-xai-claude-max-20x-G15961329",
@@ -756,7 +787,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-web3chirou-claude-max-20x-243",
@@ -823,74 +854,38 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-dj-beibei-shop-claude-max-20x-cca0e2b4bb730677dc56ed010-0",
-      "skuId": "claude-max-20x",
-      "merchantId": "beibei-shop",
-      "merchantName": "贝贝 AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 7400,
-      "merchantUrl": "https://bei-bei.shop/products/claude-ultra-account",
-      "title": "Claude Ultra 20X 过K 成品号【质保首登】",
-      "rawPriceCny": 2100,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 2142,
-      "usdtPrice": 320.18,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-pifa-claude-max-20x-G99496732",
+      "id": "live-16688-16688-aizuidijia-claude-max-20x-G52070060",
       "skuId": "claude-max-20x",
-      "merchantId": "16688-pifa",
-      "merchantName": "AI批发杂货店",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 6500,
-      "merchantUrl": "https://www.16688.com.cn/shop/S854674",
-      "title": "Claude 20X【独享成品号】｜质保订阅｜封号不保（免K成品）",
-      "rawPriceCny": 2562.5,
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "Claude 20X【质保订阅】卡付代充【实体 ka！！】——封号官方退款可按比例退款（需预定，急单不接！！）",
+      "rawPriceCny": 2099,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 2626.56,
-      "usdtPrice": 392.61,
+      "landedPriceCny": 2151.48,
+      "usdtPrice": 321.6,
       "stock": 0,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
+      "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         }
       ],
@@ -905,8 +900,8 @@
   "filteredBaitCount": 0,
   "minLandedCny": 1489.2,
   "minRawLandedCny": 1489.2,
-  "medianLandedCny": 1751.73,
-  "maxLandedCny": 2626.56,
+  "medianLandedCny": 1696.2,
+  "maxLandedCny": 2312.68,
   "minSafeLandedCny": 1489.2,
   "lowestMerchantId": "aisou-pro",
   "lowestMerchantName": "Aisou 智充",
@@ -1091,7 +1086,7 @@
       "date": "2026-12-29",
       "minCny": 1489.2,
       "safeMinCny": 1489.2,
-      "medianCny": 1751.73
+      "medianCny": 1696.2
     }
   ]
 }

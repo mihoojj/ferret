@@ -5,9 +5,9 @@
   "categoryGroup": "claude",
   "subGroup": "MAX",
   "form": "account",
-  "name": "Claude Max 独享成品号",
-  "shortName": "Claude Max 成品号",
-  "subtitle": "已开通 Max 5x/20x 的独立独享号，含配套邮箱，开箱即用 Claude Code",
+  "name": "Claude Max 5X 独享成品号",
+  "shortName": "Max 5X 成品号",
+  "subtitle": "已开通 Max 5x ($100) 的独立独享成品号，含配套邮箱，开箱即用 Claude Code",
   "officialUsd": 100,
   "lowRegionNote": "适合不想折腾海外绑卡的用户",
   "resetPlatformRef": "claude",
@@ -32,14 +32,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -112,68 +107,6 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-ld-gpt-alipay-claude-max-account-10",
-      "skuId": "claude-max-account",
-      "merchantId": "gpt-alipay",
-      "merchantName": "GPT·ALI·PAY",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://gpt-alipay.com/products/claude-max-20x-monthly?sku=25",
-      "title": "正规充值 · Claude Ultra（Max 20X）个人账号高配月卡直充与独享成品号，适配重度 Claud",
-      "rawPriceCny": 1950,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 1950,
-      "usdtPrice": 291.48,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-buygpt-pro-claude-max-account-26-47",
-      "skuId": "claude-max-account",
-      "merchantId": "buygpt-pro",
-      "merchantName": "BuyGPT Pro",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://buygpt.pro/products/claudeultraaccount",
-      "title": "Claude Ultra 成品号（原 Max 20x） [成品号 · 1 个月 Ultra · 定制人工发货]",
-      "rawPriceCny": 2999,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 3058.98,
-      "usdtPrice": 457.25,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-aizuidijia-claude-max-account-G10211406",
       "skuId": "claude-max-account",
       "merchantId": "16688-aizuidijia",
@@ -192,14 +125,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "no_ban_warranty",
           "label": "封号不保",
@@ -281,52 +209,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-aizuidijia-claude-max-account-G33069107",
-      "skuId": "claude-max-account",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "Claude Max 20X 充值月卡 (卡付)非成品号，质保订阅，封号不保",
-      "rawPriceCny": 1690,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1732.25,
-      "usdtPrice": 258.93,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-aizuidijia-claude-max-account-G27789932",
       "skuId": "claude-max-account",
       "merchantId": "16688-aizuidijia",
@@ -359,15 +241,15 @@
     }
   ],
   "officialCny": 669,
-  "quotesCount": 10,
-  "inStockCount": 5,
-  "outOfStockCount": 5,
+  "quotesCount": 7,
+  "inStockCount": 3,
+  "outOfStockCount": 4,
   "filteredBaitCount": 0,
   "minLandedCny": 920,
   "minRawLandedCny": 920,
-  "medianLandedCny": 1732.25,
-  "maxLandedCny": 3058.98,
-  "minSafeLandedCny": 1630.98,
+  "medianLandedCny": 1285.2,
+  "maxLandedCny": 2142.25,
+  "minSafeLandedCny": 920,
   "lowestMerchantId": "gpt-alipay",
   "lowestMerchantName": "GPT·ALI·PAY",
   "lowestMerchantGrade": "A",
@@ -550,8 +432,8 @@
     {
       "date": "2026-12-29",
       "minCny": 920,
-      "safeMinCny": 1630.98,
-      "medianCny": 1732.25
+      "safeMinCny": 920,
+      "medianCny": 1285.2
     }
   ]
 }

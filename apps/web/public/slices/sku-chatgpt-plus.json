@@ -27,7 +27,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 56.93,
       "usdtPrice": 8.51,
-      "stock": 15,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -161,7 +161,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-xai-chatgpt-plus-G96074983",
@@ -182,14 +182,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -202,7 +197,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-zhushi-chatgpt-plus-G28981419",
@@ -223,14 +218,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -244,6 +234,78 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s814032-chatgpt-plus-G72866912",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "Plus质保25天 美区实卡 支持Codex  质保订阅",
+      "rawPriceCny": 77,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 78.93,
+      "usdtPrice": 11.8,
+      "stock": 27,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-kotori-chatgpt-plus-G61617971",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "Plus质保25天 美区实卡 支持Codex  质保订阅",
+      "rawPriceCny": 82,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 84.05,
+      "usdtPrice": 12.56,
+      "stock": 27,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lufei-chatgpt-plus-G53769368",
@@ -274,7 +336,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-pifa-chatgpt-plus-G49623197",
@@ -346,6 +408,93 @@
         }
       ],
       "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-playcar-vip-chatgpt-plus-87-130",
+      "skuId": "chatgpt-plus",
+      "merchantId": "playcar-vip",
+      "merchantName": "PlayCar AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4800,
+      "merchantUrl": "https://shop.playcar.vip/products/xm-gpt-plus-monthly-ph-105",
+      "title": "OpenAI Plus【官方自助卡充】【可屯未用全额退】【福利价格】【质保订阅30天】",
+      "rawPriceCny": 105,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 107.1,
+      "usdtPrice": 16.01,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "stockable",
+          "label": "可囤卡",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-playcar-vip-chatgpt-plus-38-81",
+      "skuId": "chatgpt-plus",
+      "merchantId": "playcar-vip",
+      "merchantName": "PlayCar AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4800,
+      "merchantUrl": "https://shop.playcar.vip/products/xm-gpt-plus-monthly-ph",
+      "title": "【官方直充】GPT Plus 月卡｜卡密自助充值【质保订阅】",
+      "rawPriceCny": 105,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 107.1,
+      "usdtPrice": 16.01,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
       "merchantGrade": "B"
     },
     {
@@ -361,7 +510,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 107.86,
       "usdtPrice": 16.12,
-      "stock": 9,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -383,6 +532,499 @@
       ],
       "isBait": false,
       "merchantGrade": "C"
+    },
+    {
+      "id": "live-16688-16688-ai668-chatgpt-plus-G92285725",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-ai668",
+      "merchantName": "CDK668 源头出货",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AI668",
+      "title": "💥💥💥【官网直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
+      "rawPriceCny": 105.23,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 107.86,
+      "usdtPrice": 16.12,
+      "stock": 399,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "C"
+    },
+    {
+      "id": "live-16688-16688-s351467-chatgpt-plus-G31846014",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s351467",
+      "merchantName": "AI 梦龙源头店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S351467",
+      "title": "💥【官网直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
+      "rawPriceCny": 105.28,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 107.91,
+      "usdtPrice": 16.13,
+      "stock": 72,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-knave-asia-chatgpt-plus-34-34",
+      "skuId": "chatgpt-plus",
+      "merchantId": "knave-asia",
+      "merchantName": "Knave AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://knave.asia/products/gpt-plus-1m",
+      "title": "ChatGPT Plus 1 个月会员｜官网直充 菲区",
+      "rawPriceCny": 105.98,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 108.1,
+      "usdtPrice": 16.16,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-jzai1688-chatgpt-plus-18-55",
+      "skuId": "chatgpt-plus",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/ChatGPT%20plus%20php1",
+      "title": "【官方充值】ChatGPT PLUS-卡充渠道-（质保订阅） [Philippine card recharge / Пополнение филиппинской карты / Filipin kartı yüklemesi / nạp thẻ Philippine / 菲区卡充 / 菲區卡充]",
+      "rawPriceCny": 106,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 108.12,
+      "usdtPrice": 16.16,
+      "stock": 471,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s242694-chatgpt-plus-G37964746",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s242694",
+      "merchantName": "YY 数字商城",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S242694",
+      "title": "GT-P Plus 月卡｜官方直充·自助兑换",
+      "rawPriceCny": 105.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 108.14,
+      "usdtPrice": 16.16,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-chatgpt-plus-G88069725",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "🔥 🔥 Gt.P— Plus 🔥【菲区正价直充】24小时自助充值🔥",
+      "rawPriceCny": 105.51,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 108.15,
+      "usdtPrice": 16.17,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-kotori-chatgpt-plus-G33171362",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "🔥 🔥 Gt.P— Plus 🔥【菲区正价直充】24小时自助充值🔥",
+      "rawPriceCny": 105.72,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 108.36,
+      "usdtPrice": 16.2,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s644467-chatgpt-plus-G40332276",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s644467",
+      "merchantName": "天青优质 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S644467",
+      "title": "GT-P Plus 月卡｜官方直充·自助兑换",
+      "rawPriceCny": 105.77,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 108.41,
+      "usdtPrice": 16.2,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-maple1189-chatgpt-plus-G60929465",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-maple1189",
+      "merchantName": "MaplePass 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://www.16688.com.cn/shop/MAPLE1189",
+      "title": "🔥【官网一卡一充】G|P|T 菲区卡充Plus 1个月会员充自己号 质保30天订阅 24小时全自动充值",
+      "rawPriceCny": 105.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 108.64,
+      "usdtPrice": 16.24,
+      "stock": 69,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s644467-chatgpt-plus-G39301864",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s644467",
+      "merchantName": "天青优质 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S644467",
+      "title": "GP,T Codex Plus菲区充值卡密",
+      "rawPriceCny": 106.28,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 108.94,
+      "usdtPrice": 16.28,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s382980-chatgpt-plus-G51213544",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s382980",
+      "merchantName": "an 的小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S382980",
+      "title": "🔥an的-G|P|T  Plus 【菲区正价直充】24小时自助充值质保30天订阅🔥🔥",
+      "rawPriceCny": 106.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 109.06,
+      "usdtPrice": 16.3,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s959881-chatgpt-plus-G15978951",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s959881",
+      "merchantName": "AI 百宝箱",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4100,
+      "merchantUrl": "https://www.16688.com.cn/shop/S959881",
+      "title": "🔥 🔥 Gt.P— Plus 🔥【菲区正价直充】24小时自助充值🔥",
+      "rawPriceCny": 106.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 109.06,
+      "usdtPrice": 16.3,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s644467-chatgpt-plus-G53794525",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s644467",
+      "merchantName": "天青优质 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S644467",
+      "title": "🔥【非区秒充】🔥G|P|T 卡充Plus  全自动充值 1个月会员充自己号 质保30天订阅",
+      "rawPriceCny": 106.46,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 109.12,
+      "usdtPrice": 16.31,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-whh985-shop-chatgpt-plus-2-2",
@@ -431,6 +1073,78 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s814032-chatgpt-plus-G27653798",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "💥💥💥【官网直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
+      "rawPriceCny": 106.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 109.16,
+      "usdtPrice": 16.32,
+      "stock": 399,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s644467-chatgpt-plus-G64423942",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s644467",
+      "merchantName": "天青优质 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S644467",
+      "title": "🔥🔥非区---G|P|T 正价Plus  24h充值 质保30天订阅🔥🔥",
+      "rawPriceCny": 106.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 109.26,
+      "usdtPrice": 16.33,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-maidangxie-chatgpt-plus-G75190733",
       "skuId": "chatgpt-plus",
       "merchantId": "16688-maidangxie",
@@ -443,7 +1157,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 109.6,
       "usdtPrice": 16.38,
-      "stock": 136,
+      "stock": 134,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -518,6 +1232,42 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-nnnn-chatgpt-plus-G25751518",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "💥【官网直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
+      "rawPriceCny": 109.39,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 112.12,
+      "usdtPrice": 16.76,
+      "stock": 72,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-beibei-shop-chatgpt-plus-cmogvk7z100403ywkbtioa5la-0",
       "skuId": "chatgpt-plus",
       "merchantId": "beibei-shop",
@@ -530,7 +1280,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 112.2,
       "usdtPrice": 16.77,
-      "stock": 417,
+      "stock": 415,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -607,7 +1357,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 112.24,
       "usdtPrice": 16.78,
-      "stock": 136,
+      "stock": 134,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -646,6 +1396,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s814032-chatgpt-plus-G95254974",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "codex Plus 卡付代充 （同步官方售后）",
+      "rawPriceCny": 110.21,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 112.97,
+      "usdtPrice": 16.89,
+      "stock": 215,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-sff05-top-chatgpt-plus-8667",
       "skuId": "chatgpt-plus",
       "merchantId": "sff05-top",
@@ -654,10 +1435,10 @@
       "merchantSales": 14000,
       "merchantUrl": "https://sff05.top/item/8667",
       "title": "ChatGPT Plus Apple 1 个月全保",
-      "rawPriceCny": 112.96,
+      "rawPriceCny": 112.88,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 115.22,
-      "usdtPrice": 17.22,
+      "landedPriceCny": 115.14,
+      "usdtPrice": 17.21,
       "stock": 12,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -671,6 +1452,42 @@
           "code": "dual_warranty",
           "label": "满月全保",
           "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-chatgpt-plus-G11007375",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "🔥 🔥 Gt.P— Plus 🔥【菲区正价直充】24小时自助充值🔥",
+      "rawPriceCny": 112.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 115.21,
+      "usdtPrice": 17.22,
+      "stock": 51,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -716,83 +1533,6 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-aizuidijia-chatgpt-plus-G19312405",
-      "skuId": "chatgpt-plus",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "【质保订阅30天】codex plus官网正价直充  菲区卡充   20刀    plus代充",
-      "rawPriceCny": 112.88,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 115.7,
-      "usdtPrice": 17.29,
-      "stock": 6,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-aizuidijia-chatgpt-plus-G95169272",
-      "skuId": "chatgpt-plus",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "G-J PT Codex Plus【GOOGLE】官方充值 质保30天 有账单",
-      "rawPriceCny": 112.99,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 115.81,
-      "usdtPrice": 17.31,
-      "stock": 4,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
           "tone": "neutral"
         }
       ],
@@ -915,7 +1655,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 117.77,
       "usdtPrice": 17.6,
-      "stock": 136,
+      "stock": 134,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -954,19 +1694,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lccd-chatgpt-plus-G66273393",
+      "id": "live-dj-jzai1688-chatgpt-plus-18-70",
       "skuId": "chatgpt-plus",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "【质保订阅30天】codex plus官网正价直充  菲区卡充   20刀    plus代充",
-      "rawPriceCny": 116.47,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 119.38,
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/ChatGPT%20plus%20php1",
+      "title": "【官方充值】ChatGPT PLUS-卡充渠道-（质保订阅） [埃及卡充]",
+      "rawPriceCny": 117,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 119.34,
       "usdtPrice": 17.84,
-      "stock": 6,
+      "stock": 159,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -981,8 +1721,13 @@
           "tone": "safe"
         },
         {
-          "code": "reg_ph",
-          "label": "菲区",
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_eg",
+          "label": "埃及区",
           "tone": "neutral"
         },
         {
@@ -992,7 +1737,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-zhushi-chatgpt-plus-G38810529",
@@ -1007,7 +1752,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 119.5,
       "usdtPrice": 17.86,
-      "stock": 70,
+      "stock": 69,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1074,7 +1819,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-liandong-chatgpt-plus-0",
@@ -1089,7 +1834,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 119.55,
       "usdtPrice": 17.87,
-      "stock": 122,
+      "stock": 119,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -1135,7 +1880,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 120.08,
       "usdtPrice": 17.95,
-      "stock": 136,
+      "stock": 134,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -1273,7 +2018,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 122.4,
       "usdtPrice": 18.3,
-      "stock": 407,
+      "stock": 406,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1348,7 +2093,94 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-17",
+      "id": "live-dj-jzai1688-chatgpt-plus-18-71",
+      "skuId": "chatgpt-plus",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/ChatGPT%20plus%20php1",
+      "title": "【官方充值】ChatGPT PLUS-卡充渠道-（质保订阅） [日区卡充]",
+      "rawPriceCny": 120,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 122.4,
+      "usdtPrice": 18.3,
+      "stock": 31,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-jzai1688-chatgpt-plus-1-1",
+      "skuId": "chatgpt-plus",
+      "merchantId": "jzai1688",
+      "merchantName": "九州 AI 1688",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 5600,
+      "merchantUrl": "https://jzai1688.com/products/chatgpt-plus%20iOS",
+      "title": "【官方充值】ChatGPT PLUS- 全区-iOS渠道-（质保订阅）",
+      "rawPriceCny": 120,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 122.4,
+      "usdtPrice": 18.3,
+      "stock": 23,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-16",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -1389,7 +2221,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-78",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-77",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -1425,7 +2257,43 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-43",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-78",
+      "skuId": "chatgpt-plus",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G81754675",
+      "title": "🔥🔥🔥GP,T Plus / Codex ⚡官方直充订阅服务｜30天订阅质保🛡️｜充值本人账号｜带官方账单🧾｜官网正价直充⚡｜",
+      "rawPriceCny": 120.84,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 124.22,
+      "usdtPrice": 18.57,
+      "stock": 421,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-42",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -1454,57 +2322,6 @@
         {
           "code": "invoice",
           "label": "可开发票",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-79",
-      "skuId": "chatgpt-plus",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G70828125",
-      "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
-      "rawPriceCny": 121.41,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 124.81,
-      "usdtPrice": 18.66,
-      "stock": 138,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
           "tone": "neutral"
         }
       ],
@@ -1615,6 +2432,73 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-kotori-chatgpt-plus-G92955719",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "codex Plus iOS渠道",
+      "rawPriceCny": 125,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 128.13,
+      "usdtPrice": 19.15,
+      "stock": 49,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-kotori-chatgpt-plus-G88310662",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "AI/codex/ Plus iOS渠道（质保订阅）",
+      "rawPriceCny": 125,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 128.13,
+      "usdtPrice": 19.15,
+      "stock": 20,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
         {
           "code": "ios_iap",
           "label": "iOS内购",
@@ -1760,7 +2644,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 132.5,
       "usdtPrice": 19.81,
-      "stock": 124,
+      "stock": 122,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1791,7 +2675,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 132.6,
       "usdtPrice": 19.82,
-      "stock": 19,
+      "stock": 17,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1808,52 +2692,6 @@
         {
           "code": "card_key",
           "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-nnnn-chatgpt-plus-G77920603",
-      "skuId": "chatgpt-plus",
-      "merchantId": "16688-nnnn",
-      "merchantName": "小河君 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8400,
-      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
-      "title": "J*PT Codex Plus【IOS美区】官方充值 质保30天 有账单#009",
-      "rawPriceCny": 130.13,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 133.38,
-      "usdtPrice": 19.94,
-      "stock": 19,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
           "tone": "neutral"
         },
         {
@@ -1948,7 +2786,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-46",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-45",
       "skuId": "chatgpt-plus",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -1999,21 +2837,21 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lufei-chatgpt-plus-G97315760",
+      "id": "live-16688-16688-lufei-chatgpt-plus-G84528620",
       "skuId": "chatgpt-plus",
       "merchantId": "16688-lufei",
       "merchantName": "路飞AI",
       "merchantPlatform": "16688发卡",
       "merchantSales": 9800,
       "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "title": "GP,T Codex Plus菲区充值卡密",
+      "title": "💥【官网直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
       "rawPriceCny": 132.5,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 135.81,
       "usdtPrice": 20.3,
-      "stock": 3,
+      "stock": 72,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
+      "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -2021,18 +2859,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "reg_ph",
-          "label": "菲区",
+          "code": "self_account",
+          "label": "充自己号",
           "tone": "neutral"
         },
         {
-          "code": "card_key",
-          "label": "卡密兑换",
+          "code": "auto_deliver",
+          "label": "自动发货",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-pifa-chatgpt-plus-G59286619",
@@ -2078,7 +2916,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 135.96,
       "usdtPrice": 20.32,
-      "stock": 46,
+      "stock": 45,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -2324,6 +3162,42 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s242694-chatgpt-plus-G88078618",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s242694",
+      "merchantName": "YY 数字商城",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S242694",
+      "title": "GT-P Plus 美区正价｜官方直充·自助兑换",
+      "rawPriceCny": 138,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 141.45,
+      "usdtPrice": 21.14,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
           "tone": "neutral"
         }
       ],
@@ -2630,7 +3504,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 157.08,
       "usdtPrice": 23.48,
-      "stock": 611,
+      "stock": 511,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -3100,14 +3974,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "warranty_25d",
           "label": "质保25天",
@@ -3146,7 +4015,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-aizuidijia-chatgpt-plus-G41707402",
@@ -3170,6 +4039,155 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s351467-chatgpt-plus-G95243455",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s351467",
+      "merchantName": "AI 梦龙源头店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S351467",
+      "title": "🔥【官网直充】菲区GT-P Plus 1个月会员充自己号 同步官方售后 24小时全自动充值",
+      "rawPriceCny": 105,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 107.62,
+      "usdtPrice": 16.09,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-miaozai-chatgpt-plus-G48041614",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-miaozai",
+      "merchantName": "科技喵仔 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S840147",
+      "title": "💥【官方直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 可开票",
+      "rawPriceCny": 105.7,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 108.34,
+      "usdtPrice": 16.19,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "C"
+    },
+    {
+      "id": "live-16688-16688-s959881-chatgpt-plus-G90805636",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-s959881",
+      "merchantName": "AI 百宝箱",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4100,
+      "merchantUrl": "https://www.16688.com.cn/shop/S959881",
+      "title": "🔥🔥🔥【官网直充】GT-P Plus 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "rawPriceCny": 107.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 109.93,
+      "usdtPrice": 16.43,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-nnnn-chatgpt-plus-G52724315",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "🔥🔥🔥【官网直充】GT-P Plus 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "rawPriceCny": 108.62,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 111.34,
+      "usdtPrice": 16.64,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3238,6 +4256,78 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-chatgpt-plus-G85419814",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "🔥🔥🔥【官网直充】GT-P Plus 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "rawPriceCny": 112.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 115.06,
+      "usdtPrice": 17.2,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-chatgpt-plus-G34580099",
+      "skuId": "chatgpt-plus",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "🔥🔥🔥【官网直充】GT-P Plus 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "rawPriceCny": 115.78,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 118.67,
+      "usdtPrice": 17.74,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-web3chirou-chatgpt-plus-458",
@@ -3365,7 +4455,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-yufenggpt-chatgpt-plus-2",
@@ -3533,15 +4623,15 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 94,
-  "inStockCount": 79,
-  "outOfStockCount": 15,
+  "quotesCount": 124,
+  "inStockCount": 103,
+  "outOfStockCount": 21,
   "filteredBaitCount": 0,
   "minLandedCny": 56.93,
   "minRawLandedCny": 56.93,
-  "medianLandedCny": 124.81,
+  "medianLandedCny": 120.08,
   "maxLandedCny": 189,
-  "minSafeLandedCny": 87.12,
+  "minSafeLandedCny": 78.93,
   "lowestMerchantId": "maihao-ai",
   "lowestMerchantName": "Maihao AI",
   "lowestMerchantGrade": "B",
@@ -3724,8 +4814,8 @@
     {
       "date": "2026-12-29",
       "minCny": 56.93,
-      "safeMinCny": 87.12,
-      "medianCny": 124.81
+      "safeMinCny": 78.93,
+      "medianCny": 120.08
     }
   ]
 }
