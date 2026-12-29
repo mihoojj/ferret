@@ -32,11 +32,17 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-claude-team-42618-46832",
@@ -61,22 +67,115 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lccd-claude-team-G73807974",
+      "skuId": "claude-team",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Claude team 成品号",
+      "rawPriceCny": 165,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 169.12,
+      "usdtPrice": 25.28,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-xai-claude-team-G18214072",
+      "skuId": "claude-team",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "Claude team 成品号",
+      "rawPriceCny": 165,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 169.12,
+      "usdtPrice": 25.28,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-zhushi-claude-team-G23978605",
+      "skuId": "claude-team",
+      "merchantId": "16688-zhushi",
+      "merchantName": "珠世AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7600,
+      "merchantUrl": "https://www.16688.com.cn/shop/S265669",
+      "title": "Claude team 成品号",
+      "rawPriceCny": 165,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 169.12,
+      "usdtPrice": 25.28,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
       "merchantGrade": "A"
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 2,
+  "quotesCount": 5,
   "inStockCount": 0,
-  "outOfStockCount": 2,
+  "outOfStockCount": 5,
   "filteredBaitCount": 0,
   "minLandedCny": 102,
   "minRawLandedCny": 102,
-  "medianLandedCny": 121.03,
-  "maxLandedCny": 121.03,
-  "minSafeLandedCny": 102,
+  "medianLandedCny": 169.12,
+  "maxLandedCny": 169.12,
+  "minSafeLandedCny": 121.03,
   "lowestMerchantId": "maihao-ai",
   "lowestMerchantName": "Maihao AI",
-  "lowestMerchantGrade": "A",
+  "lowestMerchantGrade": "B",
   "lowestQuoteTitle": "Claude Team 标准席位｜Pro 会话用量 1.25x｜邮箱邀请｜3天质保",
   "priceHistory30d": [
     {
@@ -256,8 +355,8 @@
     {
       "date": "2026-12-29",
       "minCny": 102,
-      "safeMinCny": 102,
-      "medianCny": 121.03
+      "safeMinCny": 121.03,
+      "medianCny": 169.12
     }
   ]
 }

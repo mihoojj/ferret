@@ -236,11 +236,23 @@ export function computeMerchantDirectory(
     const score = Math.max(10, Math.min(99, Math.round(breadthScore + stockScore + cleanScore + platScore + signalScore)));
 
     let grade: MerchantGrade = "C";
-    if (acc.inStockCount === 0 || baitRatio > 0.5 || !acc.name || acc.name.includes("待认领")) {
+    if (
+      acc.inStockCount === 0 ||
+      stockRatio < 0.15 ||
+      baitRatio > 0.5 ||
+      !acc.name ||
+      acc.name.includes("待认领")
+    ) {
       grade = "D";
-    } else if (score >= 74 && skusCount >= 4 && acc.quotesCount >= 10) {
+    } else if (
+      score >= 76 &&
+      skusCount >= 4 &&
+      acc.quotesCount >= 10 &&
+      stockRatio >= 0.5 &&
+      baitRatio <= 0.25
+    ) {
       grade = "A";
-    } else if (score >= 56 && skusCount >= 2 && acc.quotesCount >= 3) {
+    } else if (score >= 56 && skusCount >= 2 && acc.quotesCount >= 3 && stockRatio >= 0.3) {
       grade = "B";
     } else if (acc.quotesCount >= 1) {
       grade = "C";
@@ -426,7 +438,7 @@ export type MerchantFeedPayload = z.infer<typeof MerchantFeedSchema>;
 export const MerchantRegistryEntrySchema = z.object({
   id: z.string().min(2).max(64).regex(/^[a-z0-9-]+$/),
   name: z.string().min(1).max(64),
-  adapter: z.enum(["openfeed", "dujiao", "acgfaka", "bigejia", "public-catalog", "jsonld"]),
+  adapter: z.enum(["openfeed", "dujiao", "acgfaka", "shop16688", "bigejia", "public-catalog", "jsonld"]),
   enabled: z.boolean().default(true),
   siteUrl: z.string().url(),
   feedUrl: z.string().url(),

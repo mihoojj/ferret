@@ -13,37 +13,6 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-dj-aivora-cn-minimax-hailuo-132-137",
-      "skuId": "minimax-hailuo",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/minimax-m3-coding-plan-packages",
-      "title": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Weekly Plan · 80M total tokens / 周卡 0.8亿 Token 总额度 / 周卡 0.8億 Token 總額度]",
-      "rawPriceCny": 10.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 11.12,
-      "usdtPrice": 1.66,
-      "stock": 21,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-dj-aivora-cn-minimax-hailuo-132-138",
       "skuId": "minimax-hailuo",
       "merchantId": "aivora-cn",
@@ -62,9 +31,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -87,9 +62,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -123,9 +103,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -148,9 +134,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -164,6 +155,47 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-minimax-hailuo-G39486094",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
+      "rawPriceCny": 58.29,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 59.75,
+      "usdtPrice": 8.93,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-2",
@@ -236,22 +268,109 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-minimax-hailuo-G30385308",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "MiniMaxH3优化版导演台 短剧漫剧视频编辑音乐跳舞无限时长数字人",
+      "rawPriceCny": 110,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 112.75,
+      "usdtPrice": 16.85,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lccd-minimax-hailuo-G28680603",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "MiniMax-H3魔改导演台长视频 短剧漫剧 人脸不崩无限时长无缝接龙",
+      "rawPriceCny": 165,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 169.12,
+      "usdtPrice": 25.28,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-aivora-cn-minimax-hailuo-132-137",
+      "skuId": "minimax-hailuo",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/minimax-m3-coding-plan-packages",
+      "title": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Weekly Plan · 80M total tokens / 周卡 0.8亿 Token 总额度 / 周卡 0.8億 Token 總額度]",
+      "rawPriceCny": 10.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 11.12,
+      "usdtPrice": 1.66,
+      "stock": 21,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 7,
+  "quotesCount": 10,
   "inStockCount": 7,
-  "outOfStockCount": 0,
-  "filteredBaitCount": 0,
-  "minLandedCny": 11.12,
+  "outOfStockCount": 2,
+  "filteredBaitCount": 1,
+  "minLandedCny": 20.3,
   "minRawLandedCny": 11.12,
-  "medianLandedCny": 30.5,
-  "maxLandedCny": 140.76,
-  "minSafeLandedCny": 20.3,
+  "medianLandedCny": 59.75,
+  "maxLandedCny": 169.12,
+  "minSafeLandedCny": 59.75,
   "lowestMerchantId": "aivora-cn",
   "lowestMerchantName": "Aivora 卡网",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Weekly Plan · 80M total tokens / 周卡 0.8亿 Token 总额度 / 周卡 0.8億 Token 總額度]",
+  "lowestQuoteTitle": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Monthly Plan · 250M total tokens / 月卡 2.5亿 Token 总额度 / 月卡 2.5億 Token 總額度]",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -429,9 +548,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 11.12,
-      "safeMinCny": 20.3,
-      "medianCny": 30.5
+      "minCny": 20.3,
+      "safeMinCny": 59.75,
+      "medianCny": 59.75
     }
   ]
 }

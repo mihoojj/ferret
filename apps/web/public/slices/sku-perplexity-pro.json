@@ -35,74 +35,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-perplexity-pro-264-264",
-      "skuId": "perplexity-pro",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-exp-261",
-      "title": "Perplexity Pro 独享年卡成品号（12个月）",
-      "rawPriceCny": 368,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 375.36,
-      "usdtPrice": 56.11,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-perplexity-pro-408-408",
-      "skuId": "perplexity-pro",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-w3-perplexity-pro-2y",
-      "title": "Perplexity Pro 独享两年卡成品号（24个月有效期·仅保首登）",
-      "rawPriceCny": 498,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 507.96,
-      "usdtPrice": 75.93,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": true,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "first_login_only",
-          "label": "仅保首登",
-          "tone": "warn"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-perplexity-pro-41915-45906",
@@ -144,95 +77,21 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
-      "id": "live-acg-xykj888-perplexity-pro-21144",
+      "id": "live-dj-shopcloudrise-perplexity-pro-7078-7074",
       "skuId": "perplexity-pro",
-      "merchantId": "xykj888",
-      "merchantName": "888 数字资源铺",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 11200,
-      "merchantUrl": "https://888.xykj888.org/item/21144",
-      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证 | 即买即用",
-      "rawPriceCny": 9.58,
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/perplexity-ai-account-high-quality-email-verified-ready-to-use",
+      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证 | 即开即用",
+      "rawPriceCny": 10.2,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 9.77,
-      "usdtPrice": 1.46,
-      "stock": 13,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-arcadia-xykj888-perplexity-pro-21144",
-      "skuId": "perplexity-pro",
-      "merchantId": "arcadia-xykj888",
-      "merchantName": "Arcadia 数字站",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 6400,
-      "merchantUrl": "https://arcadia.xykj888.org/item/21144",
-      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证 | 即买即用",
-      "rawPriceCny": 10.45,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 10.66,
-      "usdtPrice": 1.59,
-      "stock": 13,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-dadaiguai-perplexity-pro-21144",
-      "skuId": "perplexity-pro",
-      "merchantId": "dadaiguai",
-      "merchantName": "大大怪资源商城",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 8900,
-      "merchantUrl": "https://lookll.com/item/21144",
-      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证 | 即买即用",
-      "rawPriceCny": 10.45,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 10.66,
-      "usdtPrice": 1.59,
+      "landedPriceCny": 10.4,
+      "usdtPrice": 1.55,
       "stock": 13,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -307,38 +166,6 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 17.44,
       "usdtPrice": 2.61,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-xykj888-perplexity-pro-17754",
-      "skuId": "perplexity-pro",
-      "merchantId": "xykj888",
-      "merchantName": "888 数字资源铺",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 11200,
-      "merchantUrl": "https://888.xykj888.org/item/17754",
-      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证",
-      "rawPriceCny": 21.07,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 21.49,
-      "usdtPrice": 3.21,
       "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -356,53 +183,21 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
-      "id": "live-acg-arcadia-xykj888-perplexity-pro-17754",
+      "id": "live-dj-shopcloudrise-perplexity-pro-5949-5945",
       "skuId": "perplexity-pro",
-      "merchantId": "arcadia-xykj888",
-      "merchantName": "Arcadia 数字站",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 6400,
-      "merchantUrl": "https://arcadia.xykj888.org/item/17754",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/perplexity-ai-account-high-quality-email-verified",
       "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证",
-      "rawPriceCny": 22.99,
+      "rawPriceCny": 22.44,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 23.45,
-      "usdtPrice": 3.51,
-      "stock": 4,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-dadaiguai-perplexity-pro-17754",
-      "skuId": "perplexity-pro",
-      "merchantId": "dadaiguai",
-      "merchantName": "大大怪资源商城",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 8900,
-      "merchantUrl": "https://lookll.com/item/17754",
-      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证",
-      "rawPriceCny": 22.99,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 23.45,
-      "usdtPrice": 3.51,
+      "landedPriceCny": 22.89,
+      "usdtPrice": 3.42,
       "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -558,22 +353,22 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 16,
+  "quotesCount": 10,
   "inStockCount": 1,
-  "outOfStockCount": 3,
-  "filteredBaitCount": 13,
+  "outOfStockCount": 1,
+  "filteredBaitCount": 9,
   "minLandedCny": 315.12,
   "minRawLandedCny": 7.93,
-  "medianLandedCny": 375.36,
-  "maxLandedCny": 507.96,
+  "medianLandedCny": 315.12,
+  "maxLandedCny": 315.12,
   "minSafeLandedCny": 315.12,
   "lowestMerchantId": "maihao-ai",
   "lowestMerchantName": "Maihao AI",
-  "lowestMerchantGrade": "A",
+  "lowestMerchantGrade": "B",
   "lowestQuoteTitle": "Perplexity Pro 12 个月密钥",
   "priceHistory30d": [
     {
@@ -754,7 +549,7 @@
       "date": "2026-12-29",
       "minCny": 315.12,
       "safeMinCny": 315.12,
-      "medianCny": 375.36
+      "medianCny": 315.12
     }
   ]
 }

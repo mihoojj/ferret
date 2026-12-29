@@ -22,6 +22,7 @@ import { fetchJsonLdQuotes } from "../adapters/jsonld.js";
 import { fetchAndValidateOpenFeedUrl, openFeedReportToQuotes } from "../adapters/openfeed.js";
 import { fetchPublicCatalogQuotes } from "../adapters/public-catalog.js";
 import { probeRelayEndpoint } from "../adapters/relay-probe.js";
+import { fetchShop16688Quotes } from "../adapters/shop16688.js";
 import { FerretSqliteStore } from "../db/sqlite.js";
 import { appendAffParam } from "../security.js";
 
@@ -111,7 +112,7 @@ async function main() {
       }
     }
 
-    const CONCURRENCY = 8;
+    const CONCURRENCY = 10;
     for (let idx = 0; idx < enabledEntries.length; idx += CONCURRENCY) {
       const batch = enabledEntries.slice(idx, idx + CONCURRENCY);
       const batchResults = await Promise.all(
@@ -135,6 +136,11 @@ async function main() {
             note = res.note;
           } else if (entry.adapter === "acgfaka") {
             const res = await fetchAcgFakaQuotes(entry, { fxUsdCny: fx.usdCny });
+            quotes = res.quotes;
+            ok = res.ok && quotes.length > 0;
+            note = res.note;
+          } else if (entry.adapter === "shop16688") {
+            const res = await fetchShop16688Quotes(entry, { fxUsdCny: fx.usdCny });
             quotes = res.quotes;
             ok = res.ok && quotes.length > 0;
             note = res.note;

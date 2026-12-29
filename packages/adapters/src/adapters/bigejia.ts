@@ -15,12 +15,25 @@ const SKU_MAP = new Map(SKUS.map((s) => [s.id, s]));
  * Only excludes store admin items (agency upgrades, difference top-ups, test listings).
  */
 const EXCLUDE_ADMIN_PATTERN =
-  /代理|合伙人|补差价|续费链接专拍|测试商品|通用余额充值兑换码|体验充值码|标准充值码|编程主力码|进阶充值码|团队大额码|尊享批发码/i;
+  /代理|合伙人|补差价|续费链接专拍|测试商品|通用余额充值兑换码|体验充值码|标准充值码|编程主力码|进阶充值码|团队大额码|尊享批发码|国内镜像|镜像站|镜像月卡|镜像账号|共享镜像|公益镜像|中转镜像|无限助手/i;
+
+function normalizeObfuscatedTitle(raw: string): string {
+  return raw
+    .replace(/chat\s*gp[,.\s*·|_-]?t/gi, "ChatGPT")
+    .replace(/\bg[,.\s*·|_-]?p[,.\s*·|_-]?t\b/gi, "GPT")
+    .replace(/gp[,.\s*·|_-]t/gi, "GPT")
+    .replace(/c[,.\s*·|_-]?laude/gi, "Claude")
+    .replace(/gem[,.\s*·|_-]?ini/gi, "Gemini")
+    .replace(/gr[,.\s*·|_-]?[o0*]k?/gi, "Grok")
+    .replace(/cur[,.\s*·|_-]?sor/gi, "Cursor")
+    .replace(/cod[,.\s*·|_-]?ex/gi, "Codex");
+}
 
 export function matchSubscriptionSku(
-  title: string,
+  rawTitle: string,
   hints?: { brand?: string | null; plan?: string | null; fulfillment?: string | null; price?: number },
 ): string | null {
+  const title = normalizeObfuscatedTitle(rawTitle);
   if (EXCLUDE_ADMIN_PATTERN.test(title)) return null;
 
   const brand = (hints?.brand || "").toLowerCase();
@@ -31,8 +44,9 @@ export function matchSubscriptionSku(
 
   const isAccount =
     /独享成品|成品号|成品|白号|独立账号|新号/.test(fulfillment) ||
-    /成品号|成品|独享号|白号|账密2fa/i.test(title);
-  const isShort = /短效|周卡|7天|1天|3天|日卡|体验车|仅保首登/.test(title);
+    /成品号|成品|独享号|白号|账密2fa|稳定老号/i.test(title) ||
+    (/plus\s*账号|pro\s*账号/i.test(title) && !/直充|代充|卡充|充值到自己|原号/.test(title));
+  const isShort = /短效|周卡|7天|1天|3天|日卡|体验车|仅保首登|\bweek\b/i.test(title);
 
   // ── Infrastructure & Utilities (high-precision first) ──────────────
   if (brand === "sms" || /接码|短信验证|收码/.test(title)) {
@@ -141,7 +155,8 @@ export function matchSubscriptionSku(
   }
   if (
     /\bcursor\b/i.test(title) &&
-    !/三合一|grok|gr0k|free|白号|普号|日卡|周卡|天卡|体验|次卡/i.test(title) &&
+    /pro|会员|订阅|直充|代充|月卡|年卡|独享成品/i.test(title) &&
+    !/三合一|grok|gr0k|free|白号|普号|普通账?号|日卡|周卡|天卡|体验|次卡/i.test(title) &&
     (price === 0 || price >= 45)
   ) {
     if (isAccount) return "cursor-pro-account";
@@ -150,11 +165,14 @@ export function matchSubscriptionSku(
 
   // ── Anthropic / Claude ─────────────────────────────────────────────
   if (brand === "claude" || /claude/i.test(text)) {
-    if (/kyc|实名|persona|portal/i.test(title)) return "claude-kyc";
-    if (/api\s*(编程)?额度|token\s*cdk|api\s*\$?\d+/i.test(title) || brand === "api") {
+    if (/kyc|实名|persona|portal|门户验证|门户认证|验证服务/i.test(title)) return "claude-kyc";
+    if (
+      /api\s*(编程)?额度|token\s*cdk|api\s*\$?\d+|中转|满血中转|api.*(美元|刀)/i.test(title) ||
+      brand === "api"
+    ) {
       return "claude-api-credits";
     }
-    if (/免费|白号|普通号|普号/.test(title) && (price === 0 || price < 40)) {
+    if (/免费|白号|普通账?号|普号|空号|未订阅/.test(title) && (price === 0 || price < 60)) {
       return "claude-free-account";
     }
     if (/max/i.test(text) && isAccount && (price === 0 || price >= 350)) return "claude-max-account";
@@ -170,13 +188,15 @@ export function matchSubscriptionSku(
   if (brand === "gemini" || /gemini|antigravity|反重力|google\s*(one|ai)/i.test(text)) {
     if (/ultra.*(家庭组|拼车|车位)/i.test(title)) return "gemini-ultra-family";
     if (/ultra.*(cdk|卡密|成品号)/i.test(title)) return "gemini-ultra-cdk";
-    if (/ultra.*5x|5x.*ultra/i.test(text)) return "gemini-ai-ultra-5x";
+    if (/ultra.*(?:5x|100\s*(?:刀|\$)|\$\s*100)|(?:5x|100\s*(?:刀|\$)|\$\s*100).*ultra/i.test(text)) {
+      return "gemini-ai-ultra-5x";
+    }
     if (/ultra|20x|30tb/i.test(text)) return "gemini-ai-ultra";
     if (/家庭组|拼车|车位|5人组/i.test(text)) return "gemini-ai-pro-family";
     if (/反重力|antigravity/i.test(text) && !/不包反重力|无反重力/.test(title)) {
       return "antigravity-pro";
     }
-    if (/ai\s*plus|\bplus\b/i.test(plan) || /google\s*ai\s*plus/i.test(title)) {
+    if (/ai\s*plus|\bplus\b/i.test(plan) || /google\s*ai\s*plus|gemini\s*plus/i.test(title)) {
       return "google-ai-plus";
     }
     if (/cdk|卡密|激活码/i.test(title) && !isAccount) return "gemini-pro-cdk";
@@ -206,14 +226,14 @@ export function matchSubscriptionSku(
       if (/250/.test(title)) return "codex-points-250";
       return "codex-credits";
     }
-    if (/pro\s*50x|500\s*(刀|usd|\$)/i.test(text) && (price === 0 || price >= 1800)) {
+    if (/(?:pro\s*50x|50x\s*pro|500\s*(?:刀|usd|\$)|\$\s*500)/i.test(text) && (price === 0 || price >= 1800)) {
       return "chatgpt-pro-500";
     }
-    if (/pro\s*(5x|10x)|100\s*(刀|usd|\$)|pro\s*100/i.test(text) && (price === 0 || price >= 380)) {
+    if (/(?:pro\s*(?:5x|10x)|(?:5x|10x)\s*pro|100\s*(?:刀|usd|\$)|\$\s*100|pro\s*100)/i.test(text) && (price === 0 || price >= 380)) {
       return "chatgpt-pro-100";
     }
     if (
-      (/pro\s*20x|200\s*(刀|usd|\$)|pro\s*200|\bpro\b/i.test(text)) &&
+      (/(?:pro\s*20x|20x\s*pro|200\s*(?:刀|usd|\$)|\$\s*200|pro\s*200|\bpro\b)/i.test(text)) &&
       !/plus/i.test(title) &&
       !/plus/i.test(plan) &&
       (price === 0 || price >= 750)
@@ -229,10 +249,10 @@ export function matchSubscriptionSku(
       }
       return "chatgpt-team";
     }
-    if (/\bgo\b/i.test(plan) || /chatgpt\s*go|gpt\s*go/i.test(title)) {
+    if (/\bgo\b/i.test(plan) || /chatgpt\s*go|gpt[^a-z0-9]{0,12}(?:codex\s*)?go\b|codex\s*go\b|go\s*会员/i.test(title)) {
       return "chatgpt-go";
     }
-    if (/半价|优惠号|50%/.test(title)) {
+    if (/半价|限优惠|优惠账号|优惠号|50%/.test(title)) {
       return "chatgpt-plus-half";
     }
     if (isShort || (price > 0 && price < 45)) {

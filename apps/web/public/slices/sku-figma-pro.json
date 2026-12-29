@@ -13,6 +13,68 @@
   "billingCycle": "年付",
   "quotes": [
     {
+      "id": "live-16688-16688-maidangxie-figma-pro-G52225527",
+      "skuId": "figma-pro",
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "自营 ⭐ Figma Pro Edu 教育版 2年成品号｜每月3000 AI积分｜Figma Make",
+      "rawPriceCny": 41.76,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 42.8,
+      "usdtPrice": 6.4,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pifa-figma-pro-G28482352",
+      "skuId": "figma-pro",
+      "merchantId": "16688-pifa",
+      "merchantName": "AI批发杂货店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S854674",
+      "title": "自营 ⭐ Figma Pro Edu 教育版 2年成品号｜每月3000 AI积分｜Figma Make",
+      "rawPriceCny": 47.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 48.69,
+      "usdtPrice": 7.28,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-bgj-aisourceshop-figma-pro-1000026",
       "skuId": "figma-pro",
       "merchantId": "aisourceshop",
@@ -28,47 +90,6 @@
       "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": true,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "first_login_only",
-          "label": "仅保首登",
-          "tone": "warn"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-figma-pro-317-317",
-      "skuId": "figma-pro",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-w2-figma-edu-2y",
-      "title": "Figma Pro 教育版 2 年独享成品号（每月3000 AI积分·支持Figma Make·仅保首登）",
-      "rawPriceCny": 82,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 83.64,
-      "usdtPrice": 12.5,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": true,
@@ -91,19 +112,19 @@
     }
   ],
   "officialCny": 100.4,
-  "quotesCount": 2,
-  "inStockCount": 1,
-  "outOfStockCount": 1,
+  "quotesCount": 3,
+  "inStockCount": 3,
+  "outOfStockCount": 0,
   "filteredBaitCount": 0,
-  "minLandedCny": 48.96,
-  "minRawLandedCny": 48.96,
-  "medianLandedCny": 83.64,
-  "maxLandedCny": 83.64,
-  "minSafeLandedCny": 48.96,
-  "lowestMerchantId": "aisourceshop",
-  "lowestMerchantName": "AI源头批发站",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Figma Pro 教育 2年独享会员（仅保首登 · 后续不质保）",
+  "minLandedCny": 42.8,
+  "minRawLandedCny": 42.8,
+  "medianLandedCny": 48.69,
+  "maxLandedCny": 48.96,
+  "minSafeLandedCny": 42.8,
+  "lowestMerchantId": "16688-maidangxie",
+  "lowestMerchantName": "麦当蟹AI",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "自营 ⭐ Figma Pro Edu 教育版 2年成品号｜每月3000 AI积分｜Figma Make",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -281,9 +302,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 48.96,
-      "safeMinCny": 48.96,
-      "medianCny": 83.64
+      "minCny": 42.8,
+      "safeMinCny": 42.8,
+      "medianCny": 48.69
     }
   ]
 }

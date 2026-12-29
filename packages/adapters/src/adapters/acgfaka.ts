@@ -103,8 +103,12 @@ export async function fetchAcgFakaQuotes(
     };
     walk(roots);
 
-    // Cap to top 36 matching leaf categories to stay fast & polite
-    const targetCats = leafCats.slice(0, 36);
+    // Prioritize core AI subscription categories before generic mail/apple/sms categories
+    const CORE_AI_RE = /gpt|openai|claude|gemini|grok|cursor|codex|antigravity|反重力|perplexity|midjourney|suno|copilot|windsurf|muse|\bai\b/i;
+    leafCats.sort((a, b) => Number(CORE_AI_RE.test(b.label)) - Number(CORE_AI_RE.test(a.label)));
+
+    // Cap to top 40 matching leaf categories to stay fast & polite
+    const targetCats = leafCats.slice(0, 40);
     const origin = new URL(entry.siteUrl).origin;
     const allItems: Array<{ item: AcgCommodityItem; catLabel: string }> = [];
 

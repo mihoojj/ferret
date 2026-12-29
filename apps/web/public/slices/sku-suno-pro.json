@@ -72,14 +72,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "auto_deliver",
           "label": "自动发货",
@@ -126,111 +121,18 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-acg-tehuio-shop-suno-pro-51",
+      "id": "live-16688-16688-lccd-suno-pro-G47066790",
       "skuId": "suno-pro",
-      "merchantId": "tehuio-shop",
-      "merchantName": "特惠 AI 卡网",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 2800,
-      "merchantUrl": "https://tehuio.com/item/51",
-      "title": "Suno Premier CDK",
-      "rawPriceCny": 168,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 171.36,
-      "usdtPrice": 25.61,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-taootp-shop-suno-pro-51",
-      "skuId": "suno-pro",
-      "merchantId": "taootp-shop",
-      "merchantName": "TaoOTP AI 铺",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 2300,
-      "merchantUrl": "https://gugugugagaga.taootp.com/item/51",
-      "title": "Suno Premier CDK",
-      "rawPriceCny": 168,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 171.36,
-      "usdtPrice": 25.61,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-suno-pro-405-405",
-      "skuId": "suno-pro",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-w3-suno-premier-30",
-      "title": "Suno Premier $30档 AI 音乐独享成品号（10000积分·支持Studio·5天订阅保）",
-      "rawPriceCny": 199,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 202.98,
-      "usdtPrice": 30.34,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-suno-pro-406-406",
-      "skuId": "suno-pro",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-w3-suno-dl-month",
-      "title": "Suno AI 音乐批量下载辅助工具月卡（仅下载软件·非Suno会员）",
-      "rawPriceCny": 48.8,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 49.78,
-      "usdtPrice": 7.44,
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【教程】Suno AI音乐与声音变现全攻略 | 2026新版 0乐理3分钟出神曲+结构化歌词Prompt+4条变现路径与版权避坑",
+      "rawPriceCny": 5.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 5.64,
+      "usdtPrice": 0.84,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -253,19 +155,19 @@
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 7,
+  "quotesCount": 4,
   "inStockCount": 3,
-  "outOfStockCount": 4,
+  "outOfStockCount": 1,
   "filteredBaitCount": 1,
   "minLandedCny": 69.36,
   "minRawLandedCny": 69.36,
-  "medianLandedCny": 171.36,
-  "maxLandedCny": 202.98,
-  "minSafeLandedCny": 201.96,
+  "medianLandedCny": 110.16,
+  "maxLandedCny": 201.96,
+  "minSafeLandedCny": 110.16,
   "lowestMerchantId": "aisourceshop",
   "lowestMerchantName": "AI源头批发站",
   "lowestMerchantGrade": "A",
@@ -448,8 +350,8 @@
     {
       "date": "2026-12-29",
       "minCny": 69.36,
-      "safeMinCny": 201.96,
-      "medianCny": 171.36
+      "safeMinCny": 110.16,
+      "medianCny": 110.16
     }
   ]
 }

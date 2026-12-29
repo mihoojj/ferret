@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T14:07:48.932Z",
+  "generatedAt": "2026-12-29T15:13:11.430Z",
   "fxUsdCny": 6.69,
-  "merchantCount": 54,
+  "merchantCount": 43,
   "skuCount": 80,
   "relayCount": 30,
-  "totalQuotesCount": 1395,
-  "filteredBaitTotal": 182,
+  "totalQuotesCount": 1847,
+  "filteredBaitTotal": 300,
   "verifiedMinutesAgo": 2,
   "marquee": [
     {
@@ -14,7 +14,7 @@
       "label": "ChatGPT Plus",
       "sublabel": "OpenAI",
       "targetSkuId": "chatgpt-plus",
-      "minPriceCny": 113.22
+      "minPriceCny": 87.12
     },
     {
       "id": "mq-claude",
@@ -22,7 +22,7 @@
       "label": "Claude Pro / Max",
       "sublabel": "Anthropic",
       "targetSkuId": "claude-pro",
-      "minPriceCny": 102
+      "minPriceCny": 130.56
     },
     {
       "id": "mq-gemini",
@@ -38,7 +38,7 @@
       "label": "Cursor Pro",
       "sublabel": "AI IDE",
       "targetSkuId": "cursor-pro",
-      "minPriceCny": 57.56
+      "minPriceCny": 593.34
     },
     {
       "id": "mq-grok",
@@ -46,7 +46,7 @@
       "label": "SuperGrok",
       "sublabel": "xAI",
       "targetSkuId": "supergrok",
-      "minPriceCny": 122.3
+      "minPriceCny": 51
     },
     {
       "id": "mq-windsurf",
@@ -62,7 +62,7 @@
       "label": "Copilot Pro",
       "sublabel": "GitHub",
       "targetSkuId": "copilot-pro",
-      "minPriceCny": 732.36
+      "minPriceCny": 110.58
     },
     {
       "id": "mq-pplx",
@@ -78,7 +78,7 @@
       "label": "Midjourney",
       "sublabel": "Image Gen",
       "targetSkuId": "midjourney-pro",
-      "minPriceCny": 81.6
+      "minPriceCny": 158
     },
     {
       "id": "mq-ag",
@@ -86,7 +86,7 @@
       "label": "Antigravity Ultra",
       "sublabel": "Google",
       "targetSkuId": "gemini-ai-ultra",
-      "minPriceCny": 1326
+      "minPriceCny": 994.25
     }
   ],
   "skus": [
@@ -106,19 +106,19 @@
       "billingCycle": "月付",
       "badge": "最热",
       "officialCny": 133.8,
-      "quotesCount": 52,
-      "inStockCount": 43,
-      "outOfStockCount": 9,
+      "quotesCount": 62,
+      "inStockCount": 51,
+      "outOfStockCount": 11,
       "filteredBaitCount": 0,
-      "minLandedCny": 49.98,
-      "minRawLandedCny": 49.98,
-      "medianLandedCny": 134.64,
-      "maxLandedCny": 264.38,
-      "minSafeLandedCny": 113.22,
-      "lowestMerchantId": "aivora-cn",
-      "lowestMerchantName": "Aivora 卡网",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "ChatGPT Plus｜国内镜像月卡（光明AI 新UI） [Standard / 标准版 / 標準版]",
+      "minLandedCny": 56.93,
+      "minRawLandedCny": 56.93,
+      "medianLandedCny": 124.22,
+      "maxLandedCny": 189,
+      "minSafeLandedCny": 87.12,
+      "lowestMerchantId": "maihao-ai",
+      "lowestMerchantName": "Maihao AI",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "ChatGPT Plus 1 个月",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -296,9 +296,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 49.98,
-          "safeMinCny": 113.22,
-          "medianCny": 134.64
+          "minCny": 56.93,
+          "safeMinCny": 87.12,
+          "medianCny": 124.22
         }
       ]
     },
@@ -317,19 +317,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 1338,
-      "quotesCount": 92,
-      "inStockCount": 72,
-      "outOfStockCount": 19,
+      "quotesCount": 84,
+      "inStockCount": 77,
+      "outOfStockCount": 6,
       "filteredBaitCount": 1,
-      "minLandedCny": 765,
-      "minRawLandedCny": 765,
-      "medianLandedCny": 1222.98,
-      "maxLandedCny": 10198.98,
-      "minSafeLandedCny": 800,
-      "lowestMerchantId": "tehuio-shop",
-      "lowestMerchantName": "特惠 AI 卡网",
+      "minLandedCny": 994.25,
+      "minRawLandedCny": 994.25,
+      "medianLandedCny": 1203.6,
+      "maxLandedCny": 3980,
+      "minSafeLandedCny": 994.25,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "GPT Pro 自助开通/续费 1个月（内购订阅）5x 版本 可覆盖",
+      "lowestQuoteTitle": "🔥🔥🔥Codex PRO200 20X 200$ 官方充值月卡(质保一个月) 24小时全自动充值 冲个人账号 ---自动发货",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -507,9 +507,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 765,
-          "safeMinCny": 800,
-          "medianCny": 1222.98
+          "minCny": 994.25,
+          "safeMinCny": 994.25,
+          "medianCny": 1203.6
         }
       ]
     },
@@ -528,13 +528,13 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 200.7,
-      "quotesCount": 11,
+      "quotesCount": 5,
       "inStockCount": 1,
-      "outOfStockCount": 10,
-      "filteredBaitCount": 1,
+      "outOfStockCount": 4,
+      "filteredBaitCount": 0,
       "minLandedCny": 304.98,
       "minRawLandedCny": 304.98,
-      "medianLandedCny": 81.6,
+      "medianLandedCny": 49.46,
       "maxLandedCny": 304.98,
       "minSafeLandedCny": 304.98,
       "lowestMerchantId": "whh985-shop",
@@ -720,7 +720,7 @@
           "date": "2026-12-29",
           "minCny": 304.98,
           "safeMinCny": 304.98,
-          "medianCny": 81.6
+          "medianCny": 49.46
         }
       ]
     },
@@ -740,19 +740,19 @@
       "billingCycle": "月付",
       "badge": "推荐",
       "officialCny": 133.8,
-      "quotesCount": 23,
-      "inStockCount": 8,
-      "outOfStockCount": 10,
-      "filteredBaitCount": 7,
-      "minLandedCny": 102,
-      "minRawLandedCny": 3.98,
-      "medianLandedCny": 152.59,
-      "maxLandedCny": 273.36,
-      "minSafeLandedCny": 102,
-      "lowestMerchantId": "beibei-shop",
-      "lowestMerchantName": "贝贝 AI 卡网",
+      "quotesCount": 37,
+      "inStockCount": 14,
+      "outOfStockCount": 7,
+      "filteredBaitCount": 20,
+      "minLandedCny": 130.56,
+      "minRawLandedCny": 1.28,
+      "medianLandedCny": 160.1,
+      "maxLandedCny": 435.62,
+      "minSafeLandedCny": 130.56,
+      "lowestMerchantId": "aisou-pro",
+      "lowestMerchantName": "Aisou 智充",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Claude 门户验证服务",
+      "lowestQuoteTitle": "Claude Pro直充月卡 (IOS渠道)",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -930,9 +930,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 102,
-          "safeMinCny": 102,
-          "medianCny": 152.59
+          "minCny": 130.56,
+          "safeMinCny": 130.56,
+          "medianCny": 160.1
         }
       ]
     },
@@ -952,14 +952,14 @@
       "billingCycle": "月付",
       "badge": "开发者",
       "officialCny": 669,
-      "quotesCount": 12,
-      "inStockCount": 7,
-      "outOfStockCount": 5,
+      "quotesCount": 25,
+      "inStockCount": 14,
+      "outOfStockCount": 11,
       "filteredBaitCount": 0,
       "minLandedCny": 734.4,
       "minRawLandedCny": 734.4,
-      "medianLandedCny": 875.16,
-      "maxLandedCny": 1958.4,
+      "medianLandedCny": 844.31,
+      "maxLandedCny": 1412.45,
       "minSafeLandedCny": 734.4,
       "lowestMerchantId": "aisou-pro",
       "lowestMerchantName": "Aisou 智充",
@@ -1144,7 +1144,7 @@
           "date": "2026-12-29",
           "minCny": 734.4,
           "safeMinCny": 734.4,
-          "medianCny": 875.16
+          "medianCny": 844.31
         }
       ]
     },
@@ -1163,14 +1163,14 @@
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "officialCny": 1338,
-      "quotesCount": 16,
-      "inStockCount": 8,
-      "outOfStockCount": 8,
+      "quotesCount": 25,
+      "inStockCount": 13,
+      "outOfStockCount": 12,
       "filteredBaitCount": 0,
       "minLandedCny": 1489.2,
       "minRawLandedCny": 1489.2,
-      "medianLandedCny": 1815.6,
-      "maxLandedCny": 3978,
+      "medianLandedCny": 1751.73,
+      "maxLandedCny": 2626.56,
       "minSafeLandedCny": 1489.2,
       "lowestMerchantId": "aisou-pro",
       "lowestMerchantName": "Aisou 智充",
@@ -1355,7 +1355,7 @@
           "date": "2026-12-29",
           "minCny": 1489.2,
           "safeMinCny": 1489.2,
-          "medianCny": 1815.6
+          "medianCny": 1751.73
         }
       ]
     },
@@ -1374,19 +1374,19 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.7,
-      "quotesCount": 51,
-      "inStockCount": 21,
-      "outOfStockCount": 24,
-      "filteredBaitCount": 12,
-      "minLandedCny": 49.98,
-      "minRawLandedCny": 10.32,
-      "medianLandedCny": 141.78,
+      "quotesCount": 58,
+      "inStockCount": 37,
+      "outOfStockCount": 18,
+      "filteredBaitCount": 18,
+      "minLandedCny": 66.51,
+      "minRawLandedCny": 1.47,
+      "medianLandedCny": 132.6,
       "maxLandedCny": 1732.98,
       "minSafeLandedCny": 87,
-      "lowestMerchantId": "aivora-cn",
-      "lowestMerchantName": "Aivora 卡网",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Gemini Plus｜充值续费【月卡】 [U.S. Top-up · Monthly / 月卡 / 美區原號充值 · 月卡]",
+      "lowestMerchantId": "16688-maidangxie",
+      "lowestMerchantName": "麦当蟹AI",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "【Gemini】【学生权益】【极速通过】【高通过率】【通过近 9000 单】【不成功随时退】",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -1564,9 +1564,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 49.98,
+          "minCny": 66.51,
           "safeMinCny": 87,
-          "medianCny": 141.78
+          "medianCny": 132.6
         }
       ]
     },
@@ -1585,19 +1585,19 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 1672.4,
-      "quotesCount": 30,
-      "inStockCount": 17,
-      "outOfStockCount": 13,
+      "quotesCount": 40,
+      "inStockCount": 23,
+      "outOfStockCount": 17,
       "filteredBaitCount": 2,
-      "minLandedCny": 1326,
-      "minRawLandedCny": 1326,
-      "medianLandedCny": 1526.58,
+      "minLandedCny": 994.25,
+      "minRawLandedCny": 994.25,
+      "medianLandedCny": 1423.88,
       "maxLandedCny": 1935.3,
-      "minSafeLandedCny": 1326,
-      "lowestMerchantId": "whh985-shop",
-      "lowestMerchantName": "WHH985 AI 铺",
+      "minSafeLandedCny": 994.25,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "【官方充值】Gemini iOS 渠道CDK [Gemini ultra20x 月卡]",
+      "lowestQuoteTitle": "【Gemini 土区卡冲】Gemini Ultra 200$  30TB 一个月  质保订阅24小时",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -1775,9 +1775,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 1326,
-          "safeMinCny": 1326,
-          "medianCny": 1526.58
+          "minCny": 994.25,
+          "safeMinCny": 994.25,
+          "medianCny": 1423.88
         }
       ]
     },
@@ -1796,19 +1796,19 @@
       "billingCycle": "月付",
       "badge": "热搜",
       "officialCny": 133.8,
-      "quotesCount": 17,
-      "inStockCount": 17,
-      "outOfStockCount": 0,
-      "filteredBaitCount": 0,
-      "minLandedCny": 46.2,
-      "minRawLandedCny": 46.2,
-      "medianLandedCny": 85.28,
-      "maxLandedCny": 2309.3,
-      "minSafeLandedCny": 57.56,
-      "lowestMerchantId": "id99cc",
-      "lowestMerchantName": "ID99 账号站",
+      "quotesCount": 16,
+      "inStockCount": 10,
+      "outOfStockCount": 1,
+      "filteredBaitCount": 5,
+      "minLandedCny": 403.76,
+      "minRawLandedCny": 59.06,
+      "medianLandedCny": 1373.5,
+      "maxLandedCny": 2665,
+      "minSafeLandedCny": 593.34,
+      "lowestMerchantId": "mengzeshop-liandong",
+      "lowestMerchantName": "梦泽AI",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "注册满 2–3 年的 Cursor AI 账号 | 老资历账号 | 已通过质量检查",
+      "lowestQuoteTitle": "Cursor 老订阅pro+只包首登",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -1986,9 +1986,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 46.2,
-          "safeMinCny": 57.56,
-          "medianCny": 85.28
+          "minCny": 403.76,
+          "safeMinCny": 593.34,
+          "medianCny": 1373.5
         }
       ]
     },
@@ -2212,19 +2212,19 @@
       "lowRegionNote": "官方美区 ¥72.4",
       "billingCycle": "月付",
       "officialCny": 66.9,
-      "quotesCount": 4,
-      "inStockCount": 0,
-      "outOfStockCount": 2,
-      "filteredBaitCount": 2,
-      "minLandedCny": 732.36,
+      "quotesCount": 2,
+      "inStockCount": 1,
+      "outOfStockCount": 0,
+      "filteredBaitCount": 1,
+      "minLandedCny": 110.58,
       "minRawLandedCny": 6.44,
-      "medianLandedCny": 732.36,
-      "maxLandedCny": 732.36,
-      "minSafeLandedCny": 732.36,
-      "lowestMerchantId": "tehuio-shop",
-      "lowestMerchantName": "特惠 AI 卡网",
+      "medianLandedCny": 110.58,
+      "maxLandedCny": 110.58,
+      "minSafeLandedCny": 110.58,
+      "lowestMerchantId": "mengzeshop-liandong",
+      "lowestMerchantName": "梦泽AI",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "GitHub Copilot Max CDK",
+      "lowestQuoteTitle": "【IOS渠道】GitHub 系列 Copilot Pro会员【质保订阅30天】",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -2402,9 +2402,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 732.36,
-          "safeMinCny": 732.36,
-          "medianCny": 732.36
+          "minCny": 110.58,
+          "safeMinCny": 110.58,
+          "medianCny": 110.58
         }
       ]
     },
@@ -2423,19 +2423,19 @@
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 200.7,
-      "quotesCount": 57,
-      "inStockCount": 27,
-      "outOfStockCount": 13,
-      "filteredBaitCount": 21,
-      "minLandedCny": 49.98,
-      "minRawLandedCny": 0.17,
-      "medianLandedCny": 230.72,
-      "maxLandedCny": 408,
-      "minSafeLandedCny": 122.3,
-      "lowestMerchantId": "zhanghao66",
-      "lowestMerchantName": "账号 66 商城",
+      "quotesCount": 54,
+      "inStockCount": 28,
+      "outOfStockCount": 20,
+      "filteredBaitCount": 24,
+      "minLandedCny": 51,
+      "minRawLandedCny": 2.03,
+      "medianLandedCny": 230.27,
+      "maxLandedCny": 321.3,
+      "minSafeLandedCny": 51,
+      "lowestMerchantId": "aisou-pro",
+      "lowestMerchantName": "Aisou 智充",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Grok·X推特·Cursor 8 美刀三合一订阅 Plus 月卡",
+      "lowestQuoteTitle": "Grok·X·Cursor 三合一订阅 Plus 月卡",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -2613,9 +2613,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 49.98,
-          "safeMinCny": 122.3,
-          "medianCny": 230.72
+          "minCny": 51,
+          "safeMinCny": 51,
+          "medianCny": 230.27
         }
       ]
     },
@@ -2633,18 +2633,18 @@
       "lowRegionNote": "官方年付 ¥1448",
       "billingCycle": "年付",
       "officialCny": 1338,
-      "quotesCount": 16,
+      "quotesCount": 10,
       "inStockCount": 1,
-      "outOfStockCount": 3,
-      "filteredBaitCount": 13,
+      "outOfStockCount": 1,
+      "filteredBaitCount": 9,
       "minLandedCny": 315.12,
       "minRawLandedCny": 7.93,
-      "medianLandedCny": 375.36,
-      "maxLandedCny": 507.96,
+      "medianLandedCny": 315.12,
+      "maxLandedCny": 315.12,
       "minSafeLandedCny": 315.12,
       "lowestMerchantId": "maihao-ai",
       "lowestMerchantName": "Maihao AI",
-      "lowestMerchantGrade": "A",
+      "lowestMerchantGrade": "B",
       "lowestQuoteTitle": "Perplexity Pro 12 个月密钥",
       "priceHistory30d": [
         {
@@ -2825,7 +2825,7 @@
           "date": "2026-12-29",
           "minCny": 315.12,
           "safeMinCny": 315.12,
-          "medianCny": 375.36
+          "medianCny": 315.12
         }
       ]
     },
@@ -2843,19 +2843,15 @@
       "lowRegionNote": "官方美区 ¥217.2",
       "billingCycle": "月付",
       "officialCny": 200.7,
-      "quotesCount": 1,
+      "quotesCount": 0,
       "inStockCount": 0,
-      "outOfStockCount": 1,
+      "outOfStockCount": 0,
       "filteredBaitCount": 0,
-      "minLandedCny": 81.6,
-      "minRawLandedCny": 81.6,
-      "medianLandedCny": 81.6,
-      "maxLandedCny": 81.6,
-      "minSafeLandedCny": 81.6,
-      "lowestMerchantId": "xxxyan-cc",
-      "lowestMerchantName": "小言 AI 卡网",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Midjourney会员代充",
+      "minLandedCny": 0,
+      "minRawLandedCny": 0,
+      "medianLandedCny": 0,
+      "maxLandedCny": 0,
+      "minSafeLandedCny": 0,
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -3033,9 +3029,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 81.6,
-          "safeMinCny": 81.6,
-          "medianCny": 81.6
+          "minCny": 0,
+          "safeMinCny": 0,
+          "medianCny": 0
         }
       ]
     },
@@ -3054,19 +3050,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 53.5,
-      "quotesCount": 36,
-      "inStockCount": 26,
+      "quotesCount": 55,
+      "inStockCount": 45,
       "outOfStockCount": 10,
-      "filteredBaitCount": 2,
-      "minLandedCny": 27.54,
-      "minRawLandedCny": 27.54,
-      "medianLandedCny": 37.7,
-      "maxLandedCny": 10198.98,
-      "minSafeLandedCny": 27.54,
-      "lowestMerchantId": "zynexus-ai",
-      "lowestMerchantName": "AI 代充商城",
+      "filteredBaitCount": 0,
+      "minLandedCny": 28.56,
+      "minRawLandedCny": 28.56,
+      "medianLandedCny": 35.6,
+      "maxLandedCny": 1023.94,
+      "minSafeLandedCny": 28.56,
+      "lowestMerchantId": "whh985-shop",
+      "lowestMerchantName": "WHH985 AI 铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "ChatGPT Go 月付直充 自助卡充 订阅质保31天 带官方账单 [Egypt / 埃及 / 埃及區]",
+      "lowestQuoteTitle": "【官方充值】卡充 GPT GO CDK [埃及]",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -3244,9 +3240,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 27.54,
-          "safeMinCny": 27.54,
-          "medianCny": 37.7
+          "minCny": 28.56,
+          "safeMinCny": 28.56,
+          "medianCny": 35.6
         }
       ]
     },
@@ -3265,18 +3261,18 @@
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "officialCny": 200.7,
-      "quotesCount": 2,
+      "quotesCount": 5,
       "inStockCount": 0,
-      "outOfStockCount": 2,
+      "outOfStockCount": 5,
       "filteredBaitCount": 0,
       "minLandedCny": 102,
       "minRawLandedCny": 102,
-      "medianLandedCny": 121.03,
-      "maxLandedCny": 121.03,
-      "minSafeLandedCny": 102,
+      "medianLandedCny": 169.12,
+      "maxLandedCny": 169.12,
+      "minSafeLandedCny": 121.03,
       "lowestMerchantId": "maihao-ai",
       "lowestMerchantName": "Maihao AI",
-      "lowestMerchantGrade": "A",
+      "lowestMerchantGrade": "B",
       "lowestQuoteTitle": "Claude Team 标准席位｜Pro 会话用量 1.25x｜邮箱邀请｜3天质保",
       "priceHistory30d": [
         {
@@ -3456,8 +3452,8 @@
         {
           "date": "2026-12-29",
           "minCny": 102,
-          "safeMinCny": 102,
-          "medianCny": 121.03
+          "safeMinCny": 121.03,
+          "medianCny": 169.12
         }
       ]
     },
@@ -3476,19 +3472,19 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 4,
-      "inStockCount": 2,
-      "outOfStockCount": 1,
-      "filteredBaitCount": 2,
-      "minLandedCny": 157.23,
+      "quotesCount": 11,
+      "inStockCount": 6,
+      "outOfStockCount": 4,
+      "filteredBaitCount": 1,
+      "minLandedCny": 101.99,
       "minRawLandedCny": 23.2,
-      "medianLandedCny": 175.79,
+      "medianLandedCny": 109.37,
       "maxLandedCny": 175.79,
-      "minSafeLandedCny": 157.23,
-      "lowestMerchantId": "mengzeshop-16688",
-      "lowestMerchantName": "Muse海贼团",
+      "minSafeLandedCny": 101.99,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Gemini Pro 正规卡冲 非IOS 质保订阅",
+      "lowestQuoteTitle": "独享（非家庭组） Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -3666,9 +3662,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 157.23,
-          "safeMinCny": 157.23,
-          "medianCny": 175.79
+          "minCny": 101.99,
+          "safeMinCny": 101.99,
+          "medianCny": 109.37
         }
       ]
     },
@@ -3687,19 +3683,19 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.7,
-      "quotesCount": 13,
-      "inStockCount": 6,
-      "outOfStockCount": 4,
-      "filteredBaitCount": 3,
-      "minLandedCny": 48.96,
-      "minRawLandedCny": 8.16,
-      "medianLandedCny": 64.06,
+      "quotesCount": 45,
+      "inStockCount": 13,
+      "outOfStockCount": 18,
+      "filteredBaitCount": 28,
+      "minLandedCny": 31.98,
+      "minRawLandedCny": 11.2,
+      "medianLandedCny": 42.28,
       "maxLandedCny": 146.49,
-      "minSafeLandedCny": 48.96,
-      "lowestMerchantId": "beibei-shop",
-      "lowestMerchantName": "贝贝 AI 卡网",
+      "minSafeLandedCny": 31.98,
+      "lowestMerchantId": "16688-changhong",
+      "lowestMerchantName": "长虹AI",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Gemini 美区 反重力普号 带 RT  已过二验【质保首登】",
+      "lowestQuoteTitle": "【独家渠道・个人邮箱不带2FA】Gemini Pro成品号丨保1H首登丨更稳定不易跳人机（不可反代）丨轻松使用Pro4A最新模型（不可用反重力）",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -3877,9 +3873,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 48.96,
-          "safeMinCny": 48.96,
-          "medianCny": 64.06
+          "minCny": 31.98,
+          "safeMinCny": 31.98,
+          "medianCny": 42.28
         }
       ]
     },
@@ -4103,13 +4099,13 @@
       "lowRegionNote": "官方全球统一 $200",
       "billingCycle": "月付",
       "officialCny": 1338,
-      "quotesCount": 3,
+      "quotesCount": 4,
       "inStockCount": 2,
-      "outOfStockCount": 1,
+      "outOfStockCount": 2,
       "filteredBaitCount": 0,
       "minLandedCny": 1280.29,
       "minRawLandedCny": 1280.29,
-      "medianLandedCny": 1344.36,
+      "medianLandedCny": 1280.29,
       "maxLandedCny": 1530,
       "minSafeLandedCny": 1280.29,
       "lowestMerchantId": "mengzeshop-liandong",
@@ -4295,7 +4291,7 @@
           "date": "2026-12-29",
           "minCny": 1280.29,
           "safeMinCny": 1280.29,
-          "medianCny": 1344.36
+          "medianCny": 1280.29
         }
       ]
     },
@@ -4725,15 +4721,15 @@
       "lowRegionNote": "官方年付 $8/月",
       "billingCycle": "月付",
       "officialCny": 66.9,
-      "quotesCount": 7,
+      "quotesCount": 4,
       "inStockCount": 3,
-      "outOfStockCount": 4,
+      "outOfStockCount": 1,
       "filteredBaitCount": 1,
       "minLandedCny": 69.36,
       "minRawLandedCny": 69.36,
-      "medianLandedCny": 171.36,
-      "maxLandedCny": 202.98,
-      "minSafeLandedCny": 201.96,
+      "medianLandedCny": 110.16,
+      "maxLandedCny": 201.96,
+      "minSafeLandedCny": 110.16,
       "lowestMerchantId": "aisourceshop",
       "lowestMerchantName": "AI源头批发站",
       "lowestMerchantGrade": "A",
@@ -4916,8 +4912,8 @@
         {
           "date": "2026-12-29",
           "minCny": 69.36,
-          "safeMinCny": 201.96,
-          "medianCny": 171.36
+          "safeMinCny": 110.16,
+          "medianCny": 110.16
         }
       ]
     },
@@ -4935,10 +4931,10 @@
       "lowRegionNote": "官方美区 $22",
       "billingCycle": "月付",
       "officialCny": 147.2,
-      "quotesCount": 12,
-      "inStockCount": 3,
+      "quotesCount": 11,
+      "inStockCount": 4,
       "outOfStockCount": 1,
-      "filteredBaitCount": 9,
+      "filteredBaitCount": 7,
       "minLandedCny": 34.68,
       "minRawLandedCny": 15.85,
       "medianLandedCny": 69.36,
@@ -5145,19 +5141,19 @@
       "lowRegionNote": "官方年付折合 $16/月",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 1,
+      "quotesCount": 7,
       "inStockCount": 0,
-      "outOfStockCount": 1,
-      "filteredBaitCount": 1,
-      "minLandedCny": 15.1,
-      "minRawLandedCny": 15.1,
-      "medianLandedCny": 15.1,
-      "maxLandedCny": 15.1,
-      "minSafeLandedCny": 15.1,
-      "lowestMerchantId": "opengate-shop",
-      "lowestMerchantName": "OpenGate 数字卡网",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Notion Business 商业版 3个月兑换链接（可用Opus·24h保兑换）",
+      "outOfStockCount": 3,
+      "filteredBaitCount": 7,
+      "minLandedCny": 5.37,
+      "minRawLandedCny": 5.37,
+      "medianLandedCny": 6.41,
+      "maxLandedCny": 10.03,
+      "minSafeLandedCny": 5.37,
+      "lowestMerchantId": "16688-maidangxie",
+      "lowestMerchantName": "麦当蟹AI",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "Notion Business 商业版｜3个月订阅激活链接 | 可使用Opus 5.5 |",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -5335,9 +5331,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 15.1,
-          "safeMinCny": 15.1,
-          "medianCny": 15.1
+          "minCny": 5.37,
+          "safeMinCny": 5.37,
+          "medianCny": 6.41
         }
       ]
     },
@@ -5356,14 +5352,14 @@
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 2007,
-      "quotesCount": 34,
-      "inStockCount": 28,
-      "outOfStockCount": 3,
+      "quotesCount": 37,
+      "inStockCount": 29,
+      "outOfStockCount": 5,
       "filteredBaitCount": 3,
       "minLandedCny": 632.21,
       "minRawLandedCny": 69.36,
-      "medianLandedCny": 1377,
-      "maxLandedCny": 1748.01,
+      "medianLandedCny": 1428,
+      "maxLandedCny": 1998.75,
       "minSafeLandedCny": 1295.4,
       "lowestMerchantId": "mengzeshop-liandong",
       "lowestMerchantName": "梦泽AI",
@@ -5548,7 +5544,7 @@
           "date": "2026-12-29",
           "minCny": 632.21,
           "safeMinCny": 1295.4,
-          "medianCny": 1377
+          "medianCny": 1428
         }
       ]
     },
@@ -5567,19 +5563,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 18,
-      "inStockCount": 12,
-      "outOfStockCount": 6,
+      "quotesCount": 50,
+      "inStockCount": 36,
+      "outOfStockCount": 14,
       "filteredBaitCount": 0,
-      "minLandedCny": 56.65,
-      "minRawLandedCny": 56.65,
-      "medianLandedCny": 89.76,
-      "maxLandedCny": 191.76,
-      "minSafeLandedCny": 64.38,
-      "lowestMerchantId": "mengzeshop-liandong",
-      "lowestMerchantName": "梦泽AI",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "【稳🔥】plus成品特殊gmail渠道订阅号|较稳定|质保期内掉无限补｜推荐指数⭐️⭐️⭐️⭐️⭐️",
+      "minLandedCny": 50.74,
+      "minRawLandedCny": 50.74,
+      "medianLandedCny": 65.12,
+      "maxLandedCny": 150.96,
+      "minSafeLandedCny": 50.74,
+      "lowestMerchantId": "16688-lccd",
+      "lowestMerchantName": "奶小崽专卖小铺",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "源头Plus独享成品账号|已验证Codex·账密+2FA+长效邮箱+取件地址+upi渠道  双质保15天",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -5757,9 +5753,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 56.65,
-          "safeMinCny": 64.38,
-          "medianCny": 89.76
+          "minCny": 50.74,
+          "safeMinCny": 50.74,
+          "medianCny": 65.12
         }
       ]
     },
@@ -5778,19 +5774,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 66.9,
-      "quotesCount": 23,
-      "inStockCount": 12,
-      "outOfStockCount": 10,
-      "filteredBaitCount": 7,
+      "quotesCount": 35,
+      "inStockCount": 28,
+      "outOfStockCount": 4,
+      "filteredBaitCount": 6,
       "minLandedCny": 56.1,
-      "minRawLandedCny": 9.28,
+      "minRawLandedCny": 2.56,
       "medianLandedCny": 68.57,
-      "maxLandedCny": 85.45,
+      "maxLandedCny": 103.6,
       "minSafeLandedCny": 56.1,
-      "lowestMerchantId": "ccdawang-win",
-      "lowestMerchantName": "CC大王 AI 卡网",
-      "lowestMerchantGrade": "C",
-      "lowestQuoteTitle": "gpt plus半价号官方充值（菲律宾区） [必须要半价号一个月]",
+      "lowestMerchantId": "aisou-pro",
+      "lowestMerchantName": "Aisou 智充",
+      "lowestMerchantGrade": "A",
+      "lowestQuoteTitle": "ChatGPT Plus 菲区半价优惠代充卡密",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -5989,19 +5985,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 33.5,
-      "quotesCount": 39,
-      "inStockCount": 14,
-      "outOfStockCount": 19,
-      "filteredBaitCount": 10,
-      "minLandedCny": 2.54,
-      "minRawLandedCny": 0.2,
-      "medianLandedCny": 10.2,
-      "maxLandedCny": 145.84,
-      "minSafeLandedCny": 4.08,
-      "lowestMerchantId": "mengzeshop-liandong",
-      "lowestMerchantName": "梦泽AI",
+      "quotesCount": 52,
+      "inStockCount": 12,
+      "outOfStockCount": 16,
+      "filteredBaitCount": 30,
+      "minLandedCny": 2.15,
+      "minRawLandedCny": 0.03,
+      "medianLandedCny": 16.91,
+      "maxLandedCny": 126.57,
+      "minSafeLandedCny": 2.15,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "100次生图点数-openai-image2/2.5-0.02元一次生图",
+      "lowestQuoteTitle": "GP..T谱号（codex已验证）",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -6179,9 +6175,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 2.54,
-          "safeMinCny": 4.08,
-          "medianCny": 10.2
+          "minCny": 2.15,
+          "safeMinCny": 2.15,
+          "medianCny": 16.91
         }
       ]
     },
@@ -6200,19 +6196,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 669,
-      "quotesCount": 75,
-      "inStockCount": 59,
-      "outOfStockCount": 16,
+      "quotesCount": 81,
+      "inStockCount": 70,
+      "outOfStockCount": 11,
       "filteredBaitCount": 0,
-      "minLandedCny": 591.6,
-      "minRawLandedCny": 591.6,
-      "medianLandedCny": 679.32,
-      "maxLandedCny": 10198.98,
-      "minSafeLandedCny": 591.6,
-      "lowestMerchantId": "zynexus-ai",
-      "lowestMerchantName": "AI 代充商城",
+      "minLandedCny": 593.64,
+      "minRawLandedCny": 593.64,
+      "medianLandedCny": 672.83,
+      "maxLandedCny": 921.06,
+      "minSafeLandedCny": 593.64,
+      "lowestMerchantId": "whh985-shop",
+      "lowestMerchantName": "WHH985 AI 铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "ChatGPT Pro 100 月付直充 自助卡充 订阅质保31天 带官方账单 [Sweden / 瑞典 / 瑞典]",
+      "lowestQuoteTitle": "【官方充值】卡充 GPT Pro10x($100) CDK [智利]",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -6390,9 +6386,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 591.6,
-          "safeMinCny": 591.6,
-          "medianCny": 679.32
+          "minCny": 593.64,
+          "safeMinCny": 593.64,
+          "medianCny": 672.83
         }
       ]
     },
@@ -6411,14 +6407,14 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 3345,
-      "quotesCount": 20,
-      "inStockCount": 16,
-      "outOfStockCount": 4,
+      "quotesCount": 27,
+      "inStockCount": 22,
+      "outOfStockCount": 5,
       "filteredBaitCount": 0,
       "minLandedCny": 2958,
       "minRawLandedCny": 2958,
-      "medianLandedCny": 3190.56,
-      "maxLandedCny": 10198.98,
+      "medianLandedCny": 3213,
+      "maxLandedCny": 4398.24,
       "minSafeLandedCny": 2958,
       "lowestMerchantId": "whh985-shop",
       "lowestMerchantName": "WHH985 AI 铺",
@@ -6603,7 +6599,7 @@
           "date": "2026-12-29",
           "minCny": 2958,
           "safeMinCny": 2958,
-          "medianCny": 3190.56
+          "medianCny": 3213
         }
       ]
     },
@@ -6622,19 +6618,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 66.9,
-      "quotesCount": 3,
+      "quotesCount": 12,
       "inStockCount": 0,
-      "outOfStockCount": 3,
-      "filteredBaitCount": 0,
-      "minLandedCny": 4.9,
-      "minRawLandedCny": 4.9,
-      "medianLandedCny": 15.7,
-      "maxLandedCny": 60.25,
-      "minSafeLandedCny": 15.7,
-      "lowestMerchantId": "opengate-shop",
-      "lowestMerchantName": "OpenGate 数字卡网",
+      "outOfStockCount": 12,
+      "filteredBaitCount": 3,
+      "minLandedCny": 49.71,
+      "minRawLandedCny": 49.71,
+      "medianLandedCny": 119.91,
+      "maxLandedCny": 135.3,
+      "minSafeLandedCny": 49.71,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "ChatGPT Go/Plus/Pro/Team 协议提链一条龙 CDK（1次卡）",
+      "lowestQuoteTitle": "{源头}【正规车位保上车7天】team车位周卡codex Team 周卡Business 标准席位x1 拉你号上车",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -6812,9 +6808,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 4.9,
-          "safeMinCny": 15.7,
-          "medianCny": 15.7
+          "minCny": 49.71,
+          "safeMinCny": 49.71,
+          "medianCny": 119.91
         }
       ]
     },
@@ -6833,15 +6829,15 @@
       "resetPlatformRef": "codex",
       "billingCycle": "额度包",
       "officialCny": 133.8,
-      "quotesCount": 17,
-      "inStockCount": 11,
-      "outOfStockCount": 5,
-      "filteredBaitCount": 5,
+      "quotesCount": 34,
+      "inStockCount": 23,
+      "outOfStockCount": 2,
+      "filteredBaitCount": 9,
       "minLandedCny": 25.7,
-      "minRawLandedCny": 5,
-      "medianLandedCny": 80.17,
-      "maxLandedCny": 692.58,
-      "minSafeLandedCny": 48.9,
+      "minRawLandedCny": 0.79,
+      "medianLandedCny": 107.1,
+      "maxLandedCny": 704.69,
+      "minSafeLandedCny": 36.62,
       "lowestMerchantId": "mengzeshop-16688",
       "lowestMerchantName": "Muse海贼团",
       "lowestMerchantGrade": "A",
@@ -7024,8 +7020,8 @@
         {
           "date": "2026-12-29",
           "minCny": 25.7,
-          "safeMinCny": 48.9,
-          "medianCny": 80.17
+          "safeMinCny": 36.62,
+          "medianCny": 107.1
         }
       ]
     },
@@ -7043,15 +7039,15 @@
       "lowRegionNote": "按次计费 · 几元起",
       "billingCycle": "额度包",
       "officialCny": 6.7,
-      "quotesCount": 70,
-      "inStockCount": 46,
-      "outOfStockCount": 24,
+      "quotesCount": 46,
+      "inStockCount": 41,
+      "outOfStockCount": 5,
       "filteredBaitCount": 0,
       "minLandedCny": 0.05,
       "minRawLandedCny": 0.05,
-      "medianLandedCny": 3.88,
-      "maxLandedCny": 132.6,
-      "minSafeLandedCny": 3.06,
+      "medianLandedCny": 5.55,
+      "maxLandedCny": 140.94,
+      "minSafeLandedCny": 3.86,
       "lowestMerchantId": "morimm-shop",
       "lowestMerchantName": "MoriMM 卡网",
       "lowestMerchantGrade": "A",
@@ -7234,8 +7230,8 @@
         {
           "date": "2026-12-29",
           "minCny": 0.05,
-          "safeMinCny": 3.06,
-          "medianCny": 3.88
+          "safeMinCny": 3.86,
+          "medianCny": 5.55
         }
       ]
     },
@@ -7254,14 +7250,14 @@
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 21,
-      "inStockCount": 3,
-      "outOfStockCount": 9,
-      "filteredBaitCount": 9,
+      "quotesCount": 33,
+      "inStockCount": 10,
+      "outOfStockCount": 6,
+      "filteredBaitCount": 20,
       "minLandedCny": 177,
-      "minRawLandedCny": 2.19,
-      "medianLandedCny": 365.16,
-      "maxLandedCny": 2799,
+      "minRawLandedCny": 1.75,
+      "medianLandedCny": 306,
+      "maxLandedCny": 394.42,
       "minSafeLandedCny": 177,
       "lowestMerchantId": "gpt-alipay",
       "lowestMerchantName": "GPT·ALI·PAY",
@@ -7446,7 +7442,7 @@
           "date": "2026-12-29",
           "minCny": 177,
           "safeMinCny": 177,
-          "medianCny": 365.16
+          "medianCny": 306
         }
       ]
     },
@@ -7465,15 +7461,15 @@
       "resetPlatformRef": "claude",
       "billingCycle": "额度包",
       "officialCny": 66.9,
-      "quotesCount": 27,
-      "inStockCount": 15,
-      "outOfStockCount": 12,
+      "quotesCount": 20,
+      "inStockCount": 18,
+      "outOfStockCount": 2,
       "filteredBaitCount": 0,
       "minLandedCny": 51,
       "minRawLandedCny": 51,
-      "medianLandedCny": 140.76,
-      "maxLandedCny": 1917.6,
-      "minSafeLandedCny": 100.98,
+      "medianLandedCny": 102,
+      "maxLandedCny": 459,
+      "minSafeLandedCny": 71.3,
       "lowestMerchantId": "beibei-shop",
       "lowestMerchantName": "贝贝 AI 卡网",
       "lowestMerchantGrade": "A",
@@ -7656,8 +7652,8 @@
         {
           "date": "2026-12-29",
           "minCny": 51,
-          "safeMinCny": 100.98,
-          "medianCny": 140.76
+          "safeMinCny": 71.3,
+          "medianCny": 102
         }
       ]
     },
@@ -7676,19 +7672,19 @@
       "resetPlatformRef": "claude",
       "billingCycle": "额度包",
       "officialCny": 13.4,
-      "quotesCount": 9,
-      "inStockCount": 5,
-      "outOfStockCount": 4,
-      "filteredBaitCount": 0,
-      "minLandedCny": 2.58,
-      "minRawLandedCny": 2.58,
-      "medianLandedCny": 10,
-      "maxLandedCny": 19.9,
-      "minSafeLandedCny": 2.58,
-      "lowestMerchantId": "mengzeshop-liandong",
-      "lowestMerchantName": "梦泽AI",
+      "quotesCount": 27,
+      "inStockCount": 16,
+      "outOfStockCount": 10,
+      "filteredBaitCount": 1,
+      "minLandedCny": 2.05,
+      "minRawLandedCny": 1.92,
+      "medianLandedCny": 3.39,
+      "maxLandedCny": 28.19,
+      "minSafeLandedCny": 2.26,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "claude 微软邮箱普号",
+      "lowestQuoteTitle": "claude 微软邮箱普号 100起1.48",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -7866,9 +7862,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 2.58,
-          "safeMinCny": 2.58,
-          "medianCny": 10
+          "minCny": 2.05,
+          "safeMinCny": 2.26,
+          "medianCny": 3.39
         }
       ]
     },
@@ -7887,18 +7883,18 @@
       "resetPlatformRef": "claude",
       "billingCycle": "额度包",
       "officialCny": 133.8,
-      "quotesCount": 4,
-      "inStockCount": 3,
+      "quotesCount": 11,
+      "inStockCount": 7,
       "outOfStockCount": 0,
-      "filteredBaitCount": 1,
-      "minLandedCny": 48.9,
-      "minRawLandedCny": 23.44,
-      "medianLandedCny": 131.24,
-      "maxLandedCny": 236.02,
-      "minSafeLandedCny": 131.24,
-      "lowestMerchantId": "mengzeshop-16688",
-      "lowestMerchantName": "Muse海贼团",
-      "lowestMerchantGrade": "A",
+      "filteredBaitCount": 4,
+      "minLandedCny": 43.96,
+      "minRawLandedCny": 10.1,
+      "medianLandedCny": 49.98,
+      "maxLandedCny": 131.24,
+      "minSafeLandedCny": 43.96,
+      "lowestMerchantId": "16688-lccd",
+      "lowestMerchantName": "奶小崽专卖小铺",
+      "lowestMerchantGrade": "B",
       "lowestQuoteTitle": "🔥【VIP1主力】Claude API 50M额度 可叠加 Claude Code 30天按余保",
       "priceHistory30d": [
         {
@@ -8077,9 +8073,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 48.9,
-          "safeMinCny": 131.24,
-          "medianCny": 131.24
+          "minCny": 43.96,
+          "safeMinCny": 43.96,
+          "medianCny": 49.98
         }
       ]
     },
@@ -8098,19 +8094,19 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 33.4,
-      "quotesCount": 4,
-      "inStockCount": 2,
-      "outOfStockCount": 2,
+      "quotesCount": 20,
+      "inStockCount": 9,
+      "outOfStockCount": 11,
       "filteredBaitCount": 0,
-      "minLandedCny": 42.46,
-      "minRawLandedCny": 42.46,
-      "medianLandedCny": 45.8,
-      "maxLandedCny": 67.32,
-      "minSafeLandedCny": 42.46,
-      "lowestMerchantId": "mengzeshop-16688",
-      "lowestMerchantName": "Muse海贼团",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "【Gemini Plus】正价代充一个月（质保订阅）",
+      "minLandedCny": 12.46,
+      "minRawLandedCny": 12.46,
+      "medianLandedCny": 19.22,
+      "maxLandedCny": 94.68,
+      "minSafeLandedCny": 14.51,
+      "lowestMerchantId": "16688-maidangxie",
+      "lowestMerchantName": "麦当蟹AI",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "【独家自营】Google AI Plus ✦ Gemini Plus 12M｜💳 自助绑卡激活｜💎 个人独享｜🎁 专属领取链接｜🛡️ 24小时质保",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -8288,9 +8284,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 42.46,
-          "safeMinCny": 42.46,
-          "medianCny": 45.8
+          "minCny": 12.46,
+          "safeMinCny": 14.51,
+          "medianCny": 19.22
         }
       ]
     },
@@ -8309,19 +8305,19 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.7,
-      "quotesCount": 3,
-      "inStockCount": 2,
-      "outOfStockCount": 1,
+      "quotesCount": 33,
+      "inStockCount": 15,
+      "outOfStockCount": 18,
       "filteredBaitCount": 1,
-      "minLandedCny": 121.65,
-      "minRawLandedCny": 121.65,
-      "medianLandedCny": 141.63,
-      "maxLandedCny": 141.63,
-      "minSafeLandedCny": 121.65,
-      "lowestMerchantId": "mengzeshop-16688",
-      "lowestMerchantName": "Muse海贼团",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Gemini Pro（正规实付） 月卡cdk直充【质保订阅30天】独享，非成品~AI咕咕",
+      "minLandedCny": 50.68,
+      "minRawLandedCny": 50.68,
+      "medianLandedCny": 62.01,
+      "maxLandedCny": 164,
+      "minSafeLandedCny": 50.68,
+      "lowestMerchantId": "16688-maidangxie",
+      "lowestMerchantName": "麦当蟹AI",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "Gemini Pro 3 个月丨真机订阅丨稳定成品号",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -8499,9 +8495,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 121.65,
-          "safeMinCny": 121.65,
-          "medianCny": 141.63
+          "minCny": 50.68,
+          "safeMinCny": 50.68,
+          "medianCny": 62.01
         }
       ]
     },
@@ -8520,19 +8516,19 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 668.9,
-      "quotesCount": 33,
-      "inStockCount": 19,
-      "outOfStockCount": 12,
+      "quotesCount": 43,
+      "inStockCount": 31,
+      "outOfStockCount": 10,
       "filteredBaitCount": 2,
-      "minLandedCny": 652.8,
+      "minLandedCny": 527.88,
       "minRawLandedCny": 45.9,
-      "medianLandedCny": 724.2,
-      "maxLandedCny": 1323.96,
-      "minSafeLandedCny": 652.8,
-      "lowestMerchantId": "morimm-shop",
-      "lowestMerchantName": "MoriMM 卡网",
+      "medianLandedCny": 701.76,
+      "maxLandedCny": 960.69,
+      "minSafeLandedCny": 527.88,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Gemini Ultra 5x 正规卡付代充",
+      "lowestQuoteTitle": "【Gemini 土区卡冲】Gemini Ultra 100$   一个月（质保订阅 24小时）",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -8710,9 +8706,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 652.8,
-          "safeMinCny": 652.8,
-          "medianCny": 724.2
+          "minCny": 527.88,
+          "safeMinCny": 527.88,
+          "medianCny": 701.76
         }
       ]
     },
@@ -8952,7 +8948,7 @@
       "minSafeLandedCny": 46.84,
       "lowestMerchantId": "maihao-ai",
       "lowestMerchantName": "Maihao AI",
-      "lowestMerchantGrade": "A",
+      "lowestMerchantGrade": "B",
       "lowestQuoteTitle": "Veo 3 Ultra — 45K 积分",
       "priceHistory30d": [
         {
@@ -9151,15 +9147,15 @@
       "lowRegionNote": "官方美区 $20",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 7,
-      "inStockCount": 4,
-      "outOfStockCount": 2,
-      "filteredBaitCount": 2,
+      "quotesCount": 15,
+      "inStockCount": 7,
+      "outOfStockCount": 4,
+      "filteredBaitCount": 4,
       "minLandedCny": 112.53,
       "minRawLandedCny": 0.66,
-      "medianLandedCny": 203.94,
+      "medianLandedCny": 178.15,
       "maxLandedCny": 589.16,
-      "minSafeLandedCny": 203.94,
+      "minSafeLandedCny": 112.53,
       "lowestMerchantId": "mengzeshop-liandong",
       "lowestMerchantName": "梦泽AI",
       "lowestMerchantGrade": "A",
@@ -9342,8 +9338,8 @@
         {
           "date": "2026-12-29",
           "minCny": 112.53,
-          "safeMinCny": 203.94,
-          "medianCny": 203.94
+          "safeMinCny": 112.53,
+          "medianCny": 178.15
         }
       ]
     },
@@ -9992,18 +9988,18 @@
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 53.5,
-      "quotesCount": 20,
-      "inStockCount": 14,
-      "outOfStockCount": 5,
+      "quotesCount": 32,
+      "inStockCount": 29,
+      "outOfStockCount": 2,
       "filteredBaitCount": 1,
       "minLandedCny": 30.19,
       "minRawLandedCny": 0.51,
-      "medianLandedCny": 61.05,
-      "maxLandedCny": 75.4,
-      "minSafeLandedCny": 40.84,
+      "medianLandedCny": 65.02,
+      "maxLandedCny": 83.28,
+      "minSafeLandedCny": 54.84,
       "lowestMerchantId": "maihao-ai",
       "lowestMerchantName": "Maihao AI",
-      "lowestMerchantGrade": "A",
+      "lowestMerchantGrade": "B",
       "lowestQuoteTitle": "Grok Plus 1M (7DW)",
       "priceHistory30d": [
         {
@@ -10183,8 +10179,8 @@
         {
           "date": "2026-12-29",
           "minCny": 30.19,
-          "safeMinCny": 40.84,
-          "medianCny": 61.05
+          "safeMinCny": 54.84,
+          "medianCny": 65.02
         }
       ]
     },
@@ -10203,19 +10199,19 @@
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 669,
-      "quotesCount": 26,
-      "inStockCount": 23,
-      "outOfStockCount": 3,
+      "quotesCount": 31,
+      "inStockCount": 26,
+      "outOfStockCount": 5,
       "filteredBaitCount": 0,
-      "minLandedCny": 428.4,
-      "minRawLandedCny": 428.4,
+      "minLandedCny": 673.2,
+      "minRawLandedCny": 673.2,
       "medianLandedCny": 746.33,
-      "maxLandedCny": 882.02,
+      "maxLandedCny": 999.37,
       "minSafeLandedCny": 673.2,
-      "lowestMerchantId": "arcadia-xykj888",
-      "lowestMerchantName": "Arcadia 数字站",
+      "lowestMerchantId": "whh985-shop",
+      "lowestMerchantName": "WHH985 AI 铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Grok·X·Cursor 三合一订阅 Super 半价优惠月卡",
+      "lowestQuoteTitle": "【官方充值】卡充 Grok CDK [Grok Super 月卡]",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -10393,7 +10389,7 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 428.4,
+          "minCny": 673.2,
           "safeMinCny": 673.2,
           "medianCny": 746.33
         }
@@ -10414,19 +10410,19 @@
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 33.5,
-      "quotesCount": 3,
+      "quotesCount": 5,
       "inStockCount": 0,
-      "outOfStockCount": 3,
-      "filteredBaitCount": 0,
-      "minLandedCny": 4.08,
-      "minRawLandedCny": 4.08,
-      "medianLandedCny": 24.48,
-      "maxLandedCny": 24.48,
-      "minSafeLandedCny": 24.48,
-      "lowestMerchantId": "codesky-store",
-      "lowestMerchantName": "CodeSky 数字铺",
+      "outOfStockCount": 5,
+      "filteredBaitCount": 2,
+      "minLandedCny": 21.99,
+      "minRawLandedCny": 21.99,
+      "medianLandedCny": 21.99,
+      "maxLandedCny": 24.99,
+      "minSafeLandedCny": 21.99,
+      "lowestMerchantId": "16688-lccd",
+      "lowestMerchantName": "奶小崽专卖小铺",
       "lowestMerchantGrade": "B",
-      "lowestQuoteTitle": "Super Grok 7天会员号",
+      "lowestQuoteTitle": "【成品号】Gr0k Super 9-10天【质保3天】",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -10604,9 +10600,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 4.08,
-          "safeMinCny": 24.48,
-          "medianCny": 24.48
+          "minCny": 21.99,
+          "safeMinCny": 21.99,
+          "medianCny": 21.99
         }
       ]
     },
@@ -10624,19 +10620,19 @@
       "lowRegionNote": "多档积分成品号现货",
       "billingCycle": "额度包",
       "officialCny": 66.9,
-      "quotesCount": 22,
-      "inStockCount": 7,
-      "outOfStockCount": 7,
-      "filteredBaitCount": 8,
-      "minLandedCny": 9.08,
-      "minRawLandedCny": 0.25,
-      "medianLandedCny": 20.3,
-      "maxLandedCny": 70.38,
-      "minSafeLandedCny": 9.08,
-      "lowestMerchantId": "aisourceshop",
-      "lowestMerchantName": "AI源头批发站",
+      "quotesCount": 58,
+      "inStockCount": 21,
+      "outOfStockCount": 14,
+      "filteredBaitCount": 30,
+      "minLandedCny": 2.12,
+      "minRawLandedCny": 0.18,
+      "medianLandedCny": 19.22,
+      "maxLandedCny": 94.58,
+      "minSafeLandedCny": 2.12,
+      "lowestMerchantId": "16688-xai",
+      "lowestMerchantName": "XAI 全品类超市",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Muse AI 邮箱直充 CDK（1B / 30B Tokens · 仅保到账） · 1B Tokens（10亿额度 · 直充）",
+      "lowestQuoteTitle": "【先看库存再下单】Muse 成品号 额度20亿token  质保1h首登",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -10814,9 +10810,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 9.08,
-          "safeMinCny": 9.08,
-          "medianCny": 20.3
+          "minCny": 2.12,
+          "safeMinCny": 2.12,
+          "medianCny": 19.22
         }
       ]
     },
@@ -11254,19 +11250,19 @@
       "lowRegionNote": "免交密码 · 积分码秒发",
       "billingCycle": "额度包",
       "officialCny": 66.9,
-      "quotesCount": 7,
+      "quotesCount": 10,
       "inStockCount": 7,
-      "outOfStockCount": 0,
-      "filteredBaitCount": 0,
-      "minLandedCny": 11.12,
+      "outOfStockCount": 2,
+      "filteredBaitCount": 1,
+      "minLandedCny": 20.3,
       "minRawLandedCny": 11.12,
-      "medianLandedCny": 30.5,
-      "maxLandedCny": 140.76,
-      "minSafeLandedCny": 20.3,
+      "medianLandedCny": 59.75,
+      "maxLandedCny": 169.12,
+      "minSafeLandedCny": 59.75,
       "lowestMerchantId": "aivora-cn",
       "lowestMerchantName": "Aivora 卡网",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Weekly Plan · 80M total tokens / 周卡 0.8亿 Token 总额度 / 周卡 0.8億 Token 總額度]",
+      "lowestQuoteTitle": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Monthly Plan · 250M total tokens / 月卡 2.5亿 Token 总额度 / 月卡 2.5億 Token 總額度]",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -11444,9 +11440,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 11.12,
-          "safeMinCny": 20.3,
-          "medianCny": 30.5
+          "minCny": 20.3,
+          "safeMinCny": 59.75,
+          "medianCny": 59.75
         }
       ]
     },
@@ -11464,19 +11460,19 @@
       "lowRegionNote": "官方 $15/月 · 教育版特惠",
       "billingCycle": "年付",
       "officialCny": 100.4,
-      "quotesCount": 2,
-      "inStockCount": 1,
-      "outOfStockCount": 1,
+      "quotesCount": 3,
+      "inStockCount": 3,
+      "outOfStockCount": 0,
       "filteredBaitCount": 0,
-      "minLandedCny": 48.96,
-      "minRawLandedCny": 48.96,
-      "medianLandedCny": 83.64,
-      "maxLandedCny": 83.64,
-      "minSafeLandedCny": 48.96,
-      "lowestMerchantId": "aisourceshop",
-      "lowestMerchantName": "AI源头批发站",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Figma Pro 教育 2年独享会员（仅保首登 · 后续不质保）",
+      "minLandedCny": 42.8,
+      "minRawLandedCny": 42.8,
+      "medianLandedCny": 48.69,
+      "maxLandedCny": 48.96,
+      "minSafeLandedCny": 42.8,
+      "lowestMerchantId": "16688-maidangxie",
+      "lowestMerchantName": "麦当蟹AI",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "自营 ⭐ Figma Pro Edu 教育版 2年成品号｜每月3000 AI积分｜Figma Make",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -11654,9 +11650,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 48.96,
-          "safeMinCny": 48.96,
-          "medianCny": 83.64
+          "minCny": 42.8,
+          "safeMinCny": 42.8,
+          "medianCny": 48.69
         }
       ]
     },
@@ -11674,19 +11670,19 @@
       "lowRegionNote": "官方 Pro $20/月",
       "billingCycle": "额度包",
       "officialCny": 133.8,
-      "quotesCount": 8,
-      "inStockCount": 6,
+      "quotesCount": 6,
+      "inStockCount": 3,
       "outOfStockCount": 2,
-      "filteredBaitCount": 0,
-      "minLandedCny": 41.22,
+      "filteredBaitCount": 1,
+      "minLandedCny": 54.1,
       "minRawLandedCny": 41.22,
-      "medianLandedCny": 60.05,
+      "medianLandedCny": 130.56,
       "maxLandedCny": 375.2,
-      "minSafeLandedCny": 41.22,
-      "lowestMerchantId": "maihao-ai",
-      "lowestMerchantName": "Maihao AI",
+      "minSafeLandedCny": 130.56,
+      "lowestMerchantId": "shopcloudrise",
+      "lowestMerchantName": "云启 CloudRise",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Gamma AI 账号｜标称账号年龄 3–6 年｜邮箱已验证｜含保修",
+      "lowestQuoteTitle": "Gamma AI ⭐ | 3–6 年 | 邮箱已验证 | 含保修",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -11864,9 +11860,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 41.22,
-          "safeMinCny": 41.22,
-          "medianCny": 60.05
+          "minCny": 54.1,
+          "safeMinCny": 130.56,
+          "medianCny": 130.56
         }
       ]
     },
@@ -12094,15 +12090,15 @@
       "lowRegionNote": "新号几毛起 · 老号防风控更稳",
       "billingCycle": "额度包",
       "officialCny": 6.7,
-      "quotesCount": 54,
-      "inStockCount": 35,
-      "outOfStockCount": 19,
+      "quotesCount": 66,
+      "inStockCount": 49,
+      "outOfStockCount": 17,
       "filteredBaitCount": 0,
       "minLandedCny": 0.1,
       "minRawLandedCny": 0.1,
-      "medianLandedCny": 7.17,
-      "maxLandedCny": 35.7,
-      "minSafeLandedCny": 4.69,
+      "medianLandedCny": 3.74,
+      "maxLandedCny": 28,
+      "minSafeLandedCny": 3.72,
       "lowestMerchantId": "mengzeshop-liandong",
       "lowestMerchantName": "梦泽AI",
       "lowestMerchantGrade": "A",
@@ -12285,8 +12281,8 @@
         {
           "date": "2026-12-29",
           "minCny": 0.1,
-          "safeMinCny": 4.69,
-          "medianCny": 7.17
+          "safeMinCny": 3.72,
+          "medianCny": 3.74
         }
       ]
     },
@@ -12304,17 +12300,17 @@
       "lowRegionNote": "推荐带 2FA + 独立原邮",
       "billingCycle": "额度包",
       "officialCny": 20.1,
-      "quotesCount": 40,
-      "inStockCount": 34,
-      "outOfStockCount": 6,
+      "quotesCount": 24,
+      "inStockCount": 23,
+      "outOfStockCount": 1,
       "filteredBaitCount": 0,
-      "minLandedCny": 5.61,
-      "minRawLandedCny": 5.61,
-      "medianLandedCny": 13.6,
-      "maxLandedCny": 30.5,
-      "minSafeLandedCny": 10.2,
-      "lowestMerchantId": "xykj888",
-      "lowestMerchantName": "888 数字资源铺",
+      "minLandedCny": 6.63,
+      "minRawLandedCny": 6.63,
+      "medianLandedCny": 15.2,
+      "maxLandedCny": 52.02,
+      "minSafeLandedCny": 13.6,
+      "lowestMerchantId": "id99cc",
+      "lowestMerchantName": "ID99 账号站",
       "lowestMerchantGrade": "A",
       "lowestQuoteTitle": "墨西哥苹果ID | 未开通iCloud",
       "priceHistory30d": [
@@ -12494,9 +12490,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 5.61,
-          "safeMinCny": 10.2,
-          "medianCny": 13.6
+          "minCny": 6.63,
+          "safeMinCny": 13.6,
+          "medianCny": 15.2
         }
       ]
     },
@@ -12514,19 +12510,19 @@
       "lowRegionNote": "主力订阅防封必备",
       "billingCycle": "月付",
       "officialCny": 33.5,
-      "quotesCount": 20,
-      "inStockCount": 16,
-      "outOfStockCount": 4,
+      "quotesCount": 40,
+      "inStockCount": 31,
+      "outOfStockCount": 9,
       "filteredBaitCount": 0,
-      "minLandedCny": 1.55,
-      "minRawLandedCny": 1.55,
-      "medianLandedCny": 7.47,
+      "minLandedCny": 0.02,
+      "minRawLandedCny": 0.02,
+      "medianLandedCny": 1.93,
       "maxLandedCny": 71.94,
-      "minSafeLandedCny": 6.84,
-      "lowestMerchantId": "xykj888",
-      "lowestMerchantName": "888 数字资源铺",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "ChatGPT 自动注册账号（美国 IP） 网页版 含邮箱 未使用",
+      "minSafeLandedCny": 1.36,
+      "lowestMerchantId": "16688-lccd",
+      "lowestMerchantName": "奶小崽专卖小铺",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "G free普号 |icloud | AT | 2FA | 一号一住宅ip | 未接🐴| 可定制",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -12704,9 +12700,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 1.55,
-          "safeMinCny": 6.84,
-          "medianCny": 7.47
+          "minCny": 0.02,
+          "safeMinCny": 1.36,
+          "medianCny": 1.93
         }
       ]
     },
@@ -12724,19 +12720,19 @@
       "lowRegionNote": "小额试用绑卡专用",
       "billingCycle": "额度包",
       "officialCny": 13.4,
-      "quotesCount": 1,
-      "inStockCount": 0,
-      "outOfStockCount": 1,
+      "quotesCount": 4,
+      "inStockCount": 4,
+      "outOfStockCount": 0,
       "filteredBaitCount": 0,
-      "minLandedCny": 30.4,
-      "minRawLandedCny": 30.4,
-      "medianLandedCny": 30.4,
-      "maxLandedCny": 30.4,
-      "minSafeLandedCny": 30.4,
-      "lowestMerchantId": "opengate-shop",
-      "lowestMerchantName": "OpenGate 数字卡网",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "美区 0 美元验证试用虚拟卡（BIN 451311·谷歌专用）",
+      "minLandedCny": 2.24,
+      "minRawLandedCny": 2.24,
+      "medianLandedCny": 2.55,
+      "maxLandedCny": 19.17,
+      "minSafeLandedCny": 2.24,
+      "lowestMerchantId": "16688-lccd",
+      "lowestMerchantName": "奶小崽专卖小铺",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "Codex授权验证卡密 质保首登 对接11111",
       "priceHistory30d": [
         {
           "date": "2026-11-29",
@@ -12914,9 +12910,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 30.4,
-          "safeMinCny": 30.4,
-          "medianCny": 30.4
+          "minCny": 2.24,
+          "safeMinCny": 2.24,
+          "medianCny": 2.55
         }
       ]
     },
@@ -12934,15 +12930,15 @@
       "lowRegionNote": "支持 Fragment 链上直充",
       "billingCycle": "季付",
       "officialCny": 33.5,
-      "quotesCount": 19,
+      "quotesCount": 16,
       "inStockCount": 13,
-      "outOfStockCount": 6,
+      "outOfStockCount": 3,
       "filteredBaitCount": 0,
       "minLandedCny": 89.53,
       "minRawLandedCny": 89.53,
-      "medianLandedCny": 122.4,
-      "maxLandedCny": 275.4,
-      "minSafeLandedCny": 89.53,
+      "medianLandedCny": 142.8,
+      "maxLandedCny": 603.33,
+      "minSafeLandedCny": 100.98,
       "lowestMerchantId": "npcdan-store",
       "lowestMerchantName": "NPC蛋蛋卡网",
       "lowestMerchantGrade": "A",
@@ -13125,8 +13121,8 @@
         {
           "date": "2026-12-29",
           "minCny": 89.53,
-          "safeMinCny": 89.53,
-          "medianCny": 122.4
+          "safeMinCny": 100.98,
+          "medianCny": 142.8
         }
       ]
     },
@@ -13145,19 +13141,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 40,
-      "inStockCount": 32,
-      "outOfStockCount": 8,
+      "quotesCount": 51,
+      "inStockCount": 45,
+      "outOfStockCount": 6,
       "filteredBaitCount": 0,
-      "minLandedCny": 45.9,
-      "minRawLandedCny": 45.9,
+      "minLandedCny": 109.14,
+      "minRawLandedCny": 109.14,
       "medianLandedCny": 126.48,
       "maxLandedCny": 178,
-      "minSafeLandedCny": 95.37,
-      "lowestMerchantId": "burstpro-ai",
-      "lowestMerchantName": "BurstPro AI",
+      "minSafeLandedCny": 109.14,
+      "lowestMerchantId": "whh985-shop",
+      "lowestMerchantName": "WHH985 AI 铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "GPT UPI提链 ⚠️ 無掃碼渠道請勿下單！ [200x UPI Chain Access Key / UPI提链卡密200次CDK]",
+      "lowestQuoteTitle": "【官方充值】卡充 GPT Plus CDK [菲区]",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -13335,8 +13331,8 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 45.9,
-          "safeMinCny": 95.37,
+          "minCny": 109.14,
+          "safeMinCny": 109.14,
           "medianCny": 126.48
         }
       ]
@@ -13356,19 +13352,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 7,
-      "inStockCount": 6,
-      "outOfStockCount": 1,
-      "filteredBaitCount": 0,
-      "minLandedCny": 127.5,
-      "minRawLandedCny": 127.5,
-      "medianLandedCny": 142.8,
-      "maxLandedCny": 185.64,
-      "minSafeLandedCny": 127.5,
-      "lowestMerchantId": "tehuio-shop",
-      "lowestMerchantName": "特惠 AI 卡网",
+      "quotesCount": 17,
+      "inStockCount": 11,
+      "outOfStockCount": 4,
+      "filteredBaitCount": 2,
+      "minLandedCny": 117.87,
+      "minRawLandedCny": 117.87,
+      "medianLandedCny": 123.46,
+      "maxLandedCny": 142.7,
+      "minSafeLandedCny": 117.87,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "GPT续费一个月卡密不可囤（卡付）仅适用免费状态升级，不能覆盖会员",
+      "lowestQuoteTitle": "【菲区官充】Codex Plus 月卡｜质保30天｜新开/续费均可｜自动发货",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -13546,9 +13542,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 127.5,
-          "safeMinCny": 127.5,
-          "medianCny": 142.8
+          "minCny": 117.87,
+          "safeMinCny": 117.87,
+          "medianCny": 123.46
         }
       ]
     },
@@ -13567,14 +13563,14 @@
       "resetPlatformRef": "codex",
       "billingCycle": "年付",
       "officialCny": 1605.6,
-      "quotesCount": 5,
-      "inStockCount": 5,
-      "outOfStockCount": 0,
+      "quotesCount": 11,
+      "inStockCount": 9,
+      "outOfStockCount": 2,
       "filteredBaitCount": 0,
       "minLandedCny": 1254.6,
       "minRawLandedCny": 1254.6,
-      "medianLandedCny": 1293.36,
-      "maxLandedCny": 1402.5,
+      "medianLandedCny": 1369.69,
+      "maxLandedCny": 1785,
       "minSafeLandedCny": 1254.6,
       "lowestMerchantId": "whh985-shop",
       "lowestMerchantName": "WHH985 AI 铺",
@@ -13759,7 +13755,7 @@
           "date": "2026-12-29",
           "minCny": 1254.6,
           "safeMinCny": 1254.6,
-          "medianCny": 1293.36
+          "medianCny": 1369.69
         }
       ]
     },
@@ -13778,19 +13774,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "额度包",
       "officialCny": 66.9,
-      "quotesCount": 14,
-      "inStockCount": 10,
-      "outOfStockCount": 4,
-      "filteredBaitCount": 1,
-      "minLandedCny": 69.74,
-      "minRawLandedCny": 69.74,
-      "medianLandedCny": 83.85,
-      "maxLandedCny": 10198.98,
-      "minSafeLandedCny": 69.74,
-      "lowestMerchantId": "qzweb-cloud",
-      "lowestMerchantName": "QZWeb AI 卡网",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Codex 250 点数充值",
+      "quotesCount": 35,
+      "inStockCount": 34,
+      "outOfStockCount": 1,
+      "filteredBaitCount": 0,
+      "minLandedCny": 69.02,
+      "minRawLandedCny": 69.02,
+      "medianLandedCny": 76.53,
+      "maxLandedCny": 96.09,
+      "minSafeLandedCny": 69.02,
+      "lowestMerchantId": "16688-maidangxie",
+      "lowestMerchantName": "麦当蟹AI",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "🔥🔥官方充值 Codex 250额度 $10（非Api）【官方额度点数充值】",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -13968,9 +13964,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 69.74,
-          "safeMinCny": 69.74,
-          "medianCny": 83.85
+          "minCny": 69.02,
+          "safeMinCny": 69.02,
+          "medianCny": 76.53
         }
       ]
     },
@@ -13989,18 +13985,18 @@
       "resetPlatformRef": "codex",
       "billingCycle": "额度包",
       "officialCny": 133.8,
-      "quotesCount": 23,
-      "inStockCount": 14,
-      "outOfStockCount": 9,
-      "filteredBaitCount": 2,
+      "quotesCount": 35,
+      "inStockCount": 30,
+      "outOfStockCount": 5,
+      "filteredBaitCount": 0,
       "minLandedCny": 70.74,
       "minRawLandedCny": 70.74,
-      "medianLandedCny": 163.2,
-      "maxLandedCny": 10198.98,
-      "minSafeLandedCny": 133.7,
+      "medianLandedCny": 150.18,
+      "maxLandedCny": 3971.87,
+      "minSafeLandedCny": 136.58,
       "lowestMerchantId": "maihao-ai",
       "lowestMerchantName": "Maihao AI",
-      "lowestMerchantGrade": "A",
+      "lowestMerchantGrade": "B",
       "lowestQuoteTitle": "Codex 学生方案 · 2,500 点额度（价值 100 美元）· 12 个月有效",
       "priceHistory30d": [
         {
@@ -14180,8 +14176,8 @@
         {
           "date": "2026-12-29",
           "minCny": 70.74,
-          "safeMinCny": 133.7,
-          "medianCny": 163.2
+          "safeMinCny": 136.58,
+          "medianCny": 150.18
         }
       ]
     },
@@ -14200,19 +14196,19 @@
       "resetPlatformRef": "codex",
       "billingCycle": "额度包",
       "officialCny": 267.6,
-      "quotesCount": 11,
-      "inStockCount": 7,
-      "outOfStockCount": 4,
-      "filteredBaitCount": 1,
-      "minLandedCny": 280.5,
-      "minRawLandedCny": 280.5,
-      "medianLandedCny": 299,
-      "maxLandedCny": 10198.98,
-      "minSafeLandedCny": 280.5,
-      "lowestMerchantId": "flyai-shop",
-      "lowestMerchantName": "FlyAI 卡网",
+      "quotesCount": 27,
+      "inStockCount": 25,
+      "outOfStockCount": 2,
+      "filteredBaitCount": 0,
+      "minLandedCny": 269.58,
+      "minRawLandedCny": 269.58,
+      "medianLandedCny": 296.68,
+      "maxLandedCny": 355.98,
+      "minSafeLandedCny": 269.58,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "GPT Codex点数1000",
+      "lowestQuoteTitle": "GP,T Codex 1000点额度",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -14390,9 +14386,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 280.5,
-          "safeMinCny": 280.5,
-          "medianCny": 299
+          "minCny": 269.58,
+          "safeMinCny": 269.58,
+          "medianCny": 296.68
         }
       ]
     },
@@ -14411,14 +14407,14 @@
       "resetPlatformRef": "codex",
       "billingCycle": "额度包",
       "officialCny": 669,
-      "quotesCount": 15,
-      "inStockCount": 7,
-      "outOfStockCount": 5,
-      "filteredBaitCount": 5,
+      "quotesCount": 28,
+      "inStockCount": 20,
+      "outOfStockCount": 3,
+      "filteredBaitCount": 7,
       "minLandedCny": 308.04,
-      "minRawLandedCny": 76.66,
-      "medianLandedCny": 714,
-      "maxLandedCny": 10198.98,
+      "minRawLandedCny": 74.31,
+      "medianLandedCny": 744.15,
+      "maxLandedCny": 896.87,
       "minSafeLandedCny": 584.46,
       "lowestMerchantId": "aisourceshop",
       "lowestMerchantName": "AI源头批发站",
@@ -14603,7 +14599,7 @@
           "date": "2026-12-29",
           "minCny": 308.04,
           "safeMinCny": 584.46,
-          "medianCny": 714
+          "medianCny": 744.15
         }
       ]
     },
@@ -14622,19 +14618,19 @@
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 3,
+      "quotesCount": 6,
       "inStockCount": 0,
-      "outOfStockCount": 3,
-      "filteredBaitCount": 0,
-      "minLandedCny": 142.8,
-      "minRawLandedCny": 142.8,
-      "medianLandedCny": 161.16,
-      "maxLandedCny": 181.56,
-      "minSafeLandedCny": 142.8,
-      "lowestMerchantId": "burstpro-ai",
-      "lowestMerchantName": "BurstPro AI",
+      "outOfStockCount": 5,
+      "filteredBaitCount": 1,
+      "minLandedCny": 150.67,
+      "minRawLandedCny": 0.02,
+      "medianLandedCny": 153.33,
+      "maxLandedCny": 191.56,
+      "minSafeLandedCny": 150.67,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "claude克劳德 Pro、Max 5X、Max 20X 一个月 正价直冲 CDK自助充值 [Pro / 正价Pro]",
+      "lowestQuoteTitle": "Claude Pro 卡密【自助秒冲】封号不保【秒封不保】",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -14812,9 +14808,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 142.8,
-          "safeMinCny": 142.8,
-          "medianCny": 161.16
+          "minCny": 150.67,
+          "safeMinCny": 150.67,
+          "medianCny": 153.33
         }
       ]
     },
@@ -14833,13 +14829,13 @@
       "resetPlatformRef": "claude",
       "billingCycle": "月付",
       "officialCny": 669,
-      "quotesCount": 9,
+      "quotesCount": 10,
       "inStockCount": 5,
-      "outOfStockCount": 4,
+      "outOfStockCount": 5,
       "filteredBaitCount": 0,
       "minLandedCny": 920,
       "minRawLandedCny": 920,
-      "medianLandedCny": 1799,
+      "medianLandedCny": 1732.25,
       "maxLandedCny": 3058.98,
       "minSafeLandedCny": 1630.98,
       "lowestMerchantId": "gpt-alipay",
@@ -15025,7 +15021,7 @@
           "date": "2026-12-29",
           "minCny": 920,
           "safeMinCny": 1630.98,
-          "medianCny": 1799
+          "medianCny": 1732.25
         }
       ]
     },
@@ -15044,15 +15040,15 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 18,
-      "inStockCount": 11,
-      "outOfStockCount": 6,
-      "filteredBaitCount": 7,
-      "minLandedCny": 122.4,
-      "minRawLandedCny": 35.7,
-      "medianLandedCny": 153.15,
+      "quotesCount": 20,
+      "inStockCount": 8,
+      "outOfStockCount": 11,
+      "filteredBaitCount": 9,
+      "minLandedCny": 117.3,
+      "minRawLandedCny": 0.02,
+      "medianLandedCny": 138.38,
       "maxLandedCny": 1234.2,
-      "minSafeLandedCny": 122.4,
+      "minSafeLandedCny": 117.3,
       "lowestMerchantId": "whh985-shop",
       "lowestMerchantName": "WHH985 AI 铺",
       "lowestMerchantGrade": "A",
@@ -15234,9 +15230,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 122.4,
-          "safeMinCny": 122.4,
-          "medianCny": 153.15
+          "minCny": 117.3,
+          "safeMinCny": 117.3,
+          "medianCny": 138.38
         }
       ]
     },
@@ -15255,19 +15251,19 @@
       "resetPlatformRef": "antigravity",
       "billingCycle": "月付",
       "officialCny": 1672.5,
-      "quotesCount": 22,
-      "inStockCount": 17,
-      "outOfStockCount": 5,
+      "quotesCount": 24,
+      "inStockCount": 18,
+      "outOfStockCount": 6,
       "filteredBaitCount": 0,
-      "minLandedCny": 632.4,
-      "minRawLandedCny": 632.4,
-      "medianLandedCny": 1313.76,
+      "minLandedCny": 620.13,
+      "minRawLandedCny": 620.13,
+      "medianLandedCny": 774.9,
       "maxLandedCny": 1793.28,
-      "minSafeLandedCny": 863.23,
-      "lowestMerchantId": "aisou-pro",
-      "lowestMerchantName": "Aisou 智充",
+      "minSafeLandedCny": 620.13,
+      "lowestMerchantId": "16688-aizuidijia",
+      "lowestMerchantName": "AI低价源头铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "lowestQuoteTitle": "【质保订阅30天】Gemini Ultra 5x 100刀 正价 月卡 CDK代充 IOS渠道",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -15445,9 +15441,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 632.4,
-          "safeMinCny": 863.23,
-          "medianCny": 1313.76
+          "minCny": 620.13,
+          "safeMinCny": 620.13,
+          "medianCny": 774.9
         }
       ]
     },
@@ -15466,19 +15462,19 @@
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 200.7,
-      "quotesCount": 23,
-      "inStockCount": 11,
-      "outOfStockCount": 6,
-      "filteredBaitCount": 6,
-      "minLandedCny": 127.45,
-      "minRawLandedCny": 39.63,
-      "medianLandedCny": 214.74,
-      "maxLandedCny": 328.75,
-      "minSafeLandedCny": 127.45,
-      "lowestMerchantId": "dadaiguai",
-      "lowestMerchantName": "大大怪资源商城",
+      "quotesCount": 6,
+      "inStockCount": 6,
+      "outOfStockCount": 0,
+      "filteredBaitCount": 0,
+      "minLandedCny": 204,
+      "minRawLandedCny": 204,
+      "medianLandedCny": 265.2,
+      "maxLandedCny": 371.28,
+      "minSafeLandedCny": 204,
+      "lowestMerchantId": "whh985-shop",
+      "lowestMerchantName": "WHH985 AI 铺",
       "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "ChatGPT Plus 菲区代充卡密",
+      "lowestQuoteTitle": "【官方充值】卡充 Grok CDK [Grok Premium 月卡]",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -15656,9 +15652,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 127.45,
-          "safeMinCny": 127.45,
-          "medianCny": 214.74
+          "minCny": 204,
+          "safeMinCny": 204,
+          "medianCny": 265.2
         }
       ]
     },
@@ -15677,15 +15673,15 @@
       "resetPlatformRef": "grok",
       "billingCycle": "月付",
       "officialCny": 200.7,
-      "quotesCount": 9,
-      "inStockCount": 4,
-      "outOfStockCount": 3,
-      "filteredBaitCount": 2,
-      "minLandedCny": 38.45,
+      "quotesCount": 8,
+      "inStockCount": 6,
+      "outOfStockCount": 1,
+      "filteredBaitCount": 1,
+      "minLandedCny": 35.05,
       "minRawLandedCny": 0.02,
       "medianLandedCny": 56.44,
       "maxLandedCny": 339.89,
-      "minSafeLandedCny": 38.45,
+      "minSafeLandedCny": 50.7,
       "lowestMerchantId": "mengzeshop-16688",
       "lowestMerchantName": "Muse海贼团",
       "lowestMerchantGrade": "A",
@@ -15867,8 +15863,8 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 38.45,
-          "safeMinCny": 38.45,
+          "minCny": 35.05,
+          "safeMinCny": 50.7,
           "medianCny": 56.44
         }
       ]
@@ -15887,19 +15883,19 @@
       "lowRegionNote": "独享不拼车 · 关注质保天数",
       "billingCycle": "月付",
       "officialCny": 133.8,
-      "quotesCount": 1,
+      "quotesCount": 3,
       "inStockCount": 0,
-      "outOfStockCount": 1,
+      "outOfStockCount": 3,
       "filteredBaitCount": 0,
-      "minLandedCny": 117.89,
-      "minRawLandedCny": 117.89,
-      "medianLandedCny": 117.89,
+      "minLandedCny": 72.16,
+      "minRawLandedCny": 72.16,
+      "medianLandedCny": 82,
       "maxLandedCny": 117.89,
-      "minSafeLandedCny": 117.89,
-      "lowestMerchantId": "maihao-ai",
-      "lowestMerchantName": "Maihao AI",
-      "lowestMerchantGrade": "A",
-      "lowestQuoteTitle": "⌨️ Cursor Pro成品账号｜1个月｜27天质保 [1 account / 30 days / 1个账号 / 1个月 / 1個賬號 / 1個月]",
+      "minSafeLandedCny": 72.16,
+      "lowestMerchantId": "16688-lccd",
+      "lowestMerchantName": "奶小崽专卖小铺",
+      "lowestMerchantGrade": "B",
+      "lowestQuoteTitle": "可生成视频 G.rok Premium+cursor+G.rok bot  独享成品号30天 $30/档 原SuperG.rok 质保24小时",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -16077,9 +16073,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 117.89,
-          "safeMinCny": 117.89,
-          "medianCny": 117.89
+          "minCny": 72.16,
+          "safeMinCny": 72.16,
+          "medianCny": 82
         }
       ]
     },
@@ -16097,14 +16093,14 @@
       "lowRegionNote": "按次/按包计费",
       "billingCycle": "额度包",
       "officialCny": 66.9,
-      "quotesCount": 29,
-      "inStockCount": 15,
-      "outOfStockCount": 0,
-      "filteredBaitCount": 14,
+      "quotesCount": 46,
+      "inStockCount": 14,
+      "outOfStockCount": 9,
+      "filteredBaitCount": 31,
       "minLandedCny": 2.06,
-      "minRawLandedCny": 0.08,
-      "medianLandedCny": 8.02,
-      "maxLandedCny": 32.64,
+      "minRawLandedCny": 0.02,
+      "medianLandedCny": 9.48,
+      "maxLandedCny": 45.7,
       "minSafeLandedCny": 2.06,
       "lowestMerchantId": "id99cc",
       "lowestMerchantName": "ID99 账号站",
@@ -16289,7 +16285,7 @@
           "date": "2026-12-29",
           "minCny": 2.06,
           "safeMinCny": 2.06,
-          "medianCny": 8.02
+          "medianCny": 9.48
         }
       ]
     },
@@ -16513,15 +16509,15 @@
       "lowRegionNote": "美/日/土区正规卡密",
       "billingCycle": "额度包",
       "officialCny": 133.8,
-      "quotesCount": 20,
-      "inStockCount": 2,
-      "outOfStockCount": 4,
-      "filteredBaitCount": 14,
+      "quotesCount": 9,
+      "inStockCount": 6,
+      "outOfStockCount": 0,
+      "filteredBaitCount": 3,
       "minLandedCny": 24.63,
-      "minRawLandedCny": 9.64,
-      "medianLandedCny": 91.6,
-      "maxLandedCny": 185.64,
-      "minSafeLandedCny": 24.63,
+      "minRawLandedCny": 10.56,
+      "medianLandedCny": 155.96,
+      "maxLandedCny": 254.8,
+      "minSafeLandedCny": 67.52,
       "lowestMerchantId": "id99cc",
       "lowestMerchantName": "ID99 账号站",
       "lowestMerchantGrade": "A",
@@ -16704,8 +16700,8 @@
         {
           "date": "2026-12-29",
           "minCny": 24.63,
-          "safeMinCny": 24.63,
-          "medianCny": 91.6
+          "safeMinCny": 67.52,
+          "medianCny": 155.96
         }
       ]
     },
@@ -16723,19 +16719,19 @@
       "lowRegionNote": "自动发货 · 极低单价",
       "billingCycle": "额度包",
       "officialCny": 6.7,
-      "quotesCount": 35,
-      "inStockCount": 30,
-      "outOfStockCount": 5,
+      "quotesCount": 58,
+      "inStockCount": 51,
+      "outOfStockCount": 7,
       "filteredBaitCount": 0,
-      "minLandedCny": 0.03,
-      "minRawLandedCny": 0.03,
-      "medianLandedCny": 0.16,
-      "maxLandedCny": 36.05,
-      "minSafeLandedCny": 0.11,
-      "lowestMerchantId": "codesky-store",
-      "lowestMerchantName": "CodeSky 数字铺",
+      "minLandedCny": 0.02,
+      "minRawLandedCny": 0.02,
+      "medianLandedCny": 0.11,
+      "maxLandedCny": 40.18,
+      "minSafeLandedCny": 0.08,
+      "lowestMerchantId": "16688-lccd",
+      "lowestMerchantName": "奶小崽专卖小铺",
       "lowestMerchantGrade": "B",
-      "lowestQuoteTitle": "【二手】微软长效邮箱-outlook-Graph/OAuth2双令牌号-支持IMAP-POP3",
+      "lowestQuoteTitle": "【全网底价】全新微软Outlook/Hotmail邮箱 1次收信体验｜非二手4秒提码",
       "priceHistory30d": [
         {
           "date": "2026-11-30",
@@ -16913,9 +16909,9 @@
         },
         {
           "date": "2026-12-29",
-          "minCny": 0.03,
-          "safeMinCny": 0.11,
-          "medianCny": 0.16
+          "minCny": 0.02,
+          "safeMinCny": 0.08,
+          "medianCny": 0.11
         }
       ]
     }

@@ -99,15 +99,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -130,14 +124,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "auto_deliver",
           "label": "自动发货",
@@ -160,21 +149,15 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 81.6,
       "usdtPrice": 12.2,
-      "stock": 21,
+      "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -192,6 +175,31 @@
       "landedPriceCny": 100.98,
       "usdtPrice": 15.09,
       "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-beibei-shop-claude-kyc-c4dbc4cab366c488100c29116-0",
+      "skuId": "claude-kyc",
+      "merchantId": "beibei-shop",
+      "merchantName": "贝贝 AI 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 7400,
+      "merchantUrl": "https://bei-bei.shop/products/claude-portal-assistance",
+      "title": "Claude 门户验证服务",
+      "rawPriceCny": 100,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 102,
+      "usdtPrice": 15.25,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -279,7 +287,32 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-132",
+      "id": "live-acg-sff05-top-claude-kyc-6770",
+      "skuId": "claude-kyc",
+      "merchantId": "sff05-top",
+      "merchantName": "尚飞飞源头店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 14000,
+      "merchantUrl": "https://sff05.top/item/6770",
+      "title": "Claude KYC 韩国认证",
+      "rawPriceCny": 112,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 114.24,
+      "usdtPrice": 17.08,
+      "stock": 20,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-133",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -304,7 +337,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-141",
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-142",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -329,7 +362,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-114",
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-115",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -370,7 +403,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-kyc-140",
+      "id": "live-cat-mengzeshop-liandong-claude-kyc-141",
       "skuId": "claude-kyc",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -399,6 +432,37 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-claude-kyc-G32981760",
+      "skuId": "claude-kyc",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Claude Pro 20刀 过KYC成品号 接预订（人工交付）",
+      "rawPriceCny": 365.04,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 374.17,
+      "usdtPrice": 55.93,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-ld-claude360-claude-kyc-0",
@@ -463,90 +527,18 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-acg-gptplus-top-claude-kyc-762",
+      "id": "live-16688-16688-maidangxie-claude-kyc-G41546032",
       "skuId": "claude-kyc",
-      "merchantId": "gptplus-top",
-      "merchantName": "GPTPlus 严选",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5600,
-      "merchantUrl": "https://gptplus.top/item/762",
-      "title": "kyc认证（身份认证）24 小时全自动几分钟秒完成",
-      "rawPriceCny": 42.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 43.76,
-      "usdtPrice": 6.54,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-zhanghao66-claude-kyc-762",
-      "skuId": "claude-kyc",
-      "merchantId": "zhanghao66",
-      "merchantName": "账号 66 商城",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 6400,
-      "merchantUrl": "https://zhanghao66.com/item/762",
-      "title": "kyc认证（身份认证）24 小时全自动几分钟秒完成",
-      "rawPriceCny": 59,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 60.18,
-      "usdtPrice": 9,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-claude-kyc-218-218",
-      "skuId": "claude-kyc",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-exp-2407",
-      "title": "【韩区·特惠现货】Claude Persona 订阅 KYC 认证协助（个人订阅验证·支持23国IP·免远程·10分钟秒封包退）",
-      "rawPriceCny": 99,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 100.98,
-      "usdtPrice": 15.09,
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "claude 微软普号（过完kyc）",
+      "rawPriceCny": 81.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 83.64,
+      "usdtPrice": 12.5,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -556,273 +548,22 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-claude-kyc-78-78",
-      "skuId": "claude-kyc",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-g34307434",
-      "title": "【韩区·全网断货现货】Claude Portal 门户 KYC 认证协助（被动风控/API门户·支持23国IP·免远程·10分钟秒封包退）",
-      "rawPriceCny": 138,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 140.76,
-      "usdtPrice": 21.04,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-claude-kyc-217-217",
-      "skuId": "claude-kyc",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-exp-1563",
-      "title": "Claude 已过订阅 KYC 普号成品（随机邮箱可自充·仅保首登·封号不保）",
-      "rawPriceCny": 178,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 181.56,
-      "usdtPrice": 27.14,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": true,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "first_login_only",
-          "label": "仅保首登",
-          "tone": "warn"
-        },
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-tehuio-shop-claude-kyc-28",
-      "skuId": "claude-kyc",
-      "merchantId": "tehuio-shop",
-      "merchantName": "特惠 AI 卡网",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 2800,
-      "merchantUrl": "https://tehuio.com/item/28",
-      "title": "Claude Pro1个月成品号（已过kyc）质保交付30分钟内首登",
-      "rawPriceCny": 228,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 232.56,
-      "usdtPrice": 34.76,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-shopcardai-claude-kyc-38",
-      "skuId": "claude-kyc",
-      "merchantId": "shopcardai",
-      "merchantName": "ShopCard AI",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 2500,
-      "merchantUrl": "https://shopcardai.click/item/38",
-      "title": "Claude 已过KYC PRO成品号",
-      "rawPriceCny": 260,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 265.2,
-      "usdtPrice": 39.64,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-opengate-shop-claude-kyc-101-101",
-      "skuId": "claude-kyc",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-exp-72",
-      "title": "Claude Pro 独享月卡官方代充（可选加购过KYC一条龙·30天保订阅·封号不保）",
-      "rawPriceCny": 268,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 273.36,
-      "usdtPrice": 40.86,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-taootp-shop-claude-kyc-28",
-      "skuId": "claude-kyc",
-      "merchantId": "taootp-shop",
-      "merchantName": "TaoOTP AI 铺",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 2300,
-      "merchantUrl": "https://gugugugagaga.taootp.com/item/28",
-      "title": "Claude Pro1个月成品号（已过kyc）质保交付30分钟内首登",
-      "rawPriceCny": 273.6,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 279.07,
-      "usdtPrice": 41.71,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-flyai-shop-claude-kyc-61-62",
-      "skuId": "claude-kyc",
-      "merchantId": "flyai-shop",
-      "merchantName": "FlyAI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4800,
-      "merchantUrl": "https://flyai.qzz.io/products/3",
-      "title": "claude max x20 $200 成品 无质保 已过KYC",
-      "rawPriceCny": 369,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 376.38,
-      "usdtPrice": 56.26,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-aijiayou-win-claude-kyc-cmtwbb1z10008mdospwifk4yo-0",
-      "skuId": "claude-kyc",
-      "merchantId": "aijiayou-win",
-      "merchantName": "AI加油站",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3100,
-      "merchantUrl": "https://aijiayou.win/products/2",
-      "title": "Claude MAX 5X 月卡｜IOS官方正规充值 【秒冲】【质保30天】自己先过KYC",
-      "rawPriceCny": 940,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 958.8,
-      "usdtPrice": 143.32,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
       "isBait": false,
       "merchantGrade": "B"
     },
     {
-      "id": "live-dj-aijiayou-win-claude-kyc-cmtwbb20d0009mdoscytbmbmg-0",
+      "id": "live-16688-16688-lccd-claude-kyc-G90354696",
       "skuId": "claude-kyc",
-      "merchantId": "aijiayou-win",
-      "merchantName": "AI加油站",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3100,
-      "merchantUrl": "https://aijiayou.win/products/Claude",
-      "title": "Claude MAX 20X 月卡｜IOS官方正规充值 【秒冲】【质保30天】自己先过KYC",
-      "rawPriceCny": 1880,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1917.6,
-      "usdtPrice": 286.64,
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "claude 微软普号（过完kyc）",
+      "rawPriceCny": 82.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 84.56,
+      "usdtPrice": 12.64,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -831,32 +572,21 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "B"
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 27,
-  "inStockCount": 15,
-  "outOfStockCount": 12,
+  "quotesCount": 20,
+  "inStockCount": 18,
+  "outOfStockCount": 2,
   "filteredBaitCount": 0,
   "minLandedCny": 51,
   "minRawLandedCny": 51,
-  "medianLandedCny": 140.76,
-  "maxLandedCny": 1917.6,
-  "minSafeLandedCny": 100.98,
+  "medianLandedCny": 102,
+  "maxLandedCny": 459,
+  "minSafeLandedCny": 71.3,
   "lowestMerchantId": "beibei-shop",
   "lowestMerchantName": "贝贝 AI 卡网",
   "lowestMerchantGrade": "A",
@@ -1039,8 +769,8 @@
     {
       "date": "2026-12-29",
       "minCny": 51,
-      "safeMinCny": 100.98,
-      "medianCny": 140.76
+      "safeMinCny": 71.3,
+      "medianCny": 102
     }
   ]
 }

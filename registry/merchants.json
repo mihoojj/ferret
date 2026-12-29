@@ -79,39 +79,6 @@
       "note": "基于 Dujiao-Next 公开商品 API，提供 ChatGPT Plus / Go / Muse 及主流 AI 成品号自动发货。"
     },
     {
-      "id": "xxxyan-cc",
-      "name": "小言 AI 卡网",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://xxxyan.cc",
-      "feedUrl": "https://xxxyan.cc/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 4400,
-      "note": "基于 Dujiao-Next 公开商品 API，涵盖海外老邮箱、接码与 AI 配套周边现货。"
-    },
-    {
-      "id": "payforgpt",
-      "name": "PayForGPT",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://payforgpt.com",
-      "feedUrl": "https://payforgpt.com/api/v1/public/products",
-      "defaultFeeRate": 0,
-      "estimatedSales": 8800,
-      "note": "基于 Dujiao-Next 公开商品 API，支持原号开通与国内数电发票。"
-    },
-    {
-      "id": "opengate-shop",
-      "name": "OpenGate 数字卡网",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://shop.opengate.stream",
-      "feedUrl": "https://shop.opengate.stream/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 3200,
-      "note": "基于 Dujiao-Next 的公开只读商品 API，主打 Claude 独立环境与直充服务。"
-    },
-    {
       "id": "oachong",
       "name": "欧安AI充值",
       "adapter": "jsonld",
@@ -245,50 +212,6 @@
       "note": "基于 Dujiao-Next 的大型海外数字资产与 AI 订阅商城，涵盖直充、成品号与邮箱全品类。"
     },
     {
-      "id": "zynexus-ai",
-      "name": "AI 代充商城",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://shop.zynexus.top",
-      "feedUrl": "https://shop.zynexus.top/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 3600,
-      "note": "基于 Dujiao-Next 公开商品 API，覆盖 ChatGPT Go / Plus / Pro 与多规格 AI 订阅。"
-    },
-    {
-      "id": "xykj888",
-      "name": "888 数字资源铺",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://888.xykj888.org",
-      "feedUrl": "https://888.xykj888.org/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 11200,
-      "note": "基于异次元发卡公开只读接口，覆盖 AI 成品号、谷歌/微软邮箱、海外 Apple ID 与接码服务。"
-    },
-    {
-      "id": "arcadia-xykj888",
-      "name": "Arcadia 数字站",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://arcadia.xykj888.org",
-      "feedUrl": "https://arcadia.xykj888.org/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 6400,
-      "note": "基于异次元发卡公开只读接口，涵盖主流 AI 账号与海外邮箱自动发货。"
-    },
-    {
-      "id": "dadaiguai",
-      "name": "大大怪资源商城",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://lookll.com",
-      "feedUrl": "https://lookll.com/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 8900,
-      "note": "基于异次元发卡公开只读接口，主打 AI 独享成品号、海外邮箱与工具配套。"
-    },
-    {
       "id": "id99cc",
       "name": "ID99 账号站",
       "adapter": "acgfaka",
@@ -322,72 +245,6 @@
       "note": "基于 Dujiao-Next 公开商品 API，提供 ChatGPT / Claude / Gemini 自动发卡。"
     },
     {
-      "id": "burstpro-ai",
-      "name": "BurstPro AI",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://burstpro-ai.online",
-      "feedUrl": "https://burstpro-ai.online/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 3200,
-      "note": "基于 Dujiao-Next 公开商品 API，涵盖多规格 AI 订阅与独享账号。"
-    },
-    {
-      "id": "qzweb-cloud",
-      "name": "QZWeb AI 卡网",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://www.qzweb.cloud",
-      "feedUrl": "https://www.qzweb.cloud/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 4500,
-      "note": "基于 Dujiao-Next 公开接口，覆盖 AI 订阅直充与自动发货成品号。"
-    },
-    {
-      "id": "ccdawang-win",
-      "name": "CC大王 AI 卡网",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://ccdawang.win",
-      "feedUrl": "https://ccdawang.win/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 2400,
-      "note": "基于 Dujiao-Next 公开商品 API，主打精选 ChatGPT 与 AI 订阅卡密。"
-    },
-    {
-      "id": "flyai-shop",
-      "name": "FlyAI 卡网",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://flyai.qzz.io",
-      "feedUrl": "https://flyai.qzz.io/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 4800,
-      "note": "基于 Dujiao-Next 公开接口，覆盖 20+ 款主流 AI 会员与成品号。"
-    },
-    {
-      "id": "aijiayou-win",
-      "name": "AI加油站",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://aijiayou.win",
-      "feedUrl": "https://aijiayou.win/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 3100,
-      "note": "基于 Dujiao-Next 公开接口，主打 ChatGPT / Claude / Gemini 订阅直充。"
-    },
-    {
-      "id": "aictk-shop",
-      "name": "AICTK 严选",
-      "adapter": "dujiao",
-      "enabled": true,
-      "siteUrl": "https://shop.aictk.shop",
-      "feedUrl": "https://shop.aictk.shop/api/v1/public/products",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 2700,
-      "note": "基于 Dujiao-Next 公开商品 API，支持 24h 自动发卡。"
-    },
-    {
       "id": "whh985-shop",
       "name": "WHH985 AI 铺",
       "adapter": "dujiao",
@@ -397,39 +254,6 @@
       "defaultFeeRate": 0.02,
       "estimatedSales": 4300,
       "note": "基于 Dujiao-Next 公开商品 API，覆盖 20+ 主流 AI 订阅与海外账号。"
-    },
-    {
-      "id": "gptplus-top",
-      "name": "GPTPlus 严选",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://gptplus.top",
-      "feedUrl": "https://gptplus.top/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 5600,
-      "note": "基于异次元发卡公开接口，专注 ChatGPT Plus / Pro 与主流 AI 成品号。"
-    },
-    {
-      "id": "gptplus-shop",
-      "name": "GPTPlus 商店",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://gptplus.shop",
-      "feedUrl": "https://gptplus.shop/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 3900,
-      "note": "基于异次元发卡公开接口，提供 ChatGPT 与 Claude 成品号自动发货。"
-    },
-    {
-      "id": "ellaix-shop",
-      "name": "EllaiX 商城",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://ellaixshop.com",
-      "feedUrl": "https://ellaixshop.com/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 4600,
-      "note": "基于异次元发卡公开接口，覆盖多品类 AI 订阅与账号现货。"
     },
     {
       "id": "web3chirou",
@@ -443,28 +267,6 @@
       "note": "基于异次元发卡公开接口，26 个大类覆盖 AI 会员、海外邮箱与工具配套。"
     },
     {
-      "id": "fk-10886",
-      "name": "10886 发卡",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://fk.10886.xyz",
-      "feedUrl": "https://fk.10886.xyz/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 2600,
-      "note": "基于异次元发卡公开接口，提供主流 AI 订阅与成品号自动发货。"
-    },
-    {
-      "id": "codesky-store",
-      "name": "CodeSky 数字铺",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://store.codesky.qzz.io",
-      "feedUrl": "https://store.codesky.qzz.io/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 2900,
-      "note": "基于异次元发卡公开接口，主打 AI 编程与 ChatGPT / Claude 成品号。"
-    },
-    {
       "id": "aisou-pro",
       "name": "Aisou 智充",
       "adapter": "acgfaka",
@@ -476,61 +278,6 @@
       "note": "基于异次元发卡公开接口，主打 ChatGPT Plus 菲区代充卡密与 AI 订阅。"
     },
     {
-      "id": "tehuio-shop",
-      "name": "特惠 AI 卡网",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://tehuio.com",
-      "feedUrl": "https://tehuio.com/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 2800,
-      "note": "基于异次元发卡公开接口，覆盖主流 AI 工具特惠订阅与成品号。"
-    },
-    {
-      "id": "taootp-shop",
-      "name": "TaoOTP AI 铺",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://gugugugagaga.taootp.com",
-      "feedUrl": "https://gugugugagaga.taootp.com/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 2300,
-      "note": "基于异次元发卡公开接口，提供接码、海外邮箱与 AI 账号现货。"
-    },
-    {
-      "id": "zhanghao66",
-      "name": "账号 66 商城",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://zhanghao66.com",
-      "feedUrl": "https://zhanghao66.com/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 6400,
-      "note": "基于异次元发卡公开接口，16 个大类涵盖海外邮箱、Apple ID 与 AI 账号。"
-    },
-    {
-      "id": "shopcardai",
-      "name": "ShopCard AI",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://shopcardai.click",
-      "feedUrl": "https://shopcardai.click/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 2500,
-      "note": "基于异次元发卡公开接口，主打 AI 订阅卡密与成品号自动发卡。"
-    },
-    {
-      "id": "google7676",
-      "name": "Google7676 铺",
-      "adapter": "acgfaka",
-      "enabled": true,
-      "siteUrl": "https://google7676.top",
-      "feedUrl": "https://google7676.top/user/api/index/data",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 2100,
-      "note": "基于异次元发卡公开接口，专注 Google / Gemini 与谷歌邮箱现货。"
-    },
-    {
       "id": "yufenggpt",
       "name": "御风 GPT 卡网",
       "adapter": "acgfaka",
@@ -540,17 +287,6 @@
       "defaultFeeRate": 0.02,
       "estimatedSales": 4400,
       "note": "基于异次元发卡公开接口，覆盖 ChatGPT / Claude / Gemini 主流档位。"
-    },
-    {
-      "id": "12gpt-com",
-      "name": "12GPT 卡网",
-      "adapter": "bigejia",
-      "enabled": true,
-      "siteUrl": "https://12gpt.com",
-      "feedUrl": "https://12gpt.com/bigejia.json",
-      "defaultFeeRate": 0.02,
-      "estimatedSales": 4900,
-      "note": "商家主动公开标准 bigejia.v1 JSON 接口，支持自动发卡与多规格 AI 订阅。"
     },
     {
       "id": "oksub-net",
@@ -595,6 +331,140 @@
       "defaultFeeRate": 0,
       "estimatedSales": 3800,
       "note": "垂直 AI 订阅充值与卡密兑换独立站，公开 Schema.org 结构化报价。"
+    },
+    {
+      "id": "shopcloudrise",
+      "name": "云启 CloudRise",
+      "adapter": "dujiao",
+      "enabled": true,
+      "siteUrl": "https://shopcloudrise.com",
+      "feedUrl": "https://shopcloudrise.com/api/v1/public/products",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 12000,
+      "maxPages": 12,
+      "note": "基于 Dujiao-Next 公开商品 API，1,500+ 全品类 AI 订阅直充与账号现货。"
+    },
+    {
+      "id": "sff05-top",
+      "name": "尚飞飞源头店",
+      "adapter": "acgfaka",
+      "enabled": true,
+      "siteUrl": "https://sff05.top",
+      "feedUrl": "https://sff05.top/user/api/index/data",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 14000,
+      "categoryFilter": "gpt|openai|claude|gemini|grok|cursor|codex|plus|pro|ai|muse",
+      "note": "基于异次元发卡公开接口，3,300+ 商品覆盖 GPT Pro / Plus、Claude、Grok、Gemini 源头货。"
+    },
+    {
+      "id": "16688-lccd",
+      "name": "奶小崽专卖小铺",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/LCCD",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=LCCD",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 16000,
+      "note": "16688 平台头部源头大店（1,800+ 商品），主打低价 ChatGPT Plus / Codex / Claude / Gemini 自动发卡。"
+    },
+    {
+      "id": "16688-aizuidijia",
+      "name": "AI低价源头铺",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=AIZUIDIJIA",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 13500,
+      "note": "16688 平台高性价比大店（1,300+ 商品），覆盖主流 AI 会员直充、卡密与独享成品号。"
+    },
+    {
+      "id": "16688-xai",
+      "name": "XAI 全品类超市",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S209643",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S209643",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 11000,
+      "note": "16688 平台全品类低价 AI 超市（790+ 商品），支持 24h 自动发卡。"
+    },
+    {
+      "id": "16688-lufei",
+      "name": "路飞AI",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=LUFEI",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 9800,
+      "note": "16688 平台高库存率大店（530+ 商品，有货率 >70%），主打主流 AI 会员与编程工具。"
+    },
+    {
+      "id": "16688-zhushi",
+      "name": "珠世AI",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S265669",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S265669",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 7600,
+      "note": "16688 平台偏低价 AI 订阅与成品号店铺（260+ 商品）。"
+    },
+    {
+      "id": "16688-maidangxie",
+      "name": "麦当蟹AI",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S445214",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S445214",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 8200,
+      "note": "16688 平台低价高库存店铺（有货率 >70%），主打 ChatGPT Plus / Claude / Gemini 实惠直充。"
+    },
+    {
+      "id": "16688-freelife",
+      "name": "Free-life AI小店",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/s412526",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=s412526",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 6900,
+      "note": "16688 平台高现货率小店（有货率 83%），ChatGPT Plus 直充价格具竞争力。"
+    },
+    {
+      "id": "16688-pifa",
+      "name": "AI批发杂货店",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S854674",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S854674",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 6500,
+      "note": "16688 平台批发向 AI 货源铺（160+ 商品），支持自动发卡。"
+    },
+    {
+      "id": "16688-changhong",
+      "name": "长虹AI",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S981397",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S981397",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 5800,
+      "note": "16688 平台综合 AI 账号与订阅卡密店铺（100+ 商品）。"
+    },
+    {
+      "id": "16688-qiyue",
+      "name": "七月AI服务商",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S329009",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S329009",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 5400,
+      "note": "16688 平台高现货率服务商（有货率 83%），主打 ChatGPT Plus / Pro 稳定直充。"
     },
     {
       "id": "demo-openfeed-shop",

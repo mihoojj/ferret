@@ -14,6 +14,98 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-16688-16688-aizuidijia-gemini-ultra-cdk-G53677985",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【质保订阅30天】Gemini Ultra 5x 100刀 正价 月卡 CDK代充 IOS渠道",
+      "rawPriceCny": 605,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 620.13,
+      "usdtPrice": 92.7,
+      "stock": 39,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-gemini-ultra-cdk-G65612804",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "rawPriceCny": 615,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 630.38,
+      "usdtPrice": 94.23,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-aisou-pro-gemini-ultra-cdk-105",
       "skuId": "gemini-ultra-cdk",
       "merchantId": "aisou-pro",
@@ -32,14 +124,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "reg_tr",
           "label": "土区",
@@ -60,35 +147,101 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-qzweb-cloud-gemini-ultra-cdk-142-151",
+      "id": "live-16688-16688-freelife-gemini-ultra-cdk-G68278429",
       "skuId": "gemini-ultra-cdk",
-      "merchantId": "qzweb-cloud",
-      "merchantName": "QZWeb AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4500,
-      "merchantUrl": "https://www.qzweb.cloud/products/gemini-ultra-5x-cdk",
-      "title": "Gemini Ultra 5x 月卡｜CDK 直充（人工发卡） [Ultra 5x · 1 个月 · CDK 直充]",
-      "rawPriceCny": 640,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 652.8,
-      "usdtPrice": 97.58,
-      "stock": 99,
+      "merchantId": "16688-freelife",
+      "merchantName": "Free-life AI小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6900,
+      "merchantUrl": "https://www.16688.com.cn/shop/s412526",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "rawPriceCny": 630,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 645.75,
+      "usdtPrice": 96.52,
+      "stock": 3,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         },
         {
           "code": "card_key",
           "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-gemini-ultra-cdk-G22036806",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "rawPriceCny": 660,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 676.5,
+      "usdtPrice": 101.12,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -114,14 +267,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "self_account",
           "label": "充自己号",
@@ -150,14 +298,9 @@
       "warrantyLabel": "保订阅30天·封号不保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -178,36 +321,36 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-acg-xykj888-gemini-ultra-cdk-21846",
+      "id": "live-16688-16688-aizuidijia-gemini-ultra-cdk-G85635144",
       "skuId": "gemini-ultra-cdk",
-      "merchantId": "xykj888",
-      "merchantName": "888 数字资源铺",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 11200,
-      "merchantUrl": "https://888.xykj888.org/item/21846",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "rawPriceCny": 716.1,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 730.42,
-      "usdtPrice": 109.18,
-      "stock": 10,
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "Gemini ultra 5x 100刀月卡密充值/反重力Antigravity成品+100元｜正价渠道 ｜30天质保订阅，不质保封号｜可开发票",
+      "rawPriceCny": 715,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 732.87,
+      "usdtPrice": 109.55,
+      "stock": 30,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
         },
         {
-          "code": "reg_tr",
-          "label": "土区",
-          "tone": "neutral"
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
         },
         {
           "code": "card_key",
@@ -215,8 +358,8 @@
           "tone": "neutral"
         },
         {
-          "code": "ios_iap",
-          "label": "iOS内购",
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -224,36 +367,36 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-acg-arcadia-xykj888-gemini-ultra-cdk-21846",
+      "id": "live-16688-16688-lccd-gemini-ultra-cdk-G10258582",
       "skuId": "gemini-ultra-cdk",
-      "merchantId": "arcadia-xykj888",
-      "merchantName": "Arcadia 数字站",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 6400,
-      "merchantUrl": "https://arcadia.xykj888.org/item/21846",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "rawPriceCny": 781.2,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 796.82,
-      "usdtPrice": 119.11,
-      "stock": 10,
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Gemini ultra 5x 100刀月卡密充值/反重力Antigravity成品+100元｜正价渠道 ｜30天质保订阅，不质保封号｜可开发票",
+      "rawPriceCny": 756,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 774.9,
+      "usdtPrice": 115.83,
+      "stock": 30,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
         },
         {
-          "code": "reg_tr",
-          "label": "土区",
-          "tone": "neutral"
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
         },
         {
           "code": "card_key",
@@ -261,59 +404,13 @@
           "tone": "neutral"
         },
         {
-          "code": "ios_iap",
-          "label": "iOS内购",
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-dadaiguai-gemini-ultra-cdk-21846",
-      "skuId": "gemini-ultra-cdk",
-      "merchantId": "dadaiguai",
-      "merchantName": "大大怪资源商城",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 8900,
-      "merchantUrl": "https://lookll.com/item/21846",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "rawPriceCny": 781.2,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 796.82,
-      "usdtPrice": 119.11,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "reg_tr",
-          "label": "土区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-buygpt-pro-gemini-ultra-cdk-8-50",
@@ -334,14 +431,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -380,14 +472,9 @@
       "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -483,37 +570,6 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-qzweb-cloud-gemini-ultra-cdk-143-152",
-      "skuId": "gemini-ultra-cdk",
-      "merchantId": "qzweb-cloud",
-      "merchantName": "QZWeb AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4500,
-      "merchantUrl": "https://www.qzweb.cloud/products/gemini-ultra-20x-cdk",
-      "title": "Gemini Ultra 20x 月卡｜CDK 直充（人工发卡） [Ultra 20x · 1 个月 · CDK 直充]",
-      "rawPriceCny": 1320,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1346.4,
-      "usdtPrice": 201.26,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -711,6 +767,114 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-lccd-gemini-ultra-cdk-G44600125",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Gemini 5x ultra 会员卡密 卡密自助充值，订阅享 30 天质保",
+      "rawPriceCny": 442.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 453.87,
+      "usdtPrice": 67.84,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-gemini-ultra-cdk-G69942493",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "Gemini Ultra 5x（100刀官方渠道） 月卡cdk直充【质保订阅30天】独享冲你的号~！！！，非成品号",
+      "rawPriceCny": 645,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 661.12,
+      "usdtPrice": 98.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-gemini-ultra-cdk-G85788927",
+      "skuId": "gemini-ultra-cdk",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Gemini 20x ultra 会员卡密 卡密自助充值，订阅享 30 天质保",
+      "rawPriceCny": 712.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 730.62,
+      "usdtPrice": 109.21,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-maihao-ai-gemini-ultra-cdk-42929-47148",
       "skuId": "gemini-ultra-cdk",
       "merchantId": "maihao-ai",
@@ -729,14 +893,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -749,24 +908,24 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
-      "id": "live-acg-xykj888-gemini-ultra-cdk-21847",
+      "id": "live-16688-16688-lccd-gemini-ultra-cdk-G53274057",
       "skuId": "gemini-ultra-cdk",
-      "merchantId": "xykj888",
-      "merchantName": "888 数字资源铺",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 11200,
-      "merchantUrl": "https://888.xykj888.org/item/21847",
-      "title": "Gemini 20X Ultra 充值卡密(iOS土区质保)",
-      "rawPriceCny": 1487.64,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1517.39,
-      "usdtPrice": 226.81,
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【已售45000+，开发票快】【质保订阅30天】 Google ai Ultra 20x 200刀  正规充值 非成品号",
+      "rawPriceCny": 1309.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1341.83,
+      "usdtPrice": 200.57,
       "stock": 0,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
+      "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -774,105 +933,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "reg_tr",
-          "label": "土区",
-          "tone": "neutral"
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         },
         {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-arcadia-xykj888-gemini-ultra-cdk-21847",
-      "skuId": "gemini-ultra-cdk",
-      "merchantId": "arcadia-xykj888",
-      "merchantName": "Arcadia 数字站",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 6400,
-      "merchantUrl": "https://arcadia.xykj888.org/item/21847",
-      "title": "Gemini 20X Ultra 充值卡密(iOS土区质保)",
-      "rawPriceCny": 1622.88,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1655.34,
-      "usdtPrice": 247.43,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_tr",
-          "label": "土区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-dadaiguai-gemini-ultra-cdk-21847",
-      "skuId": "gemini-ultra-cdk",
-      "merchantId": "dadaiguai",
-      "merchantName": "大大怪资源商城",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 8900,
-      "merchantUrl": "https://lookll.com/item/21847",
-      "title": "Gemini 20X Ultra 充值卡密(iOS土区质保)",
-      "rawPriceCny": 1622.88,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1655.34,
-      "usdtPrice": 247.43,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_tr",
-          "label": "土区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-id99cc-gemini-ultra-cdk-21847",
@@ -917,19 +989,19 @@
     }
   ],
   "officialCny": 1672.5,
-  "quotesCount": 22,
-  "inStockCount": 17,
-  "outOfStockCount": 5,
+  "quotesCount": 24,
+  "inStockCount": 18,
+  "outOfStockCount": 6,
   "filteredBaitCount": 0,
-  "minLandedCny": 632.4,
-  "minRawLandedCny": 632.4,
-  "medianLandedCny": 1313.76,
+  "minLandedCny": 620.13,
+  "minRawLandedCny": 620.13,
+  "medianLandedCny": 774.9,
   "maxLandedCny": 1793.28,
-  "minSafeLandedCny": 863.23,
-  "lowestMerchantId": "aisou-pro",
-  "lowestMerchantName": "Aisou 智充",
+  "minSafeLandedCny": 620.13,
+  "lowestMerchantId": "16688-aizuidijia",
+  "lowestMerchantName": "AI低价源头铺",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+  "lowestQuoteTitle": "【质保订阅30天】Gemini Ultra 5x 100刀 正价 月卡 CDK代充 IOS渠道",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -1107,9 +1179,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 632.4,
-      "safeMinCny": 863.23,
-      "medianCny": 1313.76
+      "minCny": 620.13,
+      "safeMinCny": 620.13,
+      "medianCny": 774.9
     }
   ]
 }

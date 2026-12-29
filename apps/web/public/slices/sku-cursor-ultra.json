@@ -74,39 +74,86 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-opengate-shop-cursor-ultra-115-115",
+      "id": "live-16688-16688-aizuidijia-cursor-ultra-G70539769",
       "skuId": "cursor-ultra",
-      "merchantId": "opengate-shop",
-      "merchantName": "OpenGate 数字卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 3200,
-      "merchantUrl": "https://shop.opengate.stream/products/og-exp-1131",
-      "title": "Cursor Ultra $200新套餐成品（28天保）",
-      "rawPriceCny": 1318,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1344.36,
-      "usdtPrice": 200.95,
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【正规实付】Cursor ultra月卡成品号，质保订阅28天【官方会员】",
+      "rawPriceCny": 1130,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1158.25,
+      "usdtPrice": 173.13,
       "stock": 0,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-cursor-ultra-G95503412",
+      "skuId": "cursor-ultra",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "【正规实付】Cursor ultra月卡成品号，质保订阅28天【官方会员】",
+      "rawPriceCny": 1165.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1194.64,
+      "usdtPrice": 178.57,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     }
   ],
   "officialCny": 1338,
-  "quotesCount": 3,
+  "quotesCount": 4,
   "inStockCount": 2,
-  "outOfStockCount": 1,
+  "outOfStockCount": 2,
   "filteredBaitCount": 0,
   "minLandedCny": 1280.29,
   "minRawLandedCny": 1280.29,
-  "medianLandedCny": 1344.36,
+  "medianLandedCny": 1280.29,
   "maxLandedCny": 1530,
   "minSafeLandedCny": 1280.29,
   "lowestMerchantId": "mengzeshop-liandong",
@@ -292,7 +339,7 @@
       "date": "2026-12-29",
       "minCny": 1280.29,
       "safeMinCny": 1280.29,
-      "medianCny": 1344.36
+      "medianCny": 1280.29
     }
   ]
 }

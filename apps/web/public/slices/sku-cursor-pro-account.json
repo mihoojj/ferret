@@ -13,6 +13,68 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-16688-16688-lccd-cursor-pro-account-G62947999",
+      "skuId": "cursor-pro-account",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "可生成视频 G.rok Premium+cursor+G.rok bot  独享成品号30天 $30/档 原SuperG.rok 质保24小时",
+      "rawPriceCny": 70.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 72.16,
+      "usdtPrice": 10.79,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lufei-cursor-pro-account-G55620277",
+      "skuId": "cursor-pro-account",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "可生成视频 G.rok Premium+cursor+G.rok bot  独享成品号30天 $30/档 原SuperG.rok 质保24小时",
+      "rawPriceCny": 80,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 82,
+      "usdtPrice": 12.26,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-maihao-ai-cursor-pro-account-6304-6304",
       "skuId": "cursor-pro-account",
       "merchantId": "maihao-ai",
@@ -35,23 +97,23 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 1,
+  "quotesCount": 3,
   "inStockCount": 0,
-  "outOfStockCount": 1,
+  "outOfStockCount": 3,
   "filteredBaitCount": 0,
-  "minLandedCny": 117.89,
-  "minRawLandedCny": 117.89,
-  "medianLandedCny": 117.89,
+  "minLandedCny": 72.16,
+  "minRawLandedCny": 72.16,
+  "medianLandedCny": 82,
   "maxLandedCny": 117.89,
-  "minSafeLandedCny": 117.89,
-  "lowestMerchantId": "maihao-ai",
-  "lowestMerchantName": "Maihao AI",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "⌨️ Cursor Pro成品账号｜1个月｜27天质保 [1 account / 30 days / 1个账号 / 1个月 / 1個賬號 / 1個月]",
+  "minSafeLandedCny": 72.16,
+  "lowestMerchantId": "16688-lccd",
+  "lowestMerchantName": "奶小崽专卖小铺",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "可生成视频 G.rok Premium+cursor+G.rok bot  独享成品号30天 $30/档 原SuperG.rok 质保24小时",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -229,9 +291,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 117.89,
-      "safeMinCny": 117.89,
-      "medianCny": 117.89
+      "minCny": 72.16,
+      "safeMinCny": 72.16,
+      "medianCny": 82
     }
   ]
 }
