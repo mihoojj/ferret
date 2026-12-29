@@ -94,15 +94,9 @@
       "warrantyLabel": "售后见详情",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -207,6 +201,56 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-chuangxing-cursor-pro-G53274944",
+      "skuId": "cursor-pro",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Cursor pro auto账号",
+      "rawPriceCny": 96,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 98.4,
+      "usdtPrice": 14.71,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-shuishui-cursor-pro-G58185015",
+      "skuId": "cursor-pro",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "Cursor pro auto账号",
+      "rawPriceCny": 100,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 102.5,
+      "usdtPrice": 15.32,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-cursor-pro-G22755594",
       "skuId": "cursor-pro",
       "merchantId": "16688-aizuidijia",
@@ -239,15 +283,15 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 8,
+  "quotesCount": 10,
   "inStockCount": 6,
-  "outOfStockCount": 2,
+  "outOfStockCount": 4,
   "filteredBaitCount": 0,
   "minLandedCny": 59.06,
   "minRawLandedCny": 59.06,
-  "medianLandedCny": 111.18,
+  "medianLandedCny": 102.5,
   "maxLandedCny": 1373.5,
-  "minSafeLandedCny": 111.18,
+  "minSafeLandedCny": 71.75,
   "lowestMerchantId": "aivora-cn",
   "lowestMerchantName": "Aivora 卡网",
   "lowestMerchantGrade": "A",
@@ -430,8 +474,8 @@
     {
       "date": "2026-12-29",
       "minCny": 59.06,
-      "safeMinCny": 111.18,
-      "medianCny": 111.18
+      "safeMinCny": 71.75,
+      "medianCny": 102.5
     }
   ]
 }

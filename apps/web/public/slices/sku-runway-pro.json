@@ -44,6 +44,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-bgj-peipeiai-cc-runway-pro-ld-7x3lod",
+      "skuId": "runway-pro",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-7x3lod",
+      "title": "Runway 9k6积分（质保2天，拿到手尽快使用！）",
+      "rawPriceCny": 250,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 255,
+      "usdtPrice": 38.12,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-bgj-aisourceshop-runway-pro-1000010-0",
       "skuId": "runway-pro",
       "merchantId": "aisourceshop",
@@ -152,6 +183,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-bgj-peipeiai-cc-runway-pro-ld-qjtt2l",
+      "skuId": "runway-pro",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-qjtt2l",
+      "title": "Runway Max 1个月（速刷成品号）",
+      "rawPriceCny": 443.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 452.63,
+      "usdtPrice": 67.66,
+      "stock": 100,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-bgj-aisourceshop-runway-pro-1000010-1",
       "skuId": "runway-pro",
       "merchantId": "aisourceshop",
@@ -211,12 +273,43 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-runway-pro-G37169242",
+      "skuId": "runway-pro",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Runway Pro 12个月（质保30天）｜人工发货",
+      "rawPriceCny": 500.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 512.91,
+      "usdtPrice": 76.67,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 234.2,
-  "quotesCount": 6,
-  "inStockCount": 6,
-  "outOfStockCount": 0,
+  "quotesCount": 9,
+  "inStockCount": 8,
+  "outOfStockCount": 1,
   "filteredBaitCount": 0,
   "minLandedCny": 226.6,
   "minRawLandedCny": 226.6,

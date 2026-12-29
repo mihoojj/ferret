@@ -13,6 +13,68 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-dj-aivora-cn-cursor-shared-136-151",
+      "skuId": "cursor-shared",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/cursor-pro-activator-packages",
+      "title": "Cursor Pro 激活器 [Standard | Daily Pass (100 credits/day) / 标准版-日卡（100额度/天） / 標準版-日卡（100額度/天）]",
+      "rawPriceCny": 3.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.98,
+      "usdtPrice": 0.59,
+      "stock": 24,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-aivora-cn-cursor-shared-136-154",
+      "skuId": "cursor-shared",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/cursor-pro-activator-packages",
+      "title": "Cursor Pro 激活器 [Advanced | Daily Pass (200 credits/day) / 高级版-日卡（200额度/天） / 高級版-日卡（200額度/天）]",
+      "rawPriceCny": 5.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 6.02,
+      "usdtPrice": 0.9,
+      "stock": 25,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-cursor-shared-263",
       "skuId": "cursor-shared",
       "merchantId": "mengzeshop-liandong",
@@ -218,6 +280,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-pingtouge-cursor-shared-G70598274",
+      "skuId": "cursor-shared",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "可生成视频 G.rok Premium+Cursor（G.rok build）+G.rok bot 独享成品号周卡7天 $30/档 原SuperG.rok 质保12小时",
+      "rawPriceCny": 34.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 34.95,
+      "usdtPrice": 5.22,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-cursor-shared-242",
       "skuId": "cursor-shared",
       "merchantId": "mengzeshop-16688",
@@ -280,6 +373,43 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-shuishui-cursor-shared-G87402776",
+      "skuId": "cursor-shared",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
+      "rawPriceCny": 1.59,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.63,
+      "usdtPrice": 0.24,
+      "stock": 1000,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lccd-cursor-shared-G26109681",
       "skuId": "cursor-shared",
       "merchantId": "16688-lccd",
@@ -317,19 +447,19 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-dj-aivora-cn-cursor-shared-136-151",
+      "id": "live-16688-16688-pingtouge-cursor-shared-G11269630",
       "skuId": "cursor-shared",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/cursor-pro-activator-packages",
-      "title": "Cursor Pro 激活器 [Standard | Daily Pass (100 credits/day) / 标准版-日卡（100额度/天） / 標準版-日卡（100額度/天）]",
-      "rawPriceCny": 3.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 3.98,
-      "usdtPrice": 0.59,
-      "stock": 24,
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
+      "rawPriceCny": 1.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.64,
+      "usdtPrice": 0.25,
+      "stock": 1000,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -340,7 +470,7 @@
       "tags": [
         {
           "code": "bait_filtered",
-          "label": "偏离中位价过低",
+          "label": "极低引流标价",
           "tone": "risk"
         },
         {
@@ -350,61 +480,24 @@
         }
       ],
       "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-aivora-cn-cursor-shared-136-154",
-      "skuId": "cursor-shared",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/cursor-pro-activator-packages",
-      "title": "Cursor Pro 激活器 [Advanced | Daily Pass (200 credits/day) / 高级版-日卡（200额度/天） / 高級版-日卡（200額度/天）]",
-      "rawPriceCny": 5.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 6.02,
-      "usdtPrice": 0.9,
-      "stock": 25,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 33.5,
-  "quotesCount": 12,
-  "inStockCount": 9,
+  "quotesCount": 15,
+  "inStockCount": 12,
   "outOfStockCount": 0,
   "filteredBaitCount": 3,
-  "minLandedCny": 11.33,
-  "minRawLandedCny": 1.64,
+  "minLandedCny": 3.98,
+  "minRawLandedCny": 1.63,
   "medianLandedCny": 32.61,
   "maxLandedCny": 39.72,
   "minSafeLandedCny": 24.38,
-  "lowestMerchantId": "mengzeshop-liandong",
-  "lowestMerchantName": "梦泽AI",
+  "lowestMerchantId": "aivora-cn",
+  "lowestMerchantName": "Aivora 卡网",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "cursor日卡-不换号-插件 每天对话200-400次",
+  "lowestQuoteTitle": "Cursor Pro 激活器 [Standard | Daily Pass (100 credits/day) / 标准版-日卡（100额度/天） / 標準版-日卡（100額度/天）]",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -582,7 +675,7 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 11.33,
+      "minCny": 3.98,
       "safeMinCny": 24.38,
       "medianCny": 32.61
     }

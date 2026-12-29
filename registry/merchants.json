@@ -764,6 +764,83 @@
       "note": "16688 平台 100% 现货小店，主打 Gemini Pro iOS 官方直充（可开票）。"
     },
     {
+      "id": "16688-pingtouge",
+      "name": "平头哥 AI 源头直供",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S151675",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S151675",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 22000,
+      "note": "16688 平台超大型源头直供店（2,051 款 / 1,355 在售），全品类覆盖 GPT / Claude / Gemini / Muse。"
+    },
+    {
+      "id": "16688-chuangxing",
+      "name": "AI 创星源头铺",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S229772",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S229772",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 19500,
+      "note": "16688 平台超大型全品类源头铺（2,067 款 / 1,204 在售），覆盖主流 AI 订阅、卡密与成品号。"
+    },
+    {
+      "id": "16688-shuishui",
+      "name": "水水 AI 小铺",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S226314",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S226314",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 9400,
+      "note": "16688 平台高现货率大店（280 款 / 188 在售），主打 Muse 助力与主流 AI 会员直充。"
+    },
+    {
+      "id": "16688-maichanren",
+      "name": "AI 卖铲人",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/S358946",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=S358946",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 8800,
+      "note": "16688 平台 A 级大店（252 款 / 153 在售），覆盖主流 AI 订阅与工具配套。"
+    },
+    {
+      "id": "16688-s394476",
+      "name": "AI 技术源头秒发",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/s394476",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=s394476",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 8100,
+      "note": "16688 平台 A 级源头大店（201 款 / 113 在售），支持 24h 自动发货。"
+    },
+    {
+      "id": "16688-youye",
+      "name": "右野 AI 小铺",
+      "adapter": "shop16688",
+      "enabled": true,
+      "siteUrl": "https://www.16688.com.cn/shop/s536422",
+      "feedUrl": "https://www.16688.com.cn/shopApi/goods/list?shop_no=s536422",
+      "defaultFeeRate": 0.025,
+      "estimatedSales": 3400,
+      "note": "16688 平台高现货率小店（10/13 在售），主打 Muse 助力与 AI 订阅。"
+    },
+    {
+      "id": "peipeiai-cc",
+      "name": "佩佩 AI",
+      "adapter": "bigejia",
+      "enabled": true,
+      "siteUrl": "https://peipeiai.cc",
+      "feedUrl": "https://peipeiai.cc/bigejia.json",
+      "defaultFeeRate": 0.02,
+      "estimatedSales": 6200,
+      "note": "商家主动公开标准 bigejia.v1 JSON 接口，覆盖主流 AI 订阅、Muse 助力与成品号。"
+    },
+    {
       "id": "demo-openfeed-shop",
       "name": "社区 OpenFeed 接入模板（复制此项并改为 enabled: true）",
       "adapter": "openfeed",

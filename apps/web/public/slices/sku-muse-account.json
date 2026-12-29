@@ -13,6 +13,31 @@
   "billingCycle": "额度包",
   "quotes": [
     {
+      "id": "live-cat-mengzeshop-liandong-muse-account-302",
+      "skuId": "muse-account",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/6dl22q",
+      "title": "Muse AI 10亿token账号（质保1小时）",
+      "rawPriceCny": 1.95,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 2.01,
+      "usdtPrice": 0.3,
+      "stock": 100,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保1小时",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-xai-muse-account-G99112279",
       "skuId": "muse-account",
       "merchantId": "16688-xai",
@@ -31,14 +56,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -67,14 +87,40 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s394476-muse-account-G76460677",
+      "skuId": "muse-account",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "【先看库存再下单】Muse 成品号 额度20亿token  质保1h首登",
+      "rawPriceCny": 2.14,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.19,
+      "usdtPrice": 0.33,
+      "stock": 83,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
           "code": "exclusive",
           "label": "独享",
@@ -203,19 +249,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-ggbondai-muse-account-890uwg",
+      "id": "live-16688-16688-s394476-muse-account-G39079343",
       "skuId": "muse-account",
-      "merchantId": "catfk-ggbondai",
-      "merchantName": "肖恩 AI",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 6800,
-      "merchantUrl": "https://catfk.com/item/890uwg",
-      "title": "【自营主推】Muse10亿token成品号",
-      "rawPriceCny": 4.72,
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "MUSE 成品账号｜新版40亿拉满成品号 纯手工稳定成品直接用·满额度",
+      "rawPriceCny": 4.66,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 4.84,
-      "usdtPrice": 0.72,
-      "stock": 302,
+      "landedPriceCny": 4.78,
+      "usdtPrice": 0.71,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -230,211 +276,6 @@
           "tone": "neutral"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-2l361b33-muse-account-6gbbpc",
-      "skuId": "muse-account",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/6gbbpc",
-      "title": "【自营主推】Muse10亿token成品号",
-      "rawPriceCny": 5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 5.13,
-      "usdtPrice": 0.77,
-      "stock": 302,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-wqnioagz-muse-account-gqkjbl",
-      "skuId": "muse-account",
-      "merchantId": "catfk-wqnioagz",
-      "merchantName": "小克的 AI 公寓",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 5500,
-      "merchantUrl": "https://catfk.com/item/gqkjbl",
-      "title": "【自营主推】Muse10亿token成品号",
-      "rawPriceCny": 6.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 6.66,
-      "usdtPrice": 1,
-      "stock": 302,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-ggbondai-muse-account-a8qngn",
-      "skuId": "muse-account",
-      "merchantId": "catfk-ggbondai",
-      "merchantName": "肖恩 AI",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 6800,
-      "merchantUrl": "https://catfk.com/item/a8qngn",
-      "title": "Muse成品号10亿",
-      "rawPriceCny": 7.08,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 7.26,
-      "usdtPrice": 1.09,
-      "stock": 18,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-wqnioagz-muse-account-m21ir3",
-      "skuId": "muse-account",
-      "merchantId": "catfk-wqnioagz",
-      "merchantName": "小克的 AI 公寓",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 5500,
-      "merchantUrl": "https://catfk.com/item/m21ir3",
-      "title": "Muse成品号10亿(稳定版）",
-      "rawPriceCny": 7.7,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 7.89,
-      "usdtPrice": 1.18,
-      "stock": 18,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-2l361b33-muse-account-5zvnqt",
-      "skuId": "muse-account",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/5zvnqt",
-      "title": "muse周卡（质保一周）",
-      "rawPriceCny": 8,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 8.2,
-      "usdtPrice": 1.23,
-      "stock": 40,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-2l361b33-muse-account-tf6gss",
-      "skuId": "muse-account",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/tf6gss",
-      "title": "Muse成品号10亿",
-      "rawPriceCny": 8,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 8.2,
-      "usdtPrice": 1.23,
-      "stock": 18,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-ggbondai-muse-account-tsqnh0",
-      "skuId": "muse-account",
-      "merchantId": "catfk-ggbondai",
-      "merchantName": "肖恩 AI",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 6800,
-      "merchantUrl": "https://catfk.com/item/tsqnh0",
-      "title": "muse周卡（质保一周）",
-      "rawPriceCny": 8.26,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 8.47,
-      "usdtPrice": 1.27,
-      "stock": 40,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -482,32 +323,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 11.27,
       "usdtPrice": 1.68,
-      "stock": 117,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-2l361b33-muse-account-p1qp2l",
-      "skuId": "muse-account",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/p1qp2l",
-      "title": "muse10亿310亿抽奖（每7号含1个310亿，1个10亿超稳定版，1个310亿超稳定版隐藏款）",
-      "rawPriceCny": 15,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 15.37,
-      "usdtPrice": 2.3,
-      "stock": 50,
+      "stock": 110,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -532,7 +348,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 15.5,
       "usdtPrice": 2.32,
-      "stock": 5,
+      "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -618,56 +434,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-wqnioagz-muse-account-w7au3b",
-      "skuId": "muse-account",
-      "merchantId": "catfk-wqnioagz",
-      "merchantName": "小克的 AI 公寓",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 5500,
-      "merchantUrl": "https://catfk.com/item/w7au3b",
-      "title": "muse10亿310亿抽奖（每7号含1个310亿，1个10亿超稳定版，1个310亿超稳定版隐藏款）",
-      "rawPriceCny": 16.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 16.91,
-      "usdtPrice": 2.53,
-      "stock": 50,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-ggbondai-muse-account-weet4f",
-      "skuId": "muse-account",
-      "merchantId": "catfk-ggbondai",
-      "merchantName": "肖恩 AI",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 6800,
-      "merchantUrl": "https://catfk.com/item/weet4f",
-      "title": "muse10亿310亿抽奖（每7号含1个310亿，1个10亿超稳定版，1个310亿超稳定版隐藏款）",
-      "rawPriceCny": 16.52,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 16.93,
-      "usdtPrice": 2.53,
-      "stock": 50,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-maidangxie-muse-account-G97844914",
       "skuId": "muse-account",
       "merchantId": "16688-maidangxie",
@@ -680,7 +446,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 17.22,
       "usdtPrice": 2.57,
-      "stock": 4,
+      "stock": 199,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -742,7 +508,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 18.45,
       "usdtPrice": 2.76,
-      "stock": 4,
+      "stock": 199,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -759,6 +525,37 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-youye-muse-account-G82365375",
+      "skuId": "muse-account",
+      "merchantId": "16688-youye",
+      "merchantName": "右野 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3400,
+      "merchantUrl": "https://www.16688.com.cn/shop/s536422",
+      "title": "Muse AI 310亿成品号  可换绑 【包首登介意勿拍】",
+      "rawPriceCny": 18,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 18.45,
+      "usdtPrice": 2.76,
+      "stock": 199,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-maidangxie-muse-account-G85992363",
@@ -897,7 +694,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 20.29,
       "usdtPrice": 3.03,
-      "stock": 63,
+      "stock": 61,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1052,7 +849,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 21.53,
       "usdtPrice": 3.22,
-      "stock": 63,
+      "stock": 61,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1212,48 +1009,12 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-wqnioagz-muse-account-z6kfiv",
-      "skuId": "muse-account",
-      "merchantId": "catfk-wqnioagz",
-      "merchantName": "小克的 AI 公寓",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 5500,
-      "merchantUrl": "https://catfk.com/item/z6kfiv",
-      "title": "Muse 成品号 10亿 Token 独享账号 邮箱验证码登录",
-      "rawPriceCny": 5.2,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 5.33,
-      "usdtPrice": 0.8,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "exclusive",
-          "label": "独享",
+          "code": "auto_deliver",
+          "label": "自动发货",
           "tone": "neutral"
         }
       ],
@@ -1458,7 +1219,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.18,
       "usdtPrice": 0.03,
-      "stock": 40494,
+      "stock": 40492,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1500,7 +1261,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.18,
       "usdtPrice": 0.03,
-      "stock": 40494,
+      "stock": 40492,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1542,7 +1303,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.19,
       "usdtPrice": 0.03,
-      "stock": 1393,
+      "stock": 2001,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1572,6 +1333,90 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-maichanren-muse-account-G88037576",
+      "skuId": "muse-account",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "Muse AI Token ｜1B（10亿Token）｜卡密自助兑换",
+      "rawPriceCny": 0.19,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.19,
+      "usdtPrice": 0.03,
+      "stock": 40492,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-muse-account-s16-G10159924",
+      "skuId": "muse-account",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G10159924",
+      "title": "Muse AI Token ｜1B（10亿Token）｜卡密自助兑换",
+      "rawPriceCny": 0.2,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.2,
+      "usdtPrice": 0.03,
+      "stock": 42967,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lufei-muse-account-G54150369",
       "skuId": "muse-account",
       "merchantId": "16688-lufei",
@@ -1584,7 +1429,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.21,
       "usdtPrice": 0.03,
-      "stock": 40494,
+      "stock": 40492,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -1614,6 +1459,216 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-shuishui-muse-account-G23060387",
+      "skuId": "muse-account",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【Muse成品号新号】12月29号新号 10亿muse成品号丨带账号CK令牌丨额度10亿 邮箱注册丨独享账号丨必看教程",
+      "rawPriceCny": 0.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.21,
+      "usdtPrice": 0.03,
+      "stock": 2001,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-muse-account-G96917731",
+      "skuId": "muse-account",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "MUSE 10亿Token 成品号 12.29注册。【质保首登】",
+      "rawPriceCny": 0.23,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.24,
+      "usdtPrice": 0.04,
+      "stock": 464,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-maichanren-muse-account-G39525893",
+      "skuId": "muse-account",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "【Muse成品号新号】12月29号新号 10亿muse成品号丨带账号CK令牌丨额度10亿 邮箱注册丨独享账号丨必看教程",
+      "rawPriceCny": 0.23,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.24,
+      "usdtPrice": 0.04,
+      "stock": 2001,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-muse-account-s16-G98850464",
+      "skuId": "muse-account",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G98850464",
+      "title": "MUSE 10亿Token 成品号 12.29注册。【质保首登】",
+      "rawPriceCny": 0.24,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.24,
+      "usdtPrice": 0.04,
+      "stock": 4896,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-muse-account-277",
+      "skuId": "muse-account",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G21555898",
+      "title": "MUSE 10亿Token 成品号 12.29注册。【质保首登】",
+      "rawPriceCny": 0.24,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 0.25,
+      "usdtPrice": 0.04,
+      "stock": 40,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-muse-account-278",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-16688",
@@ -1626,7 +1681,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 1399,
+      "stock": 2002,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(1小时)",
@@ -1668,7 +1723,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 1393,
+      "stock": 2001,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1710,7 +1765,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 1393,
+      "stock": 2001,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1752,7 +1807,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 1393,
+      "stock": 2001,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1782,22 +1837,64 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-276",
+      "id": "live-16688-16688-chuangxing-muse-account-G68382214",
       "skuId": "muse-account",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/qq2l5h",
-      "title": "【首登24小时】Muse10亿成品号 | 没有通话功能丨独享账号丨US环境住宅注册",
-      "rawPriceCny": 0.3,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 0.31,
-      "usdtPrice": 0.05,
-      "stock": 56,
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Muse AI Token 充值卡｜1B（10亿Token）｜卡密自助兑换｜安全快速充值通道",
+      "rawPriceCny": 0.24,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.25,
+      "usdtPrice": 0.04,
+      "stock": 587,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-muse-account-s16-G97601033",
+      "skuId": "muse-account",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G97601033",
+      "title": "【日抛号不可售后】Muse Ai成品号10亿| 带cookie | 80%首登 | 没有售后！",
+      "rawPriceCny": 0.25,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.26,
+      "usdtPrice": 0.04,
+      "stock": 223,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
-      "warrantyLabel": "保首登(24小时)",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
@@ -1821,7 +1918,49 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-shuishui-muse-account-G18046481",
+      "skuId": "muse-account",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【日抛号无售后】Muse成品号12月25号新号 10亿muse成品号带取件令牌丨额度10亿 邮箱注册丨独享账号丨必看教程",
+      "rawPriceCny": 0.33,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.34,
+      "usdtPrice": 0.05,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-aizuidijia-muse-account-G10227354",
@@ -1836,7 +1975,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.39,
       "usdtPrice": 0.06,
-      "stock": 13,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1866,7 +2005,86 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-muse-account-277",
+      "id": "live-16688-16688-shuishui-muse-account-G26268129",
+      "skuId": "muse-account",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "muse成品号10亿 质保首登",
+      "rawPriceCny": 0.38,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.39,
+      "usdtPrice": 0.06,
+      "stock": 497,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s394476-muse-account-G53113897",
+      "skuId": "muse-account",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "【日抛号不可售后】Muse Ai成品号10亿|  80%首登 | 没有售后！",
+      "rawPriceCny": 0.42,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.43,
+      "usdtPrice": 0.06,
+      "stock": 368,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-muse-account-276",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -1878,7 +2096,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.45,
       "usdtPrice": 0.07,
-      "stock": 531,
+      "stock": 498,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(1小时)",
@@ -1893,11 +2111,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -1908,19 +2121,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-aizuidijia-muse-account-G92001342",
+      "id": "live-bgj-peipeiai-cc-muse-account-ld-ck8zf3",
       "skuId": "muse-account",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "【日抛号不可售后】Muse Ai成品号10亿|  80%首登 | 没有售后！",
-      "rawPriceCny": 0.48,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.49,
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-ck8zf3",
+      "title": "muse成品号10亿（新号）无质保",
+      "rawPriceCny": 0.44,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.45,
       "usdtPrice": 0.07,
-      "stock": 382,
+      "stock": 62,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1935,8 +2148,40 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-muse-account-G92001342",
+      "skuId": "muse-account",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【日抛号不可售后】Muse Ai成品号10亿|  80%首登 | 没有售后！",
+      "rawPriceCny": 0.48,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.49,
+      "usdtPrice": 0.07,
+      "stock": 369,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
           "tone": "risk"
         },
         {
@@ -1962,7 +2207,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.49,
       "usdtPrice": 0.07,
-      "stock": 382,
+      "stock": 368,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1974,11 +2219,6 @@
         {
           "code": "bait_filtered",
           "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
           "tone": "risk"
         },
         {
@@ -2004,7 +2244,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.51,
       "usdtPrice": 0.08,
-      "stock": 53,
+      "stock": 43,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "售后见详情",
@@ -2016,11 +2256,6 @@
         {
           "code": "bait_filtered",
           "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
           "tone": "risk"
         }
       ],
@@ -2056,11 +2291,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -2083,7 +2313,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.61,
       "usdtPrice": 0.09,
-      "stock": 2987,
+      "stock": 2456,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2096,11 +2326,6 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -2108,7 +2333,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-293",
+      "id": "live-cat-mengzeshop-liandong-muse-account-292",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -2135,68 +2360,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-muse-account-281",
-      "skuId": "muse-account",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G27958807",
-      "title": "🔥 Muse AI 稳定特殊渠道 | 首登质保24H ✅｜独享成品号 ｜10亿token｜账密2FA发货",
-      "rawPriceCny": 0.62,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 0.64,
-      "usdtPrice": 0.1,
-      "stock": 165,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "质保24小时",
-      "requiresPassword": false,
-      "firstLoginOnly": true,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "first_login_only",
-          "label": "仅保首登",
-          "tone": "warn"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -2219,7 +2382,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.69,
       "usdtPrice": 0.1,
-      "stock": 2949,
+      "stock": 2948,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2231,11 +2394,6 @@
         {
           "code": "bait_filtered",
           "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
           "tone": "risk"
         },
         {
@@ -2266,7 +2424,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.84,
       "usdtPrice": 0.13,
-      "stock": 157,
+      "stock": 152,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2278,11 +2436,6 @@
         {
           "code": "bait_filtered",
           "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
           "tone": "risk"
         }
       ],
@@ -2315,11 +2468,6 @@
         {
           "code": "bait_filtered",
           "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
           "tone": "risk"
         },
         {
@@ -2360,8 +2508,40 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s394476-muse-account-G77495766",
+      "skuId": "muse-account",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "【先看库存再下单】Muse 成品号 额度10亿token 质保1h首登",
+      "rawPriceCny": 1.37,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.4,
+      "usdtPrice": 0.21,
+      "stock": 44,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
           "tone": "risk"
         },
         {
@@ -2375,7 +2555,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-302",
+      "id": "live-cat-mengzeshop-liandong-muse-account-301",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -2400,11 +2580,6 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -2412,7 +2587,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-muse-account-304",
+      "id": "live-cat-mengzeshop-liandong-muse-account-303",
       "skuId": "muse-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -2439,11 +2614,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -2461,6 +2631,43 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 16000,
       "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Muse自动化运营自媒体课程，解放双手提高效率",
+      "rawPriceCny": 0.11,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.11,
+      "usdtPrice": 0.02,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-muse-account-G39876029",
+      "skuId": "muse-account",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
       "title": "Muse自动化运营自媒体课程，解放双手提高效率",
       "rawPriceCny": 0.11,
       "paymentFeeRate": 0.025,
@@ -2654,6 +2861,248 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-pingtouge-muse-account-G11128535",
+      "skuId": "muse-account",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【首登24小时】Muse 成品号 额度10亿token 7天有问题可换",
+      "rawPriceCny": 0.17,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.17,
+      "usdtPrice": 0.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-muse-account-G96411983",
+      "skuId": "muse-account",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "Muse自媒体运营全攻略",
+      "rawPriceCny": 0.17,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.17,
+      "usdtPrice": 0.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-muse-account-G65896053",
+      "skuId": "muse-account",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "icloud邮箱–Muse成品账号 10亿 token 账-密-2fa 店铺另有310亿账号",
+      "rawPriceCny": 0.17,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.17,
+      "usdtPrice": 0.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-maichanren-muse-account-G92729841",
+      "skuId": "muse-account",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "Muse 10亿token成品号 质保首登",
+      "rawPriceCny": 0.17,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.17,
+      "usdtPrice": 0.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-muse-account-G18834131",
+      "skuId": "muse-account",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Muse自媒体运营全攻略",
+      "rawPriceCny": 0.18,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.18,
+      "usdtPrice": 0.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-maichanren-muse-account-G86169478",
+      "skuId": "muse-account",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "【首登24小时】Muse 成品号 额度10亿token 7天有问题可换",
+      "rawPriceCny": 0.18,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.18,
+      "usdtPrice": 0.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lufei-muse-account-G74272646",
       "skuId": "muse-account",
       "merchantId": "16688-lufei",
@@ -2694,6 +3143,48 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-muse-account-G74860257",
+      "skuId": "muse-account",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Muse 10亿token成品号 质保首登",
+      "rawPriceCny": 0.19,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.19,
+      "usdtPrice": 0.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lufei-muse-account-G36342943",
@@ -2946,22 +3437,59 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-shuishui-muse-account-G43308293",
+      "skuId": "muse-account",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "Muse 通用短剧工作流 | 无限画布 · 一套搞定短剧制作 | 选题→脚本→分镜→角色定妆→生成→拼接成片",
+      "rawPriceCny": 0.31,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.32,
+      "usdtPrice": 0.05,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 83,
-  "inStockCount": 39,
-  "outOfStockCount": 20,
-  "filteredBaitCount": 36,
-  "minLandedCny": 2.12,
+  "quotesCount": 96,
+  "inStockCount": 32,
+  "outOfStockCount": 28,
+  "filteredBaitCount": 57,
+  "minLandedCny": 2.01,
   "minRawLandedCny": 0.18,
-  "medianLandedCny": 16.91,
+  "medianLandedCny": 18.45,
   "maxLandedCny": 94.58,
-  "minSafeLandedCny": 2.55,
-  "lowestMerchantId": "16688-xai",
-  "lowestMerchantName": "XAI 全品类超市",
+  "minSafeLandedCny": 2.01,
+  "lowestMerchantId": "mengzeshop-liandong",
+  "lowestMerchantName": "梦泽AI",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【先看库存再下单】Muse 成品号 额度20亿token  质保1h首登",
+  "lowestQuoteTitle": "Muse AI 10亿token账号（质保1小时）",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -3139,9 +3667,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 2.12,
-      "safeMinCny": 2.55,
-      "medianCny": 16.91
+      "minCny": 2.01,
+      "safeMinCny": 2.01,
+      "medianCny": 18.45
     }
   ]
 }

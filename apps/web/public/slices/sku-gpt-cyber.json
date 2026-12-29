@@ -13,19 +13,19 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-catfk-catfk-2l361b33-gpt-cyber-bck429",
+      "id": "live-bgj-peipeiai-cc-gpt-cyber-ld-co7oua",
       "skuId": "gpt-cyber",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/bck429",
-      "title": "GPT 破甲工具 codex破甲工具【Windows/Mac通用】【GPT cyber效果】",
-      "rawPriceCny": 298,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 305.45,
-      "usdtPrice": 45.66,
-      "stock": 68,
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-co7oua",
+      "title": "OpenAi Blue Cyber代认证",
+      "rawPriceCny": 1250,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1275,
+      "usdtPrice": 190.58,
+      "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -35,23 +35,54 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-gpt-cyber-ld-sdt38t",
+      "skuId": "gpt-cyber",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-sdt38t",
+      "title": "Codex Cyber Plus/Pro 美国认证",
+      "rawPriceCny": 1500,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1530,
+      "usdtPrice": 228.7,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 1,
-  "inStockCount": 1,
+  "quotesCount": 2,
+  "inStockCount": 2,
   "outOfStockCount": 0,
   "filteredBaitCount": 0,
-  "minLandedCny": 305.45,
-  "minRawLandedCny": 305.45,
-  "medianLandedCny": 305.45,
-  "maxLandedCny": 305.45,
-  "minSafeLandedCny": 305.45,
-  "lowestMerchantId": "catfk-2l361b33",
-  "lowestMerchantName": "云猫 AI 福利铺",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "GPT 破甲工具 codex破甲工具【Windows/Mac通用】【GPT cyber效果】",
+  "minLandedCny": 1275,
+  "minRawLandedCny": 1275,
+  "medianLandedCny": 1530,
+  "maxLandedCny": 1530,
+  "minSafeLandedCny": 1275,
+  "lowestMerchantId": "peipeiai-cc",
+  "lowestMerchantName": "佩佩 AI",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "OpenAi Blue Cyber代认证",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -229,9 +260,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 305.45,
-      "safeMinCny": 305.45,
-      "medianCny": 305.45
+      "minCny": 1275,
+      "safeMinCny": 1275,
+      "medianCny": 1530
     }
   ]
 }

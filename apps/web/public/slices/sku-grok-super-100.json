@@ -14,6 +14,42 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-bgj-peipeiai-cc-grok-super-100-ld-fzby7e",
+      "skuId": "grok-super-100",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-fzby7e",
+      "title": "【美区官方充值】 Gr0k Super 一个月半价开通（额度是plus15倍）",
+      "rawPriceCny": 487.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 497.25,
+      "usdtPrice": 74.33,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-whh985-shop-grok-super-100-25-61",
       "skuId": "grok-super-100",
       "merchantId": "whh985-shop",
@@ -162,6 +198,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-shuishui-grok-super-100-G28011503",
+      "skuId": "grok-super-100",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【卡冲官方充值】美区 Gork Super CDK 15x",
+      "rawPriceCny": 679.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 696.99,
+      "usdtPrice": 104.18,
+      "stock": 172,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-nnnn-grok-super-100-G27549413",
       "skuId": "grok-super-100",
       "merchantId": "16688-nnnn",
@@ -275,19 +352,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-wqnioagz-grok-super-100-yaven2",
+      "id": "live-16688-16688-shuishui-grok-super-100-G17856025",
       "skuId": "grok-super-100",
-      "merchantId": "catfk-wqnioagz",
-      "merchantName": "小克的 AI 公寓",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 5500,
-      "merchantUrl": "https://catfk.com/item/yaven2",
-      "title": "GroK Super （蓝V+Bot+gpok 15X） 月卡",
-      "rawPriceCny": 695,
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【官方充值】卡充Gr0K Super 100$质保30天订阅",
+      "rawPriceCny": 700.09,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 712.37,
-      "usdtPrice": 106.48,
-      "stock": 46,
+      "landedPriceCny": 717.59,
+      "usdtPrice": 107.26,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -295,34 +372,25 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-wuapi-grok-super-100-wkd7xe",
-      "skuId": "grok-super-100",
-      "merchantId": "catfk-wuapi",
-      "merchantName": "武 API 中转铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 8200,
-      "merchantUrl": "https://catfk.com/item/wkd7xe",
-      "title": "Grok Super 蓝V 15X 月卡",
-      "rawPriceCny": 703.99,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 721.59,
-      "usdtPrice": 107.86,
-      "stock": 46,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-grok-super-100-G29801014",
@@ -373,6 +441,88 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 16000,
       "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【官方充值】卡充Gr0K Super 100$质保30天订阅",
+      "rawPriceCny": 712.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 730.62,
+      "usdtPrice": 109.21,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-grok-super-100-G10140743",
+      "skuId": "grok-super-100",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【卡冲官方充值】美区 Gork Super CDK 15x",
+      "rawPriceCny": 712.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 730.62,
+      "usdtPrice": 109.21,
+      "stock": 172,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-grok-super-100-G43478564",
+      "skuId": "grok-super-100",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
       "title": "【官方充值】卡充Gr0K Super 100$质保30天订阅",
       "rawPriceCny": 712.8,
       "paymentFeeRate": 0.025,
@@ -768,31 +918,6 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-catfk-catfk-wuapi-grok-super-100-u6d1pr",
-      "skuId": "grok-super-100",
-      "merchantId": "catfk-wuapi",
-      "merchantName": "武 API 中转铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 8200,
-      "merchantUrl": "https://catfk.com/item/u6d1pr",
-      "title": "Grok Super 100美元 代充",
-      "rawPriceCny": 738.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 756.96,
-      "usdtPrice": 113.15,
-      "stock": 50,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
       "merchantGrade": "A"
     },
     {
@@ -817,104 +942,6 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-plus-grok-super-100-a2osr6",
-      "skuId": "grok-super-100",
-      "merchantId": "catfk-plus",
-      "merchantName": "爱上 AI（云猫大店）",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 15000,
-      "merchantUrl": "https://catfk.com/item/a2osr6",
-      "title": "【质保订阅】Gr ok Super 100刀 1个月充值",
-      "rawPriceCny": 742.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 761.06,
-      "usdtPrice": 113.76,
-      "stock": 25,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-grok-super-100-w923w1",
-      "skuId": "grok-super-100",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/w923w1",
-      "title": "【质保订阅】Gr ok Super 100刀 1个月充值",
-      "rawPriceCny": 742.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 761.06,
-      "usdtPrice": 113.76,
-      "stock": 25,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-2l361b33-grok-super-100-ocrsj1",
-      "skuId": "grok-super-100",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/ocrsj1",
-      "title": "GroK Super 100$ 官方订阅卡充 质保30天订阅",
-      "rawPriceCny": 742.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 761.06,
-      "usdtPrice": 113.76,
-      "stock": 98,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1030,37 +1057,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-yujia-grok-super-100-sme27i",
-      "skuId": "grok-super-100",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/sme27i",
-      "title": "【自营】gro Super 15x 正价100刀月卡【质保订阅】",
-      "rawPriceCny": 780,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 799.5,
-      "usdtPrice": 119.51,
-      "stock": 2,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-lccd-grok-super-100-G68116494",
       "skuId": "grok-super-100",
       "merchantId": "16688-lccd",
@@ -1086,6 +1082,83 @@
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-grok-super-100-G38447311",
+      "skuId": "grok-super-100",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【新版官充】Gr0k Super 月卡充值【质保订阅30天】",
+      "rawPriceCny": 788.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 808.11,
+      "usdtPrice": 120.79,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-grok-super-100-G31131545",
+      "skuId": "grok-super-100",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【官方充值】卡充Gr0K Super 100$质保30天订阅",
+      "rawPriceCny": 792,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 811.8,
+      "usdtPrice": 121.35,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         },
         {
           "code": "bank_card",
@@ -1158,18 +1231,54 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lufei-grok-super-100-G72879831",
+      "id": "live-bgj-peipeiai-cc-grok-super-100-ld-of7rje",
       "skuId": "grok-super-100",
-      "merchantId": "16688-lufei",
-      "merchantName": "路飞AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9800,
-      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-of7rje",
+      "title": "Gr0K Super 100$ 官方订阅卡充 质保30天订阅",
+      "rawPriceCny": 818.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 835.13,
+      "usdtPrice": 124.83,
+      "stock": 93,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-grok-super-100-s16-G72240548",
+      "skuId": "grok-super-100",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G72240548",
       "title": "【卡冲官方充值】美区 Gork Super CDK 15x",
       "rawPriceCny": 825,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 845.62,
-      "usdtPrice": 126.4,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 841.5,
+      "usdtPrice": 125.78,
       "stock": 172,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -1196,63 +1305,22 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
-      "id": "live-catfk-catfk-plus-grok-super-100-46j5ei",
+      "id": "live-16688-16688-lufei-grok-super-100-G72879831",
       "skuId": "grok-super-100",
-      "merchantId": "catfk-plus",
-      "merchantName": "爱上 AI（云猫大店）",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 15000,
-      "merchantUrl": "https://catfk.com/item/46j5ei",
-      "title": "【卡冲官方充值】美区 Grok Super CDK",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "【卡冲官方充值】美区 Gork Super CDK 15x",
       "rawPriceCny": 825,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 845.62,
       "usdtPrice": 126.4,
-      "stock": 5,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-grok-super-100-85ipis",
-      "skuId": "grok-super-100",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/85ipis",
-      "title": "【卡冲官方充值】美区 Grok Super CDK",
-      "rawPriceCny": 825,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 845.62,
-      "usdtPrice": 126.4,
-      "stock": 5,
+      "stock": 172,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1304,6 +1372,67 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-grok-super-100-G73135147",
+      "skuId": "grok-super-100",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【新版官充】Gr0k Super 月卡充值【质保订阅30天】",
+      "rawPriceCny": 876,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 897.9,
+      "usdtPrice": 134.22,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-grok-super-100-ld-bgfowt",
+      "skuId": "grok-super-100",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-bgfowt",
+      "title": "马斯克Gr0k Super充值码，新版一个月Super订阅（15X），Gr0k充值（新版）",
+      "rawPriceCny": 900,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 918,
+      "usdtPrice": 137.22,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lufei-grok-super-100-G53802660",
@@ -1403,6 +1532,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-chuangxing-grok-super-100-G74100591",
+      "skuId": "grok-super-100",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Gro·X·Cursor 三合一订阅 super 半价优惠月卡",
+      "rawPriceCny": 936,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 959.4,
+      "usdtPrice": 143.41,
+      "stock": 49,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lufei-grok-super-100-G20380581",
       "skuId": "grok-super-100",
       "merchantId": "16688-lufei",
@@ -1416,31 +1570,6 @@
       "landedPriceCny": 999.37,
       "usdtPrice": 149.38,
       "stock": 49,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-wqnioagz-grok-super-100-7ac852",
-      "skuId": "grok-super-100",
-      "merchantId": "catfk-wqnioagz",
-      "merchantName": "小克的 AI 公寓",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 5500,
-      "merchantUrl": "https://catfk.com/item/7ac852",
-      "title": "Gork Super（新版三合一）（没货找客服）",
-      "rawPriceCny": 695,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 712.37,
-      "usdtPrice": 106.48,
-      "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1526,19 +1655,19 @@
     }
   ],
   "officialCny": 669,
-  "quotesCount": 45,
-  "inStockCount": 42,
-  "outOfStockCount": 3,
+  "quotesCount": 47,
+  "inStockCount": 45,
+  "outOfStockCount": 2,
   "filteredBaitCount": 0,
-  "minLandedCny": 673.2,
-  "minRawLandedCny": 673.2,
-  "medianLandedCny": 753.78,
+  "minLandedCny": 497.25,
+  "minRawLandedCny": 497.25,
+  "medianLandedCny": 753.37,
   "maxLandedCny": 999.37,
-  "minSafeLandedCny": 673.2,
-  "lowestMerchantId": "whh985-shop",
-  "lowestMerchantName": "WHH985 AI 铺",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【官方充值】卡充 Grok CDK [Grok Super 月卡]",
+  "minSafeLandedCny": 497.25,
+  "lowestMerchantId": "peipeiai-cc",
+  "lowestMerchantName": "佩佩 AI",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "【美区官方充值】 Gr0k Super 一个月半价开通（额度是plus15倍）",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -1716,9 +1845,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 673.2,
-      "safeMinCny": 673.2,
-      "medianCny": 753.78
+      "minCny": 497.25,
+      "safeMinCny": 497.25,
+      "medianCny": 753.37
     }
   ]
 }

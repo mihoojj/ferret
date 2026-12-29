@@ -14,6 +14,83 @@
   "billingCycle": "额度包",
   "quotes": [
     {
+      "id": "live-bgj-peipeiai-cc-codex-credits-ld-47lhqt",
+      "skuId": "codex-credits",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-47lhqt",
+      "title": "Codex 中转平台额度卡 50刀不限时",
+      "rawPriceCny": 25,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 25.5,
+      "usdtPrice": 3.81,
+      "stock": 37,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-codex-credits-360",
+      "skuId": "codex-credits",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G13409141",
+      "title": "⚡【入门尝鲜·VIP2专线】Codex API 编程额度 10M Token CDK秒发 质保30天按余保",
+      "rawPriceCny": 25,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 25.7,
+      "usdtPrice": 3.84,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-aivora-cn-codex-credits-135-148",
       "skuId": "codex-credits",
       "merchantId": "aivora-cn",
@@ -161,6 +238,134 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-shuishui-codex-credits-G80816234",
+      "skuId": "codex-credits",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【官方直充】Codex 额度充值 150点数（6美刀）｜非API｜直充自己账号｜24h全自动卡密 | codex额度",
+      "rawPriceCny": 40.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 42.01,
+      "usdtPrice": 6.28,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-shuishui-codex-credits-G91129771",
+      "skuId": "codex-credits",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【官方充值】Codex 150额度 充个人账号 非Api",
+      "rawPriceCny": 40.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 42.01,
+      "usdtPrice": 6.28,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-shuishui-codex-credits-G57625587",
+      "skuId": "codex-credits",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【官方直充】Codex 额度充值 100点数（4美刀）｜非API｜直充自己账号｜24h全自动卡密 | codex额度",
+      "rawPriceCny": 40.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 42.01,
+      "usdtPrice": 6.28,
+      "stock": 27,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-kotori-codex-credits-G19266700",
@@ -327,6 +532,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-bgj-peipeiai-cc-codex-credits-s16-G11153872",
+      "skuId": "codex-credits",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G11153872",
+      "title": "【官方充值】Codex 100额度 充个人账号 非Api",
+      "rawPriceCny": 46.63,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 47.56,
+      "usdtPrice": 7.11,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-codex-credits-361",
       "skuId": "codex-credits",
       "merchantId": "mengzeshop-16688",
@@ -391,14 +632,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "self_account",
           "label": "充自己号",
@@ -421,7 +657,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 68.34,
       "usdtPrice": 10.22,
-      "stock": 7,
+      "stock": 6,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -845,6 +1081,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-youye-codex-credits-G81872152",
+      "skuId": "codex-credits",
+      "merchantId": "16688-youye",
+      "merchantName": "右野 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3400,
+      "merchantUrl": "https://www.16688.com.cn/shop/s536422",
+      "title": "【官方充值】Codex 250额度 充个人账号 非Api",
+      "rawPriceCny": 70.7,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 72.47,
+      "usdtPrice": 10.83,
+      "stock": 14,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-s644467-codex-credits-G37913761",
       "skuId": "codex-credits",
       "merchantId": "16688-s644467",
@@ -882,7 +1149,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 74.46,
       "usdtPrice": 11.13,
-      "stock": 352,
+      "stock": 351,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -927,6 +1194,37 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 5800,
       "merchantUrl": "https://www.16688.com.cn/shop/S981397",
+      "title": "🔥🔥官方充值 Codex 250额度 $10（非Api）【官方额度点数充值】",
+      "rawPriceCny": 73.34,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 75.17,
+      "usdtPrice": 11.24,
+      "stock": 443,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s394476-codex-credits-G74520921",
+      "skuId": "codex-credits",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
       "title": "🔥🔥官方充值 Codex 250额度 $10（非Api）【官方额度点数充值】",
       "rawPriceCny": 73.34,
       "paymentFeeRate": 0.025,
@@ -1013,6 +1311,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s394476-codex-credits-G75001644",
+      "skuId": "codex-credits",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "🔥🔥官方充值 Codex 250额度 $10（非Api）【官方额度点数充值】",
+      "rawPriceCny": 74.37,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 76.23,
+      "usdtPrice": 11.39,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-aisou-pro-codex-credits-69",
       "skuId": "codex-credits",
       "merchantId": "aisou-pro",
@@ -1025,7 +1354,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 76.5,
       "usdtPrice": 11.43,
-      "stock": 285,
+      "stock": 284,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1483,99 +1812,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-yujia-codex-credits-22jkw8",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/22jkw8",
-      "title": "【官方充值】Codex 250额度点数 非Api",
-      "rawPriceCny": 80.3,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 82.31,
-      "usdtPrice": 12.3,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-codex-credits-jvb9wt",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/jvb9wt",
-      "title": "【官方充值】Codex 250额度 非Api",
-      "rawPriceCny": 80.3,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 82.31,
-      "usdtPrice": 12.3,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-codex-credits-v9smhz",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/v9smhz",
-      "title": "【官方充值】Codex额度充值 | 250额度 | 非API",
-      "rawPriceCny": 80.3,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 82.31,
-      "usdtPrice": 12.3,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-apihub-codex-credits-G58425145",
       "skuId": "codex-credits",
       "merchantId": "16688-apihub",
@@ -1735,19 +1971,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-yujia-codex-credits-lf3j0c",
+      "id": "live-16688-16688-s394476-codex-credits-G97548141",
       "skuId": "codex-credits",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/lf3j0c",
-      "title": "【小店自营 250codex额度  主推】官方充值",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "codex250额度",
       "rawPriceCny": 82.5,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 84.56,
       "usdtPrice": 12.64,
-      "stock": 1,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1755,13 +1991,7 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1998,7 +2228,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 107.1,
       "usdtPrice": 16.01,
-      "stock": 285,
+      "stock": 284,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2226,7 +2456,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 142.8,
       "usdtPrice": 21.35,
-      "stock": 446,
+      "stock": 445,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2525,7 +2755,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 197.31,
       "usdtPrice": 29.49,
-      "stock": 3,
+      "stock": 6,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -3196,103 +3426,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-wuapi-codex-credits-pmtsei",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-wuapi",
-      "merchantName": "武 API 中转铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 8200,
-      "merchantUrl": "https://catfk.com/item/pmtsei",
-      "title": "Codex Pro 25X 500刀 菲区 CDK",
-      "rawPriceCny": 3656,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3747.4,
-      "usdtPrice": 560.15,
-      "stock": 126,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-wuapi-codex-credits-yaapgf",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-wuapi",
-      "merchantName": "武 API 中转铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 8200,
-      "merchantUrl": "https://catfk.com/item/yaapgf",
-      "title": "Codex Pro 25X 500刀 直充 月卡",
-      "rawPriceCny": 3656,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3747.4,
-      "usdtPrice": 560.15,
-      "stock": 1200,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-wuapi-codex-credits-p483sb",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-wuapi",
-      "merchantName": "武 API 中转铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 8200,
-      "merchantUrl": "https://catfk.com/item/p483sb",
-      "title": "Codex Pro 25X 500刀 美区 CDK",
-      "rawPriceCny": 3760,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3854,
-      "usdtPrice": 576.08,
-      "stock": 126,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-acg-web3chirou-codex-credits-474",
       "skuId": "codex-credits",
       "merchantId": "web3chirou",
@@ -3386,6 +3519,48 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-shuishui-codex-credits-G27087795",
+      "skuId": "codex-credits",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "Codex 好友邀请奖励｜额度增加｜卡密自助邀请 | 邀请地址invite.550717.xyz",
+      "rawPriceCny": 0.72,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.74,
+      "usdtPrice": 0.11,
+      "stock": 843,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lccd-codex-credits-G86701798",
       "skuId": "codex-credits",
       "merchantId": "16688-lccd",
@@ -3470,6 +3645,211 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-pingtouge-codex-credits-G77095125",
+      "skuId": "codex-credits",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "Codex 好友邀请奖励｜额度增加｜卡密自助邀请 | 邀请地址invite.550717.xyz",
+      "rawPriceCny": 0.77,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.79,
+      "usdtPrice": 0.12,
+      "stock": 843,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s394476-codex-credits-G47303582",
+      "skuId": "codex-credits",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "Codex 好友邀请奖励｜额度增加｜卡密自助邀请 | 邀请地址invite.550717.xyz",
+      "rawPriceCny": 0.83,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.85,
+      "usdtPrice": 0.13,
+      "stock": 843,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-codex-credits-G21991227",
+      "skuId": "codex-credits",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Codex 好友邀请奖励｜额度增加｜卡密自助邀请 | 邀请地址invite.550717.xyz",
+      "rawPriceCny": 0.84,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.86,
+      "usdtPrice": 0.13,
+      "stock": 843,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-codex-credits-s16-G52526089",
+      "skuId": "codex-credits",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G52526089",
+      "title": "Codex 好友邀请奖励｜额度增加｜卡密自助邀请 | 邀请地址invite.550717.xyz",
+      "rawPriceCny": 0.88,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.9,
+      "usdtPrice": 0.13,
+      "stock": 843,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-maichanren-codex-credits-G11351540",
+      "skuId": "codex-credits",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "Codex额度畅用加强卡【2H | 2并发】",
+      "rawPriceCny": 3.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.69,
+      "usdtPrice": 0.55,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-maidangxie-codex-credits-G62912745",
       "skuId": "codex-credits",
       "merchantId": "16688-maidangxie",
@@ -3544,19 +3924,19 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-catfk-catfk-2l361b33-codex-credits-k9uayx",
+      "id": "live-16688-16688-pingtouge-codex-credits-G38940269",
       "skuId": "codex-credits",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/k9uayx",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
       "title": "Codex额度畅用加强卡【2H | 2并发】",
-      "rawPriceCny": 4.5,
+      "rawPriceCny": 3.85,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 4.61,
-      "usdtPrice": 0.69,
-      "stock": 81,
+      "landedPriceCny": 3.95,
+      "usdtPrice": 0.59,
+      "stock": 6,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3578,7 +3958,44 @@
       ],
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-codex-credits-G60682669",
+      "skuId": "codex-credits",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Codex额度畅用加强卡【2H | 2并发】",
+      "rawPriceCny": 4.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.31,
+      "usdtPrice": 0.64,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-aivora-cn-codex-credits-135-147",
@@ -3618,6 +4035,43 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-maichanren-codex-credits-G41191864",
+      "skuId": "codex-credits",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "Codex额度畅用加强卡【4H | 2并发】",
+      "rawPriceCny": 6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 6.15,
+      "usdtPrice": 0.92,
+      "stock": 54,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lccd-codex-credits-G44316644",
       "skuId": "codex-credits",
       "merchantId": "16688-lccd",
@@ -3625,6 +4079,43 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 16000,
       "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Codex额度畅用加强卡【2H | 4并发】",
+      "rawPriceCny": 6.05,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 6.2,
+      "usdtPrice": 0.93,
+      "stock": 30,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-codex-credits-G64930763",
+      "skuId": "codex-credits",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
       "title": "Codex额度畅用加强卡【2H | 4并发】",
       "rawPriceCny": 6.05,
       "paymentFeeRate": 0.025,
@@ -3692,19 +4183,19 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-catfk-catfk-2l361b33-codex-credits-hd4tpx",
+      "id": "live-16688-16688-pingtouge-codex-credits-G59719684",
       "skuId": "codex-credits",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/hd4tpx",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
       "title": "Codex额度畅用加强卡【4H | 2并发】",
-      "rawPriceCny": 7.5,
+      "rawPriceCny": 6.6,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 7.69,
-      "usdtPrice": 1.15,
-      "stock": 49,
+      "landedPriceCny": 6.76,
+      "usdtPrice": 1.01,
+      "stock": 54,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3726,22 +4217,96 @@
       ],
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
-      "id": "live-catfk-catfk-2l361b33-codex-credits-wdo8a2",
+      "id": "live-16688-16688-chuangxing-codex-credits-G12496722",
       "skuId": "codex-credits",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/wdo8a2",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Codex额度畅用加强卡【4H | 2并发】",
+      "rawPriceCny": 7.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 7.38,
+      "usdtPrice": 1.1,
+      "stock": 54,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-codex-credits-ld-1ord6x",
+      "skuId": "codex-credits",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-1ord6x",
+      "title": "G/codex中转站【20美刀额度】",
+      "rawPriceCny": 10,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.2,
+      "usdtPrice": 1.52,
+      "stock": 32,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-codex-credits-G42114856",
+      "skuId": "codex-credits",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
       "title": "Codex额度畅用加强卡【6H | 2并发】",
       "rawPriceCny": 10,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 10.25,
       "usdtPrice": 1.53,
-      "stock": 101,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3763,7 +4328,44 @@
       ],
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-maichanren-codex-credits-G49345186",
+      "skuId": "codex-credits",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "Codex额度畅用加强卡【8H | 2并发】",
+      "rawPriceCny": 10.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 10.45,
+      "usdtPrice": 1.56,
+      "stock": 29,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-maidangxie-codex-credits-G84234188",
@@ -3801,43 +4403,6 @@
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-catfk-catfk-2l361b33-codex-credits-6gwxs1",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/6gwxs1",
-      "title": "Codex额度畅用加强卡【8H | 2并发】",
-      "rawPriceCny": 12.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 12.81,
-      "usdtPrice": 1.91,
-      "stock": 40,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "异常低价卡密",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-maidangxie-codex-credits-G41885348",
@@ -3882,22 +4447,22 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-16688-codex-credits-360",
+      "id": "live-16688-16688-maichanren-codex-credits-G98033936",
       "skuId": "codex-credits",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G13409141",
-      "title": "⚡【入门尝鲜·VIP2专线】Codex API 编程额度 10M Token CDK秒发 质保30天按余保",
-      "rawPriceCny": 25,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 25.7,
-      "usdtPrice": 3.84,
-      "stock": 12,
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "Codex额度畅用加强卡【24H | 2并发】",
+      "rawPriceCny": 20.63,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 21.15,
+      "usdtPrice": 3.16,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
@@ -3905,7 +4470,7 @@
       "tags": [
         {
           "code": "bait_filtered",
-          "label": "偏离中位价过低",
+          "label": "异常低价卡密",
           "tone": "risk"
         },
         {
@@ -3914,40 +4479,30 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
       "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 125,
-  "inStockCount": 108,
+  "quotesCount": 139,
+  "inStockCount": 111,
   "outOfStockCount": 3,
-  "filteredBaitCount": 14,
-  "minLandedCny": 36.62,
-  "minRawLandedCny": 0.79,
-  "medianLandedCny": 85.42,
-  "maxLandedCny": 3854,
-  "minSafeLandedCny": 68.34,
-  "lowestMerchantId": "aivora-cn",
-  "lowestMerchantName": "Aivora 卡网",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "CodeX 中转 [Pro Credits | Monthly | $100 total / Pro 额度｜月卡·共100刀 / Pro 額度｜月卡·共100刀]",
+  "filteredBaitCount": 25,
+  "minLandedCny": 25.5,
+  "minRawLandedCny": 0.74,
+  "medianLandedCny": 84.56,
+  "maxLandedCny": 3329.94,
+  "minSafeLandedCny": 51.9,
+  "lowestMerchantId": "peipeiai-cc",
+  "lowestMerchantName": "佩佩 AI",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "Codex 中转平台额度卡 50刀不限时",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -4125,9 +4680,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 36.62,
-      "safeMinCny": 68.34,
-      "medianCny": 85.42
+      "minCny": 25.5,
+      "safeMinCny": 51.9,
+      "medianCny": 84.56
     }
   ]
 }

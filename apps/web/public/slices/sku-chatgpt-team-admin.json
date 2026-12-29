@@ -14,31 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-catfk-catfk-yujia-chatgpt-team-admin-igbt8r",
-      "skuId": "chatgpt-team-admin",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/igbt8r",
-      "title": "team母号+子号 2人席位",
-      "rawPriceCny": 288.4,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 295.61,
-      "usdtPrice": 44.19,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-acg-aisou-pro-chatgpt-team-admin-47",
       "skuId": "chatgpt-team-admin",
       "merchantId": "aisou-pro",
@@ -167,6 +142,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-bgj-peipeiai-cc-chatgpt-team-admin-s16-G26615267",
+      "skuId": "chatgpt-team-admin",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G26615267",
+      "title": "【官方正价】GT.P 团队版 Business 母号代充，含 2 个标准席位，可邀请朋友合用｜质保30天，封号不保",
+      "rawPriceCny": 393.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 401.63,
+      "usdtPrice": 60.03,
+      "stock": 88,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-lufei-chatgpt-team-admin-G41978049",
       "skuId": "chatgpt-team-admin",
       "merchantId": "16688-lufei",
@@ -199,31 +210,6 @@
           "tone": "safe"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-chatgpt-team-admin-nxtln3",
-      "skuId": "chatgpt-team-admin",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/nxtln3",
-      "title": "正规官方G business（team）2席位母号带质保 可开通自己账号不续费纯开通版本",
-      "rawPriceCny": 424.6,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 435.22,
-      "usdtPrice": 65.06,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -348,6 +334,42 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-chatgpt-team-admin-s16-G71883544",
+      "skuId": "chatgpt-team-admin",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G71883544",
+      "title": "【官方充值】GT.P business母号代充+一个高级席位（质保30天）",
+      "rawPriceCny": 1162.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1185.75,
+      "usdtPrice": 177.24,
+      "stock": 45,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lufei-chatgpt-team-admin-G19651352",
@@ -551,64 +573,22 @@
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-chatgpt-team-admin-bdsm0r",
-      "skuId": "chatgpt-team-admin",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/bdsm0r",
-      "title": "team成品号席位 x 1---母号席位",
-      "rawPriceCny": 129,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 132.23,
-      "usdtPrice": 19.77,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
     }
   ],
   "officialCny": 836.3,
-  "quotesCount": 18,
+  "quotesCount": 17,
   "inStockCount": 14,
-  "outOfStockCount": 4,
-  "filteredBaitCount": 4,
-  "minLandedCny": 295.61,
-  "minRawLandedCny": 295.61,
-  "medianLandedCny": 442.68,
+  "outOfStockCount": 3,
+  "filteredBaitCount": 3,
+  "minLandedCny": 316.2,
+  "minRawLandedCny": 316.2,
+  "medianLandedCny": 969,
   "maxLandedCny": 1356.6,
-  "minSafeLandedCny": 295.61,
-  "lowestMerchantId": "catfk-yujia",
-  "lowestMerchantName": "哈哈哈的云小店",
+  "minSafeLandedCny": 316.2,
+  "lowestMerchantId": "aisou-pro",
+  "lowestMerchantName": "Aisou 智充",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "team母号+子号 2人席位",
+  "lowestQuoteTitle": "GPT Team 母号代充(2个标准席位)",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -786,9 +766,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 295.61,
-      "safeMinCny": 295.61,
-      "medianCny": 442.68
+      "minCny": 316.2,
+      "safeMinCny": 316.2,
+      "medianCny": 969
     }
   ]
 }

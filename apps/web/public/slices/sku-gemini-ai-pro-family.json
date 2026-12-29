@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 101.99,
       "usdtPrice": 15.25,
-      "stock": 25,
+      "stock": 24,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -65,19 +65,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lccd-gemini-ai-pro-family-G37688778",
+      "id": "live-16688-16688-maichanren-gemini-ai-pro-family-G88727697",
       "skuId": "gemini-ai-pro-family",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
       "title": "独享（非家庭组） Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】",
-      "rawPriceCny": 106.7,
+      "rawPriceCny": 101.85,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 109.37,
-      "usdtPrice": 16.35,
-      "stock": 25,
+      "landedPriceCny": 104.4,
+      "usdtPrice": 15.61,
+      "stock": 24,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -100,6 +100,139 @@
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lccd-gemini-ai-pro-family-G37688778",
+      "skuId": "gemini-ai-pro-family",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "独享（非家庭组） Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】",
+      "rawPriceCny": 106.7,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 109.37,
+      "usdtPrice": 16.35,
+      "stock": 24,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-gemini-ai-pro-family-G95449880",
+      "skuId": "gemini-ai-pro-family",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "独享（非家庭组） Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】",
+      "rawPriceCny": 106.7,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 109.37,
+      "usdtPrice": 16.35,
+      "stock": 24,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-gemini-ai-pro-family-ld-pe31xx",
+      "skuId": "gemini-ai-pro-family",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-pe31xx",
+      "title": "Gemini Pro 20美元月卡 | iOS官方正价充自己账号 | 独享(非家庭组) | 质保订阅30天",
+      "rawPriceCny": 135,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 137.7,
+      "usdtPrice": 20.58,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         },
         {
           "code": "ios_iap",
@@ -255,6 +388,42 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-pingtouge-gemini-ai-pro-family-G76926403",
+      "skuId": "gemini-ai-pro-family",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【官网直充，非家庭组】Google AI Pro 20刀套餐 月卡 质保30天订阅 售后同步官方",
+      "rawPriceCny": 165,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 169.12,
+      "usdtPrice": 25.28,
+      "stock": 47,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-gemini-ai-pro-family-185",
       "skuId": "gemini-ai-pro-family",
       "merchantId": "mengzeshop-16688",
@@ -289,6 +458,120 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-gemini-ai-pro-family-G94117996",
+      "skuId": "gemini-ai-pro-family",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【官网直充，非家庭组】Google AI Pro 20刀套餐 月卡 质保30天订阅 售后同步官方",
+      "rawPriceCny": 180,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 184.5,
+      "usdtPrice": 27.58,
+      "stock": 47,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-gemini-ai-pro-family-s16-G81684830",
+      "skuId": "gemini-ai-pro-family",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G81684830",
+      "title": "【官网直充，非家庭组】Google AI Pro 20刀套餐 月卡 质保30天订阅 售后同步官方",
+      "rawPriceCny": 187.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 191.25,
+      "usdtPrice": 28.59,
+      "stock": 47,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-gemini-ai-pro-family-ld-7dahxf",
+      "skuId": "gemini-ai-pro-family",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-7dahxf",
+      "title": "内部教程_Gemini3.1Pro如何开启家庭组？（仅图文教程，不含其他使用指导）",
+      "rawPriceCny": 4.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 4.59,
+      "usdtPrice": 0.69,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
     },
     {
       "id": "live-cat-mengzeshop-16688-gemini-ai-pro-family-152",
@@ -386,15 +669,15 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 9,
-  "inStockCount": 7,
+  "quotesCount": 16,
+  "inStockCount": 13,
   "outOfStockCount": 1,
-  "filteredBaitCount": 2,
+  "filteredBaitCount": 3,
   "minLandedCny": 101.99,
-  "minRawLandedCny": 23.2,
+  "minRawLandedCny": 4.59,
   "medianLandedCny": 158.36,
-  "maxLandedCny": 175.79,
-  "minSafeLandedCny": 109.37,
+  "maxLandedCny": 191.25,
+  "minSafeLandedCny": 104.4,
   "lowestMerchantId": "16688-aizuidijia",
   "lowestMerchantName": "AI低价源头铺",
   "lowestMerchantGrade": "A",
@@ -577,7 +860,7 @@
     {
       "date": "2026-12-29",
       "minCny": 101.99,
-      "safeMinCny": 109.37,
+      "safeMinCny": 104.4,
       "medianCny": 158.36
     }
   ]

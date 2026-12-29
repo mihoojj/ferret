@@ -14,6 +14,57 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-bgj-peipeiai-cc-gemini-ultra-family-ld-lu3bic",
+      "skuId": "gemini-ultra-family",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-lu3bic",
+      "title": "Gemini Ultra 5X 100美元月卡 | iOS官方充自己号 | 独享(非家庭组) | 质保订阅30天",
+      "rawPriceCny": 787.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 803.25,
+      "usdtPrice": 120.07,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-gemini-ultra-family-168",
       "skuId": "gemini-ultra-family",
       "merchantId": "mengzeshop-liandong",
@@ -50,19 +101,101 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-wuapi-gemini-ultra-family-2rbnvq",
+      "id": "live-bgj-peipeiai-cc-gemini-ultra-family-ld-dkj89w",
       "skuId": "gemini-ultra-family",
-      "merchantId": "catfk-wuapi",
-      "merchantName": "武 API 中转铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 8200,
-      "merchantUrl": "https://catfk.com/item/2rbnvq",
-      "title": "Gemini Ultra 20X 家庭组席位 月卡",
-      "rawPriceCny": 390,
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-dkj89w",
+      "title": "【独享IOS官冲】Gemini ultra 20x 非家庭组 反重力Antigravity",
+      "rawPriceCny": 1625,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1657.5,
+      "usdtPrice": 247.76,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-gemini-ultra-family-ld-te58tb",
+      "skuId": "gemini-ultra-family",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-te58tb",
+      "title": "Gemini Ultra 20X 200美元月卡 | iOS官方充自己号 | 独享(非家庭组) | 质保订阅30天",
+      "rawPriceCny": 1725,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1759.5,
+      "usdtPrice": 263,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-shuishui-gemini-ultra-family-G97014292",
+      "skuId": "gemini-ultra-family",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "Google AI Ultra 5x【质保订阅】支持Antigravity反重力｜【家庭组车位】月权益",
+      "rawPriceCny": 214.99,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 399.75,
-      "usdtPrice": 59.75,
-      "stock": 1185,
+      "landedPriceCny": 220.36,
+      "usdtPrice": 32.94,
+      "stock": 115,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -85,27 +218,79 @@
           "code": "shared",
           "label": "拼车共享",
           "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         }
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-gemini-ultra-family-G17367751",
+      "skuId": "gemini-ultra-family",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Google AI Ultra 5x【质保订阅】支持Antigravity反重力｜【家庭组车位】月权益",
+      "rawPriceCny": 252,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 258.3,
+      "usdtPrice": 38.61,
+      "stock": 115,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 334.5,
-  "quotesCount": 2,
-  "inStockCount": 1,
+  "quotesCount": 6,
+  "inStockCount": 4,
   "outOfStockCount": 0,
-  "filteredBaitCount": 1,
-  "minLandedCny": 1529.55,
-  "minRawLandedCny": 399.75,
-  "medianLandedCny": 1529.55,
-  "maxLandedCny": 1529.55,
+  "filteredBaitCount": 2,
+  "minLandedCny": 803.25,
+  "minRawLandedCny": 220.36,
+  "medianLandedCny": 1657.5,
+  "maxLandedCny": 1759.5,
   "minSafeLandedCny": 1529.55,
-  "lowestMerchantId": "mengzeshop-liandong",
-  "lowestMerchantName": "梦泽AI",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【独享官冲】Gemini ultra 20x 非家庭组 质保订阅30天 反重力Antigravity",
+  "lowestMerchantId": "peipeiai-cc",
+  "lowestMerchantName": "佩佩 AI",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "Gemini Ultra 5X 100美元月卡 | iOS官方充自己号 | 独享(非家庭组) | 质保订阅30天",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -283,9 +468,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 1529.55,
+      "minCny": 803.25,
       "safeMinCny": 1529.55,
-      "medianCny": 1529.55
+      "medianCny": 1657.5
     }
   ]
 }

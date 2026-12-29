@@ -31,15 +31,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -62,15 +56,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -293,81 +281,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-shopcloudrise-telegram-premium-6247-6243",
-      "skuId": "telegram-premium",
-      "merchantId": "shopcloudrise",
-      "merchantName": "云启 CloudRise",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 12000,
-      "merchantUrl": "https://shopcloudrise.com/products/telegram-premium-3-months-subscription-gift-direct-link-code",
-      "title": "Telegram Premium 3 个月订阅礼物 | 直接激活链接 | 全球",
-      "rawPriceCny": 305.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 312.02,
-      "usdtPrice": 46.64,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-shopcloudrise-telegram-premium-6249-6245",
-      "skuId": "telegram-premium",
-      "merchantId": "shopcloudrise",
-      "merchantName": "云启 CloudRise",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 12000,
-      "merchantUrl": "https://shopcloudrise.com/products/telegram-premium-6-months-subscription-gift-direct-activation-link-worldwide",
-      "title": "Telegram Premium 6 个月订阅礼品 | 直接激活链接 | 全球",
-      "rawPriceCny": 356.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 364.04,
-      "usdtPrice": 54.42,
-      "stock": 100,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-shopcloudrise-telegram-premium-6251-6247",
-      "skuId": "telegram-premium",
-      "merchantId": "shopcloudrise",
-      "merchantName": "云启 CloudRise",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 12000,
-      "merchantUrl": "https://shopcloudrise.com/products/telegram-premium-12-months-1-year-subscription-gift-direct-activation-link-worldwide",
-      "title": "Telegram Premium 12 个月（1 年）订阅礼品 | 直接激活链接 | 全球",
-      "rawPriceCny": 591.5,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 603.33,
-      "usdtPrice": 90.18,
-      "stock": 100,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-dj-maihao-ai-telegram-premium-41091-41091",
       "skuId": "telegram-premium",
       "merchantId": "maihao-ai",
@@ -386,15 +299,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -450,15 +357,15 @@
     }
   ],
   "officialCny": 33.5,
-  "quotesCount": 16,
-  "inStockCount": 13,
+  "quotesCount": 13,
+  "inStockCount": 10,
   "outOfStockCount": 3,
   "filteredBaitCount": 0,
   "minLandedCny": 89.53,
   "minRawLandedCny": 89.53,
-  "medianLandedCny": 142.8,
-  "maxLandedCny": 603.33,
-  "minSafeLandedCny": 100.98,
+  "medianLandedCny": 122,
+  "maxLandedCny": 231.54,
+  "minSafeLandedCny": 89.53,
   "lowestMerchantId": "npcdan-store",
   "lowestMerchantName": "NPC蛋蛋卡网",
   "lowestMerchantGrade": "A",
@@ -641,8 +548,8 @@
     {
       "date": "2026-12-29",
       "minCny": 89.53,
-      "safeMinCny": 100.98,
-      "medianCny": 142.8
+      "safeMinCny": 89.53,
+      "medianCny": 122
     }
   ]
 }

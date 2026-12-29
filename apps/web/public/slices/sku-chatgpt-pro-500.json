@@ -362,19 +362,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-2l361b33-chatgpt-pro-500-hsvz4l",
+      "id": "live-16688-16688-shuishui-chatgpt-pro-500-G82638715",
       "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/hsvz4l",
-      "title": "【小店自营 pro500 主推】g-pro-500刀-50x官方充值 质保订阅30天",
-      "rawPriceCny": 2990,
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【智利Pro500$官方充值】卡充Codex Pro 25x CDK 官网正规充值",
+      "rawPriceCny": 2992.99,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 3064.75,
-      "usdtPrice": 458.11,
-      "stock": 1,
+      "landedPriceCny": 3067.81,
+      "usdtPrice": 458.57,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -384,18 +384,28 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-aisou-pro-chatgpt-pro-500-75",
@@ -470,6 +480,62 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-maidangxie-chatgpt-pro-500-G26898744",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
+      "rawPriceCny": 3037.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3113.94,
+      "usdtPrice": 465.46,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-chatgpt-pro-500-G94150915",
       "skuId": "chatgpt-pro-500",
       "merchantId": "16688-aizuidijia",
@@ -478,6 +544,62 @@
       "merchantSales": 13500,
       "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
       "title": "🔥🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
+      "rawPriceCny": 3039,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3114.98,
+      "usdtPrice": 465.62,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-chatgpt-pro-500-G72500721",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
       "rawPriceCny": 3039,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3114.98,
@@ -654,37 +776,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-2l361b33-chatgpt-pro-500-33d8zk",
-      "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/33d8zk",
-      "title": "【正规秒充】G pro50x 官方充值",
-      "rawPriceCny": 3080,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3157,
-      "usdtPrice": 471.9,
-      "stock": 2000,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-lccd-chatgpt-pro-500-G83485955",
       "skuId": "chatgpt-pro-500",
       "merchantId": "16688-lccd",
@@ -731,19 +822,19 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-catfk-catfk-2l361b33-chatgpt-pro-500-ynjueh",
+      "id": "live-16688-16688-pingtouge-chatgpt-pro-500-G31888609",
       "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/ynjueh",
-      "title": "【无手续费IOS】JPT Codex Pro 50X 官方充值 质保30天",
-      "rawPriceCny": 3100,
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【智利Pro500$官方充值】卡充Codex Pro 25x CDK 官网正规充值",
+      "rawPriceCny": 3095.2,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 3177.5,
-      "usdtPrice": 474.96,
-      "stock": 10,
+      "landedPriceCny": 3172.58,
+      "usdtPrice": 474.23,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -752,47 +843,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
         {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-2l361b33-chatgpt-pro-500-2li7ad",
-      "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-2l361b33",
-      "merchantName": "云猫 AI 福利铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 7400,
-      "merchantUrl": "https://catfk.com/item/2li7ad",
-      "title": "【智利】卡充Codex GPT Pro 50x CDK 官网正规充值",
-      "rawPriceCny": 3100,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3177.5,
-      "usdtPrice": 474.96,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
         {
           "code": "reg_cl",
           "label": "智利区",
@@ -810,7 +865,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-bgj-aisourceshop-chatgpt-pro-500-1000045-1",
@@ -884,37 +939,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-yujia-chatgpt-pro-500-p46n3c",
-      "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/p46n3c",
-      "title": "【正规秒充】G pro50x 官方充值",
-      "rawPriceCny": 3139.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3217.99,
-      "usdtPrice": 481.01,
-      "stock": 2000,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-dj-beibei-shop-chatgpt-pro-500-c88438e4028d50e1e45e6f583-0",
       "skuId": "chatgpt-pro-500",
       "merchantId": "beibei-shop",
@@ -951,35 +975,35 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-aizuidijia-chatgpt-pro-500-G34968829",
+      "id": "live-16688-16688-pingtouge-chatgpt-pro-500-G49143141",
       "skuId": "chatgpt-pro-500",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "【菲区Pro500$官方充值】卡充Codex Pro 25x CDK 官网正规充值",
-      "rawPriceCny": 3170,
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
+      "rawPriceCny": 3178.94,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 3249.25,
-      "usdtPrice": 485.69,
-      "stock": 10,
+      "landedPriceCny": 3258.41,
+      "usdtPrice": 487.06,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         },
         {
-          "code": "reg_ph",
-          "label": "菲区",
+          "code": "self_account",
+          "label": "充自己号",
           "tone": "neutral"
         },
         {
@@ -991,10 +1015,76 @@
           "code": "bank_card",
           "label": "银行卡充",
           "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-chatgpt-pro-500-G78244284",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "🔥🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
+      "rawPriceCny": 3178.94,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3258.41,
+      "usdtPrice": 487.06,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-aivora-cn-chatgpt-pro-500-151-198",
@@ -1010,72 +1100,6 @@
       "landedPriceCny": 3262.98,
       "usdtPrice": 487.74,
       "stock": 5,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-chatgpt-pro-500-ej5f20",
-      "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/ej5f20",
-      "title": "官方卡充PRO 订阅 ｜ 500美元档位 质保订阅丨不可开发票",
-      "rawPriceCny": 3202.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3282.56,
-      "usdtPrice": 490.67,
-      "stock": 2,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-chatgpt-pro-500-kh71us",
-      "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/kh71us",
-      "title": "ChatGPT Pro 50×（500 美元档）月卡｜自助秒充",
-      "rawPriceCny": 3223.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3304.09,
-      "usdtPrice": 493.88,
-      "stock": 100,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1144,47 +1168,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-yujia-chatgpt-pro-500-s0lovb",
-      "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/s0lovb",
-      "title": "【埃及】卡充Codex GPT Pro 50x CDK 官网正规充值",
-      "rawPriceCny": 3255,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 3336.37,
-      "usdtPrice": 498.71,
-      "stock": 5,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_eg",
-          "label": "埃及区",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-lccd-chatgpt-pro-500-G76403922",
       "skuId": "chatgpt-pro-500",
       "merchantId": "16688-lccd",
@@ -1229,6 +1212,164 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-chatgpt-pro-500-G87623713",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【菲区Pro500$官方充值】卡充Codex Pro 25x CDK 官网正规充值",
+      "rawPriceCny": 3317.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3400.75,
+      "usdtPrice": 508.33,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s394476-chatgpt-pro-500-G57054265",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
+      "rawPriceCny": 3328.89,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3412.11,
+      "usdtPrice": 510.03,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s394476-chatgpt-pro-500-G28648830",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "🔥🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
+      "rawPriceCny": 3328.89,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3412.11,
+      "usdtPrice": 510.03,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-vipai-pro-chatgpt-pro-500-18-19",
@@ -1287,19 +1428,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-wuapi-chatgpt-pro-500-e2appf",
+      "id": "live-16688-16688-chuangxing-chatgpt-pro-500-G57719263",
       "skuId": "chatgpt-pro-500",
-      "merchantId": "catfk-wuapi",
-      "merchantName": "武 API 中转铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 8200,
-      "merchantUrl": "https://catfk.com/item/e2appf",
-      "title": "Codex Pro 50X 美区 直充",
-      "rawPriceCny": 3680,
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【智利Pro500$官方充值】卡充Codex Pro 25x CDK 官网正规充值",
+      "rawPriceCny": 3504,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 3772,
-      "usdtPrice": 563.83,
-      "stock": 138,
+      "landedPriceCny": 3591.6,
+      "usdtPrice": 536.86,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1309,13 +1450,248 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "reg_us",
-          "label": "美区",
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-pro-500-G25442449",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "🔥【官网正价直充】Pro500 【官方直充】✅【质保订阅30天】✅【售后同步官方】Pro50x 500刀【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
+      "rawPriceCny": 3598.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3688.77,
+      "usdtPrice": 551.39,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-chatgpt-pro-500-ld-wuofel",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-wuofel",
+      "title": "【质保订阅】OpenAI Pro 500$ 正价充值【卡冲】",
+      "rawPriceCny": 3725,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3799.5,
+      "usdtPrice": 567.94,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-chatgpt-pro-500-ld-buc6cp",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-buc6cp",
+      "title": "OpenAI Pro500刀正价代充【智利渠道】【带官方账单】【质保一个月】【可开票】",
+      "rawPriceCny": 3737.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3812.25,
+      "usdtPrice": 569.84,
+      "stock": 185,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-pro-500-G46824603",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【菲区Pro500$官方充值】卡充Codex Pro 25x CDK 官网正规充值",
+      "rawPriceCny": 3756,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3849.9,
+      "usdtPrice": 575.47,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-chatgpt-pro-500-ld-615qq7",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-615qq7",
+      "title": "（菲区vise）codex pro 50X 正规官方充值 支持续费 质保30天",
+      "rawPriceCny": 3875,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3952.5,
+      "usdtPrice": 590.81,
+      "stock": 100,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-ld-gpt4-pro-chatgpt-pro-500-3",
@@ -1339,6 +1715,47 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-chatgpt-pro-500-ld-e2kig8",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-e2kig8",
+      "title": "【质保订阅】卡充Codex Pro 50x CDK 官网正规充值",
+      "rawPriceCny": 3937.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 4016.25,
+      "usdtPrice": 600.34,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1645,6 +2062,52 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s394476-chatgpt-pro-500-G64935455",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "【美区IOS】JPT Codex Pro 50X官方充值 质保30天【Pro50x】",
+      "rawPriceCny": 3399,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3483.98,
+      "usdtPrice": 520.77,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-xai-chatgpt-pro-500-G34941802",
       "skuId": "chatgpt-pro-500",
       "merchantId": "16688-xai",
@@ -1674,16 +2137,62 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-pro-500-G72660622",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【美区IOS】JPT Codex Pro 50X官方充值 质保30天【Pro50x】",
+      "rawPriceCny": 3708,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3800.7,
+      "usdtPrice": 568.12,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 3345,
-  "quotesCount": 42,
-  "inStockCount": 36,
-  "outOfStockCount": 6,
+  "quotesCount": 50,
+  "inStockCount": 42,
+  "outOfStockCount": 8,
   "filteredBaitCount": 0,
   "minLandedCny": 2958,
   "minRawLandedCny": 2958,
-  "medianLandedCny": 3208.25,
+  "medianLandedCny": 3258.41,
   "maxLandedCny": 4398.24,
   "minSafeLandedCny": 2958,
   "lowestMerchantId": "whh985-shop",
@@ -1869,7 +2378,7 @@
       "date": "2026-12-29",
       "minCny": 2958,
       "safeMinCny": 2958,
-      "medianCny": 3208.25
+      "medianCny": 3258.41
     }
   ]
 }

@@ -69,6 +69,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-shuishui-perplexity-pro-G13523134",
+      "skuId": "perplexity-pro",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "Perplexity Max 成品号 有效期10天以上 可用最新 Claude Opus 5.6 模型 全程质保",
+      "rawPriceCny": 536.78,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 550.2,
+      "usdtPrice": 82.24,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-maihao-ai-perplexity-pro-41915-45906",
       "skuId": "perplexity-pro",
       "merchantId": "maihao-ai",
@@ -111,43 +142,6 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-dj-shopcloudrise-perplexity-pro-7078-7074",
-      "skuId": "perplexity-pro",
-      "merchantId": "shopcloudrise",
-      "merchantName": "云启 CloudRise",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 12000,
-      "merchantUrl": "https://shopcloudrise.com/products/perplexity-ai-account-high-quality-email-verified-ready-to-use",
-      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证 | 即开即用",
-      "rawPriceCny": 10.2,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 10.4,
-      "usdtPrice": 1.55,
-      "stock": 13,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-acg-id99cc-perplexity-pro-21144",
       "skuId": "perplexity-pro",
       "merchantId": "id99cc",
@@ -182,7 +176,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-maihao-ai-perplexity-pro-5917-5917",
@@ -210,43 +204,16 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-dj-shopcloudrise-perplexity-pro-5949-5945",
-      "skuId": "perplexity-pro",
-      "merchantId": "shopcloudrise",
-      "merchantName": "云启 CloudRise",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 12000,
-      "merchantUrl": "https://shopcloudrise.com/products/perplexity-ai-account-high-quality-email-verified",
-      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证",
-      "rawPriceCny": 22.44,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 22.89,
-      "usdtPrice": 3.42,
-      "stock": 4,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
+        },
         {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
+          "code": "anomaly_low",
+          "label": "异常低价预警",
           "tone": "risk"
         }
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-id99cc-perplexity-pro-17754",
@@ -274,11 +241,16 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-perplexity-pro-1000025",
@@ -355,6 +327,38 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-bgj-peipeiai-cc-perplexity-pro-ld-p6d0yr",
+      "skuId": "perplexity-pro",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-p6d0yr",
+      "title": "Perplexity Pro max功能都有，绿色软件，只支持安卓系统。",
+      "rawPriceCny": 225,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 229.5,
+      "usdtPrice": 34.3,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-maihao-ai-perplexity-pro-42270-46484",
       "skuId": "perplexity-pro",
       "merchantId": "maihao-ai",
@@ -380,6 +384,11 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -390,12 +399,12 @@
   "officialCny": 1338,
   "quotesCount": 11,
   "inStockCount": 1,
-  "outOfStockCount": 2,
-  "filteredBaitCount": 9,
+  "outOfStockCount": 3,
+  "filteredBaitCount": 8,
   "minLandedCny": 315.12,
   "minRawLandedCny": 7.93,
   "medianLandedCny": 518.65,
-  "maxLandedCny": 518.65,
+  "maxLandedCny": 550.2,
   "minSafeLandedCny": 315.12,
   "lowestMerchantId": "maihao-ai",
   "lowestMerchantName": "Maihao AI",

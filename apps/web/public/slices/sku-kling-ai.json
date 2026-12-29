@@ -13,19 +13,19 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-bgj-aisourceshop-kling-ai-1000028-0",
+      "id": "live-bgj-peipeiai-cc-kling-ai-ld-7h1amg",
       "skuId": "kling-ai",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
       "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000028",
-      "title": "可灵 Kling AI 视频独享会员账号（Standard 1个月 · 24h/7天保 · 秒发） · Kling Standard 725-850积分（1个月 · 24h保）",
-      "rawPriceCny": 59,
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-7h1amg",
+      "title": "Kling 可灵 国际版8000积分premium （质保24h)",
+      "rawPriceCny": 360,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 60.18,
-      "usdtPrice": 9,
-      "stock": 99,
+      "landedPriceCny": 367.2,
+      "usdtPrice": 54.89,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -38,51 +38,10 @@
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-bgj-aisourceshop-kling-ai-1000028-1",
-      "skuId": "kling-ai",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000028",
-      "title": "可灵 Kling AI 视频独享会员账号（Standard 1个月 · 24h/7天保 · 秒发） · Kling Standard 726积分（1个月 · 7天保）",
-      "rawPriceCny": 62,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 63.24,
-      "usdtPrice": 9.45,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-cat-mengzeshop-liandong-kling-ai-334",
@@ -114,22 +73,116 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-aisourceshop-kling-ai-1000028-0",
+      "skuId": "kling-ai",
+      "merchantId": "aisourceshop",
+      "merchantName": "AI源头批发站",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 9600,
+      "merchantUrl": "https://aisourceshop.com/item/1000028",
+      "title": "可灵 Kling AI 视频独享会员账号（Standard 1个月 · 24h/7天保 · 秒发） · Kling Standard 725-850积分（1个月 · 24h保）",
+      "rawPriceCny": 59,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 60.18,
+      "usdtPrice": 9,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-aisourceshop-kling-ai-1000028-1",
+      "skuId": "kling-ai",
+      "merchantId": "aisourceshop",
+      "merchantName": "AI源头批发站",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 9600,
+      "merchantUrl": "https://aisourceshop.com/item/1000028",
+      "title": "可灵 Kling AI 视频独享会员账号（Standard 1个月 · 24h/7天保 · 秒发） · Kling Standard 726积分（1个月 · 7天保）",
+      "rawPriceCny": 62,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 63.24,
+      "usdtPrice": 9.45,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 3,
-  "inStockCount": 3,
+  "quotesCount": 4,
+  "inStockCount": 2,
   "outOfStockCount": 0,
-  "filteredBaitCount": 0,
-  "minLandedCny": 60.18,
+  "filteredBaitCount": 2,
+  "minLandedCny": 367.2,
   "minRawLandedCny": 60.18,
-  "medianLandedCny": 63.24,
+  "medianLandedCny": 553.73,
   "maxLandedCny": 553.73,
-  "minSafeLandedCny": 60.18,
-  "lowestMerchantId": "aisourceshop",
-  "lowestMerchantName": "AI源头批发站",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "可灵 Kling AI 视频独享会员账号（Standard 1个月 · 24h/7天保 · 秒发） · Kling Standard 725-850积分（1个月 · 24h保）",
+  "minSafeLandedCny": 367.2,
+  "lowestMerchantId": "peipeiai-cc",
+  "lowestMerchantName": "佩佩 AI",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "Kling 可灵 国际版8000积分premium （质保24h)",
   "priceHistory30d": [
     {
       "date": "2026-11-29",
@@ -307,9 +360,9 @@
     },
     {
       "date": "2026-12-29",
-      "minCny": 60.18,
-      "safeMinCny": 60.18,
-      "medianCny": 63.24
+      "minCny": 367.2,
+      "safeMinCny": 367.2,
+      "medianCny": 553.73
     }
   ]
 }
