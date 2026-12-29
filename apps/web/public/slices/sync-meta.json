@@ -567,6 +567,30 @@
       "note": "HTTP 200 (1579ms) · 识别 6 主力模型系"
     },
     {
+      "sourceId": "nebula-yhlxj",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 1830,
+      "note": "HTTP 200 (1830ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "4router-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 1612,
+      "note": "HTTP 200 (1612ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "linkagi-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 2708,
+      "note": "HTTP 200 (2708ms) · 识别 6 主力模型系"
+    },
+    {
       "sourceId": "impact-relay",
       "adapter": "relay-probe",
       "status": "ok",
