@@ -13,6 +13,35 @@
   "billingCycle": "月付",
   "quotes": [
     {
+      "id": "live-cat-mengzeshop-16688-grok-plus-249",
+      "skuId": "grok-plus",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G78120739",
+      "title": "Gork 普号 自产邮箱注册 可开通plus 不用担心被找回",
+      "rawPriceCny": 0.5,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 0.51,
+      "usdtPrice": 0.08,
+      "stock": 90,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-grok-plus-210",
       "skuId": "grok-plus",
       "merchantId": "mengzeshop-liandong",
@@ -25,7 +54,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 56.65,
       "usdtPrice": 8.47,
-      "stock": 52,
+      "stock": 50,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -57,7 +86,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-16688-grok-plus-237",
+      "id": "live-cat-mengzeshop-16688-grok-plus-236",
       "skuId": "grok-plus",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -103,7 +132,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 63.74,
       "usdtPrice": 9.53,
-      "stock": 201,
+      "stock": 198,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -125,45 +154,6 @@
         {
           "code": "card_key",
           "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-grok-plus-211",
-      "skuId": "grok-plus",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G98923126",
-      "title": "【官方充值】卡充Gr0K Plus 8$ 质保30天订阅 （没电脑别买）",
-      "rawPriceCny": 62.22,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 63.96,
-      "usdtPrice": 9.56,
-      "stock": 29,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
           "tone": "neutral"
         }
       ]
@@ -229,190 +219,190 @@
   "officialCny": 53.5,
   "quotesCount": 6,
   "inStockCount": 6,
-  "minLandedCny": 56.65,
-  "medianLandedCny": 63.96,
+  "minLandedCny": 0.51,
+  "medianLandedCny": 63.74,
   "maxLandedCny": 74.78,
   "minSafeLandedCny": 56.65,
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 58.9,
-      "safeMinCny": 58.3,
-      "medianCny": 65.4
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 59.2,
-      "safeMinCny": 58.6,
-      "medianCny": 65.6
+      "minCny": 1,
+      "safeMinCny": 58.3,
+      "medianCny": 65.2
     },
     {
       "date": "2026-12-01",
-      "minCny": 59.3,
+      "minCny": 1,
       "safeMinCny": 58.6,
-      "medianCny": 65.7
+      "medianCny": 65.4
     },
     {
       "date": "2026-12-02",
-      "minCny": 59.1,
-      "safeMinCny": 58.5,
-      "medianCny": 65.6
+      "minCny": 1,
+      "safeMinCny": 58.6,
+      "medianCny": 65.4
     },
     {
       "date": "2026-12-03",
-      "minCny": 58.8,
-      "safeMinCny": 58.3,
+      "minCny": 1,
+      "safeMinCny": 58.5,
       "medianCny": 65.3
     },
     {
       "date": "2026-12-04",
-      "minCny": 58.3,
-      "safeMinCny": 57.9,
-      "medianCny": 65
+      "minCny": 1,
+      "safeMinCny": 58.3,
+      "medianCny": 65.1
     },
     {
       "date": "2026-12-05",
-      "minCny": 57.7,
-      "safeMinCny": 57.5,
-      "medianCny": 64.7
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 57.1,
-      "safeMinCny": 57.1,
-      "medianCny": 64.3
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 56.7,
-      "safeMinCny": 56.8,
-      "medianCny": 64
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 56.5,
-      "safeMinCny": 56.6,
-      "medianCny": 63.9
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 56.4,
-      "safeMinCny": 56.6,
-      "medianCny": 63.9
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 56.6,
-      "safeMinCny": 56.7,
-      "medianCny": 64
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 56.9,
-      "safeMinCny": 56.9,
-      "medianCny": 64.2
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 57.3,
-      "safeMinCny": 57.2,
-      "medianCny": 64.4
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 57.7,
-      "safeMinCny": 57.5,
-      "medianCny": 64.7
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 58,
-      "safeMinCny": 57.7,
-      "medianCny": 64.9
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 58.2,
-      "safeMinCny": 57.8,
-      "medianCny": 65
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 58.2,
-      "safeMinCny": 57.8,
-      "medianCny": 64.9
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 58,
-      "safeMinCny": 57.6,
+      "minCny": 1,
+      "safeMinCny": 57.9,
       "medianCny": 64.8
     },
     {
+      "date": "2026-12-06",
+      "minCny": 1,
+      "safeMinCny": 57.5,
+      "medianCny": 64.4
+    },
+    {
+      "date": "2026-12-07",
+      "minCny": 1,
+      "safeMinCny": 57.1,
+      "medianCny": 64.1
+    },
+    {
+      "date": "2026-12-08",
+      "minCny": 1,
+      "safeMinCny": 56.8,
+      "medianCny": 63.8
+    },
+    {
+      "date": "2026-12-09",
+      "minCny": 1,
+      "safeMinCny": 56.6,
+      "medianCny": 63.7
+    },
+    {
+      "date": "2026-12-10",
+      "minCny": 1,
+      "safeMinCny": 56.6,
+      "medianCny": 63.7
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 1,
+      "safeMinCny": 56.7,
+      "medianCny": 63.8
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 1,
+      "safeMinCny": 56.9,
+      "medianCny": 63.9
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 1,
+      "safeMinCny": 57.2,
+      "medianCny": 64.2
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 1,
+      "safeMinCny": 57.5,
+      "medianCny": 64.4
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 1,
+      "safeMinCny": 57.7,
+      "medianCny": 64.6
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 1,
+      "safeMinCny": 57.8,
+      "medianCny": 64.7
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 1,
+      "safeMinCny": 57.8,
+      "medianCny": 64.7
+    },
+    {
       "date": "2026-12-18",
-      "minCny": 57.6,
-      "safeMinCny": 57.4,
+      "minCny": 1,
+      "safeMinCny": 57.6,
       "medianCny": 64.6
     },
     {
       "date": "2026-12-19",
-      "minCny": 57.2,
-      "safeMinCny": 57.1,
-      "medianCny": 64.3
+      "minCny": 1,
+      "safeMinCny": 57.4,
+      "medianCny": 64.4
     },
     {
       "date": "2026-12-20",
-      "minCny": 56.8,
-      "safeMinCny": 56.8,
+      "minCny": 1,
+      "safeMinCny": 57.1,
       "medianCny": 64.1
     },
     {
       "date": "2026-12-21",
-      "minCny": 56.4,
-      "safeMinCny": 56.5,
+      "minCny": 1,
+      "safeMinCny": 56.8,
       "medianCny": 63.8
     },
     {
       "date": "2026-12-22",
-      "minCny": 56.1,
-      "safeMinCny": 56.3,
-      "medianCny": 63.7
+      "minCny": 1,
+      "safeMinCny": 56.5,
+      "medianCny": 63.6
     },
     {
       "date": "2026-12-23",
-      "minCny": 56,
+      "minCny": 1,
       "safeMinCny": 56.3,
-      "medianCny": 63.6
+      "medianCny": 63.4
     },
     {
       "date": "2026-12-24",
-      "minCny": 56.1,
+      "minCny": 1,
       "safeMinCny": 56.3,
-      "medianCny": 63.6
+      "medianCny": 63.4
     },
     {
       "date": "2026-12-25",
-      "minCny": 56.3,
-      "safeMinCny": 56.4,
-      "medianCny": 63.8
+      "minCny": 1,
+      "safeMinCny": 56.3,
+      "medianCny": 63.4
     },
     {
       "date": "2026-12-26",
-      "minCny": 56.6,
-      "safeMinCny": 56.6,
-      "medianCny": 64
+      "minCny": 1,
+      "safeMinCny": 56.4,
+      "medianCny": 63.6
     },
     {
       "date": "2026-12-27",
-      "minCny": 57,
-      "safeMinCny": 56.9,
-      "medianCny": 64.1
+      "minCny": 1,
+      "safeMinCny": 56.6,
+      "medianCny": 63.7
     },
     {
       "date": "2026-12-28",
-      "minCny": 56.65,
+      "minCny": 1,
+      "safeMinCny": 56.9,
+      "medianCny": 63.9
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 0.51,
       "safeMinCny": 56.65,
-      "medianCny": 63.96
+      "medianCny": 63.74
     }
   ]
 }

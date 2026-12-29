@@ -13,7 +13,36 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-16688-supergrok-244",
+      "id": "live-cat-mengzeshop-liandong-supergrok-248",
+      "skuId": "supergrok",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/j4y73x",
+      "title": "gro普号（库存）",
+      "rawPriceCny": 0.02,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 0.02,
+      "usdtPrice": 0,
+      "stock": 18124,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "售后见详情",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ]
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-supergrok-246",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -25,41 +54,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 56.44,
       "usdtPrice": 8.44,
-      "stock": 5,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-supergrok-247",
-      "skuId": "supergrok",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/dsjqoc",
-      "title": "Gr0k Premium 4X | Gr0k Bot | 8倍额度 | 14天独享成品号",
-      "rawPriceCny": 54.9,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 56.55,
-      "usdtPrice": 8.45,
-      "stock": 3,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "无质保/不退换",
@@ -77,35 +72,6 @@
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-supergrok-225",
-      "skuId": "supergrok",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/3yfpc3",
-      "title": "【质保30天】SuperGr0k30天【Gr0k Premium + Cursor Premium +Bot】",
-      "rawPriceCny": 171.89,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 177.05,
-      "usdtPrice": 26.46,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
         }
       ]
     },
@@ -161,7 +127,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 230.27,
       "usdtPrice": 34.42,
-      "stock": 11,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -188,7 +154,7 @@
       ]
     },
     {
-      "id": "live-cat-mengzeshop-liandong-supergrok-227",
+      "id": "live-cat-mengzeshop-liandong-supergrok-226",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -215,195 +181,229 @@
           "tone": "safe"
         }
       ]
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-supergrok-204",
+      "skuId": "supergrok",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/ucj73v",
+      "title": "卡充Gro Premium 30$【官冲】 质保30天订阅",
+      "rawPriceCny": 230.99,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 237.92,
+      "usdtPrice": 35.56,
+      "stock": 30,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ]
     }
   ],
   "officialCny": 200.7,
   "quotesCount": 6,
   "inStockCount": 6,
-  "minLandedCny": 56.44,
-  "medianLandedCny": 227.19,
-  "maxLandedCny": 230.72,
-  "minSafeLandedCny": 177.05,
+  "minLandedCny": 0.02,
+  "medianLandedCny": 230.27,
+  "maxLandedCny": 237.92,
+  "minSafeLandedCny": 227.19,
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 56,
-      "safeMinCny": 176.6,
-      "medianCny": 226.6
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 55.6,
-      "safeMinCny": 175.7,
-      "medianCny": 225.6
+      "minCny": 1,
+      "safeMinCny": 226.6,
+      "medianCny": 229.7
     },
     {
       "date": "2026-12-01",
-      "minCny": 55.6,
-      "safeMinCny": 175.5,
-      "medianCny": 225.5
+      "minCny": 1,
+      "safeMinCny": 225.4,
+      "medianCny": 228.7
     },
     {
       "date": "2026-12-02",
-      "minCny": 55.9,
-      "safeMinCny": 176.2,
-      "medianCny": 226.1
+      "minCny": 1,
+      "safeMinCny": 225.2,
+      "medianCny": 228.5
     },
     {
       "date": "2026-12-03",
-      "minCny": 56.5,
-      "safeMinCny": 177.5,
-      "medianCny": 227.5
+      "minCny": 1,
+      "safeMinCny": 226,
+      "medianCny": 229.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 57.3,
-      "safeMinCny": 179.3,
-      "medianCny": 229.3
+      "minCny": 1,
+      "safeMinCny": 227.7,
+      "medianCny": 230.6
     },
     {
       "date": "2026-12-05",
-      "minCny": 58.2,
-      "safeMinCny": 181.2,
-      "medianCny": 231.3
+      "minCny": 1,
+      "safeMinCny": 230,
+      "medianCny": 232.4
     },
     {
       "date": "2026-12-06",
-      "minCny": 59,
-      "safeMinCny": 182.9,
-      "medianCny": 233
+      "minCny": 1,
+      "safeMinCny": 232.5,
+      "medianCny": 234.4
     },
     {
       "date": "2026-12-07",
-      "minCny": 59.5,
-      "safeMinCny": 184.1,
-      "medianCny": 234.2
+      "minCny": 1,
+      "safeMinCny": 234.7,
+      "medianCny": 236.2
     },
     {
       "date": "2026-12-08",
-      "minCny": 59.7,
-      "safeMinCny": 184.6,
-      "medianCny": 234.7
+      "minCny": 1,
+      "safeMinCny": 236.3,
+      "medianCny": 237.4
     },
     {
       "date": "2026-12-09",
-      "minCny": 59.6,
-      "safeMinCny": 184.2,
-      "medianCny": 234.3
+      "minCny": 1,
+      "safeMinCny": 236.9,
+      "medianCny": 237.9
     },
     {
       "date": "2026-12-10",
-      "minCny": 59,
-      "safeMinCny": 182.9,
-      "medianCny": 233
+      "minCny": 1,
+      "safeMinCny": 236.3,
+      "medianCny": 237.5
     },
     {
       "date": "2026-12-11",
-      "minCny": 58.1,
-      "safeMinCny": 181.1,
-      "medianCny": 231.1
+      "minCny": 1,
+      "safeMinCny": 234.8,
+      "medianCny": 236.2
     },
     {
       "date": "2026-12-12",
-      "minCny": 57.1,
-      "safeMinCny": 178.8,
-      "medianCny": 228.9
+      "minCny": 1,
+      "safeMinCny": 232.3,
+      "medianCny": 234.3
     },
     {
       "date": "2026-12-13",
-      "minCny": 56.1,
-      "safeMinCny": 176.5,
-      "medianCny": 226.6
+      "minCny": 1,
+      "safeMinCny": 229.4,
+      "medianCny": 232
     },
     {
       "date": "2026-12-14",
-      "minCny": 55.2,
-      "safeMinCny": 174.6,
-      "medianCny": 224.7
+      "minCny": 1,
+      "safeMinCny": 226.5,
+      "medianCny": 229.7
     },
     {
       "date": "2026-12-15",
-      "minCny": 54.7,
-      "safeMinCny": 173.4,
-      "medianCny": 223.4
+      "minCny": 1,
+      "safeMinCny": 224.1,
+      "medianCny": 227.7
     },
     {
       "date": "2026-12-16",
-      "minCny": 54.5,
-      "safeMinCny": 173,
-      "medianCny": 223
+      "minCny": 1,
+      "safeMinCny": 222.5,
+      "medianCny": 226.4
     },
     {
       "date": "2026-12-17",
-      "minCny": 54.7,
-      "safeMinCny": 173.5,
-      "medianCny": 223.5
+      "minCny": 1,
+      "safeMinCny": 222,
+      "medianCny": 226
     },
     {
       "date": "2026-12-18",
-      "minCny": 55.4,
-      "safeMinCny": 174.8,
-      "medianCny": 224.9
+      "minCny": 1,
+      "safeMinCny": 222.6,
+      "medianCny": 226.6
     },
     {
       "date": "2026-12-19",
-      "minCny": 56.3,
-      "safeMinCny": 176.8,
-      "medianCny": 226.9
+      "minCny": 1,
+      "safeMinCny": 224.4,
+      "medianCny": 228
     },
     {
       "date": "2026-12-20",
-      "minCny": 57.3,
-      "safeMinCny": 179,
-      "medianCny": 229.1
+      "minCny": 1,
+      "safeMinCny": 226.8,
+      "medianCny": 229.9
     },
     {
       "date": "2026-12-21",
-      "minCny": 58.2,
-      "safeMinCny": 181,
-      "medianCny": 231.1
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 58.9,
-      "safeMinCny": 182.6,
-      "medianCny": 232.7
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 59.3,
-      "safeMinCny": 183.3,
-      "medianCny": 233.5
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 59.2,
-      "safeMinCny": 183.2,
-      "medianCny": 233.3
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 58.7,
-      "safeMinCny": 182,
+      "minCny": 1,
+      "safeMinCny": 229.6,
       "medianCny": 232.2
     },
     {
+      "date": "2026-12-22",
+      "minCny": 1,
+      "safeMinCny": 232.3,
+      "medianCny": 234.3
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 1,
+      "safeMinCny": 234.3,
+      "medianCny": 235.9
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 1,
+      "safeMinCny": 235.2,
+      "medianCny": 236.7
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 1,
+      "safeMinCny": 235,
+      "medianCny": 236.5
+    },
+    {
       "date": "2026-12-26",
-      "minCny": 57.8,
-      "safeMinCny": 180.1,
-      "medianCny": 230.3
+      "minCny": 1,
+      "safeMinCny": 233.6,
+      "medianCny": 235.4
     },
     {
       "date": "2026-12-27",
-      "minCny": 56.8,
-      "safeMinCny": 177.8,
-      "medianCny": 227.9
+      "minCny": 1,
+      "safeMinCny": 231.2,
+      "medianCny": 233.4
     },
     {
       "date": "2026-12-28",
-      "minCny": 56.44,
-      "safeMinCny": 177.05,
-      "medianCny": 227.19
+      "minCny": 1,
+      "safeMinCny": 228.1,
+      "medianCny": 231
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 0.02,
+      "safeMinCny": 227.19,
+      "medianCny": 230.27
     }
   ]
 }
