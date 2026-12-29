@@ -62,7 +62,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 548.38,
       "usdtPrice": 81.97,
-      "stock": 3,
+      "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "官方通道质保",
@@ -93,7 +93,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 563.75,
       "usdtPrice": 84.27,
-      "stock": 3,
+      "stock": 4,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "官方通道质保",
@@ -105,6 +105,47 @@
         {
           "code": "self_account",
           "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-gemini-ai-ultra-5x-G53677985",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【质保订阅30天】Gemini Ultra 5x 100刀 正价 月卡 CDK代充 IOS渠道",
+      "rawPriceCny": 605,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 620.13,
+      "usdtPrice": 92.7,
+      "stock": 39,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
           "tone": "neutral"
         }
       ],
@@ -124,7 +165,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 623.61,
       "usdtPrice": 93.22,
-      "stock": 12,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -148,21 +189,21 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-aizuidijia-gemini-ai-ultra-5x-G48327290",
+      "id": "live-16688-16688-aizuidijia-gemini-ai-ultra-5x-G65612804",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "16688-aizuidijia",
       "merchantName": "AI低价源头铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 13500,
       "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
       "rawPriceCny": 615,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 630.38,
       "usdtPrice": 94.23,
-      "stock": 12,
+      "stock": 3,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -175,8 +216,115 @@
           "tone": "safe"
         },
         {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
           "code": "ios_iap",
           "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-aisou-pro-gemini-ai-ultra-5x-105",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "rawPriceCny": 620,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 632.4,
+      "usdtPrice": 94.53,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-nnnn-gemini-ai-ultra-5x-G40021920",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "rawPriceCny": 624,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 639.6,
+      "usdtPrice": 95.61,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -196,7 +344,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 640.63,
       "usdtPrice": 95.76,
-      "stock": 12,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -254,6 +402,57 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-freelife-gemini-ai-ultra-5x-G68278429",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "16688-freelife",
+      "merchantName": "Free-life AI小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6900,
+      "merchantUrl": "https://www.16688.com.cn/shop/s412526",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "rawPriceCny": 630,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 645.75,
+      "usdtPrice": 96.52,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -328,19 +527,70 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lccd-gemini-ai-ultra-5x-G27411084",
+      "id": "live-16688-16688-xai-gemini-ai-ultra-5x-G22036806",
       "skuId": "gemini-ai-ultra-5x",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "rawPriceCny": 648,
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "rawPriceCny": 660,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 664.2,
-      "usdtPrice": 99.28,
-      "stock": 12,
+      "landedPriceCny": 676.5,
+      "usdtPrice": 101.12,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-xai-gemini-ai-ultra-5x-G25195673",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "rawPriceCny": 660,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 676.5,
+      "usdtPrice": 101.12,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -362,42 +612,6 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-xai-gemini-ai-ultra-5x-G25195673",
-      "skuId": "gemini-ai-ultra-5x",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "rawPriceCny": 660,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 676.5,
-      "usdtPrice": 101.12,
-      "stock": 12,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-16688-gemini-ai-ultra-5x-187",
@@ -513,6 +727,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-ld-gpt-alipay-gemini-ai-ultra-5x-1",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "gpt-alipay",
+      "merchantName": "GPT·ALI·PAY",
+      "merchantPlatform": "独立站",
+      "merchantSales": 6800,
+      "merchantUrl": "https://gpt-alipay.com/products/gemini-ultra-5x?sku=30",
+      "title": "正规充值 · Gemini Ultra 5X（20TB）本人号月卡及独享成品号。Gemini 与反重力各享最高",
+      "rawPriceCny": 695,
+      "paymentFeeRate": 0,
+      "landedPriceCny": 695,
+      "usdtPrice": 103.89,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-170",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "mengzeshop-liandong",
@@ -621,6 +866,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-160",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/y8yu9j",
+      "title": "Gemini Ultra 5x（可开票） 月卡直充【质保订阅30天】非成品号",
+      "rawPriceCny": 708.75,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 730.01,
+      "usdtPrice": 109.12,
+      "stock": 160,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-xai-gemini-ai-ultra-5x-G45979231",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "16688-xai",
@@ -649,7 +935,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-zhushi-gemini-ai-ultra-5x-G14514679",
@@ -680,7 +966,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-gemini-ai-ultra-5x-41833-45816",
@@ -812,7 +1098,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 768.75,
       "usdtPrice": 114.91,
-      "stock": 12,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -833,7 +1119,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-cat-mengzeshop-16688-gemini-ai-ultra-5x-162",
@@ -995,6 +1281,88 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-buygpt-pro-gemini-ai-ultra-5x-8-50",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "buygpt-pro",
+      "merchantName": "BuyGPT Pro",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://buygpt.pro/products/geminiultra",
+      "title": "Gemini Ultra 5x（20TB）一个月订阅 [1 个月 · iOS 卡密人工发卡（质保订阅 30 天）]",
+      "rawPriceCny": 799,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 814.98,
+      "usdtPrice": 121.82,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-ultra-5x-164",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/e1q1bs",
+      "title": "Gemini Ultra 5x（可开票）成品号带反重力【质保订阅30天】",
+      "rawPriceCny": 792,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 815.76,
+      "usdtPrice": 121.94,
+      "stock": 49,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-pifa-gemini-ai-ultra-5x-G84376068",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "16688-pifa",
@@ -1020,6 +1388,47 @@
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-id99cc-gemini-ai-ultra-5x-21846",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/21846",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "rawPriceCny": 846.3,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 863.23,
+      "usdtPrice": 129.03,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_tr",
+          "label": "土区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -1159,18 +1568,49 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-aizuidijia-gemini-ai-ultra-5x-G63105473",
+      "id": "live-16688-16688-lccd-gemini-ai-ultra-5x-G44600125",
       "skuId": "gemini-ai-ultra-5x",
-      "merchantId": "16688-aizuidijia",
-      "merchantName": "AI低价源头铺",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 13500,
-      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
-      "title": "Gemini ultra 5x ios充值 质保订阅三十天 不包封号不包掉反重力，充值自己账号 ，稳定源头，售后无忧",
-      "rawPriceCny": 645,
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Gemini 5x ultra 会员卡密 卡密自助充值，订阅享 30 天质保",
+      "rawPriceCny": 442.8,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 661.12,
-      "usdtPrice": 98.82,
+      "landedPriceCny": 453.87,
+      "usdtPrice": 67.84,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-zynexus-ai-gemini-ai-ultra-5x-17-27",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "zynexus-ai",
+      "merchantName": "AI 代充商城",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://shop.zynexus.top/products/gemini-ultra-5x",
+      "title": "Gemini Ultra 5x 月付直充 [Japan / 日本 / 日本]",
+      "rawPriceCny": 631.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 644.39,
+      "usdtPrice": 96.32,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -1181,23 +1621,13 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
+          "code": "reg_jp",
+          "label": "日区",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-gemini-ai-ultra-5x-G41974454",
@@ -1277,6 +1707,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-dj-zynexus-ai-gemini-ai-ultra-5x-17-26",
+      "skuId": "gemini-ai-ultra-5x",
+      "merchantId": "zynexus-ai",
+      "merchantName": "AI 代充商城",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://shop.zynexus.top/products/gemini-ultra-5x",
+      "title": "Gemini Ultra 5x 月付直充 [United States / 美国 / 美國]",
+      "rawPriceCny": 681.63,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 695.26,
+      "usdtPrice": 103.93,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-acg-aisou-pro-gemini-ai-ultra-5x-103",
       "skuId": "gemini-ai-ultra-5x",
       "merchantId": "aisou-pro",
@@ -1346,7 +1807,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-pifa-gemini-ai-ultra-5x-G81741691",
@@ -1380,18 +1841,18 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-xai-gemini-ai-ultra-5x-G57014874",
+      "id": "live-dj-maihao-ai-gemini-ai-ultra-5x-42929-47148",
       "skuId": "gemini-ai-ultra-5x",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "【卡充】Gemini Google AI Ultra 5x 100刀 月卡【质保订阅30天】",
-      "rawPriceCny": 825,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 845.62,
-      "usdtPrice": 126.4,
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/ninthone-1045535485",
+      "title": "Google AI Ultra 5X 20 TB（Gemini）美区 CDK 充值｜1个月｜30天订阅质保",
+      "rawPriceCny": 759,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 774.18,
+      "usdtPrice": 115.72,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -1402,18 +1863,18 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
         },
         {
-          "code": "bank_card",
-          "label": "银行卡充",
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-id99cc-gemini-ai-ultra-5x-21844",
@@ -1552,13 +2013,13 @@
     }
   ],
   "officialCny": 668.9,
-  "quotesCount": 43,
-  "inStockCount": 31,
-  "outOfStockCount": 10,
+  "quotesCount": 54,
+  "inStockCount": 40,
+  "outOfStockCount": 12,
   "filteredBaitCount": 2,
   "minLandedCny": 527.88,
   "minRawLandedCny": 45.9,
-  "medianLandedCny": 701.76,
+  "medianLandedCny": 700.4,
   "maxLandedCny": 960.69,
   "minSafeLandedCny": 527.88,
   "lowestMerchantId": "16688-aizuidijia",
@@ -1567,184 +2028,184 @@
   "lowestQuoteTitle": "【Gemini 土区卡冲】Gemini Ultra 100$   一个月（质保订阅 24小时）",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 44.7,
+      "safeMinCny": 682.3,
+      "medianCny": 692.4
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 651.7,
-      "safeMinCny": 653.6,
-      "medianCny": 724.4
+      "minCny": 44.6,
+      "safeMinCny": 681.8,
+      "medianCny": 692
     },
     {
       "date": "2026-12-01",
-      "minCny": 641.4,
-      "safeMinCny": 646.4,
-      "medianCny": 718.1
+      "minCny": 45,
+      "safeMinCny": 685.3,
+      "medianCny": 694.8
     },
     {
       "date": "2026-12-02",
-      "minCny": 635.6,
-      "safeMinCny": 642.2,
-      "medianCny": 714.5
+      "minCny": 45.6,
+      "safeMinCny": 692,
+      "medianCny": 700.2
     },
     {
       "date": "2026-12-03",
-      "minCny": 635,
-      "safeMinCny": 641.7,
-      "medianCny": 714.1
+      "minCny": 46.5,
+      "safeMinCny": 700.9,
+      "medianCny": 707.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 639.7,
-      "safeMinCny": 645,
-      "medianCny": 717
+      "minCny": 47.4,
+      "safeMinCny": 710.3,
+      "medianCny": 714.7
     },
     {
       "date": "2026-12-05",
-      "minCny": 648.8,
-      "safeMinCny": 651.3,
-      "medianCny": 722.5
+      "minCny": 48.1,
+      "safeMinCny": 718.5,
+      "medianCny": 721.3
     },
     {
       "date": "2026-12-06",
-      "minCny": 660.8,
-      "safeMinCny": 659.6,
-      "medianCny": 729.8
+      "minCny": 48.7,
+      "safeMinCny": 724.3,
+      "medianCny": 725.9
     },
     {
       "date": "2026-12-07",
-      "minCny": 673.5,
-      "safeMinCny": 668.5,
-      "medianCny": 737.5
+      "minCny": 48.9,
+      "safeMinCny": 726.5,
+      "medianCny": 727.6
     },
     {
       "date": "2026-12-08",
-      "minCny": 684.7,
-      "safeMinCny": 676.3,
-      "medianCny": 744.3
+      "minCny": 48.7,
+      "safeMinCny": 724.7,
+      "medianCny": 726.2
     },
     {
       "date": "2026-12-09",
-      "minCny": 692.5,
-      "safeMinCny": 681.7,
-      "medianCny": 749.1
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 695.6,
-      "safeMinCny": 683.8,
-      "medianCny": 750.9
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 693.2,
-      "safeMinCny": 682.1,
-      "medianCny": 749.4
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 685.8,
-      "safeMinCny": 676.9,
-      "medianCny": 744.9
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 674.5,
-      "safeMinCny": 668.9,
-      "medianCny": 737.9
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 661.1,
-      "safeMinCny": 659.4,
-      "medianCny": 729.7
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 647.7,
-      "safeMinCny": 650,
-      "medianCny": 721.5
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 636.4,
-      "safeMinCny": 642.1,
-      "medianCny": 714.6
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 629.1,
-      "safeMinCny": 636.9,
-      "medianCny": 710.1
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 626.8,
-      "safeMinCny": 635.2,
-      "medianCny": 708.7
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 629.8,
-      "safeMinCny": 637.3,
-      "medianCny": 710.5
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 637.5,
-      "safeMinCny": 642.6,
-      "medianCny": 715.1
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 648.5,
-      "safeMinCny": 650.2,
+      "minCny": 48.2,
+      "safeMinCny": 719.2,
       "medianCny": 721.8
     },
     {
+      "date": "2026-12-10",
+      "minCny": 47.4,
+      "safeMinCny": 710.7,
+      "medianCny": 715.1
+    },
+    {
+      "date": "2026-12-11",
+      "minCny": 46.5,
+      "safeMinCny": 700.6,
+      "medianCny": 707.1
+    },
+    {
+      "date": "2026-12-12",
+      "minCny": 45.5,
+      "safeMinCny": 690.6,
+      "medianCny": 699.2
+    },
+    {
+      "date": "2026-12-13",
+      "minCny": 44.8,
+      "safeMinCny": 682.2,
+      "medianCny": 692.5
+    },
+    {
+      "date": "2026-12-14",
+      "minCny": 44.2,
+      "safeMinCny": 676.7,
+      "medianCny": 688.2
+    },
+    {
+      "date": "2026-12-15",
+      "minCny": 44.1,
+      "safeMinCny": 674.9,
+      "medianCny": 686.8
+    },
+    {
+      "date": "2026-12-16",
+      "minCny": 44.3,
+      "safeMinCny": 677.1,
+      "medianCny": 688.5
+    },
+    {
+      "date": "2026-12-17",
+      "minCny": 44.8,
+      "safeMinCny": 682.7,
+      "medianCny": 693
+    },
+    {
+      "date": "2026-12-18",
+      "minCny": 45.6,
+      "safeMinCny": 690.8,
+      "medianCny": 699.5
+    },
+    {
+      "date": "2026-12-19",
+      "minCny": 46.5,
+      "safeMinCny": 699.9,
+      "medianCny": 706.7
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 47.3,
+      "safeMinCny": 708.5,
+      "medianCny": 713.5
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 47.9,
+      "safeMinCny": 714.9,
+      "medianCny": 718.7
+    },
+    {
       "date": "2026-12-22",
-      "minCny": 660.8,
-      "safeMinCny": 658.8,
-      "medianCny": 729.3
+      "minCny": 48.2,
+      "safeMinCny": 718.2,
+      "medianCny": 721.3
     },
     {
       "date": "2026-12-23",
-      "minCny": 672.3,
-      "safeMinCny": 666.8,
-      "medianCny": 736.3
+      "minCny": 48.2,
+      "safeMinCny": 717.7,
+      "medianCny": 720.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 681.1,
-      "safeMinCny": 672.9,
-      "medianCny": 741.6
+      "minCny": 47.8,
+      "safeMinCny": 713.4,
+      "medianCny": 717.5
     },
     {
       "date": "2026-12-25",
-      "minCny": 685.5,
-      "safeMinCny": 675.9,
-      "medianCny": 744.3
+      "minCny": 47.1,
+      "safeMinCny": 706,
+      "medianCny": 711.7
     },
     {
       "date": "2026-12-26",
-      "minCny": 684.9,
-      "safeMinCny": 675.5,
-      "medianCny": 743.9
+      "minCny": 151,
+      "safeMinCny": 693.6,
+      "medianCny": 722.9
     },
     {
       "date": "2026-12-27",
-      "minCny": 679.3,
-      "safeMinCny": 671.4,
-      "medianCny": 740.4
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 669.5,
-      "safeMinCny": 664.5,
-      "medianCny": 734.4
+      "minCny": 150.96,
+      "safeMinCny": 695,
+      "medianCny": 767.92
     },
     {
       "date": "2026-12-29",
       "minCny": 527.88,
       "safeMinCny": 527.88,
-      "medianCny": 701.76
+      "medianCny": 700.4
     }
   ]
 }

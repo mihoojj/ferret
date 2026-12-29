@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 51,
       "usdtPrice": 7.62,
-      "stock": 208,
+      "stock": 207,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -112,7 +112,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 71.4,
       "usdtPrice": 10.67,
-      "stock": 208,
+      "stock": 207,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -304,7 +304,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 201.96,
       "usdtPrice": 30.19,
-      "stock": 42,
+      "stock": 41,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -313,6 +313,47 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-whh985-shop-supergrok-25-60",
+      "skuId": "supergrok",
+      "merchantId": "whh985-shop",
+      "merchantName": "WHH985 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4300,
+      "merchantUrl": "https://shop.whh985.com/products/grok",
+      "title": "【官方充值】卡充 Grok CDK [Grok Premium 月卡]",
+      "rawPriceCny": 200,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 204,
+      "usdtPrice": 30.49,
+      "stock": 86,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -423,6 +464,47 @@
         {
           "code": "bank_card",
           "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-supergrok-217",
+      "skuId": "supergrok",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G81511467",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 224,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 230.27,
+      "usdtPrice": 34.42,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -670,6 +752,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-nnnn-supergrok-G43561115",
+      "skuId": "supergrok",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "【官充】Gro Premium 4x 30刀 月卡 【质保订阅30天】",
+      "rawPriceCny": 239.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 245.18,
+      "usdtPrice": 36.65,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-supergrok-200",
       "skuId": "supergrok",
       "merchantId": "mengzeshop-liandong",
@@ -726,27 +839,33 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-supergrok-237",
+      "id": "live-acg-aisou-pro-supergrok-37",
       "skuId": "supergrok",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G58378819",
-      "title": "Gro·X·Cursor 三合一订阅 Premium 半价优惠月卡",
-      "rawPriceCny": 263.2,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 270.57,
-      "usdtPrice": 40.44,
-      "stock": 46,
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/37",
+      "title": "Grok Super直充卡密-旧版订阅（3个月，非新版3合1）",
+      "rawPriceCny": 260,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 265.2,
+      "usdtPrice": 39.64,
+      "stock": 3,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "售后见详情",
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -763,7 +882,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 282.74,
       "usdtPrice": 42.26,
-      "stock": 42,
+      "stock": 41,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -812,21 +931,21 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-acg-aisou-pro-supergrok-74",
+      "id": "live-acg-sff05-top-supergrok-440",
       "skuId": "supergrok",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
+      "merchantId": "sff05-top",
+      "merchantName": "尚飞飞源头店",
       "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/74",
-      "title": "X-Twitter Premium  自助充值年卡（ 旧版 ）",
-      "rawPriceCny": 315,
+      "merchantSales": 14000,
+      "merchantUrl": "https://sff05.top/item/440",
+      "title": "Grok Super直充卡密-旧版订阅（3个月，非新版3合1）",
+      "rawPriceCny": 364,
       "paymentFeeRate": 0.02,
-      "landedPriceCny": 321.3,
-      "usdtPrice": 48.03,
+      "landedPriceCny": 371.28,
+      "usdtPrice": 55.5,
       "stock": 3,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
+      "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -866,6 +985,68 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-zynexus-ai-supergrok-11-11",
+      "skuId": "supergrok",
+      "merchantId": "zynexus-ai",
+      "merchantName": "AI 代充商城",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://shop.zynexus.top/products/grok-premium-monthly",
+      "title": "Grok Premium 月付直充 [Brazil (BR) / 巴西（BR） / 巴西（BR）]",
+      "rawPriceCny": 190,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 193.8,
+      "usdtPrice": 28.97,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_br",
+          "label": "巴西区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-zynexus-ai-supergrok-11-52",
+      "skuId": "supergrok",
+      "merchantId": "zynexus-ai",
+      "merchantName": "AI 代充商城",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://shop.zynexus.top/products/grok-premium-monthly",
+      "title": "Grok Premium 月付直充 [United States (US) / 美国（US） / 美國（US）]",
+      "rawPriceCny": 212.8,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 217.06,
+      "usdtPrice": 32.45,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-beibei-shop-supergrok-cmphzpoon000jq9wkcgmv3uyz-0",
@@ -1022,7 +1203,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 19.02,
       "usdtPrice": 2.84,
-      "stock": 6,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1192,7 +1373,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-maidangxie-supergrok-G32586538",
@@ -1303,7 +1484,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-maidangxie-supergrok-G65040482",
@@ -1377,7 +1558,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-supergrok-G80545046",
@@ -1451,7 +1632,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-supergrok-G71627604",
@@ -1525,7 +1706,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lufei-supergrok-G19698284",
@@ -1562,7 +1743,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lufei-supergrok-G67034371",
@@ -1599,7 +1780,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-shopcloudrise-supergrok-5954-0",
@@ -1673,7 +1854,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-supergrok-42900-47119",
@@ -1747,7 +1928,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-supergrok-6405-6405",
@@ -1788,14 +1969,14 @@
     }
   ],
   "officialCny": 200.7,
-  "quotesCount": 54,
-  "inStockCount": 28,
-  "outOfStockCount": 20,
+  "quotesCount": 59,
+  "inStockCount": 31,
+  "outOfStockCount": 22,
   "filteredBaitCount": 24,
   "minLandedCny": 51,
   "minRawLandedCny": 2.03,
-  "medianLandedCny": 230.27,
-  "maxLandedCny": 321.3,
+  "medianLandedCny": 229.5,
+  "maxLandedCny": 371.28,
   "minSafeLandedCny": 51,
   "lowestMerchantId": "aisou-pro",
   "lowestMerchantName": "Aisou 智充",
@@ -1803,184 +1984,184 @@
   "lowestQuoteTitle": "Grok·X·Cursor 三合一订阅 Plus 月卡",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 167,
+      "safeMinCny": 168.2,
+      "medianCny": 177.2
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 49.6,
-      "safeMinCny": 122,
-      "medianCny": 230.1
+      "minCny": 167.9,
+      "safeMinCny": 168.8,
+      "medianCny": 177.7
     },
     {
       "date": "2026-12-01",
-      "minCny": 49.3,
-      "safeMinCny": 121.3,
-      "medianCny": 229.1
+      "minCny": 169.8,
+      "safeMinCny": 170.1,
+      "medianCny": 178.7
     },
     {
       "date": "2026-12-02",
-      "minCny": 49.2,
-      "safeMinCny": 121.2,
-      "medianCny": 229
+      "minCny": 172.3,
+      "safeMinCny": 171.8,
+      "medianCny": 180.2
     },
     {
       "date": "2026-12-03",
-      "minCny": 49.5,
-      "safeMinCny": 121.7,
-      "medianCny": 229.7
+      "minCny": 174.9,
+      "safeMinCny": 173.7,
+      "medianCny": 181.7
     },
     {
       "date": "2026-12-04",
-      "minCny": 50,
-      "safeMinCny": 122.6,
-      "medianCny": 231
+      "minCny": 177.3,
+      "safeMinCny": 175.3,
+      "medianCny": 183.1
     },
     {
       "date": "2026-12-05",
-      "minCny": 50.7,
-      "safeMinCny": 123.8,
-      "medianCny": 232.9
+      "minCny": 179,
+      "safeMinCny": 176.5,
+      "medianCny": 184
     },
     {
       "date": "2026-12-06",
-      "minCny": 51.5,
-      "safeMinCny": 125.2,
-      "medianCny": 234.8
+      "minCny": 179.6,
+      "safeMinCny": 176.9,
+      "medianCny": 184.4
     },
     {
       "date": "2026-12-07",
-      "minCny": 52.2,
-      "safeMinCny": 126.4,
-      "medianCny": 236.6
+      "minCny": 179.1,
+      "safeMinCny": 176.5,
+      "medianCny": 184.1
     },
     {
       "date": "2026-12-08",
-      "minCny": 52.7,
-      "safeMinCny": 127.2,
-      "medianCny": 237.9
+      "minCny": 177.4,
+      "safeMinCny": 175.3,
+      "medianCny": 183.1
     },
     {
       "date": "2026-12-09",
-      "minCny": 52.9,
-      "safeMinCny": 127.5,
-      "medianCny": 238.3
+      "minCny": 174.8,
+      "safeMinCny": 173.5,
+      "medianCny": 181.6
     },
     {
       "date": "2026-12-10",
-      "minCny": 52.7,
-      "safeMinCny": 127.2,
-      "medianCny": 237.9
+      "minCny": 171.8,
+      "safeMinCny": 171.4,
+      "medianCny": 179.8
     },
     {
       "date": "2026-12-11",
-      "minCny": 52.2,
-      "safeMinCny": 126.4,
-      "medianCny": 236.7
+      "minCny": 168.7,
+      "safeMinCny": 169.2,
+      "medianCny": 178
     },
     {
       "date": "2026-12-12",
-      "minCny": 51.5,
-      "safeMinCny": 125.1,
-      "medianCny": 234.7
+      "minCny": 166.1,
+      "safeMinCny": 167.4,
+      "medianCny": 176.5
     },
     {
       "date": "2026-12-13",
-      "minCny": 50.6,
-      "safeMinCny": 123.5,
-      "medianCny": 232.4
+      "minCny": 164.4,
+      "safeMinCny": 166.2,
+      "medianCny": 175.5
     },
     {
       "date": "2026-12-14",
-      "minCny": 49.7,
-      "safeMinCny": 121.9,
-      "medianCny": 230.1
+      "minCny": 163.9,
+      "safeMinCny": 165.8,
+      "medianCny": 175.2
     },
     {
       "date": "2026-12-15",
-      "minCny": 48.9,
-      "safeMinCny": 120.6,
-      "medianCny": 228.2
+      "minCny": 164.6,
+      "safeMinCny": 166.3,
+      "medianCny": 175.6
     },
     {
       "date": "2026-12-16",
-      "minCny": 48.4,
-      "safeMinCny": 119.8,
-      "medianCny": 226.9
+      "minCny": 166.5,
+      "safeMinCny": 167.6,
+      "medianCny": 176.7
     },
     {
       "date": "2026-12-17",
-      "minCny": 48.3,
-      "safeMinCny": 119.5,
-      "medianCny": 226.5
+      "minCny": 169.1,
+      "safeMinCny": 169.4,
+      "medianCny": 178.2
     },
     {
       "date": "2026-12-18",
-      "minCny": 48.5,
-      "safeMinCny": 119.8,
-      "medianCny": 227
+      "minCny": 172.1,
+      "safeMinCny": 171.5,
+      "medianCny": 180
     },
     {
       "date": "2026-12-19",
-      "minCny": 49,
-      "safeMinCny": 120.8,
-      "medianCny": 228.4
+      "minCny": 175,
+      "safeMinCny": 173.5,
+      "medianCny": 181.6
     },
     {
       "date": "2026-12-20",
-      "minCny": 49.8,
-      "safeMinCny": 122.1,
-      "medianCny": 230.4
+      "minCny": 177.1,
+      "safeMinCny": 175,
+      "medianCny": 182.8
     },
     {
       "date": "2026-12-21",
-      "minCny": 50.7,
-      "safeMinCny": 123.6,
-      "medianCny": 232.6
+      "minCny": 178.2,
+      "safeMinCny": 175.7,
+      "medianCny": 183.4
     },
     {
       "date": "2026-12-22",
-      "minCny": 51.5,
-      "safeMinCny": 125,
-      "medianCny": 234.7
+      "minCny": 178,
+      "safeMinCny": 175.6,
+      "medianCny": 183.3
     },
     {
       "date": "2026-12-23",
-      "minCny": 52.2,
-      "safeMinCny": 126.1,
-      "medianCny": 236.3
+      "minCny": 176.5,
+      "safeMinCny": 174.5,
+      "medianCny": 182.4
     },
     {
       "date": "2026-12-24",
-      "minCny": 52.5,
-      "safeMinCny": 126.6,
-      "medianCny": 237.1
+      "minCny": 173.9,
+      "safeMinCny": 172.7,
+      "medianCny": 180.9
     },
     {
       "date": "2026-12-25",
-      "minCny": 52.4,
-      "safeMinCny": 126.5,
-      "medianCny": 236.9
+      "minCny": 170.7,
+      "safeMinCny": 170.4,
+      "medianCny": 179.1
     },
     {
       "date": "2026-12-26",
-      "minCny": 52,
-      "safeMinCny": 125.8,
-      "medianCny": 235.8
+      "minCny": 62.2,
+      "safeMinCny": 170.3,
+      "medianCny": 225.4
     },
     {
       "date": "2026-12-27",
-      "minCny": 51.2,
-      "safeMinCny": 124.4,
-      "medianCny": 233.9
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 50.3,
-      "safeMinCny": 122.8,
-      "medianCny": 231.4
+      "minCny": 62.71,
+      "safeMinCny": 172.01,
+      "medianCny": 227.19
     },
     {
       "date": "2026-12-29",
       "minCny": 51,
       "safeMinCny": 51,
-      "medianCny": 230.27
+      "medianCny": 229.5
     }
   ]
 }

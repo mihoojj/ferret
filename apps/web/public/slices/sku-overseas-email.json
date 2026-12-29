@@ -123,7 +123,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.34,
       "usdtPrice": 0.05,
-      "stock": 78762,
+      "stock": 78051,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -237,7 +237,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-zhushi-overseas-email-G58874199",
@@ -247,6 +247,37 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 7600,
       "merchantUrl": "https://www.16688.com.cn/shop/S265669",
+      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
+      "rawPriceCny": 0.42,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.43,
+      "usdtPrice": 0.06,
+      "stock": 168,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-nnnn-overseas-email-G72832057",
+      "skuId": "overseas-email",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
       "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
       "rawPriceCny": 0.42,
       "paymentFeeRate": 0.025,
@@ -345,7 +376,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.52,
       "usdtPrice": 0.08,
-      "stock": 78539,
+      "stock": 78199,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -376,7 +407,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.52,
       "usdtPrice": 0.08,
-      "stock": 78539,
+      "stock": 77624,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -433,7 +464,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-overseas-email-G45260152",
@@ -493,6 +524,37 @@
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-nnnn-overseas-email-G52448779",
+      "skuId": "overseas-email",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "github 新号 gmail邮箱注册",
+      "rawPriceCny": 0.68,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.7,
+      "usdtPrice": 0.1,
+      "stock": 47,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
@@ -742,7 +804,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-pifa-overseas-email-G83235431",
@@ -758,6 +820,78 @@
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
       "stock": 826,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-nnnn-overseas-email-G58523062",
+      "skuId": "overseas-email",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "GitHub账号 Gmail邮箱注册 带2FA+恢复码 | 不能登陆Gmail)",
+      "rawPriceCny": 0.81,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.83,
+      "usdtPrice": 0.12,
+      "stock": 826,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-nnnn-overseas-email-G41228811",
+      "skuId": "overseas-email",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "【不包业务】Gmail邮箱注册 (不能登陆Gmail)带2FA+恢复码 | 到手即可换绑",
+      "rawPriceCny": 0.84,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.86,
+      "usdtPrice": 0.13,
+      "stock": 250,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -850,7 +984,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-xai-overseas-email-G50958373",
@@ -871,17 +1005,11 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-freelife-overseas-email-G91246196",
@@ -902,15 +1030,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -933,14 +1055,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -948,7 +1065,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-freelife-overseas-email-G59972719",
@@ -963,7 +1080,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3.72,
       "usdtPrice": 0.56,
-      "stock": 140,
+      "stock": 139,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1262,7 +1379,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 7.17,
       "usdtPrice": 1.07,
-      "stock": 79,
+      "stock": 78,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保首登(12小时)",
@@ -1637,7 +1754,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-maidangxie-overseas-email-G48406719",
@@ -1658,14 +1775,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1704,7 +1816,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-shopcloudrise-overseas-email-5447-0",
@@ -1779,7 +1891,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-shopcloudrise-overseas-email-5405-0",
@@ -1970,7 +2082,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-changhong-overseas-email-G98427962",
@@ -2093,203 +2205,203 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 66,
-  "inStockCount": 49,
+  "quotesCount": 70,
+  "inStockCount": 53,
   "outOfStockCount": 17,
   "filteredBaitCount": 0,
   "minLandedCny": 0.1,
   "minRawLandedCny": 0.1,
-  "medianLandedCny": 3.74,
+  "medianLandedCny": 2.56,
   "maxLandedCny": 28,
-  "minSafeLandedCny": 3.72,
+  "minSafeLandedCny": 1.69,
   "lowestMerchantId": "mengzeshop-liandong",
   "lowestMerchantName": "梦泽AI",
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "icloud隐私邮箱30天质保7天",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 1,
+      "safeMinCny": 1,
+      "medianCny": 1
+    },
+    {
       "date": "2026-11-30",
       "minCny": 1,
-      "safeMinCny": 4.5,
-      "medianCny": 6.5
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-01",
       "minCny": 1,
-      "safeMinCny": 4.5,
-      "medianCny": 6.6
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-02",
       "minCny": 1,
-      "safeMinCny": 4.5,
-      "medianCny": 6.6
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-03",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-04",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-05",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.8
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-06",
       "minCny": 1,
-      "safeMinCny": 4.7,
-      "medianCny": 6.8
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-07",
       "minCny": 1,
-      "safeMinCny": 4.7,
-      "medianCny": 6.8
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-08",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-09",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-10",
       "minCny": 1,
-      "safeMinCny": 4.5,
-      "medianCny": 6.6
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-11",
       "minCny": 1,
-      "safeMinCny": 4.5,
-      "medianCny": 6.6
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-12",
       "minCny": 1,
-      "safeMinCny": 4.4,
-      "medianCny": 6.5
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-13",
       "minCny": 1,
-      "safeMinCny": 4.4,
-      "medianCny": 6.5
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-14",
       "minCny": 1,
-      "safeMinCny": 4.4,
-      "medianCny": 6.5
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-15",
       "minCny": 1,
-      "safeMinCny": 4.4,
-      "medianCny": 6.5
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-16",
       "minCny": 1,
-      "safeMinCny": 4.4,
-      "medianCny": 6.5
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-17",
       "minCny": 1,
-      "safeMinCny": 4.5,
-      "medianCny": 6.6
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-18",
       "minCny": 1,
-      "safeMinCny": 4.5,
-      "medianCny": 6.6
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-19",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-20",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-21",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-22",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-23",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-24",
       "minCny": 1,
-      "safeMinCny": 4.6,
-      "medianCny": 6.7
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-25",
       "minCny": 1,
-      "safeMinCny": 4.5,
-      "medianCny": 6.6
+      "safeMinCny": 1,
+      "medianCny": 1
     },
     {
       "date": "2026-12-26",
-      "minCny": 1,
-      "safeMinCny": 4.4,
-      "medianCny": 6.5
+      "minCny": 0,
+      "safeMinCny": 0.1,
+      "medianCny": 0.1
     },
     {
       "date": "2026-12-27",
-      "minCny": 1,
-      "safeMinCny": 4.4,
-      "medianCny": 6.5
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 1,
-      "safeMinCny": 4.3,
-      "medianCny": 6.4
+      "minCny": 0.1,
+      "safeMinCny": 10.2,
+      "medianCny": 12.24
     },
     {
       "date": "2026-12-29",
       "minCny": 0.1,
-      "safeMinCny": 3.72,
-      "medianCny": 3.74
+      "safeMinCny": 1.69,
+      "medianCny": 2.56
     }
   ]
 }

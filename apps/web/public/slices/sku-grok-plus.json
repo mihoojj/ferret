@@ -26,7 +26,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 30.19,
       "usdtPrice": 4.51,
-      "stock": 9,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -94,15 +94,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -118,6 +112,47 @@
       "rawPriceCny": 53.5,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 54.84,
+      "usdtPrice": 8.2,
+      "stock": 25,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-nnnn-grok-plus-G50563405",
+      "skuId": "grok-plus",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "【官方充值】卡充Gr0K Plus 8$ 质保30天订阅 （没电脑别买）",
+      "rawPriceCny": 53.55,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 54.89,
       "usdtPrice": 8.2,
       "stock": 25,
       "verifiedMinutesAgo": 1,
@@ -609,6 +644,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-nnnn-grok-plus-G52471498",
+      "skuId": "grok-plus",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "【官充】Gro Plus 8刀 月卡 【质保订阅30天】",
+      "rawPriceCny": 67.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 68.88,
+      "usdtPrice": 10.3,
+      "stock": 14,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-grok-plus-G58562875",
       "skuId": "grok-plus",
       "merchantId": "16688-aizuidijia",
@@ -667,7 +733,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-aivora-cn-grok-plus-157-206",
@@ -754,7 +820,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-changhong-grok-plus-G87069241",
@@ -821,7 +887,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-changhong-grok-plus-G26933882",
@@ -944,7 +1010,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-pifa-grok-plus-G68136617",
@@ -1008,6 +1074,31 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-dj-zynexus-ai-grok-plus-10-10",
+      "skuId": "grok-plus",
+      "merchantId": "zynexus-ai",
+      "merchantName": "AI 代充商城",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://shop.zynexus.top/products/grok-plus-monthly",
+      "title": "Grok Plus 月付直充 [Mexico (MX) / 墨西哥（MX） / 墨西哥（MX）]",
+      "rawPriceCny": 52,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 53.04,
+      "usdtPrice": 7.93,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-beibei-shop-grok-plus-ceb765483527540ac9c5b4729-0",
       "skuId": "grok-plus",
       "merchantId": "beibei-shop",
@@ -1037,6 +1128,37 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-zynexus-ai-grok-plus-10-51",
+      "skuId": "grok-plus",
+      "merchantId": "zynexus-ai",
+      "merchantName": "AI 代充商城",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 3600,
+      "merchantUrl": "https://shop.zynexus.top/products/grok-plus-monthly",
+      "title": "Grok Plus 月付直充 [United States (US) / 美国（US） / 美國（US）]",
+      "rawPriceCny": 59.85,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 61.05,
+      "usdtPrice": 9.13,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-cat-mengzeshop-16688-grok-plus-248",
@@ -1077,199 +1199,199 @@
     }
   ],
   "officialCny": 53.5,
-  "quotesCount": 32,
-  "inStockCount": 29,
-  "outOfStockCount": 2,
+  "quotesCount": 36,
+  "inStockCount": 31,
+  "outOfStockCount": 4,
   "filteredBaitCount": 1,
   "minLandedCny": 30.19,
   "minRawLandedCny": 0.51,
-  "medianLandedCny": 65.02,
+  "medianLandedCny": 63.96,
   "maxLandedCny": 83.28,
-  "minSafeLandedCny": 54.84,
+  "minSafeLandedCny": 42.13,
   "lowestMerchantId": "maihao-ai",
   "lowestMerchantName": "Maihao AI",
   "lowestMerchantGrade": "B",
   "lowestQuoteTitle": "Grok Plus 1M (7DW)",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 52.1,
+      "safeMinCny": 51.5,
+      "medianCny": 65.2
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 31.4,
-      "safeMinCny": 42.1,
-      "medianCny": 62.4
+      "minCny": 52,
+      "safeMinCny": 51.4,
+      "medianCny": 65.1
     },
     {
       "date": "2026-12-01",
-      "minCny": 31.5,
-      "safeMinCny": 42.2,
-      "medianCny": 62.6
+      "minCny": 51.7,
+      "safeMinCny": 51.2,
+      "medianCny": 64.9
     },
     {
       "date": "2026-12-02",
-      "minCny": 31.6,
-      "safeMinCny": 42.3,
-      "medianCny": 62.7
+      "minCny": 51.2,
+      "safeMinCny": 50.9,
+      "medianCny": 64.6
     },
     {
       "date": "2026-12-03",
-      "minCny": 31.5,
-      "safeMinCny": 42.2,
-      "medianCny": 62.6
+      "minCny": 50.7,
+      "safeMinCny": 50.5,
+      "medianCny": 64.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 31.3,
-      "safeMinCny": 42,
-      "medianCny": 62.4
+      "minCny": 50.2,
+      "safeMinCny": 50.2,
+      "medianCny": 63.9
     },
     {
       "date": "2026-12-05",
-      "minCny": 31,
-      "safeMinCny": 41.7,
-      "medianCny": 62.1
+      "minCny": 49.8,
+      "safeMinCny": 49.9,
+      "medianCny": 63.6
     },
     {
       "date": "2026-12-06",
-      "minCny": 30.7,
-      "safeMinCny": 41.4,
-      "medianCny": 61.7
+      "minCny": 49.6,
+      "safeMinCny": 49.8,
+      "medianCny": 63.4
     },
     {
       "date": "2026-12-07",
-      "minCny": 30.4,
-      "safeMinCny": 41.2,
-      "medianCny": 61.4
+      "minCny": 49.6,
+      "safeMinCny": 49.7,
+      "medianCny": 63.4
     },
     {
       "date": "2026-12-08",
-      "minCny": 30.2,
-      "safeMinCny": 40.9,
-      "medianCny": 61.1
+      "minCny": 49.8,
+      "safeMinCny": 49.8,
+      "medianCny": 63.5
     },
     {
       "date": "2026-12-09",
-      "minCny": 30.1,
-      "safeMinCny": 40.8,
-      "medianCny": 61
+      "minCny": 50,
+      "safeMinCny": 50,
+      "medianCny": 63.7
     },
     {
       "date": "2026-12-10",
-      "minCny": 30.1,
-      "safeMinCny": 40.8,
-      "medianCny": 61
+      "minCny": 50.4,
+      "safeMinCny": 50.3,
+      "medianCny": 64
     },
     {
       "date": "2026-12-11",
-      "minCny": 30.2,
-      "safeMinCny": 40.9,
-      "medianCny": 61.1
+      "minCny": 50.7,
+      "safeMinCny": 50.5,
+      "medianCny": 64.2
     },
     {
       "date": "2026-12-12",
-      "minCny": 30.3,
-      "safeMinCny": 41,
-      "medianCny": 61.3
+      "minCny": 51,
+      "safeMinCny": 50.7,
+      "medianCny": 64.4
     },
     {
       "date": "2026-12-13",
-      "minCny": 30.5,
-      "safeMinCny": 41.2,
-      "medianCny": 61.5
+      "minCny": 51.2,
+      "safeMinCny": 50.8,
+      "medianCny": 64.5
     },
     {
       "date": "2026-12-14",
-      "minCny": 30.8,
-      "safeMinCny": 41.4,
-      "medianCny": 61.7
+      "minCny": 51.1,
+      "safeMinCny": 50.8,
+      "medianCny": 64.5
     },
     {
       "date": "2026-12-15",
-      "minCny": 30.9,
-      "safeMinCny": 41.6,
-      "medianCny": 61.9
+      "minCny": 51,
+      "safeMinCny": 50.7,
+      "medianCny": 64.4
     },
     {
       "date": "2026-12-16",
-      "minCny": 31,
-      "safeMinCny": 41.7,
-      "medianCny": 62
+      "minCny": 50.7,
+      "safeMinCny": 50.4,
+      "medianCny": 64.1
     },
     {
       "date": "2026-12-17",
-      "minCny": 31,
-      "safeMinCny": 41.7,
-      "medianCny": 62
+      "minCny": 50.3,
+      "safeMinCny": 50.2,
+      "medianCny": 63.9
     },
     {
       "date": "2026-12-18",
-      "minCny": 30.9,
-      "safeMinCny": 41.5,
-      "medianCny": 61.9
+      "minCny": 49.9,
+      "safeMinCny": 49.9,
+      "medianCny": 63.6
     },
     {
       "date": "2026-12-19",
-      "minCny": 30.7,
-      "safeMinCny": 41.4,
-      "medianCny": 61.7
+      "minCny": 49.6,
+      "safeMinCny": 49.7,
+      "medianCny": 63.4
     },
     {
       "date": "2026-12-20",
-      "minCny": 30.5,
-      "safeMinCny": 41.2,
-      "medianCny": 61.4
+      "minCny": 49.3,
+      "safeMinCny": 49.5,
+      "medianCny": 63.2
     },
     {
       "date": "2026-12-21",
-      "minCny": 30.3,
-      "safeMinCny": 40.9,
-      "medianCny": 61.1
+      "minCny": 49.3,
+      "safeMinCny": 49.4,
+      "medianCny": 63.1
     },
     {
       "date": "2026-12-22",
-      "minCny": 30.1,
-      "safeMinCny": 40.7,
-      "medianCny": 60.9
+      "minCny": 49.3,
+      "safeMinCny": 49.5,
+      "medianCny": 63.2
     },
     {
       "date": "2026-12-23",
-      "minCny": 29.9,
-      "safeMinCny": 40.6,
-      "medianCny": 60.8
+      "minCny": 49.5,
+      "safeMinCny": 49.6,
+      "medianCny": 63.3
     },
     {
       "date": "2026-12-24",
-      "minCny": 29.9,
-      "safeMinCny": 40.6,
-      "medianCny": 60.7
+      "minCny": 49.8,
+      "safeMinCny": 49.8,
+      "medianCny": 63.5
     },
     {
       "date": "2026-12-25",
-      "minCny": 29.9,
-      "safeMinCny": 40.6,
-      "medianCny": 60.7
+      "minCny": 50.1,
+      "safeMinCny": 50,
+      "medianCny": 63.7
     },
     {
       "date": "2026-12-26",
-      "minCny": 30,
-      "safeMinCny": 40.7,
-      "medianCny": 60.9
+      "minCny": 56.1,
+      "safeMinCny": 56.1,
+      "medianCny": 64.9
     },
     {
       "date": "2026-12-27",
-      "minCny": 30.2,
-      "safeMinCny": 40.8,
-      "medianCny": 61
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 30.3,
-      "safeMinCny": 41,
-      "medianCny": 61.2
+      "minCny": 50.25,
+      "safeMinCny": 50.25,
+      "medianCny": 63.74
     },
     {
       "date": "2026-12-29",
       "minCny": 30.19,
-      "safeMinCny": 54.84,
-      "medianCny": 65.02
+      "safeMinCny": 42.13,
+      "medianCny": 63.96
     }
   ]
 }

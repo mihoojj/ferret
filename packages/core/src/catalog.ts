@@ -246,7 +246,7 @@ const RAW_SKU_SEEDS: RawSkuSeed[] = [
     subGroup: "PLUS",
     name: "ChatGPT Plus 月付直充",
     shortName: "Plus 月付直充",
-    subtitle: "给你自己的账号充值 1 个月，聊天记录完整保留",
+    subtitle: "含自助卡密 CDK、官方直充与老号续费，直接充入本人账号，聊天记录完整保留",
     officialUsd: 20,
     lowRegionNote: "菲区 PHP 982 (省 23%)",
     resetPlatformRef: "codex",

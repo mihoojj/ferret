@@ -1,11 +1,10 @@
 "use client";
 
-import { Activity, Github, Globe, LayoutGrid, Moon, Search, Server, Sun } from "lucide-react";
+import { Activity, Github, Globe, Moon, Search, Server, Sun } from "lucide-react";
 import type { BrandId } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
 
 export type TopChannelKey =
-  | "all"
   | "gpt"
   | "claude"
   | "gemini"
@@ -60,7 +59,7 @@ export function SiteHeader({
               href="/"
               onClick={(e) => {
                 e.preventDefault();
-                onSelectChannel("all");
+                onSelectChannel("gpt");
               }}
               className="flex shrink-0 items-center gap-2.5"
             >
@@ -172,15 +171,6 @@ export function SiteHeader({
         }}
       >
         <div className="no-scrollbar mx-auto flex h-full max-w-[1560px] items-center gap-1 overflow-x-auto px-4 sm:px-6 lg:px-8">
-          <SubnavTab
-            href="/"
-            active={activeChannel === "all"}
-            onClick={() => onSelectChannel("all")}
-          >
-            <LayoutGrid className="h-3.5 w-3.5 shrink-0" />
-            <span>全部</span>
-          </SubnavTab>
-
           {BRAND_TABS.map((tab) => (
             <SubnavTab
               key={tab.key}

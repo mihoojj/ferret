@@ -248,6 +248,31 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-nnnn-claude-free-account-G12966999",
+      "skuId": "claude-free-account",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
+      "rawPriceCny": 3.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.38,
+      "usdtPrice": 0.51,
+      "stock": 203,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
       "merchantGrade": "A"
     },
     {
@@ -410,7 +435,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-aivora-cn-claude-free-account-5-5",
@@ -485,7 +510,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-zhushi-claude-free-account-G34945811",
@@ -510,7 +535,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-claude-free-account-G94110466",
@@ -585,7 +610,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-zhushi-claude-free-account-G32678220",
@@ -610,7 +635,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-web3chirou-claude-free-account-449",
@@ -685,6 +710,43 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-nnnn-claude-free-account-G45825713",
+      "skuId": "claude-free-account",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "claude 微软邮箱普号 100起1.48",
+      "rawPriceCny": 1.79,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.83,
+      "usdtPrice": 0.27,
+      "stock": 104,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
       "merchantGrade": "A"
     },
     {
@@ -726,13 +788,13 @@
     }
   ],
   "officialCny": 13.4,
-  "quotesCount": 27,
-  "inStockCount": 16,
+  "quotesCount": 29,
+  "inStockCount": 17,
   "outOfStockCount": 10,
-  "filteredBaitCount": 1,
+  "filteredBaitCount": 2,
   "minLandedCny": 2.05,
-  "minRawLandedCny": 1.92,
-  "medianLandedCny": 3.39,
+  "minRawLandedCny": 1.83,
+  "medianLandedCny": 3.38,
   "maxLandedCny": 28.19,
   "minSafeLandedCny": 2.26,
   "lowestMerchantId": "16688-aizuidijia",
@@ -741,184 +803,184 @@
   "lowestQuoteTitle": "claude 微软邮箱普号 100起1.48",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 2.7,
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10.1
+      "minCny": 2.7,
+      "safeMinCny": 4.8,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-01",
-      "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10.1
+      "minCny": 2.7,
+      "safeMinCny": 4.8,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-02",
       "minCny": 2.7,
-      "safeMinCny": 2.6,
-      "medianCny": 10.2
+      "safeMinCny": 4.8,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-03",
       "minCny": 2.7,
-      "safeMinCny": 2.7,
-      "medianCny": 10.3
+      "safeMinCny": 4.8,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-04",
       "minCny": 2.7,
-      "safeMinCny": 2.7,
-      "medianCny": 10.3
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-05",
       "minCny": 2.7,
-      "safeMinCny": 2.7,
-      "medianCny": 10.3
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-06",
-      "minCny": 2.7,
-      "safeMinCny": 2.7,
-      "medianCny": 10.3
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-07",
-      "minCny": 2.7,
-      "safeMinCny": 2.7,
-      "medianCny": 10.2
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-08",
-      "minCny": 2.7,
-      "safeMinCny": 2.6,
-      "medianCny": 10.2
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-09",
       "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10.1
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-10",
       "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-11",
       "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 9.9
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-12",
-      "minCny": 2.5,
-      "safeMinCny": 2.6,
-      "medianCny": 9.9
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-13",
-      "minCny": 2.5,
-      "safeMinCny": 2.6,
-      "medianCny": 9.9
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-14",
-      "minCny": 2.5,
-      "safeMinCny": 2.6,
-      "medianCny": 9.9
+      "minCny": 2.6,
+      "safeMinCny": 4.7,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-15",
-      "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10
+      "minCny": 2.7,
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-16",
-      "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10
+      "minCny": 2.7,
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-17",
-      "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10.1
+      "minCny": 2.7,
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-18",
       "minCny": 2.7,
-      "safeMinCny": 2.6,
-      "medianCny": 10.2
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-19",
       "minCny": 2.7,
-      "safeMinCny": 2.6,
-      "medianCny": 10.2
+      "safeMinCny": 4.7,
+      "medianCny": 4.7
     },
     {
       "date": "2026-12-20",
-      "minCny": 2.7,
-      "safeMinCny": 2.6,
-      "medianCny": 10.2
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-21",
-      "minCny": 2.7,
-      "safeMinCny": 2.6,
-      "medianCny": 10.2
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-22",
       "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10.1
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-23",
       "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10.1
+      "safeMinCny": 4.5,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-24",
-      "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10
+      "minCny": 2.5,
+      "safeMinCny": 4.5,
+      "medianCny": 4.5
     },
     {
       "date": "2026-12-25",
-      "minCny": 2.6,
-      "safeMinCny": 2.6,
-      "medianCny": 10
+      "minCny": 2.5,
+      "safeMinCny": 4.5,
+      "medianCny": 4.5
     },
     {
       "date": "2026-12-26",
-      "minCny": 2.5,
-      "safeMinCny": 2.5,
-      "medianCny": 9.9
+      "minCny": 2.6,
+      "safeMinCny": 4.6,
+      "medianCny": 4.6
     },
     {
       "date": "2026-12-27",
-      "minCny": 2.5,
-      "safeMinCny": 2.5,
-      "medianCny": 9.9
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 2.5,
-      "safeMinCny": 2.5,
-      "medianCny": 9.9
+      "minCny": 2.58,
+      "safeMinCny": 4.64,
+      "medianCny": 4.64
     },
     {
       "date": "2026-12-29",
       "minCny": 2.05,
       "safeMinCny": 2.26,
-      "medianCny": 3.39
+      "medianCny": 3.38
     }
   ]
 }

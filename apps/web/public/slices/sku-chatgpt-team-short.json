@@ -3,11 +3,11 @@
   "brand": "openai",
   "brandName": "OpenAI",
   "categoryGroup": "gpt",
-  "subGroup": "TEAM & CODEX",
+  "subGroup": "TEAM",
   "form": "shared",
   "name": "ChatGPT Team 拼车 / 短效席位",
   "shortName": "Team 拼车 / 短效",
-  "subtitle": "加入第三方 Team 工作区席位，价格远低于独享，需留意车队翻车与隐私边界",
+  "subtitle": "加入第三方 Team 工作区席位（含 5X/10X 车与短效席位），价格远低于独享",
   "officialUsd": 10,
   "lowRegionNote": "低价拼车 · 留意质保条款",
   "resetPlatformRef": "codex",
@@ -104,7 +104,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-chatgpt-team-short-6427-6427",
@@ -228,7 +228,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-xai-chatgpt-team-short-G79568702",
@@ -259,7 +259,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-xai-chatgpt-team-short-G16737896",
@@ -295,7 +295,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-maidangxie-chatgpt-team-short-G56804367",
@@ -382,6 +382,48 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-nnnn-chatgpt-team-short-G83784872",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "G-Free普号{（可用codex已过验证）账号-密码-2FA-AT-RT }可网页生图反代 可sub2api使用5.6-luna 5.6-team、6-luna  有号可补 质保首登",
+      "rawPriceCny": 0.63,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.65,
+      "usdtPrice": 0.1,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-maihao-ai-chatgpt-team-short-42553-46767",
       "skuId": "chatgpt-team-short",
       "merchantId": "maihao-ai",
@@ -420,10 +462,10 @@
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 12,
+  "quotesCount": 13,
   "inStockCount": 0,
-  "outOfStockCount": 12,
-  "filteredBaitCount": 3,
+  "outOfStockCount": 13,
+  "filteredBaitCount": 4,
   "minLandedCny": 49.71,
   "minRawLandedCny": 49.71,
   "medianLandedCny": 119.91,
@@ -435,178 +477,178 @@
   "lowestQuoteTitle": "{源头}【正规车位保上车7天】team车位周卡codex Team 周卡Business 标准席位x1 拉你号上车",
   "priceHistory30d": [
     {
+      "date": "2026-11-29",
+      "minCny": 25,
+      "safeMinCny": 24.8,
+      "medianCny": 24.6
+    },
+    {
       "date": "2026-11-30",
-      "minCny": 5,
-      "safeMinCny": 16,
-      "medianCny": 16
+      "minCny": 25.1,
+      "safeMinCny": 24.8,
+      "medianCny": 24.6
     },
     {
       "date": "2026-12-01",
-      "minCny": 5.1,
-      "safeMinCny": 16.1,
-      "medianCny": 16
+      "minCny": 25,
+      "safeMinCny": 24.8,
+      "medianCny": 24.6
     },
     {
       "date": "2026-12-02",
-      "minCny": 5.1,
-      "safeMinCny": 16.2,
-      "medianCny": 16.1
+      "minCny": 24.9,
+      "safeMinCny": 24.7,
+      "medianCny": 24.5
     },
     {
       "date": "2026-12-03",
-      "minCny": 5.1,
-      "safeMinCny": 16.2,
-      "medianCny": 16.1
+      "minCny": 24.7,
+      "safeMinCny": 24.5,
+      "medianCny": 24.4
     },
     {
       "date": "2026-12-04",
-      "minCny": 5.1,
-      "safeMinCny": 16.2,
-      "medianCny": 16.1
+      "minCny": 24.4,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-05",
-      "minCny": 5.1,
-      "safeMinCny": 16.1,
-      "medianCny": 16
+      "minCny": 24.2,
+      "safeMinCny": 24.2,
+      "medianCny": 24.1
     },
     {
       "date": "2026-12-06",
-      "minCny": 5,
-      "safeMinCny": 16,
-      "medianCny": 16
+      "minCny": 24,
+      "safeMinCny": 24.1,
+      "medianCny": 24
     },
     {
       "date": "2026-12-07",
-      "minCny": 5,
-      "safeMinCny": 15.9,
-      "medianCny": 15.9
+      "minCny": 23.9,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-08",
-      "minCny": 4.9,
-      "safeMinCny": 15.8,
-      "medianCny": 15.8
+      "minCny": 23.9,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-09",
-      "minCny": 4.9,
-      "safeMinCny": 15.7,
-      "medianCny": 15.7
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-10",
-      "minCny": 4.9,
-      "safeMinCny": 15.7,
-      "medianCny": 15.7
+      "minCny": 24.1,
+      "safeMinCny": 24.1,
+      "medianCny": 24.1
     },
     {
       "date": "2026-12-11",
-      "minCny": 4.9,
-      "safeMinCny": 15.7,
-      "medianCny": 15.7
+      "minCny": 24.3,
+      "safeMinCny": 24.2,
+      "medianCny": 24.2
     },
     {
       "date": "2026-12-12",
-      "minCny": 4.9,
-      "safeMinCny": 15.7,
-      "medianCny": 15.7
+      "minCny": 24.4,
+      "safeMinCny": 24.3,
+      "medianCny": 24.2
     },
     {
       "date": "2026-12-13",
-      "minCny": 4.9,
-      "safeMinCny": 15.8,
-      "medianCny": 15.7
+      "minCny": 24.5,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-14",
-      "minCny": 5,
-      "safeMinCny": 15.8,
-      "medianCny": 15.8
+      "minCny": 24.6,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-15",
-      "minCny": 5,
-      "safeMinCny": 15.9,
-      "medianCny": 15.9
+      "minCny": 24.6,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-16",
-      "minCny": 5,
-      "safeMinCny": 16,
-      "medianCny": 15.9
+      "minCny": 24.5,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-17",
-      "minCny": 5,
-      "safeMinCny": 16,
-      "medianCny": 15.9
+      "minCny": 24.4,
+      "safeMinCny": 24.3,
+      "medianCny": 24.2
     },
     {
       "date": "2026-12-18",
-      "minCny": 5,
-      "safeMinCny": 16,
-      "medianCny": 15.9
+      "minCny": 24.2,
+      "safeMinCny": 24.2,
+      "medianCny": 24.1
     },
     {
       "date": "2026-12-19",
-      "minCny": 5,
-      "safeMinCny": 16,
-      "medianCny": 15.9
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-20",
-      "minCny": 5,
-      "safeMinCny": 15.9,
-      "medianCny": 15.8
+      "minCny": 23.9,
+      "safeMinCny": 23.9,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-21",
-      "minCny": 4.9,
-      "safeMinCny": 15.8,
-      "medianCny": 15.8
+      "minCny": 23.8,
+      "safeMinCny": 23.9,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-22",
-      "minCny": 4.9,
-      "safeMinCny": 15.7,
-      "medianCny": 15.7
+      "minCny": 23.7,
+      "safeMinCny": 23.8,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-23",
-      "minCny": 4.9,
-      "safeMinCny": 15.7,
-      "medianCny": 15.7
+      "minCny": 23.8,
+      "safeMinCny": 23.8,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 4.9,
-      "safeMinCny": 15.6,
-      "medianCny": 15.6
+      "minCny": 23.9,
+      "safeMinCny": 23.9,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-25",
-      "minCny": 4.8,
-      "safeMinCny": 15.6,
-      "medianCny": 15.6
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-26",
-      "minCny": 4.9,
-      "safeMinCny": 15.6,
-      "medianCny": 15.6
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-27",
-      "minCny": 4.9,
-      "safeMinCny": 15.6,
-      "medianCny": 15.7
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 4.9,
-      "safeMinCny": 15.7,
-      "medianCny": 15.7
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-29",

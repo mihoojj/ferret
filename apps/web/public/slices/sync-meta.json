@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T15:13:11.430Z",
+  "generatedAt": "2026-12-29T15:28:41.632Z",
   "fxUsdCny": 6.69,
   "fxSource": "open.er-api.com",
-  "liveMerchantsSynced": 42,
+  "liveMerchantsSynced": 47,
   "liveRelaysProbed": 30,
   "sqliteDbPath": "data/ferret.db",
   "adapterSummary": [
@@ -11,7 +11,7 @@
       "adapter": "fx-rate",
       "status": "ok",
       "itemsCount": 166,
-      "latencyMs": 1289,
+      "latencyMs": 4436,
       "note": "USD/CNY=6.69 (open.er-api.com)"
     },
     {
@@ -26,16 +26,16 @@
       "sourceId": "mengzeshop",
       "adapter": "public-catalog",
       "status": "ok",
-      "itemsCount": 415,
-      "latencyMs": 1334,
-      "note": "同步 415 条真实在售报价"
+      "itemsCount": 418,
+      "latencyMs": 2555,
+      "note": "同步 418 条真实在售报价"
     },
     {
       "sourceId": "aisourceshop",
       "adapter": "bigejia",
       "status": "ok",
       "itemsCount": 59,
-      "latencyMs": 1334,
+      "latencyMs": 2572,
       "note": "匹配 59 条真实在售报价"
     },
     {
@@ -43,7 +43,7 @@
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 29,
-      "latencyMs": 1092,
+      "latencyMs": 2525,
       "note": "读取 30 件商品，匹配 29 条报价"
     },
     {
@@ -51,7 +51,7 @@
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 31,
-      "latencyMs": 1953,
+      "latencyMs": 3169,
       "note": "读取 29 件商品，匹配 31 条报价"
     },
     {
@@ -59,7 +59,7 @@
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 34,
-      "latencyMs": 2006,
+      "latencyMs": 3539,
       "note": "读取 32 件商品，匹配 34 条报价"
     },
     {
@@ -67,7 +67,7 @@
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 15,
-      "latencyMs": 1750,
+      "latencyMs": 2940,
       "note": "读取 14 件商品，匹配 15 条报价"
     },
     {
@@ -75,7 +75,7 @@
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 20,
-      "latencyMs": 1691,
+      "latencyMs": 2900,
       "note": "读取 16 件商品，匹配 20 条报价"
     },
     {
@@ -83,7 +83,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 8,
-      "latencyMs": 1614,
+      "latencyMs": 2709,
       "note": "解析 JSON-LD 8 条报价"
     },
     {
@@ -91,7 +91,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 11,
-      "latencyMs": 4407,
+      "latencyMs": 3339,
       "note": "解析 JSON-LD 11 条报价"
     },
     {
@@ -99,7 +99,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 3,
-      "latencyMs": 1090,
+      "latencyMs": 2256,
       "note": "解析 JSON-LD 3 条报价"
     },
     {
@@ -107,7 +107,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 3,
-      "latencyMs": 3329,
+      "latencyMs": 3614,
       "note": "解析 JSON-LD 3 条报价"
     },
     {
@@ -115,7 +115,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 1,
-      "latencyMs": 1114,
+      "latencyMs": 1152,
       "note": "解析 JSON-LD 1 条报价"
     },
     {
@@ -123,7 +123,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 3,
-      "latencyMs": 1581,
+      "latencyMs": 1077,
       "note": "解析 JSON-LD 3 条报价"
     },
     {
@@ -131,7 +131,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 2061,
+      "latencyMs": 2164,
       "note": "解析 JSON-LD 4 条报价"
     },
     {
@@ -139,7 +139,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 1,
-      "latencyMs": 1388,
+      "latencyMs": 1211,
       "note": "解析 JSON-LD 1 条报价"
     },
     {
@@ -147,7 +147,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 3,
-      "latencyMs": 1761,
+      "latencyMs": 1642,
       "note": "解析 JSON-LD 3 条报价"
     },
     {
@@ -155,7 +155,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 3,
-      "latencyMs": 1828,
+      "latencyMs": 1973,
       "note": "解析 JSON-LD 3 条报价"
     },
     {
@@ -163,31 +163,31 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 2030,
+      "latencyMs": 2185,
       "note": "解析 JSON-LD 4 条报价"
     },
     {
       "sourceId": "maihao-ai",
       "adapter": "dujiao",
       "status": "ok",
-      "itemsCount": 325,
-      "latencyMs": 9157,
-      "note": "读取 626 件商品，匹配 325 条报价"
+      "itemsCount": 326,
+      "latencyMs": 8679,
+      "note": "读取 626 件商品，匹配 326 条报价"
     },
     {
       "sourceId": "id99cc",
       "adapter": "acgfaka",
       "status": "ok",
-      "itemsCount": 409,
-      "latencyMs": 10747,
-      "note": "扫描 40 个分类，同步 409 条报价"
+      "itemsCount": 407,
+      "latencyMs": 14843,
+      "note": "扫描 40 个分类，同步 407 条报价"
     },
     {
       "sourceId": "aivora-cn",
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 52,
-      "latencyMs": 504,
+      "latencyMs": 905,
       "note": "读取 34 件商品，匹配 52 条报价"
     },
     {
@@ -195,7 +195,7 @@
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 19,
-      "latencyMs": 1216,
+      "latencyMs": 1256,
       "note": "读取 21 件商品，匹配 19 条报价"
     },
     {
@@ -203,7 +203,7 @@
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 52,
-      "latencyMs": 1256,
+      "latencyMs": 1587,
       "note": "读取 21 件商品，匹配 52 条报价"
     },
     {
@@ -211,23 +211,23 @@
       "adapter": "acgfaka",
       "status": "ok",
       "itemsCount": 37,
-      "latencyMs": 2467,
+      "latencyMs": 2346,
       "note": "扫描 9 个分类，同步 37 条报价"
     },
     {
       "sourceId": "aisou-pro",
       "adapter": "acgfaka",
       "status": "ok",
-      "itemsCount": 39,
-      "latencyMs": 2317,
-      "note": "扫描 5 个分类，同步 39 条报价"
+      "itemsCount": 41,
+      "latencyMs": 2840,
+      "note": "扫描 5 个分类，同步 41 条报价"
     },
     {
       "sourceId": "yufenggpt",
       "adapter": "acgfaka",
       "status": "ok",
       "itemsCount": 13,
-      "latencyMs": 3360,
+      "latencyMs": 4970,
       "note": "扫描 4 个分类，同步 13 条报价"
     },
     {
@@ -235,7 +235,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 1525,
+      "latencyMs": 1603,
       "note": "解析 JSON-LD 4 条报价"
     },
     {
@@ -243,7 +243,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 11,
-      "latencyMs": 1087,
+      "latencyMs": 1340,
       "note": "解析 JSON-LD 11 条报价"
     },
     {
@@ -251,7 +251,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 2112,
+      "latencyMs": 2588,
       "note": "解析 JSON-LD 4 条报价"
     },
     {
@@ -259,7 +259,7 @@
       "adapter": "jsonld",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 1379,
+      "latencyMs": 1725,
       "note": "解析 JSON-LD 4 条报价"
     },
     {
@@ -267,71 +267,71 @@
       "adapter": "dujiao",
       "status": "ok",
       "itemsCount": 528,
-      "latencyMs": 11034,
+      "latencyMs": 28270,
       "note": "读取 1200 件商品，匹配 528 条报价"
     },
     {
       "sourceId": "sff05-top",
       "adapter": "acgfaka",
       "status": "ok",
-      "itemsCount": 90,
-      "latencyMs": 4633,
-      "note": "扫描 12 个分类，同步 90 条报价"
+      "itemsCount": 91,
+      "latencyMs": 5250,
+      "note": "扫描 12 个分类，同步 91 条报价"
     },
     {
       "sourceId": "16688-lccd",
       "adapter": "shop16688",
       "status": "ok",
       "itemsCount": 1034,
-      "latencyMs": 1112,
+      "latencyMs": 2044,
       "note": "拉取 1861 件商品，匹配 1034 条报价"
     },
     {
       "sourceId": "16688-aizuidijia",
       "adapter": "shop16688",
       "status": "ok",
-      "itemsCount": 806,
-      "latencyMs": 998,
-      "note": "拉取 1367 件商品，匹配 806 条报价"
+      "itemsCount": 810,
+      "latencyMs": 1767,
+      "note": "拉取 1367 件商品，匹配 810 条报价"
     },
     {
       "sourceId": "16688-xai",
       "adapter": "shop16688",
       "status": "ok",
-      "itemsCount": 454,
-      "latencyMs": 705,
-      "note": "拉取 797 件商品，匹配 454 条报价"
+      "itemsCount": 455,
+      "latencyMs": 1347,
+      "note": "拉取 797 件商品，匹配 455 条报价"
     },
     {
       "sourceId": "16688-lufei",
       "adapter": "shop16688",
       "status": "ok",
-      "itemsCount": 270,
-      "latencyMs": 552,
-      "note": "拉取 530 件商品，匹配 270 条报价"
+      "itemsCount": 272,
+      "latencyMs": 1124,
+      "note": "拉取 531 件商品，匹配 272 条报价"
     },
     {
       "sourceId": "16688-zhushi",
       "adapter": "shop16688",
       "status": "ok",
       "itemsCount": 147,
-      "latencyMs": 421,
+      "latencyMs": 988,
       "note": "拉取 266 件商品，匹配 147 条报价"
     },
     {
       "sourceId": "16688-maidangxie",
       "adapter": "shop16688",
       "status": "ok",
-      "itemsCount": 130,
-      "latencyMs": 466,
-      "note": "拉取 184 件商品，匹配 130 条报价"
+      "itemsCount": 131,
+      "latencyMs": 1011,
+      "note": "拉取 184 件商品，匹配 131 条报价"
     },
     {
       "sourceId": "16688-freelife",
       "adapter": "shop16688",
       "status": "ok",
       "itemsCount": 65,
-      "latencyMs": 433,
+      "latencyMs": 955,
       "note": "拉取 93 件商品，匹配 65 条报价"
     },
     {
@@ -339,7 +339,7 @@
       "adapter": "shop16688",
       "status": "ok",
       "itemsCount": 98,
-      "latencyMs": 351,
+      "latencyMs": 960,
       "note": "拉取 161 件商品，匹配 98 条报价"
     },
     {
@@ -347,7 +347,7 @@
       "adapter": "shop16688",
       "status": "ok",
       "itemsCount": 75,
-      "latencyMs": 378,
+      "latencyMs": 424,
       "note": "拉取 104 件商品，匹配 75 条报价"
     },
     {
@@ -355,272 +355,296 @@
       "adapter": "shop16688",
       "status": "ok",
       "itemsCount": 34,
-      "latencyMs": 311,
+      "latencyMs": 418,
       "note": "拉取 54 件商品，匹配 34 条报价"
+    },
+    {
+      "sourceId": "16688-apihub",
+      "adapter": "shop16688",
+      "status": "ok",
+      "itemsCount": 15,
+      "latencyMs": 365,
+      "note": "拉取 67 件商品，匹配 15 条报价"
+    },
+    {
+      "sourceId": "16688-nnnn",
+      "adapter": "shop16688",
+      "status": "ok",
+      "itemsCount": 107,
+      "latencyMs": 460,
+      "note": "拉取 172 件商品，匹配 107 条报价"
+    },
+    {
+      "sourceId": "16688-aiclub",
+      "adapter": "shop16688",
+      "status": "ok",
+      "itemsCount": 10,
+      "latencyMs": 350,
+      "note": "拉取 14 件商品，匹配 10 条报价"
+    },
+    {
+      "sourceId": "16688-miaozai",
+      "adapter": "shop16688",
+      "status": "ok",
+      "itemsCount": 2,
+      "latencyMs": 373,
+      "note": "拉取 4 件商品，匹配 2 条报价"
+    },
+    {
+      "sourceId": "16688-ai668",
+      "adapter": "shop16688",
+      "status": "error",
+      "itemsCount": 0,
+      "latencyMs": 432,
+      "note": "拉取 4 件商品，匹配 0 条报价"
+    },
+    {
+      "sourceId": "zynexus-ai",
+      "adapter": "dujiao",
+      "status": "ok",
+      "itemsCount": 28,
+      "latencyMs": 2445,
+      "note": "读取 13 件商品，匹配 28 条报价"
     },
     {
       "sourceId": "aigrocery-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1439,
-      "note": "HTTP 200 (1439ms) · 识别 6 主力模型系"
+      "latencyMs": 2788,
+      "note": "HTTP 200 (2788ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "imixai-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 946,
-      "note": "HTTP 200 (946ms) · 识别 6 主力模型系"
+      "latencyMs": 2265,
+      "note": "HTTP 200 (2265ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "yisama-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 900,
-      "note": "HTTP 200 (900ms) · 识别 6 主力模型系"
+      "latencyMs": 2157,
+      "note": "HTTP 200 (2157ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "yuantou-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 981,
-      "note": "HTTP 200 (981ms) · 识别 6 主力模型系"
+      "latencyMs": 2142,
+      "note": "HTTP 200 (2142ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "opengate-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 5,
-      "latencyMs": 1292,
-      "note": "HTTP 200 (1292ms) · 识别 5 主力模型系"
+      "latencyMs": 2402,
+      "note": "HTTP 200 (2402ms) · 识别 5 主力模型系"
     },
     {
       "sourceId": "chixiaotao-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 3,
-      "latencyMs": 1378,
-      "note": "HTTP 200 (1378ms) · 识别 3 主力模型系"
+      "latencyMs": 3023,
+      "note": "HTTP 200 (3023ms) · 识别 3 主力模型系"
     },
     {
       "sourceId": "aitokey-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 967,
-      "note": "HTTP 200 (967ms) · 18 分组公开实价"
+      "latencyMs": 2483,
+      "note": "HTTP 200 (2483ms) · 18 分组公开实价"
     },
     {
       "sourceId": "wishtoapp-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 905,
-      "note": "HTTP 200 (905ms) · 33 分组公开实价"
+      "latencyMs": 2401,
+      "note": "HTTP 200 (2401ms) · 33 分组公开实价"
     },
     {
       "sourceId": "beiluoxi-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 926,
-      "note": "HTTP 200 (926ms) · 382 模型公开人民币价"
+      "latencyMs": 2295,
+      "note": "HTTP 200 (2295ms) · 382 模型公开人民币价"
     },
     {
       "sourceId": "martllm-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1147,
-      "note": "HTTP 200 (1147ms) · 383 模型路由实时价"
+      "latencyMs": 2296,
+      "note": "HTTP 200 (2296ms) · 393 模型路由实时价"
     },
     {
       "sourceId": "poloai-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1089,
-      "note": "HTTP 200 (1089ms) · 识别 6 主力模型系"
+      "latencyMs": 2406,
+      "note": "HTTP 200 (2406ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "aigcbest-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 943,
-      "note": "HTTP 200 (943ms) · 识别 6 主力模型系"
+      "latencyMs": 2154,
+      "note": "HTTP 200 (2154ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "uiuiapi-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1346,
-      "note": "HTTP 200 (1346ms) · 识别 6 主力模型系"
+      "latencyMs": 2469,
+      "note": "HTTP 200 (2469ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "laozhang-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1036,
-      "note": "HTTP 200 (1036ms) · 识别 6 主力模型系"
+      "latencyMs": 2280,
+      "note": "HTTP 200 (2280ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "yunwu-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 5,
-      "latencyMs": 1136,
-      "note": "HTTP 200 (1136ms)"
+      "latencyMs": 2785,
+      "note": "HTTP 200 (2785ms)"
     },
     {
       "sourceId": "aihubmix-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 5,
-      "latencyMs": 954,
-      "note": "HTTP 200 (954ms)"
+      "latencyMs": 2480,
+      "note": "HTTP 200 (2480ms)"
     },
     {
       "sourceId": "dmxapi-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 233,
-      "note": "HTTP 200 (233ms)"
+      "latencyMs": 1003,
+      "note": "HTTP 200 (1003ms)"
     },
     {
       "sourceId": "vveai-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 920,
-      "note": "HTTP 200 (920ms)"
+      "latencyMs": 2124,
+      "note": "HTTP 200 (2124ms)"
     },
     {
       "sourceId": "newapi-one",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 3,
-      "latencyMs": 1324,
-      "note": "HTTP 200 (1324ms) · 识别 3 主力模型系"
+      "latencyMs": 2540,
+      "note": "HTTP 200 (2540ms) · 识别 3 主力模型系"
     },
     {
       "sourceId": "xiaoai-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 1269,
-      "note": "HTTP 200 (1269ms)"
+      "latencyMs": 2479,
+      "note": "HTTP 200 (2479ms)"
     },
     {
       "sourceId": "cocoapi-top",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1248,
-      "note": "HTTP 200 (1248ms) · 识别 6 主力模型系"
+      "latencyMs": 2477,
+      "note": "HTTP 200 (2477ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "kuaipao-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1099,
-      "note": "HTTP 200 (1099ms) · 识别 6 主力模型系"
+      "latencyMs": 2578,
+      "note": "HTTP 200 (2578ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "anticode-api",
       "adapter": "relay-probe",
-      "status": "ok",
-      "itemsCount": 6,
-      "latencyMs": 1345,
-      "note": "HTTP 200 (1345ms) · 识别 6 主力模型系"
+      "status": "error",
+      "itemsCount": 4,
+      "latencyMs": 6013,
+      "note": "This operation was aborted"
     },
     {
       "sourceId": "nebula-yhlxj",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 998,
-      "note": "HTTP 200 (998ms) · 识别 6 主力模型系"
+      "latencyMs": 2477,
+      "note": "HTTP 200 (2477ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "4router-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 982,
-      "note": "HTTP 200 (982ms) · 识别 6 主力模型系"
+      "latencyMs": 2396,
+      "note": "HTTP 200 (2396ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "linkagi-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1579,
-      "note": "HTTP 200 (1579ms) · 识别 6 主力模型系"
-    },
-    {
-      "sourceId": "nebula-yhlxj",
-      "adapter": "relay-probe",
-      "status": "ok",
-      "itemsCount": 6,
-      "latencyMs": 1830,
-      "note": "HTTP 200 (1830ms) · 识别 6 主力模型系"
-    },
-    {
-      "sourceId": "4router-api",
-      "adapter": "relay-probe",
-      "status": "ok",
-      "itemsCount": 6,
-      "latencyMs": 1612,
-      "note": "HTTP 200 (1612ms) · 识别 6 主力模型系"
-    },
-    {
-      "sourceId": "linkagi-api",
-      "adapter": "relay-probe",
-      "status": "ok",
-      "itemsCount": 6,
-      "latencyMs": 2708,
-      "note": "HTTP 200 (2708ms) · 识别 6 主力模型系"
+      "latencyMs": 2865,
+      "note": "HTTP 200 (2865ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "impact-relay",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 6,
-      "latencyMs": 1923,
-      "note": "HTTP 200 (1923ms) · 识别 6 主力模型系"
+      "latencyMs": 3679,
+      "note": "HTTP 200 (3679ms) · 识别 6 主力模型系"
     },
     {
       "sourceId": "yonshore-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 4,
-      "latencyMs": 935,
-      "note": "HTTP 200 (935ms) · 识别 4 主力模型系"
+      "latencyMs": 2273,
+      "note": "HTTP 200 (2273ms) · 识别 4 主力模型系"
     },
     {
       "sourceId": "berf1-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 2,
-      "latencyMs": 219,
-      "note": "HTTP 200 (219ms) · 识别 2 主力模型系"
+      "latencyMs": 1065,
+      "note": "HTTP 200 (1065ms) · 识别 2 主力模型系"
     },
     {
       "sourceId": "pomelo-api",
       "adapter": "relay-probe",
       "status": "ok",
       "itemsCount": 1,
-      "latencyMs": 969,
-      "note": "HTTP 200 (969ms) · 识别 1 主力模型系"
+      "latencyMs": 2196,
+      "note": "HTTP 200 (2196ms) · 识别 1 主力模型系"
     }
   ]
 }

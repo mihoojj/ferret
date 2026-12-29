@@ -117,7 +117,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 5.37,
       "usdtPrice": 0.8,
-      "stock": 335,
+      "stock": 333,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -456,7 +456,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-muse-boost-G40349701",
@@ -538,6 +538,43 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-nnnn-muse-boost-G90446695",
+      "skuId": "muse-boost",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "福利价【Muse 自助邀请 】  突破20万单 主页另有10亿310亿账号",
+      "rawPriceCny": 0.08,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.08,
+      "usdtPrice": 0.01,
+      "stock": 30409,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-freelife-muse-boost-G36274016",
       "skuId": "muse-boost",
       "merchantId": "16688-freelife",
@@ -550,7 +587,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.09,
       "usdtPrice": 0.01,
-      "stock": 30455,
+      "stock": 30409,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -587,7 +624,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.09,
       "usdtPrice": 0.01,
-      "stock": 30455,
+      "stock": 30409,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -696,6 +733,53 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-nnnn-muse-boost-G36679312",
+      "skuId": "muse-boost",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "【24小时自动发货】稳定高质量 | Muse 词元 助力 10亿token 邀请1次兑换码",
+      "rawPriceCny": 0.11,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.11,
+      "usdtPrice": 0.02,
+      "stock": 587,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-muse-boost-306",
       "skuId": "muse-boost",
       "merchantId": "mengzeshop-16688",
@@ -738,19 +822,19 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lufei-muse-boost-G52224441",
+      "id": "live-16688-16688-nnnn-muse-boost-G16728657",
       "skuId": "muse-boost",
-      "merchantId": "16688-lufei",
-      "merchantName": "路飞AI",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 9800,
-      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
       "title": "【Muse 自助邀请10亿 】",
-      "rawPriceCny": 0.13,
+      "rawPriceCny": 0.12,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.13,
+      "landedPriceCny": 0.12,
       "usdtPrice": 0.02,
-      "stock": 4742,
+      "stock": 4595,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -773,6 +857,43 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lufei-muse-boost-G52224441",
+      "skuId": "muse-boost",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "【Muse 自助邀请10亿 】",
+      "rawPriceCny": 0.13,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.13,
+      "usdtPrice": 0.02,
+      "stock": 4596,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-freelife-muse-boost-G59329774",
@@ -898,7 +1019,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-id99cc-muse-boost-21122",
@@ -913,7 +1034,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.27,
       "usdtPrice": 0.04,
-      "stock": 222,
+      "stock": 215,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -935,6 +1056,48 @@
         {
           "code": "card_key",
           "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-nnnn-muse-boost-G48005827",
+      "skuId": "muse-boost",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/shop/NNNN",
+      "title": "🔥Muse丨10亿成品日抛号丨带cookie和邀请码格式丨独享账号丨质保2h内首登",
+      "rawPriceCny": 0.31,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.32,
+      "usdtPrice": 0.05,
+      "stock": 36,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ],
@@ -977,7 +1140,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-maidangxie-muse-boost-G63687769",
@@ -1088,7 +1251,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-xai-muse-boost-G47706274",
@@ -1120,7 +1283,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-cat-mengzeshop-16688-muse-boost-309",
@@ -1458,7 +1621,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-xai-muse-boost-G77721880",
@@ -1500,7 +1663,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-muse-boost-G28356972",
@@ -1637,10 +1800,10 @@
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 46,
+  "quotesCount": 50,
   "inStockCount": 14,
   "outOfStockCount": 9,
-  "filteredBaitCount": 31,
+  "filteredBaitCount": 35,
   "minLandedCny": 2.06,
   "minRawLandedCny": 0.02,
   "medianLandedCny": 9.48,
