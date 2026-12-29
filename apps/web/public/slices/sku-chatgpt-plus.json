@@ -89,7 +89,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 57.12,
       "usdtPrice": 8.54,
-      "stock": 378,
+      "stock": 376,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -234,37 +234,6 @@
         {
           "code": "ios_iap",
           "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-morimm-shop-chatgpt-plus-46-50",
-      "skuId": "chatgpt-plus",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/gptplus",
-      "title": "ChatGPT PLUS 菲区正规代充  同步官方售后",
-      "rawPriceCny": 114,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 116.28,
-      "usdtPrice": 17.38,
-      "stock": 115,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_ph",
-          "label": "菲区",
           "tone": "neutral"
         }
       ],
@@ -428,7 +397,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 124.22,
       "usdtPrice": 18.57,
-      "stock": 82,
+      "stock": 80,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -522,47 +491,6 @@
         {
           "code": "auto_deliver",
           "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-morimm-shop-chatgpt-plus-37-41",
-      "skuId": "chatgpt-plus",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/gptplus-ios",
-      "title": "ChatGPT Plus iOS 官方代充 质保订阅",
-      "rawPriceCny": 125,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 127.5,
-      "usdtPrice": 19.06,
-      "stock": 4,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
           "tone": "neutral"
         }
       ],
@@ -1199,31 +1127,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-ld-xiaoheiwan-chatgpt-plus-1",
-      "skuId": "chatgpt-plus",
-      "merchantId": "xiaoheiwan",
-      "merchantName": "小黑丸 AI",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/f64222d3-fdc6-4db0-b38d-c0eb0d4e7750",
-      "title": "手工代订阅 ChatGPT Plus 一月会员｜客服协助开通 · 成功支付后，请根据邮件提示添加客服联系方式，由客服协助完成 ChatGPT Plus 一个月会员",
-      "rawPriceCny": 158,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 158,
-      "usdtPrice": 23.62,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-dj-payforgpt-chatgpt-plus-7-7",
       "skuId": "chatgpt-plus",
       "merchantId": "payforgpt",
@@ -1533,7 +1436,7 @@
       "merchantId": "zhanghao66",
       "merchantName": "账号 66 商城",
       "merchantPlatform": "异次元发卡",
-      "merchantSales": 22968,
+      "merchantSales": 22995,
       "merchantUrl": "https://zhanghao66.com/item/51",
       "title": "GPT PLUS【官方直充｜月卡｜质保30天订阅】",
       "rawPriceCny": 114,
@@ -1569,7 +1472,7 @@
       "merchantId": "gptplus-top",
       "merchantName": "GPTPlus 严选",
       "merchantPlatform": "异次元发卡",
-      "merchantSales": 22968,
+      "merchantSales": 22996,
       "merchantUrl": "https://gptplus.top/item/51",
       "title": "GPT PLUS【官方直充｜月卡｜质保30天订阅】",
       "rawPriceCny": 128,
@@ -1724,8 +1627,8 @@
     }
   ],
   "officialCny": 133.8,
-  "quotesCount": 52,
-  "inStockCount": 43,
+  "quotesCount": 49,
+  "inStockCount": 40,
   "outOfStockCount": 9,
   "filteredBaitCount": 0,
   "minLandedCny": 49.98,
@@ -1739,178 +1642,178 @@
   "lowestQuoteTitle": "ChatGPT Plus｜国内镜像月卡（光明AI 新UI） [Standard / 标准版 / 標準版]",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 74.3,
-      "safeMinCny": 96.2,
-      "medianCny": 99.7
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 73.7,
-      "safeMinCny": 95.7,
-      "medianCny": 99.3
+      "minCny": 52.6,
+      "safeMinCny": 117.7,
+      "medianCny": 138.7
     },
     {
       "date": "2026-12-01",
-      "minCny": 72.9,
-      "safeMinCny": 94.9,
-      "medianCny": 98.7
+      "minCny": 52.7,
+      "safeMinCny": 117.8,
+      "medianCny": 138.9
     },
     {
       "date": "2026-12-02",
-      "minCny": 72,
-      "safeMinCny": 94.1,
-      "medianCny": 98
+      "minCny": 52.5,
+      "safeMinCny": 117.5,
+      "medianCny": 138.6
     },
     {
       "date": "2026-12-03",
-      "minCny": 71.1,
-      "safeMinCny": 93.2,
-      "medianCny": 97.3
+      "minCny": 52.1,
+      "safeMinCny": 116.9,
+      "medianCny": 138
     },
     {
       "date": "2026-12-04",
-      "minCny": 70.4,
-      "safeMinCny": 92.6,
-      "medianCny": 96.8
+      "minCny": 51.5,
+      "safeMinCny": 115.9,
+      "medianCny": 137.1
     },
     {
       "date": "2026-12-05",
-      "minCny": 70,
-      "safeMinCny": 92.2,
-      "medianCny": 96.5
+      "minCny": 50.9,
+      "safeMinCny": 114.9,
+      "medianCny": 136.1
     },
     {
       "date": "2026-12-06",
-      "minCny": 70,
-      "safeMinCny": 92.2,
-      "medianCny": 96.4
+      "minCny": 50.3,
+      "safeMinCny": 113.9,
+      "medianCny": 135.2
     },
     {
       "date": "2026-12-07",
-      "minCny": 70.2,
-      "safeMinCny": 92.4,
-      "medianCny": 96.6
+      "minCny": 49.8,
+      "safeMinCny": 113.1,
+      "medianCny": 134.5
     },
     {
       "date": "2026-12-08",
-      "minCny": 70.8,
-      "safeMinCny": 92.9,
-      "medianCny": 97
+      "minCny": 49.5,
+      "safeMinCny": 112.6,
+      "medianCny": 134
     },
     {
       "date": "2026-12-09",
-      "minCny": 71.4,
-      "safeMinCny": 93.5,
-      "medianCny": 97.5
+      "minCny": 49.5,
+      "safeMinCny": 112.6,
+      "medianCny": 134
     },
     {
       "date": "2026-12-10",
-      "minCny": 72.1,
-      "safeMinCny": 94.1,
-      "medianCny": 98
+      "minCny": 49.6,
+      "safeMinCny": 112.9,
+      "medianCny": 134.3
     },
     {
       "date": "2026-12-11",
-      "minCny": 72.7,
-      "safeMinCny": 94.7,
-      "medianCny": 98.5
+      "minCny": 50,
+      "safeMinCny": 113.5,
+      "medianCny": 134.8
     },
     {
       "date": "2026-12-12",
-      "minCny": 73.1,
-      "safeMinCny": 95,
-      "medianCny": 98.8
+      "minCny": 50.5,
+      "safeMinCny": 114.2,
+      "medianCny": 135.5
     },
     {
       "date": "2026-12-13",
-      "minCny": 73.2,
-      "safeMinCny": 95.1,
-      "medianCny": 98.8
+      "minCny": 51,
+      "safeMinCny": 115,
+      "medianCny": 136.2
     },
     {
       "date": "2026-12-14",
-      "minCny": 72.9,
-      "safeMinCny": 94.8,
-      "medianCny": 98.6
+      "minCny": 51.4,
+      "safeMinCny": 115.6,
+      "medianCny": 136.8
     },
     {
       "date": "2026-12-15",
-      "minCny": 72.5,
-      "safeMinCny": 94.4,
-      "medianCny": 98.3
+      "minCny": 51.7,
+      "safeMinCny": 116,
+      "medianCny": 137.2
     },
     {
       "date": "2026-12-16",
-      "minCny": 71.8,
-      "safeMinCny": 93.8,
-      "medianCny": 97.8
+      "minCny": 51.7,
+      "safeMinCny": 116.1,
+      "medianCny": 137.3
     },
     {
       "date": "2026-12-17",
-      "minCny": 71.1,
-      "safeMinCny": 93.1,
-      "medianCny": 97.2
+      "minCny": 51.6,
+      "safeMinCny": 115.8,
+      "medianCny": 137
     },
     {
       "date": "2026-12-18",
-      "minCny": 70.4,
-      "safeMinCny": 92.5,
-      "medianCny": 96.7
+      "minCny": 51.2,
+      "safeMinCny": 115.3,
+      "medianCny": 136.5
     },
     {
       "date": "2026-12-19",
-      "minCny": 69.9,
-      "safeMinCny": 92,
-      "medianCny": 96.3
+      "minCny": 50.8,
+      "safeMinCny": 114.5,
+      "medianCny": 135.8
     },
     {
       "date": "2026-12-20",
-      "minCny": 69.6,
-      "safeMinCny": 91.8,
-      "medianCny": 96.1
+      "minCny": 50.2,
+      "safeMinCny": 113.7,
+      "medianCny": 135.1
     },
     {
       "date": "2026-12-21",
-      "minCny": 69.6,
-      "safeMinCny": 91.8,
-      "medianCny": 96.1
+      "minCny": 49.8,
+      "safeMinCny": 113,
+      "medianCny": 134.4
     },
     {
       "date": "2026-12-22",
-      "minCny": 69.9,
-      "safeMinCny": 92,
-      "medianCny": 96.3
+      "minCny": 49.4,
+      "safeMinCny": 112.4,
+      "medianCny": 133.8
     },
     {
       "date": "2026-12-23",
-      "minCny": 70.3,
-      "safeMinCny": 92.3,
-      "medianCny": 96.6
+      "minCny": 49.2,
+      "safeMinCny": 112.1,
+      "medianCny": 133.6
     },
     {
       "date": "2026-12-24",
-      "minCny": 70.8,
-      "safeMinCny": 92.8,
-      "medianCny": 97
+      "minCny": 49.2,
+      "safeMinCny": 112.1,
+      "medianCny": 133.5
     },
     {
       "date": "2026-12-25",
-      "minCny": 71.3,
-      "safeMinCny": 93.2,
-      "medianCny": 97.3
+      "minCny": 49.4,
+      "safeMinCny": 112.3,
+      "medianCny": 133.8
     },
     {
       "date": "2026-12-26",
-      "minCny": 115.3,
-      "safeMinCny": 115.3,
-      "medianCny": 121.1
+      "minCny": 49.7,
+      "safeMinCny": 112.8,
+      "medianCny": 134.2
     },
     {
       "date": "2026-12-27",
-      "minCny": 114.24,
-      "safeMinCny": 114.24,
-      "medianCny": 138.72
+      "minCny": 50,
+      "safeMinCny": 113.3,
+      "medianCny": 134.7
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 50.4,
+      "safeMinCny": 113.9,
+      "medianCny": 135.2
     },
     {
       "date": "2026-12-29",

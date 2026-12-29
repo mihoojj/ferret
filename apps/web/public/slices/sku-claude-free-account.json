@@ -14,7 +14,7 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-claude-free-account-144",
+      "id": "live-cat-mengzeshop-liandong-claude-free-account-145",
       "skuId": "claude-free-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -45,7 +45,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-free-account-145",
+      "id": "live-cat-mengzeshop-liandong-claude-free-account-146",
       "skuId": "claude-free-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -76,7 +76,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-free-account-146",
+      "id": "live-cat-mengzeshop-liandong-claude-free-account-147",
       "skuId": "claude-free-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -107,7 +107,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-free-account-128",
+      "id": "live-cat-mengzeshop-liandong-claude-free-account-129",
       "skuId": "claude-free-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -132,37 +132,6 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-ld-xiaoheiwan-claude-free-account-5",
-      "skuId": "claude-free-account",
-      "merchantId": "xiaoheiwan",
-      "merchantName": "小黑丸 AI",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/4a8ba3bc-f038-4540-becb-b0af95726918",
-      "title": "Claude.ai 网页版普号｜长效微软邮箱｜官网可直登｜首登质保",
-      "rawPriceCny": 19.9,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 19.9,
-      "usdtPrice": 2.97,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "仅保首登",
-      "requiresPassword": false,
-      "firstLoginOnly": true,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "first_login_only",
-          "label": "仅保首登",
-          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -297,14 +266,14 @@
     }
   ],
   "officialCny": 13.4,
-  "quotesCount": 9,
-  "inStockCount": 5,
+  "quotesCount": 8,
+  "inStockCount": 4,
   "outOfStockCount": 4,
   "filteredBaitCount": 0,
   "minLandedCny": 2.58,
   "minRawLandedCny": 2.58,
   "medianLandedCny": 10,
-  "maxLandedCny": 19.9,
+  "maxLandedCny": 15.1,
   "minSafeLandedCny": 2.58,
   "lowestMerchantId": "mengzeshop-liandong",
   "lowestMerchantName": "梦泽AI",
@@ -312,178 +281,178 @@
   "lowestQuoteTitle": "claude 微软邮箱普号",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 2.6,
+      "medianCny": 10.1
     },
     {
       "date": "2026-12-01",
-      "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 2.6,
+      "medianCny": 10.1
     },
     {
       "date": "2026-12-02",
       "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.7
+      "safeMinCny": 2.6,
+      "medianCny": 10.2
     },
     {
       "date": "2026-12-03",
       "minCny": 2.7,
-      "safeMinCny": 4.8,
-      "medianCny": 4.7
+      "safeMinCny": 2.7,
+      "medianCny": 10.3
     },
     {
       "date": "2026-12-04",
       "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "safeMinCny": 2.7,
+      "medianCny": 10.3
     },
     {
       "date": "2026-12-05",
       "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "safeMinCny": 2.7,
+      "medianCny": 10.3
     },
     {
       "date": "2026-12-06",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.7,
+      "safeMinCny": 2.7,
+      "medianCny": 10.3
     },
     {
       "date": "2026-12-07",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.7,
+      "safeMinCny": 2.7,
+      "medianCny": 10.2
     },
     {
       "date": "2026-12-08",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.7,
+      "safeMinCny": 2.6,
+      "medianCny": 10.2
     },
     {
       "date": "2026-12-09",
       "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "safeMinCny": 2.6,
+      "medianCny": 10.1
     },
     {
       "date": "2026-12-10",
       "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "safeMinCny": 2.6,
+      "medianCny": 10
     },
     {
       "date": "2026-12-11",
       "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "safeMinCny": 2.6,
+      "medianCny": 9.9
     },
     {
       "date": "2026-12-12",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.5,
+      "safeMinCny": 2.6,
+      "medianCny": 9.9
     },
     {
       "date": "2026-12-13",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.5,
+      "safeMinCny": 2.6,
+      "medianCny": 9.9
     },
     {
       "date": "2026-12-14",
-      "minCny": 2.6,
-      "safeMinCny": 4.7,
-      "medianCny": 4.6
+      "minCny": 2.5,
+      "safeMinCny": 2.6,
+      "medianCny": 9.9
     },
     {
       "date": "2026-12-15",
-      "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 2.6,
+      "medianCny": 10
     },
     {
       "date": "2026-12-16",
-      "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 2.6,
+      "medianCny": 10
     },
     {
       "date": "2026-12-17",
-      "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "minCny": 2.6,
+      "safeMinCny": 2.6,
+      "medianCny": 10.1
     },
     {
       "date": "2026-12-18",
       "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "safeMinCny": 2.6,
+      "medianCny": 10.2
     },
     {
       "date": "2026-12-19",
       "minCny": 2.7,
-      "safeMinCny": 4.7,
-      "medianCny": 4.7
+      "safeMinCny": 2.6,
+      "medianCny": 10.2
     },
     {
       "date": "2026-12-20",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.7,
+      "safeMinCny": 2.6,
+      "medianCny": 10.2
     },
     {
       "date": "2026-12-21",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.7,
+      "safeMinCny": 2.6,
+      "medianCny": 10.2
     },
     {
       "date": "2026-12-22",
       "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "safeMinCny": 2.6,
+      "medianCny": 10.1
     },
     {
       "date": "2026-12-23",
       "minCny": 2.6,
-      "safeMinCny": 4.5,
-      "medianCny": 4.6
+      "safeMinCny": 2.6,
+      "medianCny": 10.1
     },
     {
       "date": "2026-12-24",
-      "minCny": 2.5,
-      "safeMinCny": 4.5,
-      "medianCny": 4.5
+      "minCny": 2.6,
+      "safeMinCny": 2.6,
+      "medianCny": 10
     },
     {
       "date": "2026-12-25",
-      "minCny": 2.5,
-      "safeMinCny": 4.5,
-      "medianCny": 4.5
+      "minCny": 2.6,
+      "safeMinCny": 2.6,
+      "medianCny": 10
     },
     {
       "date": "2026-12-26",
-      "minCny": 2.6,
-      "safeMinCny": 4.6,
-      "medianCny": 4.6
+      "minCny": 2.5,
+      "safeMinCny": 2.5,
+      "medianCny": 9.9
     },
     {
       "date": "2026-12-27",
-      "minCny": 2.58,
-      "safeMinCny": 4.64,
-      "medianCny": 4.64
+      "minCny": 2.5,
+      "safeMinCny": 2.5,
+      "medianCny": 9.9
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 2.5,
+      "safeMinCny": 2.5,
+      "medianCny": 9.9
     },
     {
       "date": "2026-12-29",

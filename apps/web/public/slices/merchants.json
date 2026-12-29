@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T14:07:48.932Z",
-  "totalMerchants": 54,
+  "generatedAt": "2026-12-29T14:30:37.745Z",
+  "totalMerchants": 51,
   "gradeCounts": {
-    "A": 34,
+    "A": 32,
     "B": 15,
-    "C": 4,
+    "C": 3,
     "D": 1
   },
   "items": [
@@ -336,44 +336,15 @@
       "dataOrigin": "live"
     },
     {
-      "id": "morimm-shop",
-      "name": "MoriMM 卡网",
-      "siteUrl": "https://morimm.com",
-      "platform": "独角数卡",
-      "grade": "A",
-      "score": 96,
-      "skusCount": 12,
-      "quotesCount": 19,
-      "inStockCount": 16,
-      "baitCount": 1,
-      "minPriceCny": 0.05,
-      "categories": [
-        "ChatGPT",
-        "Gemini",
-        "反重力",
-        "接码",
-        "邮箱",
-        "工具"
-      ],
-      "forms": [
-        "direct",
-        "tool"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于 Dujiao-Next 公开商品 API，提供 ChatGPT / Claude / Gemini 自动发卡。",
-      "dataOrigin": "live"
-    },
-    {
       "id": "aisourceshop",
       "name": "AI源头批发站",
       "siteUrl": "https://aisourceshop.com",
       "platform": "OpenFeed",
       "grade": "A",
       "score": 95,
-      "skusCount": 26,
-      "quotesCount": 53,
-      "inStockCount": 53,
+      "skusCount": 28,
+      "quotesCount": 55,
+      "inStockCount": 55,
       "baitCount": 11,
       "minPriceCny": 9.08,
       "categories": [
@@ -659,32 +630,65 @@
       "dataOrigin": "live"
     },
     {
-      "id": "xiaoheiwan",
-      "name": "小黑丸 AI",
-      "siteUrl": "https://upgrade.xiaoheiwan.com",
-      "platform": "独立站",
+      "id": "zhanghao66",
+      "name": "账号 66 商城",
+      "siteUrl": "https://zhanghao66.com",
+      "platform": "异次元发卡",
       "grade": "A",
-      "score": 88,
-      "skusCount": 9,
-      "quotesCount": 11,
-      "inStockCount": 11,
-      "baitCount": 0,
-      "minPriceCny": 2,
+      "score": 85,
+      "skusCount": 17,
+      "quotesCount": 27,
+      "inStockCount": 8,
+      "baitCount": 1,
+      "minPriceCny": 49.98,
       "categories": [
         "ChatGPT",
         "Claude",
-        "邮箱",
-        "Apple ID"
+        "Grok",
+        "接码",
+        "Muse",
+        "邮箱"
       ],
       "forms": [
         "direct",
-        "account",
         "tool",
+        "account",
         "cdk"
       ],
-      "paymentFeeRate": 0,
+      "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
-      "note": "老牌自助发卡与代充站，覆盖 ChatGPT Plus / Pro 激活码，公开 Schema.org 报价。",
+      "note": "基于异次元发卡公开接口，16 个大类涵盖海外邮箱、Apple ID 与 AI 账号。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "gptplus-top",
+      "name": "GPTPlus 严选",
+      "siteUrl": "https://gptplus.top",
+      "platform": "异次元发卡",
+      "grade": "A",
+      "score": 85,
+      "skusCount": 17,
+      "quotesCount": 27,
+      "inStockCount": 8,
+      "baitCount": 1,
+      "minPriceCny": 54.98,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Grok",
+        "接码",
+        "Muse",
+        "邮箱"
+      ],
+      "forms": [
+        "direct",
+        "tool",
+        "account",
+        "cdk"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "基于异次元发卡公开接口，专注 ChatGPT Plus / Pro 与主流 AI 成品号。",
       "dataOrigin": "live"
     },
     {
@@ -807,68 +811,6 @@
       "dataOrigin": "live"
     },
     {
-      "id": "zhanghao66",
-      "name": "账号 66 商城",
-      "siteUrl": "https://zhanghao66.com",
-      "platform": "异次元发卡",
-      "grade": "A",
-      "score": 84,
-      "skusCount": 17,
-      "quotesCount": 27,
-      "inStockCount": 7,
-      "baitCount": 1,
-      "minPriceCny": 49.98,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Grok",
-        "接码",
-        "Muse",
-        "邮箱"
-      ],
-      "forms": [
-        "direct",
-        "tool",
-        "account",
-        "cdk"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于异次元发卡公开接口，16 个大类涵盖海外邮箱、Apple ID 与 AI 账号。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "gptplus-top",
-      "name": "GPTPlus 严选",
-      "siteUrl": "https://gptplus.top",
-      "platform": "异次元发卡",
-      "grade": "A",
-      "score": 84,
-      "skusCount": 17,
-      "quotesCount": 27,
-      "inStockCount": 7,
-      "baitCount": 1,
-      "minPriceCny": 54.98,
-      "categories": [
-        "ChatGPT",
-        "Claude",
-        "Grok",
-        "接码",
-        "Muse",
-        "邮箱"
-      ],
-      "forms": [
-        "direct",
-        "tool",
-        "account",
-        "cdk"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于异次元发卡公开接口，专注 ChatGPT Plus / Pro 与主流 AI 成品号。",
-      "dataOrigin": "live"
-    },
-    {
       "id": "maihao-ai",
       "name": "Maihao AI",
       "siteUrl": "https://maihao.ai",
@@ -877,7 +819,7 @@
       "score": 82,
       "skusCount": 39,
       "quotesCount": 100,
-      "inStockCount": 41,
+      "inStockCount": 42,
       "baitCount": 24,
       "minPriceCny": 4.75,
       "categories": [
@@ -1450,32 +1392,6 @@
       "paymentFeeRate": 0.02,
       "verifiedMinutesAgo": 1,
       "note": "基于异次元发卡公开接口，专注 Google / Gemini 与谷歌邮箱现货。",
-      "dataOrigin": "live"
-    },
-    {
-      "id": "ccdawang-win",
-      "name": "CC大王 AI 卡网",
-      "siteUrl": "https://ccdawang.win",
-      "platform": "独角数卡",
-      "grade": "C",
-      "score": 39,
-      "skusCount": 3,
-      "quotesCount": 6,
-      "inStockCount": 2,
-      "baitCount": 3,
-      "minPriceCny": 56.1,
-      "categories": [
-        "ChatGPT",
-        "邮箱"
-      ],
-      "forms": [
-        "direct",
-        "tool",
-        "cdk"
-      ],
-      "paymentFeeRate": 0.02,
-      "verifiedMinutesAgo": 1,
-      "note": "基于 Dujiao-Next 公开商品 API，主打精选 ChatGPT 与 AI 订阅卡密。",
       "dataOrigin": "live"
     },
     {

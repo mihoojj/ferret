@@ -14,42 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-dj-ccdawang-win-chatgpt-plus-half-62-76",
-      "skuId": "chatgpt-plus-half",
-      "merchantId": "ccdawang-win",
-      "merchantName": "CC大王 AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 2400,
-      "merchantUrl": "https://ccdawang.win/products/plusbanjiahao",
-      "title": "gpt plus半价号官方充值（菲律宾区） [必须要半价号一个月]",
-      "rawPriceCny": 55,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 56.1,
-      "usdtPrice": 8.39,
-      "stock": 60,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "reg_ph",
-          "label": "菲区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "C"
-    },
-    {
       "id": "live-acg-aisou-pro-chatgpt-plus-half-88",
       "skuId": "chatgpt-plus-half",
       "merchantId": "aisou-pro",
@@ -79,37 +43,6 @@
         {
           "code": "card_key",
           "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-morimm-shop-chatgpt-plus-half-52-56",
-      "skuId": "chatgpt-plus-half",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/promo-plus-1month",
-      "title": "【半价号专用】GPT PLUS 菲区半价代充 账号必须有单月半价资格",
-      "rawPriceCny": 60,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 61.2,
-      "usdtPrice": 9.15,
-      "stock": 9,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_ph",
-          "label": "菲区",
           "tone": "neutral"
         }
       ],
@@ -272,7 +205,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 71.52,
       "usdtPrice": 10.69,
-      "stock": 35,
+      "stock": 34,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保30天",
@@ -678,122 +611,6 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-dj-morimm-shop-chatgpt-plus-half-65-73",
-      "skuId": "chatgpt-plus-half",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/gplus_half",
-      "title": "【Gplus 半价资格号】 1-3月随机 一半优惠Free号可改密码2fa 请先阅读说明再下单",
-      "rawPriceCny": 3,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 3.06,
-      "usdtPrice": 0.46,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-ccdawang-win-chatgpt-plus-half-61-75",
-      "skuId": "chatgpt-plus-half",
-      "merchantId": "ccdawang-win",
-      "merchantName": "CC大王 AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 2400,
-      "merchantUrl": "https://ccdawang.win/products/plusbanjia",
-      "title": "plus半价资格号ic邮箱（成品） [半价资格号（一个月）]",
-      "rawPriceCny": 5.5,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 5.61,
-      "usdtPrice": 0.84,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "C"
-    },
-    {
-      "id": "live-dj-ccdawang-win-chatgpt-plus-half-61-77",
-      "skuId": "chatgpt-plus-half",
-      "merchantId": "ccdawang-win",
-      "merchantName": "CC大王 AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 2400,
-      "merchantUrl": "https://ccdawang.win/products/plusbanjia",
-      "title": "plus半价资格号ic邮箱（成品） [两个月]",
-      "rawPriceCny": 8,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 8.16,
-      "usdtPrice": 1.22,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "C"
-    },
-    {
       "id": "live-acg-ellaix-shop-chatgpt-plus-half-111",
       "skuId": "chatgpt-plus-half",
       "merchantId": "ellaix-shop",
@@ -834,239 +651,202 @@
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-dj-ccdawang-win-chatgpt-plus-half-61-78",
-      "skuId": "chatgpt-plus-half",
-      "merchantId": "ccdawang-win",
-      "merchantName": "CC大王 AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 2400,
-      "merchantUrl": "https://ccdawang.win/products/plusbanjia",
-      "title": "plus半价资格号ic邮箱（成品） [三个月]",
-      "rawPriceCny": 12,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 12.24,
-      "usdtPrice": 1.83,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "C"
     }
   ],
   "officialCny": 66.9,
-  "quotesCount": 23,
-  "inStockCount": 12,
-  "outOfStockCount": 10,
-  "filteredBaitCount": 7,
+  "quotesCount": 17,
+  "inStockCount": 10,
+  "outOfStockCount": 6,
+  "filteredBaitCount": 3,
   "minLandedCny": 56.1,
   "minRawLandedCny": 9.28,
-  "medianLandedCny": 68.57,
+  "medianLandedCny": 69.75,
   "maxLandedCny": 85.45,
   "minSafeLandedCny": 56.1,
-  "lowestMerchantId": "ccdawang-win",
-  "lowestMerchantName": "CC大王 AI 卡网",
-  "lowestMerchantGrade": "C",
-  "lowestQuoteTitle": "gpt plus半价号官方充值（菲律宾区） [必须要半价号一个月]",
+  "lowestMerchantId": "aisou-pro",
+  "lowestMerchantName": "Aisou 智充",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "ChatGPT Plus 菲区半价优惠代充卡密",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 66.6,
-      "safeMinCny": 65.9,
-      "medianCny": 67.8
-    },
-    {
       "date": "2026-11-30",
-      "minCny": 66.2,
-      "safeMinCny": 65.6,
-      "medianCny": 67.6
+      "minCny": 58.5,
+      "safeMinCny": 57.9,
+      "medianCny": 71.4
     },
     {
       "date": "2026-12-01",
-      "minCny": 65.6,
-      "safeMinCny": 65.3,
-      "medianCny": 67.3
+      "minCny": 58.6,
+      "safeMinCny": 57.9,
+      "medianCny": 71.5
     },
     {
       "date": "2026-12-02",
-      "minCny": 65,
-      "safeMinCny": 64.8,
-      "medianCny": 66.9
+      "minCny": 58.4,
+      "safeMinCny": 57.9,
+      "medianCny": 71.4
     },
     {
       "date": "2026-12-03",
-      "minCny": 64.4,
-      "safeMinCny": 64.3,
-      "medianCny": 66.5
+      "minCny": 58.1,
+      "safeMinCny": 57.6,
+      "medianCny": 71.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 63.8,
-      "safeMinCny": 64,
-      "medianCny": 66.2
+      "minCny": 57.6,
+      "safeMinCny": 57.3,
+      "medianCny": 70.9
     },
     {
       "date": "2026-12-05",
-      "minCny": 63.5,
-      "safeMinCny": 63.7,
-      "medianCny": 66
+      "minCny": 57.1,
+      "safeMinCny": 56.9,
+      "medianCny": 70.5
     },
     {
       "date": "2026-12-06",
-      "minCny": 63.5,
-      "safeMinCny": 63.7,
-      "medianCny": 66
+      "minCny": 56.5,
+      "safeMinCny": 56.5,
+      "medianCny": 70.1
     },
     {
       "date": "2026-12-07",
-      "minCny": 63.7,
-      "safeMinCny": 63.8,
-      "medianCny": 66.1
+      "minCny": 56,
+      "safeMinCny": 56.2,
+      "medianCny": 69.8
     },
     {
       "date": "2026-12-08",
-      "minCny": 64.1,
-      "safeMinCny": 64.1,
-      "medianCny": 66.4
+      "minCny": 55.8,
+      "safeMinCny": 56,
+      "medianCny": 69.6
     },
     {
       "date": "2026-12-09",
-      "minCny": 64.7,
-      "safeMinCny": 64.6,
-      "medianCny": 66.7
+      "minCny": 55.7,
+      "safeMinCny": 55.9,
+      "medianCny": 69.5
     },
     {
       "date": "2026-12-10",
-      "minCny": 65.4,
-      "safeMinCny": 65,
-      "medianCny": 67.1
+      "minCny": 55.9,
+      "safeMinCny": 56,
+      "medianCny": 69.7
     },
     {
       "date": "2026-12-11",
-      "minCny": 65.9,
-      "safeMinCny": 65.4,
-      "medianCny": 67.4
+      "minCny": 56.3,
+      "safeMinCny": 56.3,
+      "medianCny": 69.9
     },
     {
       "date": "2026-12-12",
-      "minCny": 66.3,
-      "safeMinCny": 65.6,
-      "medianCny": 67.6
+      "minCny": 56.8,
+      "safeMinCny": 56.7,
+      "medianCny": 70.3
     },
     {
       "date": "2026-12-13",
-      "minCny": 66.4,
-      "safeMinCny": 65.7,
-      "medianCny": 67.6
+      "minCny": 57.4,
+      "safeMinCny": 57.1,
+      "medianCny": 70.7
     },
     {
       "date": "2026-12-14",
-      "minCny": 66.2,
-      "safeMinCny": 65.6,
-      "medianCny": 67.5
+      "minCny": 57.9,
+      "safeMinCny": 57.4,
+      "medianCny": 71
     },
     {
       "date": "2026-12-15",
-      "minCny": 65.7,
-      "safeMinCny": 65.2,
-      "medianCny": 67.2
+      "minCny": 58.2,
+      "safeMinCny": 57.6,
+      "medianCny": 71.2
     },
     {
       "date": "2026-12-16",
-      "minCny": 64.9,
-      "safeMinCny": 64.7,
-      "medianCny": 66.8
+      "minCny": 58.3,
+      "safeMinCny": 57.7,
+      "medianCny": 71.3
     },
     {
       "date": "2026-12-17",
-      "minCny": 64.1,
-      "safeMinCny": 64.1,
-      "medianCny": 66.3
+      "minCny": 58.1,
+      "safeMinCny": 57.5,
+      "medianCny": 71.1
     },
     {
       "date": "2026-12-18",
-      "minCny": 63.3,
-      "safeMinCny": 63.5,
-      "medianCny": 65.9
+      "minCny": 57.6,
+      "safeMinCny": 57.2,
+      "medianCny": 70.8
     },
     {
       "date": "2026-12-19",
-      "minCny": 62.6,
-      "safeMinCny": 63,
-      "medianCny": 65.5
+      "minCny": 57,
+      "safeMinCny": 56.8,
+      "medianCny": 70.4
     },
     {
       "date": "2026-12-20",
-      "minCny": 62.2,
-      "safeMinCny": 62.8,
-      "medianCny": 65.3
+      "minCny": 56.3,
+      "safeMinCny": 56.3,
+      "medianCny": 69.9
     },
     {
       "date": "2026-12-21",
-      "minCny": 62.2,
-      "safeMinCny": 62.7,
-      "medianCny": 65.2
+      "minCny": 55.6,
+      "safeMinCny": 55.8,
+      "medianCny": 69.4
     },
     {
       "date": "2026-12-22",
-      "minCny": 62.5,
-      "safeMinCny": 62.9,
-      "medianCny": 65.4
+      "minCny": 55,
+      "safeMinCny": 55.3,
+      "medianCny": 69
     },
     {
       "date": "2026-12-23",
-      "minCny": 63,
-      "safeMinCny": 63.3,
-      "medianCny": 65.7
+      "minCny": 54.6,
+      "safeMinCny": 55.1,
+      "medianCny": 68.8
     },
     {
       "date": "2026-12-24",
-      "minCny": 63.8,
-      "safeMinCny": 63.9,
-      "medianCny": 66.2
+      "minCny": 54.6,
+      "safeMinCny": 55.1,
+      "medianCny": 68.7
     },
     {
       "date": "2026-12-25",
-      "minCny": 64.7,
-      "safeMinCny": 64.4,
-      "medianCny": 66.6
+      "minCny": 54.8,
+      "safeMinCny": 55.2,
+      "medianCny": 68.9
     },
     {
       "date": "2026-12-26",
-      "minCny": 63.9,
-      "safeMinCny": 63.9,
-      "medianCny": 66.2
+      "minCny": 55.4,
+      "safeMinCny": 55.6,
+      "medianCny": 69.2
     },
     {
       "date": "2026-12-27",
-      "minCny": 64.39,
-      "safeMinCny": 64.39,
-      "medianCny": 66.85
+      "minCny": 56,
+      "safeMinCny": 56.1,
+      "medianCny": 69.7
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 56.8,
+      "safeMinCny": 56.6,
+      "medianCny": 70.2
     },
     {
       "date": "2026-12-29",
       "minCny": 56.1,
       "safeMinCny": 56.1,
-      "medianCny": 68.57
+      "medianCny": 69.75
     }
   ]
 }

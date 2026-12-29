@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:07:48.932Z",
+  "generatedAt": "2026-12-29T14:30:37.744Z",
   "items": [
     {
       "id": "wishtoapp-api",
@@ -11,7 +11,7 @@
       "gptCnyPerUsd": 0.05,
       "claudeCnyPerUsd": 0.18,
       "geminiCnyPerUsd": 0.23,
-      "ttftMs": 910,
+      "ttftMs": 808,
       "uptime24h": 100,
       "models": [
         "o3 / Codex",
@@ -50,7 +50,7 @@
       "gptCnyPerUsd": 0.05,
       "claudeCnyPerUsd": 0.06,
       "geminiCnyPerUsd": 0.05,
-      "ttftMs": 890,
+      "ttftMs": 766,
       "uptime24h": 100,
       "models": [
         "o3 / Codex",
@@ -89,7 +89,7 @@
       "gptCnyPerUsd": 0.06,
       "claudeCnyPerUsd": 0.15,
       "geminiCnyPerUsd": 0.7,
-      "ttftMs": 861,
+      "ttftMs": 632,
       "uptime24h": 100,
       "models": [
         "GPT-6 / 5.x",
@@ -129,15 +129,15 @@
       "gptCnyPerUsd": 0.04,
       "claudeCnyPerUsd": 0.3,
       "geminiCnyPerUsd": 0.8,
-      "ttftMs": 1008,
+      "ttftMs": 1609,
       "uptime24h": 100,
       "models": [
-        "DeepSeek V4 / R1",
-        "Gemini 3 / 4",
+        "Claude Opus",
+        "Grok",
+        "Claude Sonnet",
         "GPT-6 / 5.x",
         "Kimi / GLM",
-        "Grok",
-        "Claude Opus"
+        "Gemini 3 / 4"
       ],
       "paymentMethods": [
         "支付宝",
@@ -168,7 +168,7 @@
       "officialRatioLabel": "0.03x 官方",
       "gptCnyPerUsd": 0.23,
       "geminiCnyPerUsd": 1.07,
-      "ttftMs": 1048,
+      "ttftMs": 835,
       "uptime24h": 100,
       "models": [
         "DeepSeek V4 / R1",
@@ -208,15 +208,15 @@
       "gptCnyPerUsd": 0.2,
       "claudeCnyPerUsd": 0.9,
       "geminiCnyPerUsd": 1,
-      "ttftMs": 875,
+      "ttftMs": 473,
       "uptime24h": 100,
       "models": [
         "Gemini 3 / 4",
-        "Kimi / GLM",
-        "Claude Opus",
         "GPT-6 / 5.x",
-        "Grok",
-        "DeepSeek V4 / R1"
+        "Claude Opus",
+        "Claude Sonnet",
+        "DeepSeek V4 / R1",
+        "Kimi / GLM"
       ],
       "paymentMethods": [
         "支付宝"
@@ -246,13 +246,13 @@
       "officialRatioLabel": "0.04x 官方",
       "gptCnyPerUsd": 0.07,
       "claudeCnyPerUsd": 0.3,
-      "ttftMs": 879,
+      "ttftMs": 1911,
       "uptime24h": 100,
       "models": [
-        "GPT-6 / 5.x",
-        "o3 / Codex",
         "Claude Opus",
-        "Claude Sonnet"
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "o3 / Codex"
       ],
       "paymentMethods": [
         "支付宝"
@@ -283,15 +283,15 @@
       "gptCnyPerUsd": 0.25,
       "claudeCnyPerUsd": 0.2,
       "geminiCnyPerUsd": 0.35,
-      "ttftMs": 4924,
+      "ttftMs": 1603,
       "uptime24h": 100,
       "models": [
         "GPT-6 / 5.x",
         "Gemini 3 / 4",
-        "Grok",
+        "DeepSeek V4 / R1",
         "Claude Opus",
-        "Claude Sonnet",
-        "Kimi / GLM"
+        "Grok",
+        "Claude Sonnet"
       ],
       "paymentMethods": [
         "支付宝"
@@ -322,15 +322,15 @@
       "gptCnyPerUsd": 0.1,
       "claudeCnyPerUsd": 0.3,
       "geminiCnyPerUsd": 0.8,
-      "ttftMs": 1603,
+      "ttftMs": 2708,
       "uptime24h": 100,
       "models": [
-        "Claude Sonnet",
-        "Claude Opus",
-        "GPT-6 / 5.x",
-        "Gemini 3 / 4",
         "Grok",
-        "DeepSeek V4 / R1"
+        "Claude Opus",
+        "Claude Sonnet",
+        "GPT-6 / 5.x",
+        "DeepSeek V4 / R1",
+        "Gemini 3 / 4"
       ],
       "paymentMethods": [
         "支付宝"
@@ -361,15 +361,15 @@
       "gptCnyPerUsd": 0.12,
       "claudeCnyPerUsd": 0.14,
       "geminiCnyPerUsd": 0.84,
-      "ttftMs": 875,
+      "ttftMs": 335,
       "uptime24h": 100,
       "models": [
-        "Claude Opus",
-        "Grok",
         "GPT-6 / 5.x",
-        "Gemini 3 / 4",
-        "o3 / Codex",
-        "Claude Sonnet"
+        "Claude Opus",
+        "Claude Sonnet",
+        "Grok",
+        "Kimi / GLM",
+        "Gemini 3 / 4"
       ],
       "paymentMethods": [
         "支付宝",
@@ -400,12 +400,12 @@
       "officialRatioLabel": "0.09x 官方",
       "gptCnyPerUsd": 0.04,
       "geminiCnyPerUsd": 0.8,
-      "ttftMs": 1532,
+      "ttftMs": 814,
       "uptime24h": 100,
       "models": [
-        "DeepSeek V4 / R1",
         "Gemini 3 / 4",
-        "GPT-6 / 5.x"
+        "GPT-6 / 5.x",
+        "DeepSeek V4 / R1"
       ],
       "paymentMethods": [
         "支付宝"
@@ -433,7 +433,7 @@
       "tier": "高并发专线",
       "cnyPerOfficialUsd": 0.6,
       "officialRatioLabel": "0.09x 官方",
-      "ttftMs": 1081,
+      "ttftMs": 1034,
       "uptime24h": 100,
       "models": [
         "Claude Opus",
@@ -470,13 +470,13 @@
       "cnyPerOfficialUsd": 0.8,
       "officialRatioLabel": "0.12x 官方",
       "claudeCnyPerUsd": 1.4,
-      "ttftMs": 1229,
+      "ttftMs": 793,
       "uptime24h": 100,
       "models": [
-        "Claude Sonnet",
         "Claude Opus",
         "Kimi / GLM",
         "DeepSeek V4 / R1",
+        "Claude Sonnet",
         "Grok"
       ],
       "paymentMethods": [
@@ -508,12 +508,12 @@
       "officialRatioLabel": "0.12x 官方",
       "gptCnyPerUsd": 0.8,
       "claudeCnyPerUsd": 0.5,
-      "ttftMs": 1204,
+      "ttftMs": 1507,
       "uptime24h": 100,
       "models": [
+        "Claude Sonnet",
         "GPT-6 / 5.x",
-        "Claude Opus",
-        "Claude Sonnet"
+        "Claude Opus"
       ],
       "paymentMethods": [
         "支付宝",
@@ -545,15 +545,15 @@
       "gptCnyPerUsd": 0.39,
       "claudeCnyPerUsd": 0.5,
       "geminiCnyPerUsd": 1.2,
-      "ttftMs": 977,
+      "ttftMs": 1830,
       "uptime24h": 100,
       "models": [
-        "Grok",
-        "Gemini 3 / 4",
-        "Claude Sonnet",
         "Claude Opus",
+        "Claude Sonnet",
         "GPT-6 / 5.x",
-        "Kimi / GLM"
+        "Grok",
+        "Kimi / GLM",
+        "Gemini 3 / 4"
       ],
       "paymentMethods": [
         "支付宝",
@@ -585,15 +585,15 @@
       "gptCnyPerUsd": 0.15,
       "claudeCnyPerUsd": 1.1,
       "geminiCnyPerUsd": 2.4,
-      "ttftMs": 792,
+      "ttftMs": 405,
       "uptime24h": 100,
       "models": [
-        "Claude Opus",
-        "Claude Sonnet",
-        "GPT-6 / 5.x",
         "Gemini 3 / 4",
+        "Kimi / GLM",
+        "GPT-6 / 5.x",
         "DeepSeek V4 / R1",
-        "Kimi / GLM"
+        "Claude Sonnet",
+        "Claude Opus"
       ],
       "paymentMethods": [
         "支付宝",
@@ -625,14 +625,14 @@
       "gptCnyPerUsd": 0.8,
       "claudeCnyPerUsd": 1,
       "geminiCnyPerUsd": 0.8,
-      "ttftMs": 1003,
+      "ttftMs": 726,
       "uptime24h": 100,
       "models": [
-        "Grok",
+        "GPT-6 / 5.x",
+        "o3 / Codex",
         "Claude Opus",
-        "DeepSeek V4 / R1",
         "Gemini 3 / 4",
-        "Claude Sonnet",
+        "Grok",
         "Kimi / GLM"
       ],
       "paymentMethods": [
@@ -662,7 +662,7 @@
       "tier": "官转直连",
       "cnyPerOfficialUsd": 1,
       "officialRatioLabel": "0.15x 官方",
-      "ttftMs": 235,
+      "ttftMs": 2532,
       "uptime24h": 100,
       "models": [
         "Claude Sonnet",
@@ -700,15 +700,15 @@
       "gptCnyPerUsd": 1,
       "claudeCnyPerUsd": 1,
       "geminiCnyPerUsd": 1,
-      "ttftMs": 1274,
+      "ttftMs": 1765,
       "uptime24h": 100,
       "models": [
         "DeepSeek V4 / R1",
-        "Claude Opus",
-        "Claude Sonnet",
-        "GPT-6 / 5.x",
         "Kimi / GLM",
-        "Grok"
+        "Claude Opus",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4",
+        "Claude Sonnet"
       ],
       "paymentMethods": [
         "支付宝",
@@ -737,7 +737,7 @@
       "tier": "混合渠道",
       "cnyPerOfficialUsd": 1,
       "officialRatioLabel": "0.15x 官方",
-      "ttftMs": 861,
+      "ttftMs": 2235,
       "uptime24h": 100,
       "models": [
         "Grok"
@@ -771,15 +771,15 @@
       "gptCnyPerUsd": 0.04,
       "claudeCnyPerUsd": 0.07,
       "geminiCnyPerUsd": 0.61,
-      "ttftMs": 1376,
+      "ttftMs": 786,
       "uptime24h": 100,
       "models": [
-        "Grok",
-        "Claude Sonnet",
-        "Kimi / GLM",
-        "GPT-6 / 5.x",
         "Gemini 3 / 4",
-        "DeepSeek V4 / R1"
+        "Claude Sonnet",
+        "Claude Opus",
+        "GPT-6 / 5.x",
+        "Kimi / GLM",
+        "Grok"
       ],
       "paymentMethods": [
         "支付宝",
@@ -811,14 +811,14 @@
       "gptCnyPerUsd": 0.5,
       "claudeCnyPerUsd": 1.3,
       "geminiCnyPerUsd": 0.9,
-      "ttftMs": 865,
+      "ttftMs": 1612,
       "uptime24h": 100,
       "models": [
-        "Gemini 3 / 4",
-        "GPT-6 / 5.x",
-        "o3 / Codex",
         "Claude Opus",
+        "o3 / Codex",
+        "Gemini 3 / 4",
         "Claude Sonnet",
+        "GPT-6 / 5.x",
         "DeepSeek V4 / R1"
       ],
       "paymentMethods": [
@@ -848,7 +848,7 @@
       "tier": "混合渠道",
       "cnyPerOfficialUsd": 1.4,
       "officialRatioLabel": "0.21x 官方",
-      "ttftMs": 873,
+      "ttftMs": 1102,
       "uptime24h": 100,
       "models": [
         "Claude Sonnet",
@@ -886,14 +886,14 @@
       "gptCnyPerUsd": 2.23,
       "claudeCnyPerUsd": 2.55,
       "geminiCnyPerUsd": 1.6,
-      "ttftMs": 1427,
+      "ttftMs": 1338,
       "uptime24h": 100,
       "models": [
-        "Claude Opus",
-        "Gemini 3 / 4",
         "Grok",
-        "DeepSeek V4 / R1",
         "GPT-6 / 5.x",
+        "Claude Opus",
+        "o3 / Codex",
+        "Gemini 3 / 4",
         "Claude Sonnet"
       ],
       "paymentMethods": [
@@ -926,15 +926,15 @@
       "gptCnyPerUsd": 3.5,
       "claudeCnyPerUsd": 2.8,
       "geminiCnyPerUsd": 3.5,
-      "ttftMs": 921,
+      "ttftMs": 873,
       "uptime24h": 100,
       "models": [
         "DeepSeek V4 / R1",
         "GPT-6 / 5.x",
-        "o3 / Codex",
-        "Grok",
+        "Claude Opus",
         "Gemini 3 / 4",
-        "Claude Opus"
+        "Kimi / GLM",
+        "Grok"
       ],
       "paymentMethods": [
         "支付宝",
@@ -966,7 +966,7 @@
       "gptCnyPerUsd": 6.68,
       "claudeCnyPerUsd": 6.68,
       "geminiCnyPerUsd": 6.68,
-      "ttftMs": 1118,
+      "ttftMs": 2634,
       "uptime24h": 100,
       "models": [
         "GPT-6 / 5.x",
@@ -1006,7 +1006,7 @@
       "gptCnyPerUsd": 2.1,
       "claudeCnyPerUsd": 3.5,
       "geminiCnyPerUsd": 7,
-      "ttftMs": 964,
+      "ttftMs": 1091,
       "uptime24h": 100,
       "models": [
         "Claude Opus",
@@ -1044,7 +1044,7 @@
       "tier": "官转直连",
       "cnyPerOfficialUsd": 7,
       "officialRatioLabel": "1.05x 官方",
-      "ttftMs": 964,
+      "ttftMs": 1046,
       "uptime24h": 100,
       "models": [
         "Claude Opus",
@@ -1081,7 +1081,7 @@
       "tier": "混合渠道",
       "cnyPerOfficialUsd": 7.3,
       "officialRatioLabel": "1.09x 官方",
-      "ttftMs": 1289,
+      "ttftMs": 1290,
       "uptime24h": 100,
       "models": [
         "Claude Sonnet",
@@ -1116,7 +1116,7 @@
       "tier": "混合渠道",
       "cnyPerOfficialUsd": 7.3,
       "officialRatioLabel": "1.09x 官方",
-      "ttftMs": 182,
+      "ttftMs": 2492,
       "uptime24h": 100,
       "models": [
         "Kimi / GLM",

@@ -92,7 +92,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.29,
       "usdtPrice": 0.04,
-      "stock": 80320,
+      "stock": 79689,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -123,7 +123,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.32,
       "usdtPrice": 0.05,
-      "stock": 80320,
+      "stock": 79689,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -154,7 +154,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.32,
       "usdtPrice": 0.05,
-      "stock": 80320,
+      "stock": 79689,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -185,7 +185,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.34,
       "usdtPrice": 0.05,
-      "stock": 80320,
+      "stock": 79689,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -235,7 +235,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-406",
+      "id": "live-cat-mengzeshop-16688-overseas-email-405",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -459,15 +459,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -490,15 +484,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -521,14 +509,9 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -577,6 +560,31 @@
       "landedPriceCny": 4.83,
       "usdtPrice": 0.72,
       "stock": 159,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-overseas-email-42200-46413",
+      "skuId": "overseas-email",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/fresh-gmail-accounts-100-mobile-supported-p42200",
+      "title": "全新 Gmail 账号 – 100% 支持移动设备",
+      "rawPriceCny": 4.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 5,
+      "usdtPrice": 0.75,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -757,7 +765,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 7.17,
       "usdtPrice": 1.07,
-      "stock": 17,
+      "stock": 91,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保首登(12小时)",
@@ -837,7 +845,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-16688-overseas-email-409",
+      "id": "live-cat-mengzeshop-16688-overseas-email-408",
       "skuId": "overseas-email",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -1041,62 +1049,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-ld-xiaoheiwan-overseas-email-10",
-      "skuId": "overseas-email",
-      "merchantId": "xiaoheiwan",
-      "merchantName": "小黑丸 AI",
-      "merchantPlatform": "独立站",
-      "merchantSales": 6800,
-      "merchantUrl": "https://upgrade.xiaoheiwan.com/product/f1e7b83a-29db-4130-9ece-4a935e7e9f1b",
-      "title": "个人谷歌Gmail邮箱 · 2025-2026年/2FA登录",
-      "rawPriceCny": 28,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 28,
-      "usdtPrice": 4.19,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-maihao-ai-overseas-email-42200-46413",
-      "skuId": "overseas-email",
-      "merchantId": "maihao-ai",
-      "merchantName": "Maihao AI",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 14500,
-      "merchantUrl": "https://maihao.ai/products/fresh-gmail-accounts-100-mobile-supported-p42200",
-      "title": "全新 Gmail 账号 – 100% 支持移动设备",
-      "rawPriceCny": 4.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 5,
-      "usdtPrice": 0.75,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-acg-zhanghao66-overseas-email-1078",
       "skuId": "overseas-email",
       "merchantId": "zhanghao66",
@@ -1140,37 +1092,6 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 6.7,
       "usdtPrice": 1,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-morimm-shop-overseas-email-62-68",
-      "skuId": "overseas-email",
-      "merchantId": "morimm-shop",
-      "merchantName": "MoriMM 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4100,
-      "merchantUrl": "https://morimm.com/products/gg_mail",
-      "title": "谷歌邮箱 新号 带2fa 随机地区 质保首登",
-      "rawPriceCny": 8,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 8.16,
-      "usdtPrice": 1.22,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
@@ -1504,31 +1425,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-ccdawang-win-overseas-email-55-65",
-      "skuId": "overseas-email",
-      "merchantId": "ccdawang-win",
-      "merchantName": "CC大王 AI 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 2400,
-      "merchantUrl": "https://ccdawang.win/products/gugeyoux",
-      "title": "史诗级老谷歌邮箱（任何国家通用） [2006-2016]",
-      "rawPriceCny": 19.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 20.3,
-      "usdtPrice": 3.03,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "C"
-    },
-    {
       "id": "live-dj-opengate-shop-overseas-email-39-39",
       "skuId": "overseas-email",
       "merchantId": "opengate-shop",
@@ -1673,199 +1569,199 @@
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 54,
+  "quotesCount": 51,
   "inStockCount": 35,
-  "outOfStockCount": 19,
+  "outOfStockCount": 16,
   "filteredBaitCount": 0,
   "minLandedCny": 0.1,
   "minRawLandedCny": 0.1,
-  "medianLandedCny": 7.17,
+  "medianLandedCny": 6.56,
   "maxLandedCny": 35.7,
-  "minSafeLandedCny": 4.69,
+  "minSafeLandedCny": 4.47,
   "lowestMerchantId": "mengzeshop-liandong",
   "lowestMerchantName": "梦泽AI",
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "icloud隐私邮箱30天质保7天",
   "priceHistory30d": [
     {
-      "date": "2026-11-29",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
       "date": "2026-11-30",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.5,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-01",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.5,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-02",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.5,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-03",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-04",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-05",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.8
     },
     {
       "date": "2026-12-06",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.7,
+      "medianCny": 6.8
     },
     {
       "date": "2026-12-07",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.7,
+      "medianCny": 6.8
     },
     {
       "date": "2026-12-08",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-09",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-10",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.5,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-11",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.5,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-12",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.4,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-13",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.4,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-14",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.4,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-15",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.4,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-16",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.4,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-17",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.5,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-18",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.5,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-19",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-20",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-21",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-22",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-23",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-24",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.6,
+      "medianCny": 6.7
     },
     {
       "date": "2026-12-25",
       "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "safeMinCny": 4.5,
+      "medianCny": 6.6
     },
     {
       "date": "2026-12-26",
-      "minCny": 0,
-      "safeMinCny": 0.1,
-      "medianCny": 0.1
+      "minCny": 1,
+      "safeMinCny": 4.4,
+      "medianCny": 6.5
     },
     {
       "date": "2026-12-27",
-      "minCny": 0.1,
-      "safeMinCny": 10.2,
-      "medianCny": 12.24
+      "minCny": 1,
+      "safeMinCny": 4.4,
+      "medianCny": 6.5
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 1,
+      "safeMinCny": 4.3,
+      "medianCny": 6.4
     },
     {
       "date": "2026-12-29",
       "minCny": 0.1,
-      "safeMinCny": 4.69,
-      "medianCny": 7.17
+      "safeMinCny": 4.47,
+      "medianCny": 6.56
     }
   ]
 }
