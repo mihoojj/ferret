@@ -57,15 +57,21 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 40.84,
       "usdtPrice": 6.11,
-      "stock": 12,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -82,7 +88,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 42.13,
       "usdtPrice": 6.31,
-      "stock": 24,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -457,6 +463,129 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s751933-grok-plus-G94966794",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G94966794",
+      "title": "【官方充值】卡充Gr0K Plus 8$ 质保30天订阅 （没电脑别买）",
+      "rawPriceCny": 53.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 55.14,
+      "usdtPrice": 8.25,
+      "stock": 41,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s186302-grok-plus-G22727666",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G22727666",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 54,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 55.35,
+      "usdtPrice": 8.29,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s751933-grok-plus-G27869779",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G27869779",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 54,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 55.35,
+      "usdtPrice": 8.29,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-shuishui-grok-plus-G12848479",
       "skuId": "grok-plus",
       "merchantId": "16688-shuishui",
@@ -616,6 +745,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s186302-grok-plus-G54507326",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G54507326",
+      "title": "【官方充值】卡充Gr0K Plus 8$ 质保30天订阅 （没电脑别买）",
+      "rawPriceCny": 55,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 56.37,
+      "usdtPrice": 8.44,
+      "stock": 41,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-shuishui-grok-plus-G18203458",
       "skuId": "grok-plus",
       "merchantId": "16688-shuishui",
@@ -716,7 +886,7 @@
       "landedPriceCny": 57.5,
       "usdtPrice": 8.61,
       "stock": 1,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -741,7 +911,7 @@
       "landedPriceCny": 57.5,
       "usdtPrice": 8.61,
       "stock": 1,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -766,7 +936,7 @@
       "landedPriceCny": 57.5,
       "usdtPrice": 8.61,
       "stock": 216,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1158,6 +1328,170 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s396388-grok-plus-G81747194",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G81747194",
+      "title": "【官方充值】卡充Gr0K Plus 8$ 质保30天订阅 （没电脑别买）",
+      "rawPriceCny": 56.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 57.5,
+      "usdtPrice": 8.61,
+      "stock": 41,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s396388-grok-plus-G28741758",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G28741758",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 56.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 57.5,
+      "usdtPrice": 8.61,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s692880-grok-plus-G55628043",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G55628043",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 56.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 57.5,
+      "usdtPrice": 8.61,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s393579-grok-plus-G36234056",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G36234056",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 56.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 57.5,
+      "usdtPrice": 8.61,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-npcdan-store-grok-plus-101-117",
       "skuId": "grok-plus",
       "merchantId": "npcdan-store",
@@ -1202,7 +1536,7 @@
       "landedPriceCny": 58.43,
       "usdtPrice": 8.75,
       "stock": 100,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1227,7 +1561,7 @@
       "landedPriceCny": 58.43,
       "usdtPrice": 8.75,
       "stock": 100,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1237,6 +1571,47 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s401613-grok-plus-G96495183",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G96495183",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 57,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 58.43,
+      "usdtPrice": 8.75,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-zynexus-ai-grok-plus-10-51",
@@ -1314,7 +1689,7 @@
       "landedPriceCny": 61.29,
       "usdtPrice": 9.18,
       "stock": 100,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1406,6 +1781,88 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s915775-grok-plus-G36955557",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G36955557",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 61.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 63.45,
+      "usdtPrice": 9.5,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s667305-grok-plus-G31433716",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G31433716",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 61.91,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 63.46,
+      "usdtPrice": 9.5,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-16688-grok-plus-216",
@@ -1560,6 +2017,129 @@
         {
           "code": "card_key",
           "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-grok-plus-G17035829",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G17035829",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 63.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 65.34,
+      "usdtPrice": 9.78,
+      "stock": 182,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-grok-plus-G97012400",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G97012400",
+      "title": "【官方充值】卡充Gr0K Plus 8$ 质保30天订阅 （没电脑别买）",
+      "rawPriceCny": 63.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 65.34,
+      "usdtPrice": 9.78,
+      "stock": 41,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s915775-grok-plus-G16779936",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G16779936",
+      "title": "【官方充值】卡充Gr0K Plus 8$ 质保30天订阅 （没电脑别买）",
+      "rawPriceCny": 63.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 65.34,
+      "usdtPrice": 9.78,
+      "stock": 41,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
           "tone": "neutral"
         }
       ],
@@ -1741,6 +2321,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s186302-grok-plus-G71948717",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G71948717",
+      "title": "【新版官充】Gr0k Plus 月卡充值【质保订阅30天】",
+      "rawPriceCny": 68,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 69.7,
+      "usdtPrice": 10.43,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-catfk-catfk-plus-grok-plus-en84rv",
       "skuId": "grok-plus",
       "merchantId": "catfk-plus",
@@ -1754,7 +2370,7 @@
       "landedPriceCny": 69.91,
       "usdtPrice": 10.47,
       "stock": 7,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1795,7 +2411,7 @@
       "landedPriceCny": 69.91,
       "usdtPrice": 10.47,
       "stock": 7,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1905,6 +2521,211 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s396388-grok-plus-G14444479",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G14444479",
+      "title": "美区|卡冲官方充值 Gork Plus CDK",
+      "rawPriceCny": 68.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 69.91,
+      "usdtPrice": 10.47,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s440585-grok-plus-G28880501",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G28880501",
+      "title": "美区|卡冲官方充值 Gork Plus CDK",
+      "rawPriceCny": 68.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 69.91,
+      "usdtPrice": 10.47,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s393579-grok-plus-G11957452",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G11957452",
+      "title": "美区|卡冲官方充值 Gork Plus CDK",
+      "rawPriceCny": 68.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 69.91,
+      "usdtPrice": 10.47,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s667305-grok-plus-G64306480",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G64306480",
+      "title": "美区|卡冲官方充值 Gork Plus CDK",
+      "rawPriceCny": 68.82,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 70.54,
+      "usdtPrice": 10.56,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s401613-grok-plus-G89303199",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G89303199",
+      "title": "美区|卡冲官方充值 Gork Plus CDK",
+      "rawPriceCny": 69,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 70.72,
+      "usdtPrice": 10.59,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-aivora-cn-grok-plus-157-206",
       "skuId": "grok-plus",
       "merchantId": "aivora-cn",
@@ -1943,7 +2764,7 @@
       "landedPriceCny": 71.75,
       "usdtPrice": 10.74,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1953,6 +2774,47 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s915775-grok-plus-G89216162",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G89216162",
+      "title": "【官方直充】Gr0k Plus 月卡充值【质保订阅30天】",
+      "rawPriceCny": 70.15,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 71.9,
+      "usdtPrice": 10.76,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-catfk-catfk-2l361b33-grok-plus-3oep2w",
@@ -1968,7 +2830,7 @@
       "landedPriceCny": 72.77,
       "usdtPrice": 10.89,
       "stock": 1,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2140,6 +3002,78 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s396388-grok-plus-G80030806",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G80030806",
+      "title": "【新版官充】Gr0k Plus 月卡充值【质保订阅30天】",
+      "rawPriceCny": 71.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.29,
+      "usdtPrice": 10.97,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s440585-grok-plus-G64667797",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G64667797",
+      "title": "【新版官充】Gr0k Plus 月卡充值【质保订阅30天】",
+      "rawPriceCny": 71.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.29,
+      "usdtPrice": 10.97,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-grok-plus-201",
       "skuId": "grok-plus",
       "merchantId": "mengzeshop-liandong",
@@ -2219,7 +3153,7 @@
       "landedPriceCny": 76.67,
       "usdtPrice": 11.48,
       "stock": 1,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2260,7 +3194,7 @@
       "landedPriceCny": 78.93,
       "usdtPrice": 11.82,
       "stock": 11,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2285,7 +3219,7 @@
       "landedPriceCny": 78.93,
       "usdtPrice": 11.82,
       "stock": 11,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2310,7 +3244,7 @@
       "landedPriceCny": 78.93,
       "usdtPrice": 11.82,
       "stock": 11,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2404,6 +3338,47 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s496823-grok-plus-G90040057",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G90040057",
+      "title": "美区|卡冲官方充值 Gork Plus CDK",
+      "rawPriceCny": 77.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 79.44,
+      "usdtPrice": 11.89,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-chuangxing-grok-plus-G75921371",
       "skuId": "grok-plus",
       "merchantId": "16688-chuangxing",
@@ -2453,7 +3428,7 @@
       "landedPriceCny": 80.16,
       "usdtPrice": 12,
       "stock": 1,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2494,7 +3469,7 @@
       "landedPriceCny": 82,
       "usdtPrice": 12.28,
       "stock": 7,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2553,6 +3528,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s496823-grok-plus-G74540040",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G74540040",
+      "title": "【新版官充】Gr0k Plus 月卡充值【质保订阅30天】",
+      "rawPriceCny": 81.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 83.28,
+      "usdtPrice": 12.47,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-catfk-catfk-wuapi-grok-plus-72c4mq",
       "skuId": "grok-plus",
       "merchantId": "catfk-wuapi",
@@ -2566,7 +3577,7 @@
       "landedPriceCny": 91.23,
       "usdtPrice": 13.66,
       "stock": 11,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2578,7 +3589,48 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-grok-plus-248",
+      "id": "live-16688-16688-s915775-grok-plus-G68675024",
+      "skuId": "grok-plus",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G68675024",
+      "title": "【卡冲官方充值】美区 Gork Plus CDK",
+      "rawPriceCny": 100,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 102.5,
+      "usdtPrice": 15.34,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-grok-plus-247",
       "skuId": "grok-plus",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -2613,18 +3665,55 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-luxifa-cc-grok-plus-8",
+      "skuId": "grok-plus",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/8",
+      "title": "Grok Plus 套餐 质保订阅 （下单联系客服）",
+      "rawPriceCny": 63,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 64.26,
+      "usdtPrice": 9.62,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "引流/差价/咨询专拍",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "引流/差价/咨询专拍",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 53.4,
-  "quotesCount": 73,
-  "inStockCount": 72,
-  "outOfStockCount": 0,
-  "filteredBaitCount": 1,
+  "quotesCount": 100,
+  "inStockCount": 97,
+  "outOfStockCount": 1,
+  "filteredBaitCount": 2,
   "minLandedCny": 30.19,
   "minRawLandedCny": 0.65,
-  "medianLandedCny": 61.29,
-  "maxLandedCny": 91.23,
-  "minSafeLandedCny": 40.84,
+  "medianLandedCny": 63.46,
+  "maxLandedCny": 102.5,
+  "minSafeLandedCny": 42.13,
   "lowestMerchantId": "maihao-ai",
   "lowestMerchantName": "Maihao AI",
   "lowestMerchantGrade": "B",
@@ -2807,8 +3896,8 @@
     {
       "date": "2026-12-30",
       "minCny": 30.19,
-      "safeMinCny": 40.84,
-      "medianCny": 61.29
+      "safeMinCny": 42.13,
+      "medianCny": 63.46
     }
   ]
 }

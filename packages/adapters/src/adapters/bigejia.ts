@@ -197,13 +197,13 @@ export function matchSubscriptionSku(
     if (/免费|白号|普通账?号|普号|空号|未订阅/.test(title) && (price === 0 || price < 60)) {
       return "claude-free-account";
     }
+    if (/team/i.test(text)) return "claude-team";
     if (/(?:20x|max\s*200|ultra\s*20x)/i.test(text) && isAccount && (price === 0 || price >= 700)) {
       return "claude-max-20x-account";
     }
     if (/max/i.test(text) && isAccount && (price === 0 || price >= 350)) return "claude-max-account";
     if (/20x|max\s*200/i.test(text) && (price === 0 || price >= 700)) return "claude-max-20x";
     if (/max|5x|100\s*(刀|\$)/i.test(text) && (price === 0 || price >= 350)) return "claude-max-5x";
-    if (/team/i.test(text)) return "claude-team";
     if (/年卡|年付|12个月|包年|年费/i.test(title) && (price === 0 || price >= 600)) {
       return "claude-pro-year";
     }

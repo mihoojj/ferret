@@ -13,37 +13,6 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-dj-maihao-ai-google-veo3-43378-47621",
-      "skuId": "google-veo3",
-      "merchantId": "maihao-ai",
-      "merchantName": "Maihao AI",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 14500,
-      "merchantUrl": "https://maihao.ai/products/veo-3-ultra-45k-credits-p43378",
-      "title": "Veo 3 Ultra — 45K 积分",
-      "rawPriceCny": 25.25,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 25.76,
-      "usdtPrice": 3.86,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-dj-maihao-ai-google-veo3-43376-47619",
       "skuId": "google-veo3",
       "merchantId": "maihao-ai",
@@ -62,9 +31,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -87,9 +62,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -117,6 +98,37 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s396388-google-veo3-G52127304",
+      "skuId": "google-veo3",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G52127304",
+      "title": "Ultrar 5x｜Veo 3 视频生成 Flow 随机 （0-10k）积分 质保一个月订阅",
+      "rawPriceCny": 143,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 146.57,
+      "usdtPrice": 21.94,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-chuangxing-google-veo3-G60827343",
@@ -148,6 +160,42 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s396388-google-veo3-G21843481",
+      "skuId": "google-veo3",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G21843481",
+      "title": "ultar 20x 独享｜Veo 3 视频生成 Flow 25000积分 质保一个月订阅",
+      "rawPriceCny": 825,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 845.62,
+      "usdtPrice": 126.59,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-chuangxing-google-veo3-G14318505",
@@ -231,22 +279,59 @@
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-maihao-ai-google-veo3-43378-47621",
+      "skuId": "google-veo3",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/veo-3-ultra-45k-credits-p43378",
+      "title": "Veo 3 Ultra — 45K 积分",
+      "rawPriceCny": 25.25,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 25.76,
+      "usdtPrice": 3.86,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 7,
-  "inStockCount": 2,
-  "outOfStockCount": 4,
-  "filteredBaitCount": 1,
-  "minLandedCny": 25.76,
+  "quotesCount": 9,
+  "inStockCount": 1,
+  "outOfStockCount": 6,
+  "filteredBaitCount": 2,
+  "minLandedCny": 46.84,
   "minRawLandedCny": 23.79,
-  "medianLandedCny": 111.49,
+  "medianLandedCny": 146.57,
   "maxLandedCny": 922.5,
   "minSafeLandedCny": 46.84,
   "lowestMerchantId": "maihao-ai",
   "lowestMerchantName": "Maihao AI",
   "lowestMerchantGrade": "B",
-  "lowestQuoteTitle": "Veo 3 Ultra — 45K 积分",
+  "lowestQuoteTitle": "Veo 3 Ultra 30 天 — 无限额度",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -424,9 +509,9 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 25.76,
+      "minCny": 46.84,
       "safeMinCny": 46.84,
-      "medianCny": 111.49
+      "medianCny": 146.57
     }
   ]
 }

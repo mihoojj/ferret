@@ -195,7 +195,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 989.4,
       "usdtPrice": 148.11,
-      "stock": 24,
+      "stock": 25,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -414,6 +414,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s545395-chatgpt-pro-G71036381",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G71036381",
+      "title": "GT-P Pro200 月卡｜Codex 20x·质保30天",
+      "rawPriceCny": 975,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 999.37,
+      "usdtPrice": 149.61,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-whh985-shop-chatgpt-pro-33-42",
       "skuId": "chatgpt-pro",
       "merchantId": "whh985-shop",
@@ -426,7 +457,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 999.6,
       "usdtPrice": 149.64,
-      "stock": 40,
+      "stock": 39,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -706,6 +737,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s751933-chatgpt-pro-G33150287",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G33150287",
+      "title": "【官方代充】G codex Pro200刀 20x 1-5分钟到账",
+      "rawPriceCny": 991.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1016.29,
+      "usdtPrice": 152.14,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-ka8-ai-chatgpt-pro-66-77",
       "skuId": "chatgpt-pro",
       "merchantId": "ka8-ai",
@@ -735,6 +797,68 @@
         {
           "code": "reg_ph",
           "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-an-ai-com-cn-chatgpt-pro-144",
+      "skuId": "chatgpt-pro",
+      "merchantId": "an-ai-com-cn",
+      "merchantName": "安银 AI 小店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://an-ai.com.cn/item/144",
+      "title": "ChatGPT Pro 20x 成品号｜$200 档｜人工交付｜质保 1 小时内首登",
+      "rawPriceCny": 1000,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1020,
+      "usdtPrice": 152.69,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-luxifa-cc-chatgpt-pro-14",
+      "skuId": "chatgpt-pro",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/14",
+      "title": "ChatGPT Pro20x 200美金自助充值 （cdk.ai9xx需要会员到期才能充值）",
+      "rawPriceCny": 1000,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1020,
+      "usdtPrice": 152.69,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
@@ -773,6 +897,93 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s667305-chatgpt-pro-G91093145",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G91093145",
+      "title": "【官方直充 】 菲区G|PT pro200（原10x） 月卡|直冲|质保订阅一个月| 无地区限制 一卡一付 极速秒到",
+      "rawPriceCny": 997.56,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1022.5,
+      "usdtPrice": 153.07,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s211613-chatgpt-pro-G87534884",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s211613",
+      "merchantName": "小克王国",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G87534884",
+      "title": "OpenAI Pro200刀正价充值【菲区渠道】带账单【质保一个月】【可开票】",
+      "rawPriceCny": 999,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1023.97,
+      "usdtPrice": 153.29,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-s382980-chatgpt-pro-G71909769",
       "skuId": "chatgpt-pro",
       "merchantId": "16688-s382980",
@@ -802,6 +1013,57 @@
         {
           "code": "auto_deliver",
           "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s186302-chatgpt-pro-G20405902",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G20405902",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "rawPriceCny": 1003.65,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1028.74,
+      "usdtPrice": 154,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -961,6 +1223,108 @@
         {
           "code": "auto_deliver",
           "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s396388-chatgpt-pro-G87206249",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G87206249",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "rawPriceCny": 1008,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1033.2,
+      "usdtPrice": 154.67,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s692880-chatgpt-pro-G45924362",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G45924362",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "rawPriceCny": 1008,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1033.2,
+      "usdtPrice": 154.67,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -1137,6 +1501,236 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s692880-chatgpt-pro-G70088865",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G70088865",
+      "title": "【菲区Pro200$官方充值】菲区卡充Codex Pro 200$官方正价代充 质保订阅",
+      "rawPriceCny": 1018.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1043.96,
+      "usdtPrice": 156.28,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s211613-chatgpt-pro-G36870923",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s211613",
+      "merchantName": "小克王国",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G36870923",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付自助充值卡密 一个月（质保订阅）",
+      "rawPriceCny": 1019,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1044.47,
+      "usdtPrice": 156.36,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s440585-chatgpt-pro-G81881642",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G81881642",
+      "title": "OpenAI Pro200刀正价充值【菲区渠道】带账单【质保一个月】【可开票】",
+      "rawPriceCny": 1020,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1045.5,
+      "usdtPrice": 156.51,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s393579-chatgpt-pro-G48259690",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G48259690",
+      "title": "OpenAI Pro200 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "rawPriceCny": 1021.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1047.34,
+      "usdtPrice": 156.79,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s545395-chatgpt-pro-G87267488",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G87267488",
+      "title": "【官方直充 】 菲区G|PT pro200（原10x） 月卡|直冲|质保订阅一个月| 无地区限制 一卡一付 极速秒到",
+      "rawPriceCny": 1022,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1047.55,
+      "usdtPrice": 156.82,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-lccd-chatgpt-pro-G61029452",
       "skuId": "chatgpt-pro",
       "merchantId": "16688-lccd",
@@ -1240,6 +1834,47 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s692880-chatgpt-pro-G84003989",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G84003989",
+      "title": "【官方直充 】 菲区G|PT pro200（原10x） 月卡|直冲|质保订阅一个月| 无地区限制 一卡一付 极速秒到",
+      "rawPriceCny": 1026.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1052.57,
+      "usdtPrice": 157.57,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-chatgpt-pro-G68707030",
       "skuId": "chatgpt-pro",
       "merchantId": "16688-pingtouge",
@@ -1274,6 +1909,52 @@
         {
           "code": "reg_ph",
           "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s393579-chatgpt-pro-G94390694",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G94390694",
+      "title": "G_PT/pro200 菲区正价CDK卡付自助充值卡密 一个月（质保订阅）24小时自助充值【正规卡充值】",
+      "rawPriceCny": 1031.55,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1057.34,
+      "usdtPrice": 158.28,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
           "tone": "neutral"
         },
         {
@@ -1339,7 +2020,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 1064.49,
       "usdtPrice": 159.35,
-      "stock": 479,
+      "stock": 477,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -1376,7 +2057,7 @@
       "landedPriceCny": 1066,
       "usdtPrice": 159.58,
       "stock": 8,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1404,6 +2085,231 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s440585-chatgpt-pro-G12260416",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G12260416",
+      "title": "🔥【秒充】G|P|T Pro200 菲区自助充值卡密 质保30天订阅（不可覆盖）",
+      "rawPriceCny": 1040,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1066,
+      "usdtPrice": 159.58,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s393579-chatgpt-pro-G11059255",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G11059255",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付自助充值卡密 一个月（质保订阅）",
+      "rawPriceCny": 1040.34,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1066.35,
+      "usdtPrice": 159.63,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s440585-chatgpt-pro-G33008883",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G33008883",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付自助充值卡密 一个月（质保订阅）",
+      "rawPriceCny": 1040.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1066.82,
+      "usdtPrice": 159.7,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s667305-chatgpt-pro-G27263614",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G27263614",
+      "title": "🔥🔥🔥Codex PRO200 20X 200$ 官方充值月卡(质保一个月) 24小时全自动充值 冲个人账号 ---自动发货",
+      "rawPriceCny": 1044.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1070.92,
+      "usdtPrice": 160.32,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s396388-chatgpt-pro-G59908309",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G59908309",
+      "title": "🔥🔥🔥Codex PRO200 20X 200$ 官方充值月卡(质保一个月) 24小时全自动充值 冲个人账号 ---自动发货",
+      "rawPriceCny": 1045,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1071.13,
+      "usdtPrice": 160.35,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-catfk-catfk-wuapi-chatgpt-pro-n9dy3q",
       "skuId": "chatgpt-pro",
       "merchantId": "catfk-wuapi",
@@ -1417,8 +2323,44 @@
       "landedPriceCny": 1076.24,
       "usdtPrice": 161.11,
       "stock": 9,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s764490-chatgpt-pro-G20159822",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G20159822",
+      "title": "GP,T Codex Pro 200菲区充值卡密",
+      "rawPriceCny": 1050,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1076.25,
+      "usdtPrice": 161.12,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
@@ -1542,7 +2484,339 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-29",
+      "id": "live-16688-16688-s544283-chatgpt-pro-G49366967",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s544283",
+      "merchantName": "Tibo 小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G49366967",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "rawPriceCny": 1056,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1082.4,
+      "usdtPrice": 162.04,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s401613-chatgpt-pro-G69545341",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G69545341",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "rawPriceCny": 1057,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1083.43,
+      "usdtPrice": 162.19,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s393579-chatgpt-pro-G17482068",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G17482068",
+      "title": "【官方正价直充】GP,T Pro200 20X 月卡直充自己号 质保30天  带官方发票账单 24小时全自动充值",
+      "rawPriceCny": 1060.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1087.01,
+      "usdtPrice": 162.73,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s667305-chatgpt-pro-G71296365",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G71296365",
+      "title": "GP,T Codex Pro 200菲区充值卡密",
+      "rawPriceCny": 1065.36,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1091.99,
+      "usdtPrice": 163.47,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s915775-chatgpt-pro-G46624229",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G46624229",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付自助充值卡密 一个月（质保订阅）",
+      "rawPriceCny": 1070.06,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1096.81,
+      "usdtPrice": 164.19,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s429120-chatgpt-pro-G64731286",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s429120",
+      "merchantName": "AI 成品号越南源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G64731286",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付自助充值卡密 一个月（质保订阅）",
+      "rawPriceCny": 1070.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1097.57,
+      "usdtPrice": 164.31,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s235860-chatgpt-pro-G96447234",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s235860",
+      "merchantName": "AI 浩宇源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G96447234",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付自助充值卡密 一个月（质保订阅）",
+      "rawPriceCny": 1070.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1097.57,
+      "usdtPrice": 164.31,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-30",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -1778,7 +3052,48 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-30",
+      "id": "live-16688-16688-s401613-chatgpt-pro-G75233649",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G75233649",
+      "title": "【官方直充 】 菲区G|PT pro200（原10x） 月卡|直冲|质保订阅一个月| 无地区限制 一卡一付 极速秒到",
+      "rawPriceCny": 1076,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1102.9,
+      "usdtPrice": 165.1,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-31",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -1824,7 +3139,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-pro-31",
+      "id": "live-cat-mengzeshop-16688-chatgpt-pro-32",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -1924,7 +3239,7 @@
       "landedPriceCny": 1109.46,
       "usdtPrice": 166.09,
       "stock": 1,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2125,7 +3440,7 @@
       "landedPriceCny": 1116.22,
       "usdtPrice": 167.1,
       "stock": 8,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2245,6 +3560,108 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s544283-chatgpt-pro-G85187253",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s544283",
+      "merchantName": "Tibo 小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G85187253",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付自助充值卡密 一个月（质保订阅）",
+      "rawPriceCny": 1089.88,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1117.13,
+      "usdtPrice": 167.24,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s401613-chatgpt-pro-G99587244",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G99587244",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付自助充值卡密 一个月（质保订阅）",
+      "rawPriceCny": 1090,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1117.25,
+      "usdtPrice": 167.25,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-catfk-catfk-yujia-chatgpt-pro-cnngsb",
       "skuId": "chatgpt-pro",
       "merchantId": "catfk-yujia",
@@ -2258,7 +3675,7 @@
       "landedPriceCny": 1127.5,
       "usdtPrice": 168.79,
       "stock": 98,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2268,6 +3685,57 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s915775-chatgpt-pro-G61917572",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G61917572",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "rawPriceCny": 1104,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1131.6,
+      "usdtPrice": 169.4,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-zhushi-chatgpt-pro-G87785178",
@@ -2324,7 +3792,7 @@
       "landedPriceCny": 1147.99,
       "usdtPrice": 171.85,
       "stock": 9,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2396,7 +3864,7 @@
       "landedPriceCny": 1150.05,
       "usdtPrice": 172.16,
       "stock": 36,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2432,7 +3900,7 @@
       "landedPriceCny": 1150.05,
       "usdtPrice": 172.16,
       "stock": 36,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2606,7 +4074,7 @@
       "landedPriceCny": 1178.75,
       "usdtPrice": 176.46,
       "stock": 10,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2683,7 +4151,7 @@
       "landedPriceCny": 1183.88,
       "usdtPrice": 177.23,
       "stock": 40,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2724,7 +4192,7 @@
       "landedPriceCny": 1183.88,
       "usdtPrice": 177.23,
       "stock": 2,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2755,7 +4223,7 @@
       "landedPriceCny": 1190.54,
       "usdtPrice": 178.22,
       "stock": 27,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3008,6 +4476,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s496823-chatgpt-pro-G55714367",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G55714367",
+      "title": "GT-P Pro200 月卡｜Codex 20x·质保30天",
+      "rawPriceCny": 1193.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1223.59,
+      "usdtPrice": 183.17,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-whh985-shop-chatgpt-pro-33-71",
       "skuId": "chatgpt-pro",
       "merchantId": "whh985-shop",
@@ -3118,7 +4617,7 @@
       "landedPriceCny": 1230,
       "usdtPrice": 184.13,
       "stock": 39,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3129,6 +4628,57 @@
         {
           "code": "auto_deliver",
           "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s379487-chatgpt-pro-G39555202",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G39555202",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "rawPriceCny": 1200,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1230,
+      "usdtPrice": 184.13,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
           "tone": "neutral"
         }
       ],
@@ -3544,7 +5094,7 @@
       "landedPriceCny": 1284.84,
       "usdtPrice": 192.34,
       "stock": 5,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3567,7 +5117,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-47",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-48",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -3608,7 +5158,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-52",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-pro-53",
       "skuId": "chatgpt-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -3744,7 +5294,7 @@
       "landedPriceCny": 1348.9,
       "usdtPrice": 201.93,
       "stock": 1199,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4471,6 +6021,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-luxifa-cc-chatgpt-pro-110",
+      "skuId": "chatgpt-pro",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/110",
+      "title": "ChatGPT PRO 25x 智利区（需要free状态）",
+      "rawPriceCny": 3068,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3129.36,
+      "usdtPrice": 468.47,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-ld-gpt-alipay-chatgpt-pro-7",
       "skuId": "chatgpt-pro",
       "merchantId": "gpt-alipay",
@@ -4500,6 +6081,47 @@
         {
           "code": "bank_card",
           "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s667305-chatgpt-pro-G38690485",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G38690485",
+      "title": "【官方直充 】 智利区G|PT pro500（原pro 25x） 月卡|直冲|质保订阅一个月| 无地区限制 一卡一付 极速秒到",
+      "rawPriceCny": 3281.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3363.64,
+      "usdtPrice": 503.54,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
           "tone": "neutral"
         }
       ],
@@ -4695,6 +6317,68 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s496823-chatgpt-pro-G46901458",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G46901458",
+      "title": "【GGbond】G Pro codex  100 10X 正价订阅一个月【独享成品号，超稳定】【需预约】",
+      "rawPriceCny": 750,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 768.75,
+      "usdtPrice": 115.08,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s915775-chatgpt-pro-G84811077",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G84811077",
+      "title": "【GGbond】G Pro codex  100 10X 正价订阅一个月【独享成品号，超稳定】【需预约】",
+      "rawPriceCny": 750,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 768.75,
+      "usdtPrice": 115.08,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-chuangxing-chatgpt-pro-G35434924",
       "skuId": "chatgpt-pro",
       "merchantId": "16688-chuangxing",
@@ -4760,6 +6444,211 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s915775-chatgpt-pro-G13307164",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G13307164",
+      "title": "【GGbond】G Pro codex  100 10X 正价订阅一个月【独享成品号，超稳定】【现搓】",
+      "rawPriceCny": 793.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 813.59,
+      "usdtPrice": 121.79,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-chatgpt-pro-G34600161",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G34600161",
+      "title": "Codex Pro 新10x codex丨个人账号正规官方直充到一个月 【一百刀丨质保三十天丨不掉订阅 】可开发票丨OpenAI",
+      "rawPriceCny": 806.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 826.41,
+      "usdtPrice": 123.71,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s186302-chatgpt-pro-G43751245",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G43751245",
+      "title": "【可开票】G Codex Pro 200 20x 独享成品号｜正规实付·质保30天订阅｜账号密码、邮箱密码和2FA｜无Key版",
+      "rawPriceCny": 848,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 869.2,
+      "usdtPrice": 130.12,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s186302-chatgpt-pro-G32164078",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G32164078",
+      "title": "【可开票】G Codex Pro 200 20x 独享成品号｜正规实付·质保30天订阅｜账号密码、邮箱密码和2FA",
+      "rawPriceCny": 848,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 869.2,
+      "usdtPrice": 130.12,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s545395-chatgpt-pro-G23217114",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G23217114",
+      "title": "【可开票】G Codex Pro 200 20x 独享成品号｜正规实付·质保30天订阅｜账号密码、邮箱密码和2FA",
+      "rawPriceCny": 848,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 869.2,
+      "usdtPrice": 130.12,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-maihao-ai-chatgpt-pro-42894-47113",
@@ -4835,6 +6724,52 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s396388-chatgpt-pro-G82704691",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G82704691",
+      "title": "【可开票】G Codex Pro 200 20x 独享成品号｜正规实付·质保30天订阅｜账号密码、邮箱密码和2FA",
+      "rawPriceCny": 935,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 958.37,
+      "usdtPrice": 143.47,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-shuishui-chatgpt-pro-G51337965",
@@ -4917,6 +6852,42 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s751933-chatgpt-pro-G46806750",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G46806750",
+      "title": "🔥🔥🔥【官网直充，新手友好】GT-P Pro20x 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "rawPriceCny": 961.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 986.04,
+      "usdtPrice": 147.61,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s989312-chatgpt-pro-G25250106",
@@ -5003,6 +6974,88 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1014.75,
       "usdtPrice": 151.91,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s186302-chatgpt-pro-G11675706",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G11675706",
+      "title": "🔥🔥🔥【官网直充，新手友好】GT-P Pro20x 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "rawPriceCny": 993.14,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1017.97,
+      "usdtPrice": 152.39,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s545395-chatgpt-pro-G20052812",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G20052812",
+      "title": "【🔥已售45000+，可续费，开发票快】官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 可开发票 带官方发票账单（1号1卡1付）24小时全自动充值",
+      "rawPriceCny": 995,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1019.87,
+      "usdtPrice": 152.68,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -5160,6 +7213,52 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s692880-chatgpt-pro-G85250907",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G85250907",
+      "title": "【🔥已售45000+，可续费，开发票快】官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 可开发票 带官方发票账单（1号1卡1付）24小时全自动充值",
+      "rawPriceCny": 1018.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1043.96,
+      "usdtPrice": 156.28,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-chuangxing-chatgpt-pro-G70869188",
       "skuId": "chatgpt-pro",
       "merchantId": "16688-chuangxing",
@@ -5206,6 +7305,52 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s440585-chatgpt-pro-G65649674",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G65649674",
+      "title": "【🔥已售45000+，可续费，开发票快】官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 可开发票 带官方发票账单（1号1卡1付）24小时全自动充值",
+      "rawPriceCny": 1020,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1045.5,
+      "usdtPrice": 156.51,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-xai-chatgpt-pro-G95790817",
       "skuId": "chatgpt-pro",
       "merchantId": "16688-xai",
@@ -5218,6 +7363,155 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1055.75,
       "usdtPrice": 158.05,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-an-ai-com-cn-chatgpt-pro-15",
+      "skuId": "chatgpt-pro",
+      "merchantId": "an-ai-com-cn",
+      "merchantName": "安银 AI 小店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://an-ai.com.cn/item/15",
+      "title": "ChatGPT Pro 20x｜菲律宾区｜新号或已到期账号可充｜质保一个月",
+      "rawPriceCny": 1043.7,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1064.57,
+      "usdtPrice": 159.37,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-an-ai-com-cn-chatgpt-pro-14",
+      "skuId": "chatgpt-pro",
+      "merchantId": "an-ai-com-cn",
+      "merchantName": "安银 AI 小店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://an-ai.com.cn/item/14",
+      "title": "ChatGPT Pro 20x 续费｜菲律宾区｜账号当前须为 20x",
+      "rawPriceCny": 1043.7,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1064.57,
+      "usdtPrice": 159.37,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s396388-chatgpt-pro-G10387359",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G10387359",
+      "title": "🔥🔥🔥【官网直充，新手友好】GT-P Pro20x 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "rawPriceCny": 1044.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1071.11,
+      "usdtPrice": 160.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s764490-chatgpt-pro-G19303508",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G19303508",
+      "title": "【🔥🔥🔥可续费】官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 可开发票 带官方发票账单  24小时全自动充值",
+      "rawPriceCny": 1050,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1076.25,
+      "usdtPrice": 161.12,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -5298,6 +7592,57 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s401613-chatgpt-pro-G23548800",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G23548800",
+      "title": "【官方直充】G_PT/Codex Pro 20X 200刀 菲区卡付 一个月（质保订阅）【可开发票】",
+      "rawPriceCny": 1089,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1116.22,
+      "usdtPrice": 167.1,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-chuangxing-chatgpt-pro-G80351235",
       "skuId": "chatgpt-pro",
       "merchantId": "16688-chuangxing",
@@ -5310,6 +7655,42 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1168.49,
       "usdtPrice": 174.92,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-chatgpt-pro-G42885935",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G42885935",
+      "title": "🔥🔥🔥【官网直充，新手友好】GT-P Pro20x 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "rawPriceCny": 1187.49,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1217.18,
+      "usdtPrice": 182.21,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -5482,6 +7863,83 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s211613-chatgpt-pro-G89450991",
+      "skuId": "chatgpt-pro",
+      "merchantId": "16688-s211613",
+      "merchantName": "小克王国",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G89450991",
+      "title": "【美区IOS】G|(PT) Codex Pro 20X 官方充值 质保30天【pro20x】",
+      "rawPriceCny": 1289,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1321.23,
+      "usdtPrice": 197.79,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-an-ai-com-cn-chatgpt-pro-156",
+      "skuId": "chatgpt-pro",
+      "merchantId": "an-ai-com-cn",
+      "merchantName": "安银 AI 小店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://an-ai.com.cn/item/156",
+      "title": "ChatGPT Pro 20x｜瑞典区｜新号或已到期账号可充｜质保一个月",
+      "rawPriceCny": 1353,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1380.06,
+      "usdtPrice": 206.6,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-zhushi-chatgpt-pro-G94092090",
       "skuId": "chatgpt-pro",
       "merchantId": "16688-zhushi",
@@ -5543,6 +8001,48 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-acg-luxifa-cc-chatgpt-pro-162",
+      "skuId": "chatgpt-pro",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/162",
+      "title": "GPT PRO 20X IOS 正规充值（质保订阅）aihhyy（下单联系客服）",
+      "rawPriceCny": 1260,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1285.2,
+      "usdtPrice": 192.4,
+      "stock": 9999999,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "引流/差价/咨询专拍",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "引流/差价/咨询专拍",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-npcdan-store-chatgpt-pro-45-48",
       "skuId": "chatgpt-pro",
       "merchantId": "npcdan-store",
@@ -5591,13 +8091,13 @@
     }
   ],
   "officialCny": 1336,
-  "quotesCount": 146,
-  "inStockCount": 124,
-  "outOfStockCount": 21,
-  "filteredBaitCount": 1,
+  "quotesCount": 205,
+  "inStockCount": 161,
+  "outOfStockCount": 42,
+  "filteredBaitCount": 2,
   "minLandedCny": 976.83,
   "minRawLandedCny": 976.83,
-  "medianLandedCny": 1127.5,
+  "medianLandedCny": 1101.6,
   "maxLandedCny": 3980,
   "minSafeLandedCny": 976.83,
   "lowestMerchantId": "16688-kotori",
@@ -5783,7 +8283,7 @@
       "date": "2026-12-30",
       "minCny": 976.83,
       "safeMinCny": 976.83,
-      "medianCny": 1127.5
+      "medianCny": 1101.6
     }
   ]
 }

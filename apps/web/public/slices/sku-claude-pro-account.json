@@ -27,7 +27,7 @@
       "landedPriceCny": 164,
       "usdtPrice": 24.55,
       "stock": 36,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -58,7 +58,7 @@
       "landedPriceCny": 169.12,
       "usdtPrice": 25.32,
       "stock": 36,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -107,6 +107,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-luxifa-cc-claude-pro-account-163",
+      "skuId": "claude-pro-account",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/163",
+      "title": "提前一小时预定 -Claude Pro 过k成品号谷歌支付（质保首登",
+      "rawPriceCny": 240,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 244.8,
+      "usdtPrice": 36.65,
+      "stock": 9999985,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-kotori-claude-pro-account-G40813987",
       "skuId": "claude-pro-account",
       "merchantId": "16688-kotori",
@@ -131,6 +162,150 @@
         {
           "code": "auto_deliver",
           "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s751933-claude-pro-account-G20148746",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G20148746",
+      "title": "💫 Claude Pro 20$订阅｜(现货)高权重成品号｜⚡ 现货秒发｜💎 一人一号｜🛡️ 30天订阅质保｜📦 支持批量采购",
+      "rawPriceCny": 253,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 259.33,
+      "usdtPrice": 38.82,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s751933-claude-pro-account-G84051621",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G84051621",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区   5  20也有",
+      "rawPriceCny": 265.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 272.14,
+      "usdtPrice": 40.74,
+      "stock": 15,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s751933-claude-pro-account-G45398657",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G45398657",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区",
+      "rawPriceCny": 265.54,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 272.18,
+      "usdtPrice": 40.75,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s545395-claude-pro-account-G78225687",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G78225687",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区",
+      "rawPriceCny": 274,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 280.85,
+      "usdtPrice": 42.04,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
           "tone": "neutral"
         },
         {
@@ -227,7 +402,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 285.6,
       "usdtPrice": 42.75,
-      "stock": 13,
+      "stock": 12,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -343,6 +518,145 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s401613-claude-pro-account-G41366275",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G41366275",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区",
+      "rawPriceCny": 286,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 293.15,
+      "usdtPrice": 43.88,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s764490-claude-pro-account-G41242219",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G41242219",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区",
+      "rawPriceCny": 286,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 293.15,
+      "usdtPrice": 43.88,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s570726-claude-pro-account-G54005338",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s570726",
+      "merchantName": "SG AI 自动发卡",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G54005338",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区",
+      "rawPriceCny": 286,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 293.15,
+      "usdtPrice": 43.88,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-an-ai-com-cn-claude-pro-account-98",
+      "skuId": "claude-pro-account",
+      "merchantId": "an-ai-com-cn",
+      "merchantName": "安银 AI 小店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://an-ai.com.cn/item/98",
+      "title": "Claude 成品号｜普区（越南、巴基斯坦等）｜Pro 290 / Max 1300 / Ultra 2300｜1–2 天发货",
+      "rawPriceCny": 290,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 295.8,
+      "usdtPrice": 44.28,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-claude-pro-account-123",
       "skuId": "claude-pro-account",
       "merchantId": "mengzeshop-liandong",
@@ -392,7 +706,7 @@
       "landedPriceCny": 304.42,
       "usdtPrice": 45.57,
       "stock": 5,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -458,7 +772,7 @@
       "landedPriceCny": 307.5,
       "usdtPrice": 46.03,
       "stock": 11,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -543,6 +857,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s440585-claude-pro-account-G93286703",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G93286703",
+      "title": "【质保首登和30天订阅】Claudepro成品号    急单不接！！！",
+      "rawPriceCny": 306.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 314.57,
+      "usdtPrice": 47.09,
+      "stock": 60,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-catfk-catfk-wqnioagz-claude-pro-account-7jjd4d",
       "skuId": "claude-pro-account",
       "merchantId": "catfk-wqnioagz",
@@ -556,7 +901,7 @@
       "landedPriceCny": 317.75,
       "usdtPrice": 47.57,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -597,7 +942,7 @@
       "landedPriceCny": 328,
       "usdtPrice": 49.1,
       "stock": 11,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -759,6 +1104,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s199969-claude-pro-account-G10348607",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s199969",
+      "merchantName": "熊猫头 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G10348607",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区",
+      "rawPriceCny": 325,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 333.12,
+      "usdtPrice": 49.87,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-catfk-catfk-ggbondai-claude-pro-account-q97t9w",
       "skuId": "claude-pro-account",
       "merchantId": "catfk-ggbondai",
@@ -772,7 +1153,7 @@
       "landedPriceCny": 338.25,
       "usdtPrice": 50.64,
       "stock": 47,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -865,7 +1246,7 @@
       "landedPriceCny": 410,
       "usdtPrice": 61.38,
       "stock": 47,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -914,6 +1295,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-luxifa-cc-claude-pro-account-133",
+      "skuId": "claude-pro-account",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/133",
+      "title": "Claude Ultra 200刀 成品号（质保首登）",
+      "rawPriceCny": 2300,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 2346,
+      "usdtPrice": 351.2,
+      "stock": 9999998,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-catfk-catfk-yujia-claude-pro-account-3akcef",
       "skuId": "claude-pro-account",
       "merchantId": "catfk-yujia",
@@ -927,7 +1339,7 @@
       "landedPriceCny": 36.08,
       "usdtPrice": 5.4,
       "stock": 0,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1044,7 +1456,7 @@
       "landedPriceCny": 248.05,
       "usdtPrice": 37.13,
       "stock": 0,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1052,6 +1464,83 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s751933-claude-pro-account-G42850600",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G42850600",
+      "title": "claude pro 高质量成品号 质保订阅 比较稳定",
+      "rawPriceCny": 246.98,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 253.15,
+      "usdtPrice": 37.9,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s440585-claude-pro-account-G36372411",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G36372411",
+      "title": "Claude Pro【独享成品号】｜质保订阅｜封号不保（免K成品）",
+      "rawPriceCny": 253,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 259.33,
+      "usdtPrice": 38.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -1098,6 +1587,186 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s545395-claude-pro-account-G46911784",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G46911784",
+      "title": "claude pro 高质量成品号 质保订阅 比较稳定",
+      "rawPriceCny": 256.56,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 262.97,
+      "usdtPrice": 39.37,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s401613-claude-pro-account-G53170302",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G53170302",
+      "title": "claude pro 高质量成品号 质保订阅 比较稳定",
+      "rawPriceCny": 264,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 270.6,
+      "usdtPrice": 40.51,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s764490-claude-pro-account-G30448110",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G30448110",
+      "title": "claude pro 高质量成品号 质保订阅 比较稳定",
+      "rawPriceCny": 264,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 270.6,
+      "usdtPrice": 40.51,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s211613-claude-pro-account-G97401908",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s211613",
+      "merchantName": "小克王国",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G97401908",
+      "title": "Claude Pro 免 K 成品号【独享 ccpro】",
+      "rawPriceCny": 285,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 292.13,
+      "usdtPrice": 43.73,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s692880-claude-pro-account-G91844234",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G91844234",
+      "title": "Claude Pro【独享成品号】｜质保订阅｜封号不保（免K成品）",
+      "rawPriceCny": 310.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 318.57,
+      "usdtPrice": 47.69,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pifa-claude-pro-account-G13130273",
       "skuId": "claude-pro-account",
       "merchantId": "16688-pifa",
@@ -1110,6 +1779,47 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 320.31,
       "usdtPrice": 47.95,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s440585-claude-pro-account-G11198316",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G11198316",
+      "title": "Claude Pro【独享成品号】｜质保订阅｜封号不保（免K成品）",
+      "rawPriceCny": 317.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 325.85,
+      "usdtPrice": 48.78,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
@@ -1214,6 +1924,42 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s692880-claude-pro-account-G37181260",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G37181260",
+      "title": "Claude Pro 成品号（质保30天订阅！）",
+      "rawPriceCny": 362.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 371.31,
+      "usdtPrice": 55.59,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-changhong-claude-pro-account-G86007175",
@@ -1434,6 +2180,53 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s545395-claude-pro-account-G29814196",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G29814196",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 1.76,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.8,
+      "usdtPrice": 0.27,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-maichanren-claude-pro-account-G31495498",
       "skuId": "claude-pro-account",
       "merchantId": "16688-maichanren",
@@ -1493,6 +2286,147 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.83,
       "usdtPrice": 0.27,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s692880-claude-pro-account-G76712491",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G76712491",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 1.79,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.83,
+      "usdtPrice": 0.27,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s393579-claude-pro-account-G96029657",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G96029657",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 1.83,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.88,
+      "usdtPrice": 0.28,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s186302-claude-pro-account-G55469115",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G55469115",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 1.84,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.89,
+      "usdtPrice": 0.28,
       "stock": 675,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
@@ -1716,6 +2650,288 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s396388-claude-pro-account-G85235514",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G85235514",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 1.87,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.92,
+      "usdtPrice": 0.29,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s396388-claude-pro-account-G89622296",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G89622296",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 1.87,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.92,
+      "usdtPrice": 0.29,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s186302-claude-pro-account-G84841290",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G84841290",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 1.87,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.92,
+      "usdtPrice": 0.29,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s393579-claude-pro-account-G19510086",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G19510086",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 1.87,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.92,
+      "usdtPrice": 0.29,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s764490-claude-pro-account-G67334102",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G67334102",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 1.87,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.92,
+      "usdtPrice": 0.29,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s764490-claude-pro-account-G90999437",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G90999437",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 1.87,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.92,
+      "usdtPrice": 0.29,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-claude-pro-account-G76967823",
       "skuId": "claude-pro-account",
       "merchantId": "16688-aizuidijia",
@@ -1798,6 +3014,53 @@
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s211613-claude-pro-account-G78140603",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s211613",
+      "merchantName": "小克王国",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G78140603",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.05,
+      "usdtPrice": 0.31,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         },
         {
           "code": "reg_us",
@@ -2008,6 +3271,105 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s915775-claude-pro-account-G69854920",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G69854920",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 2.04,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.09,
+      "usdtPrice": 0.31,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s692880-claude-pro-account-G97654491",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G97654491",
+      "title": "Claude 纯净成品号｜美国家庭宽带高纯度IP注册·已删辅助邮箱登录直绑【质保首登·不质保封号】",
+      "rawPriceCny": 2.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.15,
+      "usdtPrice": 0.32,
+      "stock": 1007,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-bgj-peipeiai-cc-claude-pro-account-s16-G85525644",
       "skuId": "claude-pro-account",
       "merchantId": "peipeiai-cc",
@@ -2149,6 +3511,53 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s667305-claude-pro-account-G93440362",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G93440362",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 2.12,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.17,
+      "usdtPrice": 0.32,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-freelife-claude-pro-account-G63341398",
       "skuId": "claude-pro-account",
       "merchantId": "16688-freelife",
@@ -2196,6 +3605,241 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s496823-claude-pro-account-G31241861",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G31241861",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 2.13,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.18,
+      "usdtPrice": 0.33,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-claude-pro-account-G70689339",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G70689339",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 2.13,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.18,
+      "usdtPrice": 0.33,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s440585-claude-pro-account-G59040745",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G59040745",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "rawPriceCny": 2.13,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.18,
+      "usdtPrice": 0.33,
+      "stock": 675,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s915775-claude-pro-account-G90809473",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G90809473",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 2.13,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.18,
+      "usdtPrice": 0.33,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s379487-claude-pro-account-G97426651",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G97426651",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 2.13,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.18,
+      "usdtPrice": 0.33,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-claude-pro-account-147",
       "skuId": "claude-pro-account",
       "merchantId": "mengzeshop-16688",
@@ -2208,7 +3852,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 2.19,
       "usdtPrice": 0.33,
-      "stock": 676,
+      "stock": 675,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保24小时",
@@ -2290,6 +3934,58 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s186302-claude-pro-account-G27115289",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G27115289",
+      "title": "Claude 纯净成品号｜美国家庭宽带高纯度IP注册·已删辅助邮箱登录直绑【质保首登·不质保封号】",
+      "rawPriceCny": 2.16,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.21,
+      "usdtPrice": 0.33,
+      "stock": 1007,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-lccd-claude-pro-account-G15260593",
       "skuId": "claude-pro-account",
       "merchantId": "16688-lccd",
@@ -2349,6 +4045,110 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 22000,
       "merchantUrl": "https://www.16688.com.cn/goods/G55911929",
+      "title": "Claude 纯净成品号｜美国家庭宽带高纯度IP注册·已删辅助邮箱登录直绑【质保首登·不质保封号】",
+      "rawPriceCny": 2.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.26,
+      "usdtPrice": 0.34,
+      "stock": 1007,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s396388-claude-pro-account-G61541930",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G61541930",
+      "title": "Claude 纯净成品号｜美国家庭宽带高纯度IP注册·已删辅助邮箱登录直绑【质保首登·不质保封号】",
+      "rawPriceCny": 2.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.26,
+      "usdtPrice": 0.34,
+      "stock": 1007,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s393579-claude-pro-account-G16508006",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G16508006",
       "title": "Claude 纯净成品号｜美国家庭宽带高纯度IP注册·已删辅助邮箱登录直绑【质保首登·不质保封号】",
       "rawPriceCny": 2.2,
       "paymentFeeRate": 0.025,
@@ -2550,6 +4350,110 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s915775-claude-pro-account-G49588406",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G49588406",
+      "title": "Claude 纯净成品号｜美国家庭宽带高纯度IP注册·已删辅助邮箱登录直绑【质保首登·不质保封号】",
+      "rawPriceCny": 2.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.46,
+      "usdtPrice": 0.37,
+      "stock": 1007,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-claude-pro-account-G97609515",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G97609515",
+      "title": "Claude 纯净成品号｜美国家庭宽带高纯度IP注册·已删辅助邮箱登录直绑【质保首登·不质保封号】",
+      "rawPriceCny": 2.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.56,
+      "usdtPrice": 0.38,
+      "stock": 1007,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-claude-pro-account-127",
       "skuId": "claude-pro-account",
       "merchantId": "mengzeshop-16688",
@@ -2562,7 +4466,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 2.57,
       "usdtPrice": 0.38,
-      "stock": 1008,
+      "stock": 1007,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "仅保首登",
@@ -2602,6 +4506,43 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s186302-claude-pro-account-G66337676",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G66337676",
+      "title": "Claude free版-微软成品-邮箱带sk-美区家宽ip注册🔥",
+      "rawPriceCny": 3.65,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.74,
+      "usdtPrice": 0.56,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-maidangxie-claude-pro-account-G23368197",
       "skuId": "claude-pro-account",
       "merchantId": "16688-maidangxie",
@@ -2626,11 +4567,6 @@
         {
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
           "tone": "risk"
         },
         {
@@ -2669,11 +4605,43 @@
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
           "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s915775-claude-pro-account-G76114700",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G76114700",
+      "title": "Claude free版-微软成品-邮箱带sk-美区家宽ip注册🔥",
+      "rawPriceCny": 3.78,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.87,
+      "usdtPrice": 0.58,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
         }
       ],
       "isBait": true,
@@ -2705,11 +4673,6 @@
         {
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
           "tone": "risk"
         },
         {
@@ -2750,8 +4713,40 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s396388-claude-pro-account-G20951726",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G20951726",
+      "title": "Claude free版-微软成品-邮箱带sk-美区家宽ip注册🔥",
+      "rawPriceCny": 3.85,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.95,
+      "usdtPrice": 0.59,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
           "tone": "risk"
         },
         {
@@ -2762,7 +4757,44 @@
       ],
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s545395-claude-pro-account-G89861552",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G89861552",
+      "title": "Claude free版-微软成品-邮箱带sk-美区家宽ip注册🔥",
+      "rawPriceCny": 3.85,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.95,
+      "usdtPrice": 0.59,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-liandong-claude-pro-account-128",
@@ -2789,11 +4821,6 @@
         {
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
           "tone": "risk"
         }
       ],
@@ -2829,11 +4856,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -2842,6 +4864,43 @@
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s401613-claude-pro-account-G66465882",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G66465882",
+      "title": "Claude free版-微软成品-邮箱带sk-美区家宽ip注册🔥",
+      "rawPriceCny": 4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.1,
+      "usdtPrice": 0.61,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-chuangxing-claude-pro-account-G16566329",
@@ -2871,8 +4930,40 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s379487-claude-pro-account-G23710436",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G23710436",
+      "title": "Claude free版-微软成品-邮箱带sk-美区家宽ip注册🔥",
+      "rawPriceCny": 4.38,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.49,
+      "usdtPrice": 0.67,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
           "tone": "risk"
         },
         {
@@ -2883,6 +4974,112 @@
       ],
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s667305-claude-pro-account-G15780501",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G15780501",
+      "title": "Claude 成品账号 Free版【微软邮箱】",
+      "rawPriceCny": 7.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 7.99,
+      "usdtPrice": 1.2,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s379487-claude-pro-account-G43689792",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G43689792",
+      "title": "Claude 成品账号 Free版【微软邮箱】",
+      "rawPriceCny": 8.13,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 8.33,
+      "usdtPrice": 1.25,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s401613-claude-pro-account-G33166690",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G33166690",
+      "title": "Claude Pro 成品号｜订阅与咨询",
+      "rawPriceCny": 0.02,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.02,
+      "usdtPrice": 0,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
       "merchantGrade": "B"
     },
     {
@@ -2960,6 +5157,43 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s393579-claude-pro-account-G21823375",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G21823375",
+      "title": "Claude 成品账号 free版【微软|邮箱登录|带sk】",
+      "rawPriceCny": 1.98,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.03,
+      "usdtPrice": 0.3,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-maichanren-claude-pro-account-G15522240",
       "skuId": "claude-pro-account",
       "merchantId": "16688-maichanren",
@@ -2997,6 +5231,90 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s496823-claude-pro-account-G98340249",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G98340249",
+      "title": "Claude 成品账号 free版【微软|邮箱登录|带sk】",
+      "rawPriceCny": 2.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.31,
+      "usdtPrice": 0.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-faith6-online-claude-pro-account-38-52",
+      "skuId": "claude-pro-account",
+      "merchantId": "faith6-online",
+      "merchantName": "Faith6 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://faith6.online/products/claude-free-us-outlook",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册 24小时质保 [Claude Free Account (Outlook · 24H Warranty) / Claude Free成品号（微软邮箱 · 24小时质保） / Claude Free成品號（微軟郵箱 · 24小時質保）]",
+      "rawPriceCny": 3,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.06,
+      "usdtPrice": 0.46,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-claude-pro-account-G81082460",
       "skuId": "claude-pro-account",
       "merchantId": "16688-aizuidijia",
@@ -3024,8 +5342,50 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s379487-claude-pro-account-G82497857",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G82497857",
+      "title": "Claude 纯净成品号｜美国家宽原生 IP 注册·已删旧辅邮可直绑【质保首登·不包封号】",
+      "rawPriceCny": 4.38,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.49,
+      "usdtPrice": 0.67,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
           "tone": "risk"
         },
         {
@@ -3076,8 +5436,45 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s667305-claude-pro-account-G16358310",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G16358310",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 10.08,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 10.33,
+      "usdtPrice": 1.55,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
           "tone": "risk"
         },
         {
@@ -3109,7 +5506,7 @@
       "landedPriceCny": 287,
       "usdtPrice": 42.96,
       "stock": 0,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3134,14 +5531,14 @@
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 78,
-  "inStockCount": 27,
-  "outOfStockCount": 17,
-  "filteredBaitCount": 40,
+  "quotesCount": 137,
+  "inStockCount": 39,
+  "outOfStockCount": 32,
+  "filteredBaitCount": 78,
   "minLandedCny": 164,
   "minRawLandedCny": 1.53,
-  "medianLandedCny": 307.5,
-  "maxLandedCny": 426,
+  "medianLandedCny": 293.15,
+  "maxLandedCny": 2346,
   "minSafeLandedCny": 164,
   "lowestMerchantId": "catfk-ggbondai",
   "lowestMerchantName": "肖恩 AI",
@@ -3326,7 +5723,7 @@
       "date": "2026-12-30",
       "minCny": 164,
       "safeMinCny": 164,
-      "medianCny": 307.5
+      "medianCny": 293.15
     }
   ]
 }

@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 315.12,
       "usdtPrice": 47.17,
-      "stock": 101,
+      "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -36,6 +36,37 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s211613-perplexity-pro-G49836429",
+      "skuId": "perplexity-pro",
+      "merchantId": "16688-s211613",
+      "merchantName": "小克王国",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G49836429",
+      "title": "Perplexity Max 成品号 有效期10天以上 可用最新 Claude Opus 5.6 模型 全程质保",
+      "rawPriceCny": 499,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 511.48,
+      "usdtPrice": 76.57,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s989312-perplexity-pro-G57594964",
@@ -458,6 +489,11 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -466,9 +502,9 @@
     }
   ],
   "officialCny": 1336,
-  "quotesCount": 13,
+  "quotesCount": 14,
   "inStockCount": 1,
-  "outOfStockCount": 3,
+  "outOfStockCount": 4,
   "filteredBaitCount": 10,
   "minLandedCny": 315.12,
   "minRawLandedCny": 7.93,

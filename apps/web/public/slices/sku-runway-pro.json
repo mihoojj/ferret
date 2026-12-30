@@ -13,7 +13,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-cat-mengzeshop-liandong-runway-pro-331",
+      "id": "live-cat-mengzeshop-liandong-runway-pro-330",
       "skuId": "runway-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -93,9 +93,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -116,7 +121,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-runway-pro-355",
+      "id": "live-cat-mengzeshop-liandong-runway-pro-354",
       "skuId": "runway-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -147,7 +152,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-runway-pro-333",
+      "id": "live-cat-mengzeshop-liandong-runway-pro-332",
       "skuId": "runway-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -250,7 +255,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-runway-pro-325",
+      "id": "live-cat-mengzeshop-liandong-runway-pro-324",
       "skuId": "runway-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -271,6 +276,68 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s211613-runway-pro-G37713513",
+      "skuId": "runway-pro",
+      "merchantId": "16688-s211613",
+      "merchantName": "小克王国",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G37713513",
+      "title": "Runway Pro 12个月（质保30天）｜人工发货",
+      "rawPriceCny": 437,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 447.92,
+      "usdtPrice": 67.05,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s440585-runway-pro-G43613430",
+      "skuId": "runway-pro",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G43613430",
+      "title": "Runway Pro 12个月（质保30天）｜人工发货",
+      "rawPriceCny": 458.7,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 470.17,
+      "usdtPrice": 70.38,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -304,18 +371,80 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-runway-pro-G69811694",
+      "skuId": "runway-pro",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G69811694",
+      "title": "Runway Pro 12个月（质保30天）｜人工发货",
+      "rawPriceCny": 521.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 534.28,
+      "usdtPrice": 79.98,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s379487-runway-pro-G17523356",
+      "skuId": "runway-pro",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G17523356",
+      "title": "Runway Pro 12个月（质保30天）｜人工发货",
+      "rawPriceCny": 521.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 534.28,
+      "usdtPrice": 79.98,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 233.8,
-  "quotesCount": 9,
+  "quotesCount": 13,
   "inStockCount": 8,
-  "outOfStockCount": 1,
+  "outOfStockCount": 5,
   "filteredBaitCount": 0,
   "minLandedCny": 226.6,
   "minRawLandedCny": 226.6,
-  "medianLandedCny": 438.37,
+  "medianLandedCny": 452.63,
   "maxLandedCny": 657.14,
-  "minSafeLandedCny": 293.76,
+  "minSafeLandedCny": 406.07,
   "lowestMerchantId": "mengzeshop-liandong",
   "lowestMerchantName": "梦泽AI",
   "lowestMerchantGrade": "A",
@@ -498,8 +627,8 @@
     {
       "date": "2026-12-30",
       "minCny": 226.6,
-      "safeMinCny": 293.76,
-      "medianCny": 438.37
+      "safeMinCny": 406.07,
+      "medianCny": 452.63
     }
   ]
 }

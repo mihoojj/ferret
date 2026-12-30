@@ -82,7 +82,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 56.65,
       "usdtPrice": 8.48,
-      "stock": 76,
+      "stock": 75,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -91,6 +91,47 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s764490-chatgpt-plus-account-G57550400",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G57550400",
+      "title": "【源头G!P!T-Plus独享成品号codex直接用】｜自动发货｜15天双质保，源头厂家担保，售后无忧！支付不了关闭魔法！",
+      "rawPriceCny": 59.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 60.88,
+      "usdtPrice": 9.11,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -107,7 +148,43 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 63.55,
       "usdtPrice": 9.51,
-      "stock": 38,
+      "stock": 37,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s751933-chatgpt-plus-account-G47541700",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G47541700",
+      "title": "（直登codex）双保30天plus 独享稳定成品号",
+      "rawPriceCny": 62.48,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 64.04,
+      "usdtPrice": 9.59,
+      "stock": 37,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -180,7 +257,7 @@
       "landedPriceCny": 65.4,
       "usdtPrice": 9.79,
       "stock": 995,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -188,6 +265,78 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s545395-chatgpt-plus-account-G28748486",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G28748486",
+      "title": "（直登codex）双保30天plus 独享稳定成品号",
+      "rawPriceCny": 64.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 65.8,
+      "usdtPrice": 9.85,
+      "stock": 37,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s186302-chatgpt-plus-account-G67205318",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G67205318",
+      "title": "（直登codex）双保30天plus 独享稳定成品号",
+      "rawPriceCny": 64.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 66.42,
+      "usdtPrice": 9.94,
+      "stock": 37,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -210,7 +359,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 66.63,
       "usdtPrice": 9.97,
-      "stock": 49,
+      "stock": 47,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -239,6 +388,222 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s429120-chatgpt-plus-account-G82369242",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s429120",
+      "merchantName": "AI 成品号越南源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G82369242",
+      "title": "直codex最稳渠道质保30天Plus越南实卡｜gmail邮箱独享成品号",
+      "rawPriceCny": 65,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 66.63,
+      "usdtPrice": 9.97,
+      "stock": 14,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s235860-chatgpt-plus-account-G96925043",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s235860",
+      "merchantName": "AI 浩宇源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G96925043",
+      "title": "直登codex（双质保）Plus质保30天越南实卡新渠道gmail邮箱个人独享成品号",
+      "rawPriceCny": 65,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 66.63,
+      "usdtPrice": 9.97,
+      "stock": 28,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s692880-chatgpt-plus-account-G57174813",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G57174813",
+      "title": "直登codex质保30天Plus越南实卡｜个人独享成品号",
+      "rawPriceCny": 65.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 66.73,
+      "usdtPrice": 9.99,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s186302-chatgpt-plus-account-G66197865",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G66197865",
+      "title": "自营 Plus  独享越南成品号 Codex 全程质保30天订阅和封号",
+      "rawPriceCny": 65.94,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 67.59,
+      "usdtPrice": 10.12,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s764490-chatgpt-plus-account-G77726198",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G77726198",
+      "title": "（直登codex）双保30天plus 独享稳定成品号",
+      "rawPriceCny": 66,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 67.65,
+      "usdtPrice": 10.13,
+      "stock": 37,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s751933-chatgpt-plus-account-G62110884",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G62110884",
+      "title": "自营 Plus  独享越南成品号 Codex 全程质保30天订阅和封号",
+      "rawPriceCny": 66.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 68.16,
+      "usdtPrice": 10.2,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-freelife-chatgpt-plus-account-G25945714",
       "skuId": "chatgpt-plus-account",
       "merchantId": "16688-freelife",
@@ -251,7 +616,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 68.68,
       "usdtPrice": 10.28,
-      "stock": 15,
+      "stock": 14,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -341,6 +706,47 @@
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s186302-chatgpt-plus-account-G32837889",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G32837889",
+      "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
+      "rawPriceCny": 68,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 69.7,
+      "usdtPrice": 10.43,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
@@ -460,6 +866,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s570726-chatgpt-plus-account-G80087798",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s570726",
+      "merchantName": "SG AI 自动发卡",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G80087798",
+      "title": "自营 Plus  独享越南成品号 Codex 全程质保30天订阅和封号",
+      "rawPriceCny": 68.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 69.91,
+      "usdtPrice": 10.47,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-s959881-chatgpt-plus-account-G90028721",
       "skuId": "chatgpt-plus-account",
       "merchantId": "16688-s959881",
@@ -467,6 +909,42 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 4100,
       "merchantUrl": "https://www.16688.com.cn/goods/G90028721",
+      "title": "直登codex（双质保）Plus质保30天越南实卡新渠道gmail邮箱个人独享成品号",
+      "rawPriceCny": 68.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 69.96,
+      "usdtPrice": 10.47,
+      "stock": 28,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s692880-chatgpt-plus-account-G19710845",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G19710845",
       "title": "直登codex（双质保）Plus质保30天越南实卡新渠道gmail邮箱个人独享成品号",
       "rawPriceCny": 68.25,
       "paymentFeeRate": 0.025,
@@ -549,7 +1027,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 71.75,
       "usdtPrice": 10.74,
-      "stock": 15,
+      "stock": 14,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -609,40 +1087,71 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-76",
+      "id": "live-16688-16688-s667305-chatgpt-plus-account-G53930489",
       "skuId": "chatgpt-plus-account",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G83142805",
-      "title": "【美区卡充】实卡Plus成品，未接嘛【新号】质保28天",
-      "rawPriceCny": 70.76,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 72.74,
-      "usdtPrice": 10.89,
-      "stock": 11,
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G53930489",
+      "title": "自营 Plus  独享越南成品号 Codex 全程质保30天订阅和封号",
+      "rawPriceCny": 71.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.08,
+      "usdtPrice": 10.94,
+      "stock": 19,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
-      "warrantyLabel": "质保28天",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_25d",
-          "label": "质保25天",
+          "code": "warranty_30d",
+          "label": "质保30天",
           "tone": "safe"
         },
         {
-          "code": "reg_us",
-          "label": "美区",
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s454502-chatgpt-plus-account-G93849154",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s454502",
+      "merchantName": "嘟嘟 AI 很给力",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G93849154",
+      "title": "自营 Plus  独享越南成品号 Codex 全程质保30天订阅和封号",
+      "rawPriceCny": 71.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.08,
+      "usdtPrice": 10.94,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
         },
         {
-          "code": "bank_card",
-          "label": "银行卡充",
+          "code": "exclusive",
+          "label": "独享",
           "tone": "neutral"
         }
       ],
@@ -663,7 +1172,7 @@
       "landedPriceCny": 73.29,
       "usdtPrice": 10.97,
       "stock": 428,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -693,7 +1202,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 73.29,
       "usdtPrice": 10.97,
-      "stock": 15,
+      "stock": 14,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -835,6 +1344,88 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s454502-chatgpt-plus-account-G33734191",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s454502",
+      "merchantName": "嘟嘟 AI 很给力",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G33734191",
+      "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
+      "rawPriceCny": 71.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.29,
+      "usdtPrice": 10.97,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s570726-chatgpt-plus-account-G74380394",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s570726",
+      "merchantName": "SG AI 自动发卡",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G74380394",
+      "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
+      "rawPriceCny": 71.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 73.29,
+      "usdtPrice": 10.97,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-10",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-liandong",
@@ -847,7 +1438,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 74.36,
       "usdtPrice": 11.13,
-      "stock": 10,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保30天",
@@ -878,7 +1469,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 75.29,
       "usdtPrice": 11.27,
-      "stock": 15,
+      "stock": 14,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -915,7 +1506,7 @@
       "landedPriceCny": 75.85,
       "usdtPrice": 11.35,
       "stock": 20,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -938,7 +1529,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-40",
+      "id": "live-cat-mengzeshop-16688-chatgpt-plus-account-41",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -950,7 +1541,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 76.36,
       "usdtPrice": 11.43,
-      "stock": 49,
+      "stock": 48,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保30天",
@@ -979,6 +1570,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-luxifa-cc-chatgpt-plus-account-131",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/131",
+      "title": "1个月 Chatgpt Plus成品号（双质保）不要进行升级，如要升级不质保",
+      "rawPriceCny": 75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 76.5,
+      "usdtPrice": 11.45,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-catfk-catfk-2l361b33-chatgpt-plus-account-v3nofc",
       "skuId": "chatgpt-plus-account",
       "merchantId": "catfk-2l361b33",
@@ -992,7 +1619,7 @@
       "landedPriceCny": 76.88,
       "usdtPrice": 11.51,
       "stock": 428,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1027,7 +1654,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 76.88,
       "usdtPrice": 11.51,
-      "stock": 38,
+      "stock": 37,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1136,7 +1763,7 @@
       "landedPriceCny": 77.9,
       "usdtPrice": 11.66,
       "stock": 995,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1190,6 +1817,42 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s379487-chatgpt-plus-account-G43116129",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G43116129",
+      "title": "自营 Plus  独享越南成品号 Codex 全程质保30天订阅和封号",
+      "rawPriceCny": 77.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 79.44,
+      "usdtPrice": 11.89,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-catfk-catfk-2l361b33-chatgpt-plus-account-jv4gw5",
       "skuId": "chatgpt-plus-account",
       "merchantId": "catfk-2l361b33",
@@ -1203,7 +1866,7 @@
       "landedPriceCny": 79.95,
       "usdtPrice": 11.97,
       "stock": 6,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1239,7 +1902,7 @@
       "landedPriceCny": 82,
       "usdtPrice": 12.28,
       "stock": 24,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1251,6 +1914,47 @@
           "code": "dual_warranty",
           "label": "满月全保",
           "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s379487-chatgpt-plus-account-G90681447",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G90681447",
+      "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
+      "rawPriceCny": 81.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 83.28,
+      "usdtPrice": 12.47,
+      "stock": 18,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
         },
         {
           "code": "exclusive",
@@ -1303,6 +2007,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s186302-chatgpt-plus-account-G42272655",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G42272655",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22-23号新开通 |稳定耐活双质保25天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "rawPriceCny": 84.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 86.51,
+      "usdtPrice": 12.95,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-catfk-catfk-yujia-chatgpt-plus-account-90obzn",
       "skuId": "chatgpt-plus-account",
       "merchantId": "catfk-yujia",
@@ -1316,7 +2061,7 @@
       "landedPriceCny": 86.82,
       "usdtPrice": 13,
       "stock": 24,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1352,7 +2097,7 @@
       "landedPriceCny": 87.95,
       "usdtPrice": 13.17,
       "stock": 1171,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1370,6 +2115,83 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-dj-faith6-online-chatgpt-plus-account-10-11",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "faith6-online",
+      "merchantName": "Faith6 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://faith6.online/products/GPT",
+      "title": "gpt plus一个月成品号 质保30天",
+      "rawPriceCny": 90,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 91.8,
+      "usdtPrice": 13.74,
+      "stock": 30,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s544283-chatgpt-plus-account-G57502442",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s544283",
+      "merchantName": "Tibo 小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G57502442",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22-23号新开通 |稳定耐活双质保25天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "rawPriceCny": 91.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 94.04,
+      "usdtPrice": 14.08,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-catfk-catfk-wuapi-chatgpt-plus-account-nwqjb2",
       "skuId": "chatgpt-plus-account",
       "merchantId": "catfk-wuapi",
@@ -1383,7 +2205,7 @@
       "landedPriceCny": 99.43,
       "usdtPrice": 14.88,
       "stock": 1171,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1432,7 +2254,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-44",
+      "id": "live-cat-mengzeshop-liandong-chatgpt-plus-account-45",
       "skuId": "chatgpt-plus-account",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -1511,7 +2333,7 @@
       "landedPriceCny": 120.95,
       "usdtPrice": 18.11,
       "stock": 1188,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1655,7 +2477,7 @@
       "landedPriceCny": 153.75,
       "usdtPrice": 23.02,
       "stock": 17,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1837,6 +2659,124 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s496823-chatgpt-plus-account-G53742735",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G53742735",
+      "title": "老牌plus 质保1天已稳9天 越南plus 1个月套餐 gmail邮箱codex plus成品号",
+      "rawPriceCny": 35,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 35.88,
+      "usdtPrice": 5.37,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s915775-chatgpt-plus-account-G47948252",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G47948252",
+      "title": "老牌plus 质保1天已稳9天 越南plus 1个月套餐 gmail邮箱codex plus成品号",
+      "rawPriceCny": 35,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 35.88,
+      "usdtPrice": 5.37,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s751933-chatgpt-plus-account-G23917136",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G23917136",
+      "title": "（源头）独享plus成品--codex免验证-带长效邮箱链接|一卡一绑|28号开通 | 双质保2天 | 可用账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "rawPriceCny": 37.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 38.33,
+      "usdtPrice": 5.74,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-aizuidijia-chatgpt-plus-account-G57720745",
       "skuId": "chatgpt-plus-account",
       "merchantId": "16688-aizuidijia",
@@ -1849,6 +2789,52 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 38.44,
       "usdtPrice": 5.75,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s545395-chatgpt-plus-account-G96961882",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G96961882",
+      "title": "（源头）独享plus成品--codex免验证-带长效邮箱链接|一卡一绑|28号开通 | 双质保2天 | 可用账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "rawPriceCny": 38.15,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.1,
+      "usdtPrice": 5.85,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -2220,6 +3206,185 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s393579-chatgpt-plus-account-G29265008",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G29265008",
+      "title": "（源头）独享plus成品--codex免验证-带长效邮箱链接|一卡一绑|28号开通 | 双质保2天 | 可用账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "rawPriceCny": 38.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.46,
+      "usdtPrice": 5.91,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s393579-chatgpt-plus-account-G80724443",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G80724443",
+      "title": "【自营+登录codex免验证】Plus个人独享成品号｜自动发货｜15天质保掉订阅和封号双质保  可开发票  强推 不烧心！",
+      "rawPriceCny": 38.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.46,
+      "usdtPrice": 5.91,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s764490-chatgpt-plus-account-G90057102",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G90057102",
+      "title": "（源头）独享plus成品--codex免验证-带长效邮箱链接|一卡一绑|28号开通 | 双质保2天 | 可用账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "rawPriceCny": 38.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.46,
+      "usdtPrice": 5.91,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-faith6-online-chatgpt-plus-account-16-18",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "faith6-online",
+      "merchantName": "Faith6 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://faith6.online/products/plusc",
+      "title": "Plus独享成品账号  没有五小时限制 家宽纯手法搓",
+      "rawPriceCny": 40,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 40.8,
+      "usdtPrice": 6.11,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-xai-chatgpt-plus-account-G70462913",
       "skuId": "chatgpt-plus-account",
       "merchantId": "16688-xai",
@@ -2269,6 +3434,52 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s915775-chatgpt-plus-account-G80084638",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G80084638",
+      "title": "（源头）独享plus成品--codex免验证-带长效邮箱链接|一卡一绑|28号开通 | 双质保2天 | 可用账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "rawPriceCny": 40.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 41.26,
+      "usdtPrice": 6.18,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-pifa-chatgpt-plus-account-G94871794",
@@ -2348,6 +3559,124 @@
           "label": "含2FA",
           "tone": "neutral"
         },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s496823-chatgpt-plus-account-G32350085",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G32350085",
+      "title": "（源头）独享plus成品--codex免验证-带长效邮箱链接|一卡一绑|28号开通 | 双质保2天 | 可用账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "rawPriceCny": 43.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 44.84,
+      "usdtPrice": 6.71,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-chatgpt-plus-account-G36091056",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G36091056",
+      "title": "【自营+登录codex免验证】Plus个人独享成品号｜自动发货｜15天质保掉订阅和封号双质保  可开发票  强推 不烧心！",
+      "rawPriceCny": 43.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 44.84,
+      "usdtPrice": 6.71,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s545395-chatgpt-plus-account-G10133721",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G10133721",
+      "title": "【自营已售5000+】独享稳定plus 月抛成品号已手codex  带二验链接买之前看一下说明 谢谢了",
+      "rawPriceCny": 48.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 49.82,
+      "usdtPrice": 7.46,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
           "code": "exclusive",
           "label": "独享",
@@ -2605,6 +3934,109 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s393579-chatgpt-plus-account-G16402182",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G16402182",
+      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮件URL (精品upi渠道 实际可用大于15天)",
+      "rawPriceCny": 54.44,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 55.8,
+      "usdtPrice": 8.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s570726-chatgpt-plus-account-G44617645",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s570726",
+      "merchantName": "SG AI 自动发卡",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G44617645",
+      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮件URL (精品upi渠道 实际可用大于15天)",
+      "rawPriceCny": 54.44,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 55.8,
+      "usdtPrice": 8.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s401613-chatgpt-plus-account-G89967369",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G89967369",
+      "title": "【源头・自营质保3天】Codex plus成品号 独享成品号iCloud/gmail邮箱 非日抛/邮箱,稳定渠道|未接*码",
+      "rawPriceCny": 55,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 56.37,
+      "usdtPrice": 8.44,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pifa-chatgpt-plus-account-G65608396",
       "skuId": "chatgpt-plus-account",
       "merchantId": "16688-pifa",
@@ -2634,6 +4066,73 @@
         {
           "code": "exclusive",
           "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s393579-chatgpt-plus-account-G54274875",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G54274875",
+      "title": "【自营已售5000+】独享稳定plus 月抛成品号已手codex  带二验链接买之前看一下说明 谢谢了",
+      "rawPriceCny": 56.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 57.66,
+      "usdtPrice": 8.63,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s751933-chatgpt-plus-account-G59938516",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s751933",
+      "merchantName": "云边 AI 小卖部",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G59938516",
+      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮件URL (精品upi渠道 实际可用大于15天)",
+      "rawPriceCny": 56.49,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 57.9,
+      "usdtPrice": 8.67,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "dual_warranty",
+          "label": "满月全保",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
           "tone": "neutral"
         }
       ],
@@ -2749,6 +4248,181 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s440585-chatgpt-plus-account-G35774854",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G35774854",
+      "title": "【源头・自营质保3天】Codex plus成品号 独享成品号iCloud/gmail邮箱 非日抛/邮箱,稳定渠道|未接*码",
+      "rawPriceCny": 60,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 61.5,
+      "usdtPrice": 9.21,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s545395-chatgpt-plus-account-G29524524",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s545395",
+      "merchantName": "土豆 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2976,
+      "merchantUrl": "https://www.16688.com.cn/goods/G29524524",
+      "title": "质保20天 独享 Codex- 已绑定codex Plus稳定成品号 质保20天订阅-直卡-质保订阅20天",
+      "rawPriceCny": 61.49,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 63.03,
+      "usdtPrice": 9.44,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s764490-chatgpt-plus-account-G29136801",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s764490",
+      "merchantName": "小北 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 3360,
+      "merchantUrl": "https://www.16688.com.cn/goods/G29136801",
+      "title": "质保20天 独享 Codex- 已绑定codex Plus稳定成品号 质保20天订阅-直卡-质保订阅20天",
+      "rawPriceCny": 61.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 63.14,
+      "usdtPrice": 9.45,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s401613-chatgpt-plus-account-G58646238",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G58646238",
+      "title": "【源头自营】质保3天G plus成品号 Codex 独家渠道 成品号gmail手搓iphone丨iCloud/gmail邮箱|稳定渠道|未接吗",
+      "rawPriceCny": 62,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 63.55,
+      "usdtPrice": 9.51,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s440585-chatgpt-plus-account-G54570133",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G54570133",
+      "title": "【自营+登录codex免验证】Plus个人独享成品号｜自动发货｜30天质保掉订阅和封号 可开发票 千人售后群",
+      "rawPriceCny": 62.7,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 64.27,
+      "usdtPrice": 9.62,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-changhong-chatgpt-plus-account-G15190937",
       "skuId": "chatgpt-plus-account",
       "merchantId": "16688-changhong",
@@ -2795,6 +4469,114 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s440585-chatgpt-plus-account-G14507347",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G14507347",
+      "title": "【封号/掉订包赔！】保不降智 Codex Plus官方菲区 成品号 带账单 主打稳定质保30天",
+      "rawPriceCny": 63.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 65.4,
+      "usdtPrice": 9.79,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s401613-chatgpt-plus-account-G70094151",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G70094151",
+      "title": "【保3天】GP丅 Plus codex一个月独享成品plus - gamil邮箱邮箱（独家渠道 新日期）OpenAI",
+      "rawPriceCny": 64,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 65.6,
+      "usdtPrice": 9.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s401613-chatgpt-plus-account-G16734067",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s401613",
+      "merchantName": "LLCUIO AI 大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 10488,
+      "merchantUrl": "https://www.16688.com.cn/goods/G16734067",
+      "title": "【源头自营】质保3天G plus成品号 Codex 独享成品号iCloud/gmail邮箱 非日抛/邮箱稳定渠道|未接吗",
+      "rawPriceCny": 64,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 65.6,
+      "usdtPrice": 9.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-catfk-catfk-plus-chatgpt-plus-account-6ymak1",
       "skuId": "chatgpt-plus-account",
       "merchantId": "catfk-plus",
@@ -2808,7 +4590,7 @@
       "landedPriceCny": 67.64,
       "usdtPrice": 10.13,
       "stock": 0,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2824,6 +4606,42 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s544283-chatgpt-plus-account-G99373116",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s544283",
+      "merchantName": "Tibo 小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G99373116",
+      "title": "质保20天 独享 Codex- 已绑定codex Plus稳定成品号 质保20天订阅-直卡-质保订阅20天",
+      "rawPriceCny": 66.37,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 68.03,
+      "usdtPrice": 10.18,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s959881-chatgpt-plus-account-G27039556",
@@ -2927,6 +4745,47 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s544283-chatgpt-plus-account-G13186735",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s544283",
+      "merchantName": "Tibo 小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G13186735",
+      "title": "质保30天Plus 成品 精品  稳定 独享 直卡 codex已绑 张密2FA",
+      "rawPriceCny": 77,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 78.93,
+      "usdtPrice": 11.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-youye-chatgpt-plus-account-G13025497",
@@ -3087,6 +4946,58 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s692880-chatgpt-plus-account-G18269298",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G18269298",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-带邮箱取件链接",
+      "rawPriceCny": 0.24,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.25,
+      "usdtPrice": 0.04,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lccd-chatgpt-plus-account-G43111139",
@@ -3297,6 +5208,162 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s396388-chatgpt-plus-account-G31447220",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G31447220",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-带邮箱取件链接",
+      "rawPriceCny": 0.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.26,
+      "usdtPrice": 0.04,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s570726-chatgpt-plus-account-G20478517",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s570726",
+      "merchantName": "SG AI 自动发卡",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G20478517",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-带邮箱取件链接",
+      "rawPriceCny": 0.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.26,
+      "usdtPrice": 0.04,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s915775-chatgpt-plus-account-G53174627",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G53174627",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-带邮箱取件链接",
+      "rawPriceCny": 0.26,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.27,
+      "usdtPrice": 0.04,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pifa-chatgpt-plus-account-G18986492",
       "skuId": "chatgpt-plus-account",
       "merchantId": "16688-pifa",
@@ -3399,6 +5466,58 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s667305-chatgpt-plus-account-G77203005",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G77203005",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-带邮箱取件链接",
+      "rawPriceCny": 0.28,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.29,
+      "usdtPrice": 0.04,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-aizuidijia-chatgpt-plus-account-G40495465",
@@ -3505,6 +5624,261 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s496823-chatgpt-plus-account-G10049025",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G10049025",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-带邮箱取件链接",
+      "rawPriceCny": 0.29,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.3,
+      "usdtPrice": 0.04,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s440585-chatgpt-plus-account-G74764520",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G74764520",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-带邮箱取件链接",
+      "rawPriceCny": 0.29,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.3,
+      "usdtPrice": 0.04,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s199969-chatgpt-plus-account-G82146504",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s199969",
+      "merchantName": "熊猫头 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G82146504",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图-带邮箱取件链接",
+      "rawPriceCny": 0.29,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.3,
+      "usdtPrice": 0.04,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-faith6-online-chatgpt-plus-account-15-17",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "faith6-online",
+      "merchantName": "Faith6 AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://faith6.online/products/codex",
+      "title": "codex free成品号-iCloud注册-1号1ip高权重美国家宽-账密2fa-可生图",
+      "rawPriceCny": 0.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.51,
+      "usdtPrice": 0.08,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s396388-chatgpt-plus-account-G87753770",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G87753770",
+      "title": "OpenAI Free 独享成品号（iCloud已过手机验证｜账密+2FA+自带邮箱查信链接｜全格式导出）",
+      "rawPriceCny": 0.84,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.86,
+      "usdtPrice": 0.13,
+      "stock": 494,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-bgj-peipeiai-cc-chatgpt-plus-account-s16-G36921166",
       "skuId": "chatgpt-plus-account",
       "merchantId": "peipeiai-cc",
@@ -3518,6 +5892,53 @@
       "landedPriceCny": 0.97,
       "usdtPrice": 0.15,
       "stock": 494,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s692880-chatgpt-plus-account-G41389845",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G41389845",
+      "title": "【过phone】codex free成品号-家宽iCloud邮箱注册-账密2fa带邮箱链接url",
+      "rawPriceCny": 0.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.01,
+      "usdtPrice": 0.15,
+      "stock": 169,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3597,6 +6018,100 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s396388-chatgpt-plus-account-G48818239",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G48818239",
+      "title": "【过phone】codex free成品号-家宽iCloud邮箱注册-账密2fa带邮箱链接url",
+      "rawPriceCny": 1.03,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.06,
+      "usdtPrice": 0.16,
+      "stock": 169,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s915775-chatgpt-plus-account-G25413198",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G25413198",
+      "title": "【过phone】codex free成品号-家宽iCloud邮箱注册-账密2fa带邮箱链接url",
+      "rawPriceCny": 1.08,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.11,
+      "usdtPrice": 0.17,
+      "stock": 169,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-chuangxing-chatgpt-plus-account-G52262040",
@@ -3782,6 +6297,53 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s396388-chatgpt-plus-account-G17972579",
+      "skuId": "chatgpt-plus-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G17972579",
+      "title": "OpenAI Free 成品号 未接 吗 iCloud邮箱 家宽一号一IP 纯人工手动注册 家宽 高品质  可生图会话！账号/密码/2FA！",
+      "rawPriceCny": 0.03,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.03,
+      "usdtPrice": 0,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-chuangxing-chatgpt-plus-account-G69541850",
       "skuId": "chatgpt-plus-account",
       "merchantId": "16688-chuangxing",
@@ -3830,13 +6392,13 @@
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 97,
-  "inStockCount": 47,
-  "outOfStockCount": 37,
-  "filteredBaitCount": 16,
+  "quotesCount": 160,
+  "inStockCount": 69,
+  "outOfStockCount": 65,
+  "filteredBaitCount": 30,
   "minLandedCny": 49.73,
   "minRawLandedCny": 0.25,
-  "medianLandedCny": 69.91,
+  "medianLandedCny": 66.73,
   "maxLandedCny": 153.75,
   "minSafeLandedCny": 49.73,
   "lowestMerchantId": "peipeiai-cc",
@@ -4022,7 +6584,7 @@
       "date": "2026-12-30",
       "minCny": 49.73,
       "safeMinCny": 49.73,
-      "medianCny": 69.91
+      "medianCny": 66.73
     }
   ]
 }

@@ -63,7 +63,7 @@
       "landedPriceCny": 1435,
       "usdtPrice": 214.82,
       "stock": 8,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 181,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -94,7 +94,7 @@
       "landedPriceCny": 1464.62,
       "usdtPrice": 219.25,
       "stock": 2,
-      "verifiedMinutesAgo": 61,
+      "verifiedMinutesAgo": 121,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -367,6 +367,52 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-s396388-claude-max-account-G58498332",
+      "skuId": "claude-max-account",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G58498332",
+      "title": "Claude Max 5X 充值月卡 (卡付)非成品号，质保订阅，封号不保",
+      "rawPriceCny": 935,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 958.37,
+      "usdtPrice": 143.47,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-chuangxing-claude-max-account-G28215560",
       "skuId": "claude-max-account",
       "merchantId": "16688-chuangxing",
@@ -411,6 +457,83 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-claude-max-account-G44149595",
+      "skuId": "claude-max-account",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G44149595",
+      "title": "Claude Max 5X 充值月卡 (卡付)非成品号，质保订阅，封号不保",
+      "rawPriceCny": 1062.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1089.06,
+      "usdtPrice": 163.03,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-acg-an-ai-com-cn-claude-max-account-158",
+      "skuId": "claude-max-account",
+      "merchantId": "an-ai-com-cn",
+      "merchantName": "安银 AI 小店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://an-ai.com.cn/item/158",
+      "title": "Claude CVP 服务｜需自备已充值订阅的成品号｜Pro 1200 / Max 1500 / Ultra 1800｜适用 Mythos｜未通过不收费",
+      "rawPriceCny": 1200,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1224,
+      "usdtPrice": 183.23,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-web3chirou-claude-max-account-221",
@@ -498,16 +621,58 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-an-ai-com-cn-claude-max-account-122",
+      "skuId": "claude-max-account",
+      "merchantId": "an-ai-com-cn",
+      "merchantName": "安银 AI 小店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://an-ai.com.cn/item/122",
+      "title": "Claude 成品号｜法国｜Pro 350 / Max 1200 / Ultra 2300｜1–2 天发货",
+      "rawPriceCny": 350,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 357,
+      "usdtPrice": 53.44,
+      "stock": 50,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 668,
-  "quotesCount": 14,
+  "quotesCount": 18,
   "inStockCount": 9,
-  "outOfStockCount": 5,
-  "filteredBaitCount": 0,
+  "outOfStockCount": 8,
+  "filteredBaitCount": 1,
   "minLandedCny": 920,
-  "minRawLandedCny": 920,
-  "medianLandedCny": 1530,
+  "minRawLandedCny": 357,
+  "medianLandedCny": 1464.62,
   "maxLandedCny": 2142.25,
   "minSafeLandedCny": 1435,
   "lowestMerchantId": "gpt-alipay",
@@ -693,7 +858,7 @@
       "date": "2026-12-30",
       "minCny": 920,
       "safeMinCny": 1435,
-      "medianCny": 1530
+      "medianCny": 1464.62
     }
   ]
 }
