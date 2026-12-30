@@ -1,9 +1,8 @@
-name: Scheduled Price Sync
+name: Demo Price Sync (Manual)
 
 on:
-  schedule:
-    # Run every 6 hours to refresh FX rates, enabled merchant feeds, and relay probes
-    - cron: "0 */6 * * *"
+  # Production curated sync runs privately in ferret-data.
+  # Self-hosted forks can enable a schedule or trigger manually here.
   workflow_dispatch:
 
 permissions:
@@ -39,7 +38,7 @@ jobs:
         run: |
           git config user.name "ferret-bot[bot]"
           git config user.email "ferret-bot[bot]@users.noreply.github.com"
-          git add apps/web/public/slices/
+          git add apps/web/data/slices/
           if git diff --cached --quiet; then
             echo "No slice changes to commit."
           else

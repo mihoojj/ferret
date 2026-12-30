@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { OFFICIAL_REGIONS, RELAY_PROVIDERS, SKUS, buildSummarySlice } from "../catalog.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const outDir = path.resolve(__dirname, "../../../../apps/web/public/slices");
+const outDir = path.resolve(__dirname, "../../../../apps/web/data/slices");
 
 async function main() {
   await mkdir(outDir, { recursive: true });

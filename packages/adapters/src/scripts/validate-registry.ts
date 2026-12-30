@@ -7,12 +7,18 @@ import { assertSafePublicUrl } from "../security.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../../..");
+const externalDataDir = process.env.FERRET_DATA_DIR?.trim()
+  ? path.resolve(process.env.FERRET_DATA_DIR.trim())
+  : null;
+const registryDir = externalDataDir
+  ? path.join(externalDataDir, "registry")
+  : path.join(repoRoot, "registry");
 
 async function main() {
   let hasErrors = false;
 
   // 1. Validate registry/merchants.json
-  const merchantsPath = path.join(repoRoot, "registry/merchants.json");
+  const merchantsPath = path.join(registryDir, "merchants.json");
   const merchantsJson = JSON.parse(await readFile(merchantsPath, "utf8")) as unknown;
   const merchantsParsed = MerchantRegistrySchema.safeParse(merchantsJson);
   if (!merchantsParsed.success) {
@@ -32,7 +38,7 @@ async function main() {
   }
 
   // 2. Validate registry/relays.json
-  const relaysPath = path.join(repoRoot, "registry/relays.json");
+  const relaysPath = path.join(registryDir, "relays.json");
   const relaysJson = JSON.parse(await readFile(relaysPath, "utf8")) as unknown;
   const relaysParsed = RelayRegistrySchema.safeParse(relaysJson);
   if (!relaysParsed.success) {

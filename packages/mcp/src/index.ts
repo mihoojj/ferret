@@ -23,16 +23,19 @@ import type {
 } from "@ferret/core";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const LOCAL_SLICES_DIR = path.resolve(__dirname, "../../../apps/web/public/slices");
+const LOCAL_SLICES_DIR = path.resolve(__dirname, "../../../apps/web/data/slices");
 const REMOTE_BASE_URL = process.env.FERRET_API_URL?.replace(/\/+$/, "");
+const REMOTE_API_KEY = process.env.FERRET_API_KEY?.trim();
 
 async function loadSliceData<T>(sliceName: string): Promise<T | null> {
   if (REMOTE_BASE_URL) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 4500);
     try {
+      const headers: Record<string, string> = { Accept: "application/json" };
+      if (REMOTE_API_KEY) headers["x-ferret-api-key"] = REMOTE_API_KEY;
       const res = await fetch(`${REMOTE_BASE_URL}/api/v1/slices/${sliceName}`, {
-        headers: { Accept: "application/json" },
+        headers,
         signal: controller.signal,
       });
       if (res.ok) {

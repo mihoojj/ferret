@@ -18,7 +18,9 @@ import type {
   SyncMetaSlice,
 } from "@ferret/core";
 
-const SLICES_DIR = path.join(process.cwd(), "public", "slices");
+const SLICES_DIR = process.env.FERRET_DATA_DIR
+  ? path.join(path.resolve(process.env.FERRET_DATA_DIR), "slices")
+  : path.join(process.cwd(), "data", "slices");
 
 async function readSliceJson<T>(filename: string): Promise<T | null> {
   try {

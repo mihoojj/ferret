@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   ...(process.env.NEXT_OUTPUT_STANDALONE === "1" ? { output: "standalone" as const } : {}),
+  outputFileTracingIncludes: {
+    "/*": ["./data/slices/**/*"],
+  },
   transpilePackages: ["@ferret/core"],
   images: {
     unoptimized: true,
@@ -26,15 +29,6 @@ const nextConfig: NextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
           { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
-        ],
-      },
-      {
-        source: "/slices/:path*",
-        headers: [
-          {
-            key: "Cache-Control",
-            value: "public, max-age=60, s-maxage=300, stale-while-revalidate=3600",
-          },
         ],
       },
       {

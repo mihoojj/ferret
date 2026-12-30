@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-12-30T16:03:22.510Z",
+  "fxUsdCny": 6.68,
+  "fxSource": "open.er-api.com",
+  "liveMerchantsSynced": 5,
+  "liveRelaysProbed": 3,
+  "sqliteDbPath": "data/ferret.db",
+  "adapterSummary": [
+    {
+      "sourceId": "fx-rates",
+      "adapter": "fx-rate",
+      "status": "ok",
+      "itemsCount": 166,
+      "latencyMs": 1545,
+      "note": "USD/CNY=6.68 (open.er-api.com)"
+    },
+    {
+      "sourceId": "mengzeshop",
+      "adapter": "public-catalog",
+      "status": "ok",
+      "itemsCount": 411,
+      "latencyMs": 1222,
+      "note": "同步 411 条真实在售报价"
+    },
+    {
+      "sourceId": "aisourceshop",
+      "adapter": "bigejia",
+      "status": "ok",
+      "itemsCount": 45,
+      "latencyMs": 1298,
+      "note": "匹配 45 条真实在售报价"
+    },
+    {
+      "sourceId": "beibei-shop",
+      "adapter": "dujiao",
+      "status": "ok",
+      "itemsCount": 27,
+      "latencyMs": 1125,
+      "note": "读取 28 件商品，匹配 27 条报价"
+    },
+    {
+      "sourceId": "ka8-ai",
+      "adapter": "dujiao",
+      "status": "ok",
+      "itemsCount": 30,
+      "latencyMs": 1869,
+      "note": "读取 29 件商品，匹配 30 条报价"
+    },
+    {
+      "sourceId": "oachong",
+      "adapter": "jsonld",
+      "status": "ok",
+      "itemsCount": 8,
+      "latencyMs": 1486,
+      "note": "解析 JSON-LD 8 条报价"
+    },
+    {
+      "sourceId": "aigrocery-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 1342,
+      "note": "HTTP 200 (1342ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "imixai-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 844,
+      "note": "HTTP 200 (844ms) · 识别 6 主力模型系"
+    },
+    {
+      "sourceId": "opengate-api",
+      "adapter": "relay-probe",
+      "status": "ok",
+      "itemsCount": 5,
+      "latencyMs": 1093,
+      "note": "HTTP 200 (1093ms) · 识别 5 主力模型系"
+    }
+  ]
+}

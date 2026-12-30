@@ -1,0 +1,122 @@
+{
+  "generatedAt": "2026-12-30T16:03:22.510Z",
+  "items": [
+    {
+      "id": "imixai-api",
+      "name": "MixAI",
+      "siteUrl": "https://imixai.xyz",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 0.4,
+      "officialRatioLabel": "0.06x 官方",
+      "gptCnyPerUsd": 0.12,
+      "claudeCnyPerUsd": 0.14,
+      "geminiCnyPerUsd": 0.84,
+      "ttftMs": 844,
+      "uptime24h": 100,
+      "models": [
+        "Gemini 3 / 4",
+        "Grok",
+        "GPT-6 / 5.x",
+        "Kimi / GLM",
+        "Claude Opus",
+        "Claude Sonnet"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "微信"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "开源演示中转节点（公开 /api/pricing 示例）。"
+    },
+    {
+      "id": "opengate-api",
+      "name": "OpenGate API",
+      "siteUrl": "https://api.opengate.stream",
+      "tier": "官转直连",
+      "cnyPerOfficialUsd": 0.8,
+      "officialRatioLabel": "0.12x 官方",
+      "claudeCnyPerUsd": 1.4,
+      "ttftMs": 1093,
+      "uptime24h": 100,
+      "models": [
+        "Claude Opus",
+        "DeepSeek V4 / R1",
+        "Claude Sonnet",
+        "Kimi / GLM",
+        "Grok"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "USDT"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "开源演示中转节点（公开 /api/pricing 示例）。"
+    },
+    {
+      "id": "aigrocery-api",
+      "name": "AI GROCERY API",
+      "siteUrl": "https://tokens.aigrocery.store",
+      "tier": "混合渠道",
+      "cnyPerOfficialUsd": 1.09,
+      "officialRatioLabel": "0.16x 官方",
+      "gptCnyPerUsd": 0.04,
+      "claudeCnyPerUsd": 0.07,
+      "geminiCnyPerUsd": 0.61,
+      "ttftMs": 1342,
+      "uptime24h": 100,
+      "models": [
+        "Claude Sonnet",
+        "Kimi / GLM",
+        "Grok",
+        "Claude Opus",
+        "GPT-6 / 5.x",
+        "Gemini 3 / 4"
+      ],
+      "paymentMethods": [
+        "支付宝",
+        "USDT"
+      ],
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "probe_ok",
+          "label": "实时探活在线",
+          "tone": "safe"
+        },
+        {
+          "code": "public_pricing",
+          "label": "公开 /api/pricing",
+          "tone": "neutral"
+        }
+      ],
+      "note": "开源演示中转节点（公开 /api/pricing 示例）。"
+    }
+  ]
+}

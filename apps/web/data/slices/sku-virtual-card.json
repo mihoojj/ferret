@@ -1,0 +1,70 @@
+{
+  "id": "virtual-card",
+  "brand": "infra",
+  "brandName": "虚拟支付卡",
+  "categoryGroup": "infra",
+  "subGroup": "海外账号基建",
+  "form": "tool",
+  "name": "海外试用验证虚拟卡",
+  "shortName": "海外验证虚拟卡",
+  "subtitle": "用于绑定 Cursor / AWS / Claude / OpenAI 试用验证的一次性或可充虚拟卡",
+  "officialUsd": 2,
+  "lowRegionNote": "小额试用绑卡专用",
+  "billingCycle": "额度包",
+  "quotes": [
+    {
+      "id": "qt-cat-mengzeshop-16688-virtual-card-271",
+      "skuId": "virtual-card",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G10592903",
+      "title": "【质保五天】优质Muse Ai成品号10亿|已绑卡验证",
+      "rawPriceCny": 17.25,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 17.73,
+      "usdtPrice": 2.65,
+      "stock": 177,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "质保5天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T16:03:16.984Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    }
+  ],
+  "officialCny": 13.4,
+  "quotesCount": 1,
+  "inStockCount": 1,
+  "outOfStockCount": 0,
+  "filteredBaitCount": 0,
+  "minLandedCny": 17.73,
+  "minRawLandedCny": 17.73,
+  "medianLandedCny": 17.73,
+  "maxLandedCny": 17.73,
+  "minSafeLandedCny": 17.73,
+  "lowestMerchantId": "mengzeshop-16688",
+  "lowestMerchantName": "Muse海贼团",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "【质保五天】优质Muse Ai成品号10亿|已绑卡验证",
+  "priceHistory30d": [
+    {
+      "date": "2026-12-30",
+      "minCny": 17.73,
+      "safeMinCny": 17.73,
+      "medianCny": 17.73
+    }
+  ]
+}

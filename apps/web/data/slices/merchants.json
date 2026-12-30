@@ -1,0 +1,191 @@
+{
+  "generatedAt": "2026-12-30T16:03:22.510Z",
+  "totalMerchants": 6,
+  "gradeCounts": {
+    "A": 5,
+    "B": 1,
+    "C": 0,
+    "D": 0
+  },
+  "items": [
+    {
+      "id": "mengzeshop-liandong",
+      "name": "梦泽AI",
+      "siteUrl": "https://wzyp.cn",
+      "platform": "链动小铺",
+      "grade": "A",
+      "score": 98,
+      "skusCount": 39,
+      "quotesCount": 109,
+      "inStockCount": 109,
+      "baitCount": 10,
+      "minPriceCny": 0.1,
+      "categories": [
+        "ChatGPT",
+        "接码",
+        "Claude",
+        "Gemini",
+        "反重力",
+        "Cursor"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool",
+        "shared"
+      ],
+      "paymentFeeRate": 0.03,
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live"
+    },
+    {
+      "id": "beibei-shop",
+      "name": "贝贝 AI 卡网",
+      "siteUrl": "https://bei-bei.shop",
+      "platform": "独角数卡",
+      "grade": "A",
+      "score": 98,
+      "skusCount": 17,
+      "quotesCount": 27,
+      "inStockCount": 26,
+      "baitCount": 1,
+      "minPriceCny": 4.08,
+      "categories": [
+        "ChatGPT",
+        "接码",
+        "Claude",
+        "Gemini",
+        "反重力",
+        "Grok"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "开源演示数据源（Dujiao-Next 公开商品 API 示例）。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "ka8-ai",
+      "name": "卡吧 AI 严选",
+      "siteUrl": "https://s.ka8.ai",
+      "platform": "独角数卡",
+      "grade": "A",
+      "score": 97,
+      "skusCount": 17,
+      "quotesCount": 29,
+      "inStockCount": 28,
+      "baitCount": 2,
+      "minPriceCny": 3.06,
+      "categories": [
+        "ChatGPT",
+        "接码",
+        "Claude",
+        "Grok",
+        "Muse",
+        "邮箱"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "开源演示数据源（Dujiao-Next 公开商品 API 示例）。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "mengzeshop-16688",
+      "name": "Muse海贼团",
+      "siteUrl": "https://www.16688.com.cn",
+      "platform": "16688发卡",
+      "grade": "A",
+      "score": 95,
+      "skusCount": 33,
+      "quotesCount": 95,
+      "inStockCount": 95,
+      "baitCount": 18,
+      "minPriceCny": 0.02,
+      "categories": [
+        "ChatGPT",
+        "接码",
+        "Claude",
+        "Gemini",
+        "反重力",
+        "Kiro"
+      ],
+      "forms": [
+        "direct",
+        "account",
+        "cdk",
+        "tool",
+        "shared"
+      ],
+      "paymentFeeRate": 0.028,
+      "verifiedMinutesAgo": 1,
+      "dataOrigin": "live"
+    },
+    {
+      "id": "aisourceshop",
+      "name": "AI源头批发站",
+      "siteUrl": "https://aisourceshop.com",
+      "platform": "OpenFeed",
+      "grade": "A",
+      "score": 95,
+      "skusCount": 24,
+      "quotesCount": 42,
+      "inStockCount": 42,
+      "baitCount": 8,
+      "minPriceCny": 9.08,
+      "categories": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Cursor",
+        "Perplexity",
+        "Grok"
+      ],
+      "forms": [
+        "direct",
+        "cdk",
+        "tool",
+        "account"
+      ],
+      "paymentFeeRate": 0.02,
+      "verifiedMinutesAgo": 1,
+      "note": "开源演示数据源（标准 bigejia.v1 公开 JSON 接口）。",
+      "dataOrigin": "live"
+    },
+    {
+      "id": "oachong",
+      "name": "欧安AI充值",
+      "siteUrl": "https://oachong.com",
+      "platform": "独立站",
+      "grade": "B",
+      "score": 67,
+      "skusCount": 4,
+      "quotesCount": 8,
+      "inStockCount": 8,
+      "baitCount": 1,
+      "minPriceCny": 139,
+      "categories": [
+        "ChatGPT"
+      ],
+      "forms": [
+        "direct",
+        "cdk"
+      ],
+      "paymentFeeRate": 0,
+      "verifiedMinutesAgo": 1,
+      "note": "开源演示数据源（Schema.org JSON-LD 独立站规范示例）。",
+      "dataOrigin": "live"
+    }
+  ]
+}

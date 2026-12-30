@@ -9,11 +9,11 @@ export async function GET() {
     "",
     "> Open-source AI subscription landed-price comparison, API relay benchmark (¥ / official $1 usage), official regional price index, and official quota reset monitor.",
     "",
-    "## Live Static JSON Slices (Edge-Cached)",
-    "- Summary: `/api/v1/slices/summary.json` (or static `/slices/summary.json`)",
-    "- API Relays: `/api/v1/slices/relays.json`",
+    "## Public Summary & Monitor Endpoints",
+    "- Summary: `/api/v1/slices/summary.json`",
     "- Official Low Regions: `/api/v1/slices/regions.json`",
     "- Quota Reset Monitor: `/api/v1/resets/codex`, `/api/v1/resets/antigravity`, `/api/v1/resets/claude`, `/api/v1/resets/grok`",
+    "- Live Web UI: `https://ferretai.top`",
     "",
     "## Zero-Key MCP Integration",
     "```bash",
@@ -23,7 +23,7 @@ export async function GET() {
     `## Current Subscription Landed Prices (FX 1 USD = ¥${summary.fxUsdCny})`,
     ...SKUS.map(
       (s) =>
-        `- ${s.name} (\`${s.id}\`): Safe Min ¥${s.minSafeLandedCny} | Raw Min ¥${s.minLandedCny} | Official $${s.officialUsd} (¥${s.officialCny}) -> /api/v1/slices/sku-${s.id}.json`,
+        `- ${s.name} (\`${s.id}\`): Safe Min ¥${s.minSafeLandedCny} | Raw Min ¥${s.minLandedCny} | Official $${s.officialUsd} (¥${s.officialCny}) -> https://ferretai.top/price/${s.id}`,
     ),
     "",
     "## Current API Relays (¥ per official $1 usage)",

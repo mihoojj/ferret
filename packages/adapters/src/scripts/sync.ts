@@ -35,7 +35,15 @@ import { appendAffParam } from "../security.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../../..");
-const slicesDir = path.join(repoRoot, "apps/web/public/slices");
+const externalDataDir = process.env.FERRET_DATA_DIR?.trim()
+  ? path.resolve(process.env.FERRET_DATA_DIR.trim())
+  : null;
+const registryDir = externalDataDir
+  ? path.join(externalDataDir, "registry")
+  : path.join(repoRoot, "registry");
+const slicesDir = externalDataDir
+  ? path.join(externalDataDir, "slices")
+  : path.join(repoRoot, "apps/web/data/slices");
 const dbPath = path.join(repoRoot, "data/ferret.db");
 
 async function readJsonSafe<T>(filePath: string): Promise<T | null> {
@@ -118,7 +126,7 @@ async function main() {
   >();
   let liveMerchantsSynced = 0;
 
-  const merchantRegRaw = await readJsonSafe(path.join(repoRoot, "registry/merchants.json"));
+  const merchantRegRaw = await readJsonSafe(path.join(registryDir, "merchants.json"));
   const merchantReg = MerchantRegistrySchema.safeParse(merchantRegRaw);
 
   if (merchantReg.success) {
@@ -281,7 +289,7 @@ async function main() {
   const liveRelays: RelayProvider[] = [];
   let liveRelaysProbed = 0;
 
-  const relayRegRaw = await readJsonSafe(path.join(repoRoot, "registry/relays.json"));
+  const relayRegRaw = await readJsonSafe(path.join(registryDir, "relays.json"));
   const relayReg = RelayRegistrySchema.safeParse(relayRegRaw);
 
   if (relayReg.success) {
