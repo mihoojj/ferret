@@ -3,7 +3,7 @@
   "brand": "video",
   "brandName": "MiniMax",
   "categoryGroup": "infra",
-  "subGroup": "视频与音频",
+  "subGroup": "AI 视频 / 音频 / 设计",
   "form": "cdk",
   "name": "MiniMax 海螺 AI 积分码",
   "shortName": "MiniMax 海螺",
@@ -13,126 +13,13 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-0",
-      "skuId": "minimax-hailuo",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000027",
-      "title": "MiniMax 海螺 AI 积分兑换码（10万 / 13.1万 / 30万 / 100万积分 · 秒发） · MiniMax 10万积分兑换码",
-      "rawPriceCny": 26,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 26.52,
-      "usdtPrice": 3.97,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-aivora-cn-minimax-hailuo-132-139",
-      "skuId": "minimax-hailuo",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/minimax-m3-coding-plan-packages",
-      "title": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Premium Monthly Plan · 350M total tokens / 月卡顶配 3.5亿 Token 总额度 / 月卡頂配 3.5億 Token 總額度]",
-      "rawPriceCny": 29.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 30.5,
-      "usdtPrice": 4.57,
-      "stock": 6,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-1",
-      "skuId": "minimax-hailuo",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000027",
-      "title": "MiniMax 海螺 AI 积分兑换码（10万 / 13.1万 / 30万 / 100万积分 · 秒发） · MiniMax 13.1万积分兑换码",
-      "rawPriceCny": 38,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 38.76,
-      "usdtPrice": 5.8,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-s989312-minimax-hailuo-G68803180",
       "skuId": "minimax-hailuo",
       "merchantId": "16688-s989312",
       "merchantName": "open 科技",
       "merchantPlatform": "16688发卡",
       "merchantSales": 7900,
-      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "merchantUrl": "https://www.16688.com.cn/goods/G68803180",
       "title": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
       "rawPriceCny": 57.99,
       "paymentFeeRate": 0.025,
@@ -144,9 +31,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -173,7 +65,7 @@
       "merchantName": "奶小崽专卖小铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "merchantUrl": "https://www.16688.com.cn/goods/G39486094",
       "title": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
       "rawPriceCny": 58.29,
       "paymentFeeRate": 0.025,
@@ -185,9 +77,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -208,49 +105,13 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-2",
-      "skuId": "minimax-hailuo",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000027",
-      "title": "MiniMax 海螺 AI 积分兑换码（10万 / 13.1万 / 30万 / 100万积分 · 秒发） · MiniMax 30万积分兑换码",
-      "rawPriceCny": 62,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 63.24,
-      "usdtPrice": 9.47,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-chuangxing-minimax-hailuo-G90448641",
       "skuId": "minimax-hailuo",
       "merchantId": "16688-chuangxing",
       "merchantName": "AI 创星源头铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 19500,
-      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "merchantUrl": "https://www.16688.com.cn/goods/G90448641",
       "title": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
       "rawPriceCny": 63.59,
       "paymentFeeRate": 0.025,
@@ -262,9 +123,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -285,49 +151,13 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-3",
-      "skuId": "minimax-hailuo",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000027",
-      "title": "MiniMax 海螺 AI 积分兑换码（10万 / 13.1万 / 30万 / 100万积分 · 秒发） · MiniMax 100万积分兑换码",
-      "rawPriceCny": 138,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 140.76,
-      "usdtPrice": 21.07,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-lccd-minimax-hailuo-G30385308",
       "skuId": "minimax-hailuo",
       "merchantId": "16688-lccd",
       "merchantName": "奶小崽专卖小铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "merchantUrl": "https://www.16688.com.cn/goods/G30385308",
       "title": "MiniMaxH3优化版导演台 短剧漫剧视频编辑音乐跳舞无限时长数字人",
       "rawPriceCny": 110,
       "paymentFeeRate": 0.025,
@@ -352,7 +182,7 @@
       "merchantName": "平头哥 AI 源头直供",
       "merchantPlatform": "16688发卡",
       "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "merchantUrl": "https://www.16688.com.cn/goods/G61679041",
       "title": "MiniMaxH3优化版导演台 短剧漫剧视频编辑音乐跳舞无限时长数字人",
       "rawPriceCny": 110,
       "paymentFeeRate": 0.025,
@@ -377,7 +207,7 @@
       "merchantName": "AI 创星源头铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 19500,
-      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "merchantUrl": "https://www.16688.com.cn/goods/G90135651",
       "title": "MiniMaxH3优化版导演台 短剧漫剧视频编辑音乐跳舞无限时长数字人",
       "rawPriceCny": 120,
       "paymentFeeRate": 0.025,
@@ -402,7 +232,7 @@
       "merchantName": "奶小崽专卖小铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "merchantUrl": "https://www.16688.com.cn/goods/G28680603",
       "title": "MiniMax-H3魔改导演台长视频 短剧漫剧 人脸不崩无限时长无缝接龙",
       "rawPriceCny": 165,
       "paymentFeeRate": 0.025,
@@ -427,7 +257,7 @@
       "merchantName": "平头哥 AI 源头直供",
       "merchantPlatform": "16688发卡",
       "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "merchantUrl": "https://www.16688.com.cn/goods/G79635096",
       "title": "MiniMax-H3魔改导演台长视频 短剧漫剧 人脸不崩无限时长无缝接龙",
       "rawPriceCny": 165,
       "paymentFeeRate": 0.025,
@@ -452,7 +282,7 @@
       "merchantName": "AI 创星源头铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 19500,
-      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "merchantUrl": "https://www.16688.com.cn/goods/G40697010",
       "title": "MiniMax-H3魔改导演台长视频 短剧漫剧 人脸不崩无限时长无缝接龙",
       "rawPriceCny": 180,
       "paymentFeeRate": 0.025,
@@ -543,22 +373,59 @@
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-aivora-cn-minimax-hailuo-132-139",
+      "skuId": "minimax-hailuo",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/minimax-m3-coding-plan-packages",
+      "title": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Premium Monthly Plan · 350M total tokens / 月卡顶配 3.5亿 Token 总额度 / 月卡頂配 3.5億 Token 總額度]",
+      "rawPriceCny": 29.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 30.5,
+      "usdtPrice": 4.57,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 66.8,
-  "quotesCount": 16,
-  "inStockCount": 8,
+  "quotesCount": 12,
+  "inStockCount": 3,
   "outOfStockCount": 6,
-  "filteredBaitCount": 2,
-  "minLandedCny": 26.52,
+  "filteredBaitCount": 3,
+  "minLandedCny": 59.44,
   "minRawLandedCny": 11.12,
   "medianLandedCny": 112.75,
   "maxLandedCny": 184.5,
   "minSafeLandedCny": 59.44,
-  "lowestMerchantId": "aisourceshop",
-  "lowestMerchantName": "AI源头批发站",
+  "lowestMerchantId": "16688-s989312",
+  "lowestMerchantName": "open 科技",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "MiniMax 海螺 AI 积分兑换码（10万 / 13.1万 / 30万 / 100万积分 · 秒发） · MiniMax 10万积分兑换码",
+  "lowestQuoteTitle": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -736,7 +603,7 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 26.52,
+      "minCny": 59.44,
       "safeMinCny": 59.44,
       "medianCny": 112.75
     }

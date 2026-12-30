@@ -3,51 +3,15 @@
   "brand": "suno",
   "brandName": "Suno",
   "categoryGroup": "infra",
-  "subGroup": "视频与音频",
+  "subGroup": "AI 视频 / 音频 / 设计",
   "form": "direct",
   "name": "Suno Pro 音乐生成月付",
-  "shortName": "Suno Pro",
+  "shortName": "Suno 音乐",
   "subtitle": "每月 2,500 积分与商用版权授权，AI 音乐主力订阅",
   "officialUsd": 10,
   "lowRegionNote": "官方年付 $8/月",
   "billingCycle": "月付",
   "quotes": [
-    {
-      "id": "live-bgj-aisourceshop-suno-pro-1000030-1",
-      "skuId": "suno-pro",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000030",
-      "title": "Suno AI 音乐独享会员账号（Pro 1个月 / Premier 7天 / Premier 1个月10K积分） · Suno Premier 7K-10K积分 · 7天号（保24h）",
-      "rawPriceCny": 108,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 110.16,
-      "usdtPrice": 16.49,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
     {
       "id": "live-bgj-aisourceshop-suno-pro-1000030-2",
       "skuId": "suno-pro",
@@ -86,7 +50,7 @@
       "merchantName": "奶小崽专卖小铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "merchantUrl": "https://www.16688.com.cn/goods/G47066790",
       "title": "【教程】Suno AI音乐与声音变现全攻略 | 2026新版 0乐理3分钟出神曲+结构化歌词Prompt+4条变现路径与版权避坑",
       "rawPriceCny": 5.5,
       "paymentFeeRate": 0.025,
@@ -111,7 +75,7 @@
       "merchantName": "平头哥 AI 源头直供",
       "merchantPlatform": "16688发卡",
       "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "merchantUrl": "https://www.16688.com.cn/goods/G87126596",
       "title": "【教程】Suno AI音乐与声音变现全攻略 | 2026新版 0乐理3分钟出神曲+结构化歌词Prompt+4条变现路径与版权避坑",
       "rawPriceCny": 5.5,
       "paymentFeeRate": 0.025,
@@ -136,7 +100,7 @@
       "merchantName": "AI 创星源头铺",
       "merchantPlatform": "16688发卡",
       "merchantSales": 19500,
-      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "merchantUrl": "https://www.16688.com.cn/goods/G79907921",
       "title": "【教程】Suno AI音乐与声音变现全攻略 | 2026新版 0乐理3分钟出神曲+结构化歌词Prompt+4条变现路径与版权避坑",
       "rawPriceCny": 6,
       "paymentFeeRate": 0.025,
@@ -156,19 +120,19 @@
     }
   ],
   "officialCny": 66.8,
-  "quotesCount": 5,
-  "inStockCount": 2,
+  "quotesCount": 4,
+  "inStockCount": 1,
   "outOfStockCount": 3,
   "filteredBaitCount": 0,
-  "minLandedCny": 110.16,
-  "minRawLandedCny": 110.16,
+  "minLandedCny": 201.96,
+  "minRawLandedCny": 201.96,
   "medianLandedCny": 6.15,
   "maxLandedCny": 201.96,
-  "minSafeLandedCny": 110.16,
+  "minSafeLandedCny": 201.96,
   "lowestMerchantId": "aisourceshop",
   "lowestMerchantName": "AI源头批发站",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Suno AI 音乐独享会员账号（Pro 1个月 / Premier 7天 / Premier 1个月10K积分） · Suno Premier 7K-10K积分 · 7天号（保24h）",
+  "lowestQuoteTitle": "Suno AI 音乐独享会员账号（Pro 1个月 / Premier 7天 / Premier 1个月10K积分） · Suno Premier 1个月满10,000积分 · 7天质保（人工交付 · 可新号或原号升级）",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -346,8 +310,8 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 110.16,
-      "safeMinCny": 110.16,
+      "minCny": 201.96,
+      "safeMinCny": 201.96,
       "medianCny": 6.15
     }
   ]

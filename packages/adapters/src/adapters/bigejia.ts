@@ -267,11 +267,17 @@ export function matchSubscriptionSku(
   if (/sora\s*2?.*(邀请码|内测|资格|invite)/i.test(title)) {
     return "sora-invite";
   }
+  if (/\bk12\b|教师认证|美国教师/i.test(title)) {
+    return "gpt-k12";
+  }
   if (brand === "openai" || /chatgpt|gpt|codex|openai/i.test(text)) {
     if (/cyber|安全研究|安全认证/i.test(title)) {
       return "gpt-cyber";
     }
-    if (/学生|k12|教师认证|教育优惠|edu.*认证/i.test(title)) {
+    if (/plus.*(?:邀请额度|好友邀请|邀请助力)|(?:邀请额度|邀请助力).*plus/i.test(title)) {
+      return "gpt-plus-invite";
+    }
+    if (/学生|教育优惠|edu.*认证/i.test(title)) {
       return "chatgpt-plus-student";
     }
     if (/codex.*(额度|积分|250|500|1000|2000|2500)|额度.*codex|点数.*credits|credits.*充值/i.test(title)) {
@@ -299,7 +305,19 @@ export function matchSubscriptionSku(
       if (/母号|整车|5席|管理权|admin/i.test(title)) {
         return "chatgpt-team-admin";
       }
-      if (isShort || /拼车|车位|10x车|5x车|轮换/i.test(title) || (price > 0 && price < 38)) {
+      if (/20x/i.test(title)) {
+        return "chatgpt-team-20x";
+      }
+      if (/10x/i.test(title)) {
+        return "chatgpt-team-10x";
+      }
+      if (/5x/i.test(title) && /轮换|轮转/.test(title) && !/非轮转|不轮换/.test(title)) {
+        return "chatgpt-team-5x-rot";
+      }
+      if (/5x/i.test(title) || /非轮转|不轮换|固定车/.test(title)) {
+        return "chatgpt-team-5x-fixed";
+      }
+      if (isShort || /拼车|车位|体验/i.test(title) || (price > 0 && price < 38)) {
         return "chatgpt-team-short";
       }
       if (/年卡|年付/i.test(title) || price > 500) {

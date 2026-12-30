@@ -143,7 +143,11 @@ export async function fetchShop16688Quotes(
         medianLandedCny: sku.medianLandedCny,
       });
 
-      const buyUrl = appendAffParam(entry.siteUrl, entry.affParam);
+      const itemUrl =
+        /^G[A-Za-z0-9_-]+$/i.test(goodsNo)
+          ? `${apiUrl.origin}/goods/${goodsNo}`
+          : entry.siteUrl;
+      const buyUrl = appendAffParam(itemUrl, entry.affParam);
       quotes.push({
         id: `live-16688-${entry.id}-${skuId}-${goodsNo}`,
         skuId,

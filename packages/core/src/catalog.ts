@@ -1278,7 +1278,145 @@ const RAW_SKU_SEEDS: RawSkuSeed[] = [
   },
 ];
 
-export const SKUS: SkuItem[] = [...RAW_SKU_SEEDS, ...EXTRA_SKU_SEEDS].map(hydrateSku);
+interface CanonicalSkuOverride {
+  id: string;
+  categoryGroup?: SkuItem["categoryGroup"];
+  subGroup: string;
+  shortName: string;
+  name?: string;
+}
+
+/**
+ * Canonical sidebar order, clean non-overlapping subGroups & Ferret original naming
+ * across all 6 brand channels. Dead 0-stock SKUs omitted here are cleanly excluded.
+ */
+const CANONICAL_SKU_ORDER: CanonicalSkuOverride[] = [
+  // ── 1. GPT / Codex (27 SKUs · 5 clean groups) ────────────────────────
+  { id: "chatgpt-plus", subGroup: "PLUS", shortName: "Plus 官充月卡", name: "ChatGPT Plus 官充月卡" },
+  { id: "chatgpt-plus-account", subGroup: "PLUS", shortName: "Plus 独享成品号", name: "ChatGPT Plus 独享成品号" },
+  { id: "chatgpt-plus-short", subGroup: "PLUS", shortName: "日抛 Plus", name: "ChatGPT 日抛 / 短效 Plus" },
+  { id: "chatgpt-plus-half", subGroup: "PLUS", shortName: "Plus 半价官充", name: "ChatGPT Plus 半价官充" },
+  { id: "codex-credits", subGroup: "PLUS", shortName: "Codex 积分额度包", name: "OpenAI Codex 积分额度包" },
+  { id: "chatgpt-plus-shared", subGroup: "PLUS", shortName: "Plus 拼车车位", name: "ChatGPT Plus 拼车车位" },
+  { id: "chatgpt-plus-year", subGroup: "PLUS", shortName: "Plus 年付订阅", name: "ChatGPT Plus 年付订阅" },
+  { id: "chatgpt-plus-student", subGroup: "PLUS", shortName: "Plus 学生优惠", name: "ChatGPT Plus 学生优惠" },
+
+  { id: "chatgpt-pro-100", subGroup: "PRO", shortName: "Pro 100 ($100 档)", name: "ChatGPT Pro 100 ($100 · 5X/10X)" },
+  { id: "chatgpt-pro", subGroup: "PRO", shortName: "Pro 200 ($200 档)", name: "ChatGPT Pro 200 ($200 · 20X)" },
+  { id: "chatgpt-pro-500", subGroup: "PRO", shortName: "Pro 500 ($500 档)", name: "ChatGPT Pro 500 ($500 · 50X)" },
+  { id: "chatgpt-pro-short", subGroup: "PRO", shortName: "Pro 短保成品号", name: "ChatGPT Pro 短保成品号" },
+
+  { id: "chatgpt-team", subGroup: "TEAM", shortName: "Team 独享席位", name: "ChatGPT Team 独享席位" },
+  { id: "chatgpt-team-20x", subGroup: "TEAM", shortName: "Team 20X 车位" },
+  { id: "chatgpt-team-10x", subGroup: "TEAM", shortName: "Team 10X 车位" },
+  { id: "chatgpt-team-5x-rot", subGroup: "TEAM", shortName: "Team 5X 轮换车" },
+  { id: "chatgpt-team-5x-fixed", subGroup: "TEAM", shortName: "Team 5X 固定车" },
+  { id: "chatgpt-team-short", subGroup: "TEAM", shortName: "Team 短效体验车" },
+  { id: "chatgpt-team-admin", subGroup: "TEAM", shortName: "Team 整车母号", name: "ChatGPT Team 整车母号" },
+
+  { id: "chatgpt-go", subGroup: "GO", shortName: "Go 轻享月卡", name: "ChatGPT Go 轻享月卡" },
+  { id: "chatgpt-go-year", subGroup: "GO", shortName: "Go 轻享年卡", name: "ChatGPT Go 轻享年卡" },
+
+  { id: "gpt-sms-verify", subGroup: "配套与资格", shortName: "GPT 短信接码", name: "OpenAI / GPT 短信接码" },
+  { id: "gpt-free-account", subGroup: "配套与资格", shortName: "GPT 纯净白号", name: "ChatGPT 纯净白号" },
+  { id: "gpt-cyber", subGroup: "配套与资格", shortName: "GPT Cyber 资格认证", name: "GPT Cyber 资格认证" },
+  { id: "gpt-plus-invite", subGroup: "配套与资格", shortName: "Plus 邀请额度" },
+  { id: "gpt-k12", subGroup: "配套与资格", shortName: "K12 教育认证" },
+  { id: "sora-invite", subGroup: "配套与资格", shortName: "Sora 2 内测邀请码", name: "Sora 2 内测邀请码" },
+
+  // ── 2. Claude (10 SKUs · 3 clean groups) ────────────────────────────
+  { id: "claude-pro", subGroup: "PRO", shortName: "Claude Pro 官充月卡", name: "Claude Pro 官充月卡" },
+  { id: "claude-pro-account", subGroup: "PRO", shortName: "Claude Pro 独享成品号", name: "Claude Pro 独享成品号" },
+
+  { id: "claude-max-5x", subGroup: "MAX", shortName: "Max 5X 官充 ($100)", name: "Claude Max 5X 官充 ($100)" },
+  { id: "claude-max-20x", subGroup: "MAX", shortName: "Max 20X 官充 ($200)", name: "Claude Max 20X 官充 ($200)" },
+  { id: "claude-max-account", subGroup: "MAX", shortName: "Max 5X 成品号", name: "Claude Max 5X 独享成品号" },
+  { id: "claude-max-20x-account", subGroup: "MAX", shortName: "Max 20X 成品号", name: "Claude Max 20X 独享成品号" },
+
+  { id: "claude-team", subGroup: "TEAM 与配套", shortName: "Claude Team 席位", name: "Claude Team 团队席位" },
+  { id: "claude-kyc", subGroup: "TEAM 与配套", shortName: "Claude KYC 实名代过", name: "Claude KYC 实名代过" },
+  { id: "claude-free-account", subGroup: "TEAM 与配套", shortName: "Claude 纯净白号", name: "Claude 纯净白号" },
+  { id: "claude-api-credits", subGroup: "TEAM 与配套", shortName: "Claude API 额度卡", name: "Claude API 编程额度卡" },
+
+  // ── 3. Gemini / 反重力 (12 SKUs · 3 clean groups) ────────────────────
+  { id: "google-ai-plus", subGroup: "PLUS & PRO", shortName: "Google AI Plus 轻享", name: "Google AI Plus 轻享月卡" },
+  { id: "gemini-ai-pro", subGroup: "PLUS & PRO", shortName: "Gemini Pro 官充月卡", name: "Gemini AI Pro 官充月卡" },
+  { id: "gemini-ai-pro-account", subGroup: "PLUS & PRO", shortName: "Gemini Pro 独享成品号", name: "Gemini Pro 独享成品号" },
+  { id: "gemini-pro-short", subGroup: "PLUS & PRO", shortName: "Gemini 日抛 / 首登号", name: "Gemini Pro 日抛 / 首登号" },
+  { id: "gemini-ai-pro-family", subGroup: "PLUS & PRO", shortName: "Gemini Pro 家庭组", name: "Gemini AI Pro 家庭组" },
+  { id: "gemini-pro-year", subGroup: "PLUS & PRO", shortName: "Gemini 季卡 / 年付", name: "Gemini Pro / Plus 季卡与年付" },
+  { id: "gemini-student", subGroup: "PLUS & PRO", shortName: "Gemini 学生认证", name: "Gemini 学生优惠 / 教育认证" },
+
+  { id: "gemini-ai-ultra-5x", subGroup: "ULTRA", shortName: "Gemini Ultra 5X ($100)", name: "Google AI Ultra 5X ($100)" },
+  { id: "gemini-ai-ultra", subGroup: "ULTRA", shortName: "Gemini Ultra 20X ($250)", name: "Google AI Ultra 20X ($250)" },
+  { id: "gemini-ultra-family", subGroup: "ULTRA", shortName: "Gemini Ultra 家庭组", name: "Google AI Ultra 家庭组" },
+
+  { id: "antigravity-pro", subGroup: "反重力 ANTIGRAVITY", shortName: "Antigravity Pro 会员号", name: "Antigravity 反重力 Pro 会员" },
+  { id: "antigravity-free", subGroup: "反重力 ANTIGRAVITY", shortName: "Antigravity 资格白号", name: "Antigravity 反重力资格白号" },
+
+  // ── 4. Cursor & 编程 (10 SKUs · 2 clean groups) ─────────────────────
+  { id: "cursor-pro", subGroup: "AI 编程 IDE", shortName: "Cursor Pro 官充", name: "Cursor Pro 官充月卡" },
+  { id: "cursor-pro-account", subGroup: "AI 编程 IDE", shortName: "Cursor Pro 成品号", name: "Cursor Pro 独享成品号" },
+  { id: "cursor-shared", subGroup: "AI 编程 IDE", shortName: "Cursor 日抛 / 拼车", name: "Cursor 日抛 / 拼车体验号" },
+  { id: "cursor-ultra", subGroup: "AI 编程 IDE", shortName: "Cursor Ultra", name: "Cursor Ultra 20X 顶配" },
+  { id: "kiro-pro", subGroup: "AI 编程 IDE", shortName: "Kiro Pro", name: "AWS Kiro Pro 编程订阅" },
+  { id: "opencode-pro", subGroup: "AI 编程 IDE", shortName: "OpenCode 额度", name: "OpenCode Pro 额度直充" },
+  { id: "copilot-pro", subGroup: "AI 编程 IDE", shortName: "Copilot Pro", name: "GitHub Copilot Pro" },
+  { id: "copilot-max", subGroup: "AI 编程 IDE", shortName: "Copilot Max ($100)", name: "GitHub Copilot Max ($100 档)" },
+
+  { id: "perplexity-pro", subGroup: "AI 搜索与 Agent", shortName: "Perplexity Pro", name: "Perplexity Pro 年付 / 月卡" },
+  { id: "manus-pro", subGroup: "AI 搜索与 Agent", shortName: "Manus AI Pro", name: "Manus AI Pro 订阅" },
+
+  // ── 5. Grok (6 SKUs · 2 clean groups) ───────────────────────────────
+  { id: "grok-plus", subGroup: "官方订阅", shortName: "Grok Plus ($8 · X 联合)", name: "Grok Plus ($8 · X 联合订阅)" },
+  { id: "supergrok", subGroup: "官方订阅", shortName: "SuperGrok 月付 ($30)", name: "SuperGrok 月付订阅 ($30)" },
+  { id: "grok-super-100", subGroup: "官方订阅", shortName: "Grok Super ($100)", name: "Grok Super 15X ($100)" },
+  { id: "supergrok-heavy", subGroup: "官方订阅", shortName: "Grok Heavy ($200+)", name: "SuperGrok Heavy / Ultra ($200+)" },
+
+  { id: "grok-account", subGroup: "成品号与年付", shortName: "Grok 独享成品号", name: "SuperGrok 独享成品号" },
+  { id: "grok-year", subGroup: "成品号与年付", shortName: "Grok / X 联合年付", name: "Grok / X 联合年付会员" },
+
+  // ── 6. 创作与配套 (19 SKUs · 3 clean groups, Muse first!) ────────────
+  { id: "muse-account", categoryGroup: "infra", subGroup: "MUSE 专区", shortName: "Muse 成品账号", name: "Muse 成品账号" },
+  { id: "muse-boost", categoryGroup: "infra", subGroup: "MUSE 专区", shortName: "Muse 邀请助力 / 词元包", name: "Muse 邀请助力 / 词元包" },
+
+  { id: "overseas-email", categoryGroup: "infra", subGroup: "海外账号基建", shortName: "谷歌 Gmail / 海外邮箱", name: "谷歌 Gmail / 海外邮箱" },
+  { id: "outlook-mail", categoryGroup: "infra", subGroup: "海外账号基建", shortName: "微软 Outlook / Hotmail", name: "微软 Outlook / Hotmail 邮箱" },
+  { id: "residential-ip", categoryGroup: "infra", subGroup: "海外账号基建", shortName: "海外住宅 / 静态 IP", name: "海外独享住宅 / 静态 IP" },
+  { id: "virtual-card", categoryGroup: "infra", subGroup: "海外账号基建", shortName: "海外验证虚拟卡", name: "海外试用验证虚拟卡" },
+  { id: "us-apple-id", categoryGroup: "infra", subGroup: "海外账号基建", shortName: "海外 Apple ID", name: "美区 / 日区 / 土区 Apple ID" },
+  { id: "telegram-premium", categoryGroup: "infra", subGroup: "海外账号基建", shortName: "Telegram Premium", name: "Telegram Premium 大会员" },
+  { id: "apple-gift-card", categoryGroup: "infra", subGroup: "海外账号基建", shortName: "海外 Apple 礼品卡", name: "美区 / 日区 / 土区 Apple 礼品卡" },
+
+  { id: "elevenlabs-creator", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "ElevenLabs 语音" },
+  { id: "minimax-hailuo", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "MiniMax 海螺" },
+  { id: "runway-pro", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "Runway 视频" },
+  { id: "suno-pro", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "Suno 音乐" },
+  { id: "kling-ai", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "可灵 Kling" },
+  { id: "google-veo3", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "Google Veo3 积分" },
+  { id: "figma-pro", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "Figma Pro" },
+  { id: "gamma-ppt", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "Gamma PPT" },
+  { id: "notion-ai-plus", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "Notion AI" },
+  { id: "grammarly-pro", categoryGroup: "infra", subGroup: "AI 视频 / 音频 / 设计", shortName: "Grammarly Pro" },
+];
+
+const ALL_SEED_MAP = new Map<string, RawSkuSeed>(
+  [...RAW_SKU_SEEDS, ...EXTRA_SKU_SEEDS].map((s) => [s.id, s]),
+);
+
+export const SKUS: SkuItem[] = CANONICAL_SKU_ORDER.flatMap((cfg) => {
+  const seed = ALL_SEED_MAP.get(cfg.id);
+  if (!seed) return [];
+  return [
+    hydrateSku({
+      ...seed,
+      categoryGroup: cfg.categoryGroup ?? seed.categoryGroup,
+      subGroup: cfg.subGroup,
+      shortName: cfg.shortName,
+      name: cfg.name ?? seed.name,
+    }),
+  ];
+});
 
 export const MARQUEE_PRODUCTS: MarqueeProduct[] = [
   { id: "mq-gpt", brand: "openai", label: "ChatGPT Plus", sublabel: "OpenAI", targetSkuId: "chatgpt-plus", minPriceCny: SKUS.find((s) => s.id === "chatgpt-plus")!.minSafeLandedCny },
@@ -1286,10 +1424,10 @@ export const MARQUEE_PRODUCTS: MarqueeProduct[] = [
   { id: "mq-gemini", brand: "gemini", label: "Gemini AI Pro", sublabel: "Google", targetSkuId: "gemini-ai-pro", minPriceCny: SKUS.find((s) => s.id === "gemini-ai-pro")!.minSafeLandedCny },
   { id: "mq-cursor", brand: "cursor", label: "Cursor Pro", sublabel: "AI IDE", targetSkuId: "cursor-pro", minPriceCny: SKUS.find((s) => s.id === "cursor-pro")!.minSafeLandedCny },
   { id: "mq-grok", brand: "grok", label: "SuperGrok", sublabel: "xAI", targetSkuId: "supergrok", minPriceCny: SKUS.find((s) => s.id === "supergrok")!.minSafeLandedCny },
-  { id: "mq-windsurf", brand: "windsurf", label: "Windsurf Pro", sublabel: "Codeium", targetSkuId: "windsurf-pro", minPriceCny: SKUS.find((s) => s.id === "windsurf-pro")!.minSafeLandedCny },
+  { id: "mq-kiro", brand: "kiro", label: "Kiro Pro", sublabel: "AWS IDE", targetSkuId: "kiro-pro", minPriceCny: SKUS.find((s) => s.id === "kiro-pro")!.minSafeLandedCny },
   { id: "mq-copilot", brand: "copilot", label: "Copilot Pro", sublabel: "GitHub", targetSkuId: "copilot-pro", minPriceCny: SKUS.find((s) => s.id === "copilot-pro")!.minSafeLandedCny },
   { id: "mq-pplx", brand: "perplexity", label: "Perplexity Pro", sublabel: "AI Search", targetSkuId: "perplexity-pro", minPriceCny: SKUS.find((s) => s.id === "perplexity-pro")!.minSafeLandedCny },
-  { id: "mq-mj", brand: "midjourney", label: "Midjourney", sublabel: "Image Gen", targetSkuId: "midjourney-pro", minPriceCny: SKUS.find((s) => s.id === "midjourney-pro")!.minSafeLandedCny },
+  { id: "mq-muse", brand: "muse", label: "Muse 账号", sublabel: "AI Creation", targetSkuId: "muse-account", minPriceCny: SKUS.find((s) => s.id === "muse-account")!.minSafeLandedCny },
   { id: "mq-ag", brand: "antigravity", label: "Antigravity Ultra", sublabel: "Google", targetSkuId: "gemini-ai-ultra", minPriceCny: SKUS.find((s) => s.id === "gemini-ai-ultra")!.minSafeLandedCny },
 ];
 
