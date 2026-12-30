@@ -14,31 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-catfk-catfk-yujia-chatgpt-team-admin-igbt8r",
-      "skuId": "chatgpt-team-admin",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/igbt8r",
-      "title": "team母号+子号 2人席位",
-      "rawPriceCny": 288.4,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 295.61,
-      "usdtPrice": 44.25,
-      "stock": 10,
-      "verifiedMinutesAgo": 241,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-acg-aisou-pro-chatgpt-team-admin-47",
       "skuId": "chatgpt-team-admin",
       "merchantId": "aisou-pro",
@@ -453,31 +428,6 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-chatgpt-team-admin-nxtln3",
-      "skuId": "chatgpt-team-admin",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/nxtln3",
-      "title": "正规官方G business（team）2席位母号带质保 可开通自己账号不续费纯开通版本",
-      "rawPriceCny": 424.6,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 435.22,
-      "usdtPrice": 65.15,
-      "stock": 10,
-      "verifiedMinutesAgo": 241,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "live-acg-sff05-top-chatgpt-team-admin-432",
@@ -1461,64 +1411,22 @@
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-chatgpt-team-admin-bdsm0r",
-      "skuId": "chatgpt-team-admin",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/bdsm0r",
-      "title": "team成品号席位 x 1---母号席位",
-      "rawPriceCny": 129,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 132.23,
-      "usdtPrice": 19.79,
-      "stock": 0,
-      "verifiedMinutesAgo": 241,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
     }
   ],
   "officialCny": 835,
-  "quotesCount": 43,
-  "inStockCount": 29,
-  "outOfStockCount": 6,
-  "filteredBaitCount": 14,
-  "minLandedCny": 295.61,
+  "quotesCount": 40,
+  "inStockCount": 27,
+  "outOfStockCount": 5,
+  "filteredBaitCount": 13,
+  "minLandedCny": 316.2,
   "minRawLandedCny": 140.94,
-  "medianLandedCny": 442.68,
+  "medianLandedCny": 969,
   "maxLandedCny": 1356.6,
-  "minSafeLandedCny": 295.61,
-  "lowestMerchantId": "catfk-yujia",
-  "lowestMerchantName": "哈哈哈的云小店",
+  "minSafeLandedCny": 316.2,
+  "lowestMerchantId": "aisou-pro",
+  "lowestMerchantName": "Aisou 智充",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "team母号+子号 2人席位",
+  "lowestQuoteTitle": "GPT Team 母号代充(2个标准席位)",
   "priceHistory30d": [
     {
       "date": "2026-12-01",
@@ -1696,9 +1604,9 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 295.61,
-      "safeMinCny": 295.61,
-      "medianCny": 442.68
+      "minCny": 316.2,
+      "safeMinCny": 316.2,
+      "medianCny": 969
     }
   ]
 }

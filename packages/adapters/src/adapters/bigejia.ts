@@ -68,7 +68,9 @@ export function matchSubscriptionSku(
     (/(?<!已|未|要|自己)接[码马🐴]|协助接|短信验证|收码|otp\s*号码|codex\s*(?:登录)?验证|手机号注册|长效手机号/i.test(
       title,
     ) &&
-      !/plus|成品号|独享号|pro\b/i.test(title))
+      ((!/plus|成品号|独享号|pro\b/i.test(title)) ||
+        /全球接[码马🐴]|单次接[码马🐴]|一次性.*接[码马🐴]|接[码马🐴].*成功率/i.test(title) ||
+        (price > 0 && price < 10)))
   ) {
     return "gpt-sms-verify";
   }

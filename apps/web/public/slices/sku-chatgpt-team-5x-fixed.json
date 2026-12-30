@@ -39,6 +39,68 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-yujia-chatgpt-team-ov40q2",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/ov40q2",
+      "title": "頭車到24点｜账号+密码+2FA|  5x team，质保下单后1小时使用，半小时智力，不保证使用额度，看清下单",
+      "rawPriceCny": 82.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 84.56,
+      "usdtPrice": 12.66,
+      "stock": 1,
+      "verifiedMinutesAgo": 301,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-team-rs4hra",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/rs4hra",
+      "title": "头车长效二号｜账号+密码+2FA|  5x team，质保下单后1小时使用，不保证使用额度，不保證智力，看清下单",
+      "rawPriceCny": 82.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 84.56,
+      "usdtPrice": 12.66,
+      "stock": 24,
+      "verifiedMinutesAgo": 301,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-bgj-peipeiai-cc-chatgpt-team-5x-fixed-ld-cy91po",
       "skuId": "chatgpt-team-5x-fixed",
       "merchantId": "peipeiai-cc",
@@ -53,6 +115,31 @@
       "usdtPrice": 12.98,
       "stock": 7,
       "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-plus-chatgpt-team-clv4jb",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/clv4jb",
+      "title": "Team 5X",
+      "rawPriceCny": 77,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 78.93,
+      "usdtPrice": 11.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -258,6 +345,48 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-catfk-catfk-2l361b33-chatgpt-team-short-bftgkz",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/bftgkz",
+      "title": "ChatGPT Business 临期成品号｜非轮转｜质保首登",
+      "rawPriceCny": 17,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 17.42,
+      "usdtPrice": 2.61,
+      "stock": 7,
+      "verifiedMinutesAgo": 301,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "merchantGrade": "A",
+      "baitReason": "远低于官价底线"
     },
     {
       "id": "live-16688-16688-xai-chatgpt-team-5x-fixed-G26141972",
@@ -513,13 +642,13 @@
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 14,
-  "inStockCount": 2,
-  "outOfStockCount": 12,
-  "filteredBaitCount": 6,
+  "quotesCount": 18,
+  "inStockCount": 4,
+  "outOfStockCount": 13,
+  "filteredBaitCount": 7,
   "minLandedCny": 57.38,
-  "minRawLandedCny": 57.38,
-  "medianLandedCny": 86.7,
+  "minRawLandedCny": 17.42,
+  "medianLandedCny": 84.56,
   "maxLandedCny": 1197.97,
   "minSafeLandedCny": 57.38,
   "lowestMerchantId": "peipeiai-cc",
@@ -705,7 +834,7 @@
       "date": "2026-12-30",
       "minCny": 57.38,
       "safeMinCny": 57.38,
-      "medianCny": 86.7
+      "medianCny": 84.56
     }
   ]
 }

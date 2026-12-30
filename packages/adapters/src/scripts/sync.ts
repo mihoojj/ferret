@@ -15,7 +15,7 @@ import {
 } from "@ferret/core";
 import type { RelayProvider, SkuItem, SubscriptionQuote, SyncMetaSlice } from "@ferret/core";
 import { fetchAcgFakaQuotes } from "../adapters/acgfaka.js";
-import { fetchBigejiaQuotes } from "../adapters/bigejia.js";
+import { fetchBigejiaQuotes, matchSubscriptionSku } from "../adapters/bigejia.js";
 import { fetchCatfkQuotes } from "../adapters/catfk.js";
 import { fetchDujiaoPublicQuotes } from "../adapters/dujiao.js";
 import { applyFxRatesToRegions, fetchLiveFxRates } from "../adapters/fx-rate.js";
@@ -223,9 +223,12 @@ async function main() {
           note,
         });
       } else {
-        const cached = (prevQuotesByMerchant.get(entry.id) ?? []).filter((q) =>
-          validSkuIds.has(q.skuId),
-        );
+        const cached = (prevQuotesByMerchant.get(entry.id) ?? []).flatMap((q) => {
+          const remapped = matchSubscriptionSku(q.title, { price: q.rawPriceCny });
+          const nextSkuId = remapped && validSkuIds.has(remapped) ? remapped : q.skuId;
+          if (remapped === null || !validSkuIds.has(nextSkuId)) return [];
+          return [{ ...q, skuId: nextSkuId }];
+        });
         if (cached.length > 0) {
           liveMerchantsSynced += 1;
           for (const q of cached) {

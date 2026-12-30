@@ -136,6 +136,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-catfk-catfk-2l361b33-antigravity-pro-nk2ujj",
+      "skuId": "gemini-pro-year",
+      "merchantId": "catfk-2l361b33",
+      "merchantName": "云猫 AI 福利铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 7400,
+      "merchantUrl": "https://catfk.com/item/nk2ujj",
+      "title": "【Gemini 3个月Pro成品号｜可用Pro4和opus5.5",
+      "rawPriceCny": 113,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 115.82,
+      "usdtPrice": 17.34,
+      "stock": 0,
+      "verifiedMinutesAgo": 301,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-zynexus-ai-gemini-pro-year-19-49",
       "skuId": "gemini-pro-year",
       "merchantId": "zynexus-ai",
@@ -617,7 +648,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 14.51,
       "usdtPrice": 2.17,
-      "stock": 1,
+      "stock": 567,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -629,6 +660,11 @@
         {
           "code": "bait_filtered",
           "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
           "tone": "risk"
         }
       ],
@@ -1077,7 +1113,7 @@
       "landedPriceCny": 41.91,
       "usdtPrice": 6.27,
       "stock": 1004,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1568,7 +1604,7 @@
       "landedPriceCny": 73.29,
       "usdtPrice": 10.97,
       "stock": 58,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1605,7 +1641,7 @@
       "landedPriceCny": 73.29,
       "usdtPrice": 10.97,
       "stock": 58,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2454,6 +2490,11 @@
           "tone": "risk"
         },
         {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
@@ -2482,7 +2523,7 @@
       "landedPriceCny": 15.71,
       "usdtPrice": 2.35,
       "stock": 0,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2667,7 +2708,7 @@
       "landedPriceCny": 18.03,
       "usdtPrice": 2.7,
       "stock": 0,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2936,7 +2977,7 @@
       "landedPriceCny": 25.92,
       "usdtPrice": 3.88,
       "stock": 0,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3178,7 +3219,7 @@
       "landedPriceCny": 27.81,
       "usdtPrice": 4.16,
       "stock": 0,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3215,7 +3256,7 @@
       "landedPriceCny": 29.02,
       "usdtPrice": 4.34,
       "stock": 0,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3262,7 +3303,7 @@
       "landedPriceCny": 29.92,
       "usdtPrice": 4.48,
       "stock": 0,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3299,7 +3340,7 @@
       "landedPriceCny": 31.56,
       "usdtPrice": 4.72,
       "stock": 0,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3346,7 +3387,7 @@
       "landedPriceCny": 32.65,
       "usdtPrice": 4.89,
       "stock": 0,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3430,7 +3471,7 @@
       "landedPriceCny": 57.4,
       "usdtPrice": 8.59,
       "stock": 0,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3702,13 +3743,13 @@
     }
   ],
   "officialCny": 400.8,
-  "quotesCount": 95,
+  "quotesCount": 96,
   "inStockCount": 4,
-  "outOfStockCount": 53,
+  "outOfStockCount": 54,
   "filteredBaitCount": 89,
   "minLandedCny": 1234.2,
   "minRawLandedCny": 11.95,
-  "medianLandedCny": 1376.95,
+  "medianLandedCny": 1288.77,
   "maxLandedCny": 1732.98,
   "minSafeLandedCny": 1234.2,
   "lowestMerchantId": "whh985-shop",
@@ -3894,7 +3935,7 @@
       "date": "2026-12-30",
       "minCny": 1234.2,
       "safeMinCny": 1234.2,
-      "medianCny": 1376.95
+      "medianCny": 1288.77
     }
   ]
 }

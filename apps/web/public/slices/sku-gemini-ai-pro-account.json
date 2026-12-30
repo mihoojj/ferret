@@ -3116,7 +3116,7 @@
       "landedPriceCny": 135.3,
       "usdtPrice": 20.25,
       "stock": 7,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3157,7 +3157,7 @@
       "landedPriceCny": 135.3,
       "usdtPrice": 20.25,
       "stock": 7,
-      "verifiedMinutesAgo": 241,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3210,6 +3210,52 @@
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-gemini-ai-ultra-17vksb",
+      "skuId": "gemini-ai-pro-account",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/17vksb",
+      "title": "Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品~~ 质保订阅30天",
+      "rawPriceCny": 748,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 766.7,
+      "usdtPrice": 114.78,
+      "stock": 4,
+      "verifiedMinutesAgo": 301,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         },
         {
           "code": "ios_iap",
@@ -3916,14 +3962,14 @@
     }
   ],
   "officialCny": 133.5,
-  "quotesCount": 101,
-  "inStockCount": 82,
+  "quotesCount": 102,
+  "inStockCount": 83,
   "outOfStockCount": 19,
   "filteredBaitCount": 0,
   "minLandedCny": 60.27,
   "minRawLandedCny": 60.27,
-  "medianLandedCny": 104.4,
-  "maxLandedCny": 164,
+  "medianLandedCny": 104.9,
+  "maxLandedCny": 766.7,
   "minSafeLandedCny": 71.34,
   "lowestMerchantId": "16688-chuangxing",
   "lowestMerchantName": "AI 创星源头铺",
@@ -4108,7 +4154,7 @@
       "date": "2026-12-30",
       "minCny": 60.27,
       "safeMinCny": 71.34,
-      "medianCny": 104.4
+      "medianCny": 104.9
     }
   ]
 }
