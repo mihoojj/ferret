@@ -63,6 +63,7 @@ export function inferSkuForm(params: {
     id.includes("virtual-card") ||
     id.includes("kyc") ||
     id.includes("telegram") ||
+    id.includes("muse-boost") ||
     /邮箱|接码|虚拟卡|住宅|apple\s*id|kyc|实名/i.test(text)
   ) {
     return "tool";
@@ -92,32 +93,13 @@ export function detectBaitQuote(params: {
   medianLandedCny: number;
   form: SkuForm;
 }): { isBait: boolean; reason?: string } {
-  const { title, landedPriceCny, officialCny, medianLandedCny, form } = params;
+  const { title, landedPriceCny } = params;
 
   if (!Number.isFinite(landedPriceCny) || landedPriceCny <= 0) {
     return { isBait: true, reason: "无效价格" };
   }
   if (BAIT_TITLE_PATTERN.test(title)) {
     return { isBait: true, reason: "引流/差价/咨询专拍" };
-  }
-  if (form !== "tool" && landedPriceCny < 2) {
-    return { isBait: true, reason: "极低引流标价" };
-  }
-  if (form === "direct" && officialCny >= 100 && landedPriceCny < officialCny * 0.22) {
-    return { isBait: true, reason: "远低于官价底线" };
-  }
-  if (form === "account" && officialCny >= 100 && landedPriceCny < officialCny * 0.14) {
-    return { isBait: true, reason: "疑似空号/天卡引流" };
-  }
-  if (form === "cdk" && officialCny >= 80 && landedPriceCny < officialCny * 0.18) {
-    return { isBait: true, reason: "异常低价卡密" };
-  }
-  if (
-    form !== "tool" &&
-    medianLandedCny >= 30 &&
-    landedPriceCny < medianLandedCny * 0.32
-  ) {
-    return { isBait: true, reason: "偏离中位价过低" };
   }
 
   return { isBait: false };

@@ -64,7 +64,7 @@ export function QuoteTable({
   onOpenRelays,
 }: QuoteTableProps) {
   const [onlyInStock, setOnlyInStock] = useState(true);
-  const [excludeBait, setExcludeBait] = useState(true);
+  const [excludeBait, setExcludeBait] = useState(false);
   const [excludeFirstLogin, setExcludeFirstLogin] = useState(false);
   const [excludePassword, setExcludePassword] = useState(false);
   const [selectedTag, setSelectedTag] = useState<string>("all");
@@ -199,8 +199,8 @@ export function QuoteTable({
                   <NumberFlow
                     value={currentMin}
                     format={{
-                      minimumFractionDigits: currency === "CNY" ? 1 : 2,
-                      maximumFractionDigits: currency === "CNY" ? 1 : 2,
+                      minimumFractionDigits: currency === "CNY" && currentMin >= 1 ? 1 : 2,
+                      maximumFractionDigits: currency === "CNY" && currentMin >= 1 ? 1 : 2,
                     }}
                   />
                 </>

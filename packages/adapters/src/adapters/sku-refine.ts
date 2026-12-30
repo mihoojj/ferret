@@ -4,6 +4,11 @@
  * so ranking can stay purely by price. Return null to drop the listing.
  */
 const REFINERS: Record<string, (title: string) => string | null> = {
+  "muse-boost": (t) => {
+    if (/非代邀请|注册邀请/.test(t)) return null;
+    if (/邀请码/.test(t) && !/助力|词元|token|自助邀请|代邀请|一次|1次|\d+亿/i.test(t)) return null;
+    return "muse-boost";
+  },
   "residential-ip": (t) => (/住宅|静态|isp|节点|socks|代理/i.test(t) ? "residential-ip" : null),
   "overseas-email": (t) =>
     /短效|短期|临时|验证码|收码|接码|收信|使用时[间长]|\d+\s*分钟有效|\d+\s*小时(?:拥有|有效)/.test(t) ? null : "overseas-email",
