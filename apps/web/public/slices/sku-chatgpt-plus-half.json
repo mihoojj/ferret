@@ -819,7 +819,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s396388-chatgpt-plus-half-G55862515",
@@ -870,7 +870,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-aizuidijia-chatgpt-plus-half-G53860161",
@@ -1088,7 +1088,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s751933-chatgpt-plus-half-G97770833",
@@ -1478,7 +1478,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-liandong-chatgpt-plus-half-52",
@@ -1571,7 +1571,7 @@
       "landedPriceCny": 67.65,
       "usdtPrice": 10.13,
       "stock": 2,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2350,7 +2350,7 @@
       "landedPriceCny": 71.75,
       "usdtPrice": 10.74,
       "stock": 2,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2446,7 +2446,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-xai-chatgpt-plus-half-G23226625",
@@ -2801,7 +2801,7 @@
       "landedPriceCny": 76.67,
       "usdtPrice": 11.48,
       "stock": 6,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2904,7 +2904,7 @@
       "landedPriceCny": 78.93,
       "usdtPrice": 11.82,
       "stock": 3,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2976,7 +2976,7 @@
       "landedPriceCny": 80.97,
       "usdtPrice": 12.12,
       "stock": 5,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3248,7 +3248,7 @@
       "landedPriceCny": 76.88,
       "usdtPrice": 11.51,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3342,11 +3342,16 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-pingtouge-chatgpt-plus-half-G57032358",
@@ -3379,6 +3384,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3416,11 +3426,16 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s440585-chatgpt-plus-half-G26318046",
@@ -3453,6 +3468,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3490,6 +3510,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3527,6 +3552,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3564,11 +3594,16 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-xai-chatgpt-plus-half-G27450450",
@@ -3601,6 +3636,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3638,6 +3678,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3675,6 +3720,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3758,7 +3808,7 @@
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-jzai1688-chatgpt-plus-half-45-93",
@@ -3811,7 +3861,7 @@
       "landedPriceCny": 7.64,
       "usdtPrice": 1.14,
       "stock": 23,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3874,7 +3924,7 @@
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-catfk-catfk-yujia-chatgpt-plus-half-wpsqn4",
@@ -3890,7 +3940,7 @@
       "landedPriceCny": 8.01,
       "usdtPrice": 1.2,
       "stock": 23,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3964,7 +4014,7 @@
       "landedPriceCny": 11.27,
       "usdtPrice": 1.69,
       "stock": 9,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4001,7 +4051,7 @@
       "landedPriceCny": 11.27,
       "usdtPrice": 1.69,
       "stock": 9,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4186,7 +4236,7 @@
       "landedPriceCny": 16.91,
       "usdtPrice": 2.53,
       "stock": 4,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4223,7 +4273,7 @@
       "landedPriceCny": 16.91,
       "usdtPrice": 2.53,
       "stock": 4,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4370,7 +4420,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-chuangxing-chatgpt-plus-half-G71847755",

@@ -12,17 +12,520 @@
   "lowRegionNote": "非轮转固定车 · 记录不丢失",
   "resetPlatformRef": "codex",
   "billingCycle": "月付",
-  "quotes": [],
+  "quotes": [
+    {
+      "id": "live-bgj-peipeiai-cc-chatgpt-team-5x-fixed-ld-9nso63",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-9nso63",
+      "title": "Team 5x｜二车长效非轮🚗｜质保首登不降智｜用到空间死｜双倍额度｜质保首登空间4H",
+      "rawPriceCny": 56.25,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 57.38,
+      "usdtPrice": 8.59,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-chatgpt-team-5x-fixed-ld-cy91po",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-cy91po",
+      "title": "长效头车不t等空间死 G歌5x team，质保下单半小时降智 不质保限流按额度退默认口水车",
+      "rawPriceCny": 85,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 86.7,
+      "usdtPrice": 12.98,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-chatgpt-team-5x-fixed-G23429793",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G23429793",
+      "title": "5x team 周限制 （质保2h）",
+      "rawPriceCny": 77,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 78.93,
+      "usdtPrice": 11.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-chatgpt-team-5x-fixed-G17726706",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G17726706",
+      "title": "5x team 周限制 （质保2h）",
+      "rawPriceCny": 77,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 78.93,
+      "usdtPrice": 11.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s396388-chatgpt-team-5x-fixed-G20454313",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G20454313",
+      "title": "5x team 周限制 （质保2h）",
+      "rawPriceCny": 77,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 78.93,
+      "usdtPrice": 11.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-chatgpt-team-5x-fixed-G88484891",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G88484891",
+      "title": "5x team 周限制 （质保2h）",
+      "rawPriceCny": 87.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 89.69,
+      "usdtPrice": 13.43,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-team-5x-fixed-G18892211",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G18892211",
+      "title": "【官方充值】 business 5x team+plus（质保30天）",
+      "rawPriceCny": 1122,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1150.05,
+      "usdtPrice": 172.16,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-chatgpt-team-5x-fixed-G88409933",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G88409933",
+      "title": "【官方充值】 business 5x team+plus（质保30天）",
+      "rawPriceCny": 1168.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1197.97,
+      "usdtPrice": 179.34,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-xai-chatgpt-team-5x-fixed-G26141972",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G26141972",
+      "title": "🔥【自营】12.9号【Team 1x】质保30分钟  非轮转 子席位成品号 桌面已绑（同plus额度）",
+      "rawPriceCny": 15.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 15.78,
+      "usdtPrice": 2.36,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-zhushi-chatgpt-team-5x-fixed-G47140092",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-zhushi",
+      "merchantName": "珠世AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7600,
+      "merchantUrl": "https://www.16688.com.cn/goods/G47140092",
+      "title": "🔥【自营】12.9号【Team 1x】质保30分钟  非轮转 子席位成品号 桌面已绑（同plus额度）",
+      "rawPriceCny": 15.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 15.78,
+      "usdtPrice": 2.36,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-chatgpt-team-5x-fixed-G56905553",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G56905553",
+      "title": "🔥【自营】12.9号【Team 1x】质保30分钟  非轮转 子席位成品号 桌面已绑（同plus额度）",
+      "rawPriceCny": 15.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 15.78,
+      "usdtPrice": 2.36,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s396388-chatgpt-team-5x-fixed-G71417022",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-s396388",
+      "merchantName": "灰太狼 AI 会员订阅",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G71417022",
+      "title": "🔥【自营】12.9号【Team 1x】质保30分钟  非轮转 子席位成品号 桌面已绑（同plus额度）",
+      "rawPriceCny": 15.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 15.78,
+      "usdtPrice": 2.36,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-team-5x-fixed-G30096131",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G30096131",
+      "title": "🔥【自营】12.9号【Team 1x】质保30分钟  非轮转 子席位成品号 桌面已绑（同plus额度）",
+      "rawPriceCny": 16.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 17.22,
+      "usdtPrice": 2.58,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s496823-chatgpt-team-5x-fixed-G58986668",
+      "skuId": "chatgpt-team-5x-fixed",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G58986668",
+      "title": "🔥【自营】12.9号【Team 1x】质保30分钟  非轮转 子席位成品号 桌面已绑（同plus额度）",
+      "rawPriceCny": 17.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 17.94,
+      "usdtPrice": 2.69,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    }
+  ],
   "officialCny": 133.6,
-  "quotesCount": 0,
-  "inStockCount": 0,
-  "outOfStockCount": 0,
-  "filteredBaitCount": 0,
-  "minLandedCny": 0,
-  "minRawLandedCny": 0,
-  "medianLandedCny": 0,
-  "maxLandedCny": 0,
-  "minSafeLandedCny": 0,
+  "quotesCount": 14,
+  "inStockCount": 2,
+  "outOfStockCount": 12,
+  "filteredBaitCount": 6,
+  "minLandedCny": 57.38,
+  "minRawLandedCny": 57.38,
+  "medianLandedCny": 86.7,
+  "maxLandedCny": 1197.97,
+  "minSafeLandedCny": 57.38,
+  "lowestMerchantId": "peipeiai-cc",
+  "lowestMerchantName": "佩佩 AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "Team 5x｜二车长效非轮🚗｜质保首登不降智｜用到空间死｜双倍额度｜质保首登空间4H",
   "priceHistory30d": [
     {
       "date": "2026-12-01",
@@ -200,9 +703,9 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 0,
-      "safeMinCny": 0,
-      "medianCny": 0
+      "minCny": 57.38,
+      "safeMinCny": 57.38,
+      "medianCny": 86.7
     }
   ]
 }

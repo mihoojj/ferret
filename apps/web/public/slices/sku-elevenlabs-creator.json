@@ -46,7 +46,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s211613-elevenlabs-creator-G84567871",
@@ -288,7 +288,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -313,7 +319,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -338,7 +350,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -417,7 +435,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 5.64,
       "usdtPrice": 0.84,
-      "stock": 1,
+      "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -491,7 +509,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 18.04,
       "usdtPrice": 2.7,
-      "stock": 1,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -528,7 +546,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 18.57,
       "usdtPrice": 2.78,
-      "stock": 1,
+      "stock": 18,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -787,7 +805,7 @@
   "minSafeLandedCny": 37.12,
   "lowestMerchantId": "16688-s692880",
   "lowestMerchantName": "商家 2222 AI 铺",
-  "lowestMerchantGrade": "B",
+  "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "🎙️【稀缺高稳·131K积分】ElevenLabs AI语音 Vibi兑换码 按量扣减 质保30天",
   "priceHistory30d": [
     {

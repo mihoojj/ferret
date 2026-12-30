@@ -104,7 +104,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-catfk-catfk-wuapi-supergrok-heavy-yf71qx",
@@ -120,7 +120,7 @@
       "landedPriceCny": 711.56,
       "usdtPrice": 106.52,
       "stock": 20,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -253,7 +253,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-catfk-catfk-wuapi-supergrok-heavy-k24xdo",
@@ -269,7 +269,7 @@
       "landedPriceCny": 815.9,
       "usdtPrice": 122.14,
       "stock": 14,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -281,6 +281,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "ios_iap",
@@ -387,7 +392,7 @@
       "landedPriceCny": 884.06,
       "usdtPrice": 132.34,
       "stock": 14,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -433,7 +438,7 @@
       "landedPriceCny": 884.06,
       "usdtPrice": 132.34,
       "stock": 50,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -812,7 +817,7 @@
       "landedPriceCny": 1401.69,
       "usdtPrice": 209.83,
       "stock": 10,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -919,7 +924,7 @@
       "landedPriceCny": 1404.25,
       "usdtPrice": 210.22,
       "stock": 10,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1205,7 +1210,7 @@
       "landedPriceCny": 1488.3,
       "usdtPrice": 222.8,
       "stock": 25,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1236,7 +1241,7 @@
       "landedPriceCny": 1488.3,
       "usdtPrice": 222.8,
       "stock": 25,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1513,7 +1518,7 @@
       "landedPriceCny": 1578.5,
       "usdtPrice": 236.3,
       "stock": 2,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1626,7 +1631,7 @@
       "landedPriceCny": 1634.87,
       "usdtPrice": 244.74,
       "stock": 5,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1667,7 +1672,7 @@
       "landedPriceCny": 1634.87,
       "usdtPrice": 244.74,
       "stock": 5,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1764,7 +1769,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s440585-supergrok-heavy-G91071489",
@@ -1825,7 +1830,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-16688-supergrok-heavy-239",
@@ -1911,7 +1916,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-sff05-top-supergrok-heavy-5573",
@@ -2122,6 +2127,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -2153,6 +2163,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -2184,6 +2199,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -2277,10 +2297,15 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s401613-supergrok-heavy-G68177984",
@@ -2308,6 +2333,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -2373,7 +2403,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s401613-supergrok-heavy-G91242139",
@@ -2432,6 +2462,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -2463,6 +2498,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -2494,6 +2534,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -2525,6 +2570,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -2668,7 +2718,7 @@
       "landedPriceCny": 1383.75,
       "usdtPrice": 207.15,
       "stock": 0,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,

@@ -682,7 +682,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -997,6 +1003,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,

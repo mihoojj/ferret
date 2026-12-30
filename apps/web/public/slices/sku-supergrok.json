@@ -88,7 +88,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 71.4,
       "usdtPrice": 10.69,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -120,7 +120,7 @@
       "landedPriceCny": 71.75,
       "usdtPrice": 10.74,
       "stock": 2,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -280,7 +280,7 @@
       "landedPriceCny": 73.29,
       "usdtPrice": 10.97,
       "stock": 63,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -311,7 +311,7 @@
       "landedPriceCny": 73.29,
       "usdtPrice": 10.97,
       "stock": 63,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -497,7 +497,7 @@
       "landedPriceCny": 74.82,
       "usdtPrice": 11.2,
       "stock": 63,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -955,7 +955,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-zynexus-ai-supergrok-11-11",
@@ -1514,7 +1514,7 @@
       "landedPriceCny": 220.37,
       "usdtPrice": 32.99,
       "stock": 50,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1539,7 +1539,7 @@
       "landedPriceCny": 221.14,
       "usdtPrice": 33.1,
       "stock": 50,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1728,7 +1728,7 @@
       "landedPriceCny": 224.37,
       "usdtPrice": 33.59,
       "stock": 45,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1769,7 +1769,7 @@
       "landedPriceCny": 225.5,
       "usdtPrice": 33.76,
       "stock": 25,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2333,7 +2333,7 @@
       "landedPriceCny": 235.75,
       "usdtPrice": 35.29,
       "stock": 50,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2399,7 +2399,7 @@
       "landedPriceCny": 236.77,
       "usdtPrice": 35.44,
       "stock": 77,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2471,7 +2471,7 @@
       "landedPriceCny": 240.87,
       "usdtPrice": 36.06,
       "stock": 1,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2759,6 +2759,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-bgj-peipeiai-cc-supergrok-s16-G73504827",
+      "skuId": "supergrok",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G73504827",
+      "title": "【卡冲官方充值】美区 Gork Premium CDK",
+      "rawPriceCny": 250,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 255,
+      "usdtPrice": 38.17,
+      "stock": 135,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-lufei-supergrok-G26841849",
       "skuId": "supergrok",
       "merchantId": "16688-lufei",
@@ -2992,7 +3033,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s440585-supergrok-G49523490",
@@ -3380,7 +3421,7 @@
       "landedPriceCny": 95.84,
       "usdtPrice": 14.35,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3421,7 +3462,7 @@
       "landedPriceCny": 106.6,
       "usdtPrice": 15.96,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3452,7 +3493,7 @@
       "landedPriceCny": 124.03,
       "usdtPrice": 18.57,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3488,7 +3529,7 @@
       "landedPriceCny": 133.25,
       "usdtPrice": 19.95,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3752,7 +3793,7 @@
       "landedPriceCny": 0.66,
       "usdtPrice": 0.1,
       "stock": 14,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3810,7 +3851,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-aivora-cn-supergrok-143-183",
@@ -3961,48 +4002,6 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-bgj-peipeiai-cc-supergrok-ld-m5u08n",
-      "skuId": "supergrok",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-ld-m5u08n",
-      "title": "【长效高权普号】Gr0K稳定普号/长效微软邮箱/适合开订阅/可开票",
-      "rawPriceCny": 18.75,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 19.13,
-      "usdtPrice": 2.86,
-      "stock": 22,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-dj-shopcloudrise-supergrok-5945-5941",
       "skuId": "supergrok",
       "merchantId": "shopcloudrise",
@@ -4090,7 +4089,7 @@
       "landedPriceCny": 47.15,
       "usdtPrice": 7.06,
       "stock": 71,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4200,7 +4199,7 @@
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-shopcloudrise-supergrok-5954-0",
@@ -4447,12 +4446,12 @@
   ],
   "officialCny": 200.4,
   "quotesCount": 125,
-  "inStockCount": 97,
+  "inStockCount": 98,
   "outOfStockCount": 14,
-  "filteredBaitCount": 20,
+  "filteredBaitCount": 19,
   "minLandedCny": 69.19,
   "minRawLandedCny": 0.51,
-  "medianLandedCny": 221.4,
+  "medianLandedCny": 224.37,
   "maxLandedCny": 663,
   "minSafeLandedCny": 184.88,
   "lowestMerchantId": "16688-aizuidijia",
@@ -4638,7 +4637,7 @@
       "date": "2026-12-30",
       "minCny": 69.19,
       "safeMinCny": 184.88,
-      "medianCny": 221.4
+      "medianCny": 224.37
     }
   ]
 }

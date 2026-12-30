@@ -316,6 +316,9 @@ export function analyzeQuotePitfalls(params: {
   const lower = title.toLowerCase();
 
   const firstLoginOnly = /仅保首登|首登质保|临时通道|不保售后|首登即止/.test(title);
+  const shortWarranty15 = /(?:质保|保)15天|15天质保/.test(title);
+  const shortWarrantyAny =
+    shortWarranty15 || /(?:质保|保)(?:14|10|7|3|1)天|(?:14|10|7|3|1)天质保|保\d+[hH小时]/.test(title);
   const noBanWarranty = /不质保封号|不包封号|封号不保/.test(title);
   const existingSubOnly = /限老号续费|订阅期间续费|当前是free不行|仅限老号|老号专充/.test(title);
   const requiresPassword = /需交密码|需发邮箱密码|人工代登|提供密码|上号代充|协助充值/.test(title);
@@ -357,8 +360,12 @@ export function analyzeQuotePitfalls(params: {
   if (requiresPassword) tags.push({ code: "requires_password", label: "需交密码", tone: "warn" });
   if (isShared) tags.push({ code: "shared", label: "拼车共享", tone: "warn" });
 
-  // Core positive guarantees
-  if (dualWarranty && !firstLoginOnly) {
+  // Core positive guarantees (never grant 满月全保 / 质保30天 when title specifies short warranty like 质保15天)
+  if (shortWarranty15 && !firstLoginOnly) {
+    tags.push({ code: "warranty_15d", label: "质保15天", tone: "warn" });
+  } else if (shortWarrantyAny && !firstLoginOnly) {
+    tags.push({ code: "warranty_short", label: "短周期质保", tone: "warn" });
+  } else if (dualWarranty && !firstLoginOnly) {
     tags.push({ code: "dual_warranty", label: "满月全保", tone: "safe" });
   } else if (warranty30 && !firstLoginOnly) {
     tags.push({ code: "warranty_30d", label: "质保30天", tone: "safe" });

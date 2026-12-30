@@ -35,13 +35,18 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-liandong-kling-ai-333",
@@ -181,7 +186,7 @@
   "minSafeLandedCny": 367.2,
   "lowestMerchantId": "peipeiai-cc",
   "lowestMerchantName": "佩佩 AI",
-  "lowestMerchantGrade": "B",
+  "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "Kling 可灵 国际版8000积分premium （质保24h)",
   "priceHistory30d": [
     {

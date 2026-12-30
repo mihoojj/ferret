@@ -43,10 +43,16 @@ export function matchSubscriptionSku(
   const price = hints?.price ?? 0;
   const text = `${brand} ${plan} ${title}`;
 
+  const isDirectTopupSignal = /直充|代充|卡充|卡付|充值到自己|原号续费|自助充值|官方充值|官方代充|兑换码|激活码/i.test(
+    title,
+  );
   const isAccount =
     /独享成品|成品号|成品|白号|独立账号|新号/.test(fulfillment) ||
     /成品号|成品|独享号|白号|账密2fa|稳定老号/i.test(title) ||
-    (/plus\s*账号|pro\s*账号/i.test(title) && !/直充|代充|卡充|充值到自己|原号/.test(title));
+    ((/plus\s*账号|pro\s*账号|plus\s*老号|pro\s*老号|(?:icloud|gmail|微软|谷歌)邮箱|已接[码马🐴]|未接[码马🐴]/i.test(
+      title,
+    )) &&
+      !isDirectTopupSignal);
   const cleanedShortCheck = title.replace(
     /不可超\d+天|囤卡[^\s，,。]*?\d+天|已养\d+天|非日抛/g,
     "",
@@ -59,7 +65,9 @@ export function matchSubscriptionSku(
   // ── Infrastructure & Utilities (high-precision first) ──────────────
   if (
     brand === "sms" ||
-    (/(?<!已|未|要|自己)接[码马🐴]|协助接|短信验证|收码|otp\s*号码|codex\s*登录验证|长效手机号/i.test(title) &&
+    (/(?<!已|未|要|自己)接[码马🐴]|协助接|短信验证|收码|otp\s*号码|codex\s*(?:登录)?验证|手机号注册|长效手机号/i.test(
+      title,
+    ) &&
       !/plus|成品号|独享号|pro\b/i.test(title))
   ) {
     return "gpt-sms-verify";
@@ -270,7 +278,10 @@ export function matchSubscriptionSku(
   if (/\bk12\b|教师认证|美国教师/i.test(title)) {
     return "gpt-k12";
   }
-  if (brand === "openai" || /chatgpt|gpt|codex|openai/i.test(text)) {
+  if (
+    brand === "openai" ||
+    /chatgpt|gpt|codex|openai|(?:20x|10x|5x|2x|1x)\s*team|team\s*(?:20x|10x|5x|2x|1x)/i.test(text)
+  ) {
     if (/cyber|安全研究|安全认证/i.test(title)) {
       return "gpt-cyber";
     }
@@ -327,7 +338,10 @@ export function matchSubscriptionSku(
     }
     if (
       /\bgo\b/i.test(plan) ||
-      /chatgpt\s*go|gpt[^a-z0-9]{0,12}(?:codex\s*)?go\b|\bg\s+go\b|codex\s*go\b|go\s*会员/i.test(title)
+      (/chatgpt\s*go|gpt[^a-z0-9]{0,12}(?:codex\s*)?go\b|\bg\s+go\b|codex[\s/·_-]*go\b|\/go\b|go\s*会员/i.test(
+        title,
+      ) &&
+        !/plus|pro\b/i.test(title))
     ) {
       if (/年卡|年付|12个月|包年/i.test(title) || price >= 160) {
         return "chatgpt-go-year";
@@ -335,8 +349,10 @@ export function matchSubscriptionSku(
       return "chatgpt-go";
     }
     if (
-      /(?:免费账?号|免费试用账号|未开通\s*plus|白号|普通账?号|普号|谱号|手工新号|未订阅)/i.test(title) &&
-      (!/plus|pro|team/i.test(title) || /未开通\s*plus|免费试用/i.test(title)) &&
+      /(?:免费账?号|免费试用账号|未开通\s*plus|有免费\s*plus\s*资格|free\s*成品号|白号|普通账?号|普号|谱号|手工新号|未订阅)/i.test(
+        title,
+      ) &&
+      (!/plus|pro|team/i.test(title) || /未开通\s*plus|免费试用|有免费\s*plus\s*资格|free\s*成品号/i.test(title)) &&
       (price === 0 || price < 35)
     ) {
       return "gpt-free-account";

@@ -284,7 +284,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 12.4,
       "usdtPrice": 1.86,
-      "stock": 78,
+      "stock": 77,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -662,11 +662,16 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s396388-gemini-pro-year-G57632203",
@@ -694,11 +699,16 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s393579-gemini-pro-year-G71605989",
@@ -726,6 +736,11 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -758,6 +773,11 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -790,6 +810,11 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -824,9 +849,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -866,9 +891,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -908,9 +933,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -950,9 +975,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -1052,7 +1077,7 @@
       "landedPriceCny": 41.91,
       "usdtPrice": 6.27,
       "stock": 1004,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1214,9 +1239,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -1256,9 +1281,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -1305,7 +1330,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s186302-gemini-pro-year-G83931692",
@@ -1527,7 +1552,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-catfk-catfk-plus-gemini-pro-year-b4urd4",
@@ -1543,7 +1568,7 @@
       "landedPriceCny": 73.29,
       "usdtPrice": 10.97,
       "stock": 58,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1580,7 +1605,7 @@
       "landedPriceCny": 73.29,
       "usdtPrice": 10.97,
       "stock": 58,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2457,7 +2482,7 @@
       "landedPriceCny": 15.71,
       "usdtPrice": 2.35,
       "stock": 0,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2642,7 +2667,7 @@
       "landedPriceCny": 18.03,
       "usdtPrice": 2.7,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2858,7 +2883,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s382980-gemini-pro-year-G35590407",
@@ -2911,7 +2936,7 @@
       "landedPriceCny": 25.92,
       "usdtPrice": 3.88,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3043,7 +3068,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-zhushi-gemini-pro-year-G20553615",
@@ -3137,7 +3162,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-catfk-catfk-ggbondai-gemini-pro-year-f5lhu1",
@@ -3153,7 +3178,7 @@
       "landedPriceCny": 27.81,
       "usdtPrice": 4.16,
       "stock": 0,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3190,7 +3215,7 @@
       "landedPriceCny": 29.02,
       "usdtPrice": 4.34,
       "stock": 0,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3237,7 +3262,7 @@
       "landedPriceCny": 29.92,
       "usdtPrice": 4.48,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3274,7 +3299,7 @@
       "landedPriceCny": 31.56,
       "usdtPrice": 4.72,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3321,7 +3346,7 @@
       "landedPriceCny": 32.65,
       "usdtPrice": 4.89,
       "stock": 0,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3405,7 +3430,7 @@
       "landedPriceCny": 57.4,
       "usdtPrice": 8.59,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3456,9 +3481,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -3468,7 +3493,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s764490-gemini-pro-year-G55274858",
@@ -3498,9 +3523,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -3540,9 +3565,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -3619,9 +3644,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -3661,9 +3686,9 @@
           "tone": "risk"
         },
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",

@@ -294,7 +294,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s764490-google-ai-plus-G87692052",
@@ -722,7 +722,7 @@
       "landedPriceCny": 39.46,
       "usdtPrice": 5.91,
       "stock": 45,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -758,7 +758,7 @@
       "landedPriceCny": 39.46,
       "usdtPrice": 5.91,
       "stock": 45,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -794,7 +794,7 @@
       "landedPriceCny": 39.46,
       "usdtPrice": 5.91,
       "stock": 103,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -907,7 +907,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s440585-google-ai-plus-G67095796",
@@ -1092,7 +1092,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-peipeiai-cc-google-ai-plus-s16-G44048360",
@@ -1123,7 +1123,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s496823-google-ai-plus-G26300215",
@@ -1195,7 +1195,7 @@
       "landedPriceCny": 59.76,
       "usdtPrice": 8.95,
       "stock": 10,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1226,7 +1226,7 @@
       "landedPriceCny": 59.76,
       "usdtPrice": 8.95,
       "stock": 10,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1264,9 +1264,15 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_15d",
+          "label": "质保15天",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-peipeiai-cc-google-ai-plus-ld-ou7wcz",
@@ -1317,7 +1323,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-dj-maihao-ai-google-ai-plus-42290-46504",
@@ -1559,7 +1565,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-chuangxing-google-ai-plus-G28000118",
@@ -1693,7 +1699,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-chuangxing-google-ai-plus-G38971106",

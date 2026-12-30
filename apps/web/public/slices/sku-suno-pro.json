@@ -13,37 +13,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-bgj-aisourceshop-suno-pro-1000030-2",
-      "skuId": "suno-pro",
-      "merchantId": "aisourceshop",
-      "merchantName": "AI源头批发站",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 9600,
-      "merchantUrl": "https://aisourceshop.com/item/1000030",
-      "title": "Suno AI 音乐独享会员账号（Pro 1个月 / Premier 7天 / Premier 1个月10K积分） · Suno Premier 1个月满10,000积分 · 7天质保（人工交付 · 可新号或原号升级）",
-      "rawPriceCny": 198,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 201.96,
-      "usdtPrice": 30.23,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-lccd-suno-pro-G47066790",
       "skuId": "suno-pro",
       "merchantId": "16688-lccd",
@@ -170,19 +139,19 @@
     }
   ],
   "officialCny": 66.8,
-  "quotesCount": 6,
-  "inStockCount": 1,
+  "quotesCount": 5,
+  "inStockCount": 0,
   "outOfStockCount": 5,
   "filteredBaitCount": 0,
-  "minLandedCny": 201.96,
-  "minRawLandedCny": 201.96,
+  "minLandedCny": 5.64,
+  "minRawLandedCny": 5.64,
   "medianLandedCny": 6.15,
-  "maxLandedCny": 201.96,
-  "minSafeLandedCny": 201.96,
-  "lowestMerchantId": "aisourceshop",
-  "lowestMerchantName": "AI源头批发站",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Suno AI 音乐独享会员账号（Pro 1个月 / Premier 7天 / Premier 1个月10K积分） · Suno Premier 1个月满10,000积分 · 7天质保（人工交付 · 可新号或原号升级）",
+  "maxLandedCny": 6.41,
+  "minSafeLandedCny": 5.64,
+  "lowestMerchantId": "16688-lccd",
+  "lowestMerchantName": "奶小崽专卖小铺",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "【教程】Suno AI音乐与声音变现全攻略 | 2026新版 0乐理3分钟出神曲+结构化歌词Prompt+4条变现路径与版权避坑",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -360,8 +329,8 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 201.96,
-      "safeMinCny": 201.96,
+      "minCny": 5.64,
+      "safeMinCny": 5.64,
       "medianCny": 6.15
     }
   ]

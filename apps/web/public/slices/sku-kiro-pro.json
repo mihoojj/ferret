@@ -60,7 +60,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-shuishui-kiro-pro-G34070090",
@@ -624,7 +624,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -649,7 +655,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -674,7 +686,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -699,7 +717,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -786,7 +810,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -811,7 +841,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -836,7 +872,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -861,7 +903,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1002,7 +1050,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s186302-kiro-pro-G25902025",
@@ -1061,7 +1109,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1158,7 +1212,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1253,7 +1313,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s915775-kiro-pro-G71357921",
@@ -1557,7 +1617,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s440585-kiro-pro-G43355879",
@@ -1727,7 +1787,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s989312-kiro-pro-G52394049",
@@ -2250,7 +2310,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-peipeiai-cc-kiro-pro-ld-24fuba",
@@ -2292,7 +2352,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 133.6,

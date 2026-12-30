@@ -632,6 +632,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"

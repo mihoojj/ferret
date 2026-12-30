@@ -72,7 +72,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-runway-pro-1000010-0",
@@ -100,6 +100,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "card_key",
@@ -216,7 +221,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-aisourceshop-runway-pro-1000010-1",

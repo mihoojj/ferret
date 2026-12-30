@@ -288,6 +288,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -318,6 +323,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -350,6 +360,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -381,6 +396,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -410,7 +430,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     }

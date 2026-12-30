@@ -298,7 +298,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-peipeiai-cc-residential-ip-s16-G99640735",
@@ -334,7 +334,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-aizuidijia-residential-ip-G40028827",
@@ -1002,7 +1002,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-nnnn-residential-ip-G81970233",
@@ -1092,7 +1092,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.27,
       "usdtPrice": 0.19,
-      "stock": 2683,
+      "stock": 2682,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1101,6 +1101,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1153,7 +1158,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.32,
       "usdtPrice": 0.2,
-      "stock": 2683,
+      "stock": 2682,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1162,6 +1167,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1174,7 +1184,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-maidangxie-residential-ip-G46385754",
@@ -1198,6 +1208,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1225,7 +1240,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.36,
       "usdtPrice": 0.2,
-      "stock": 2683,
+      "stock": 2682,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1234,6 +1249,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1271,6 +1291,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1297,7 +1322,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.38,
       "usdtPrice": 0.21,
-      "stock": 2683,
+      "stock": 2682,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1306,6 +1331,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1343,6 +1373,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1378,6 +1413,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1415,6 +1455,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1450,6 +1495,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1487,6 +1537,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1523,6 +1578,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1534,7 +1594,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-pifa-residential-ip-G11227619",
@@ -1558,6 +1618,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1595,6 +1660,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1621,7 +1691,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.57,
       "usdtPrice": 0.24,
-      "stock": 2683,
+      "stock": 2682,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1630,6 +1700,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1667,6 +1742,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1702,6 +1782,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1739,6 +1824,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1774,6 +1864,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1811,6 +1906,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1847,6 +1947,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -1873,7 +1978,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.58,
       "usdtPrice": 0.24,
-      "stock": 2683,
+      "stock": 2682,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1882,6 +1987,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "reg_us",
           "label": "美区",
@@ -1919,6 +2029,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -1949,6 +2064,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1981,6 +2101,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -2011,6 +2136,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -2074,6 +2204,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -2105,13 +2240,18 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lufei-residential-ip-G97210417",
@@ -2135,6 +2275,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -2167,6 +2312,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -2197,6 +2347,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -2229,6 +2384,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -2250,7 +2410,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.26,
       "usdtPrice": 0.34,
-      "stock": 456,
+      "stock": 455,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2259,6 +2419,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -2281,7 +2446,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.26,
       "usdtPrice": 0.34,
-      "stock": 456,
+      "stock": 455,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2290,6 +2455,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -2312,7 +2482,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.36,
       "usdtPrice": 0.35,
-      "stock": 456,
+      "stock": 455,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2321,6 +2491,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -2343,7 +2518,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.46,
       "usdtPrice": 0.37,
-      "stock": 456,
+      "stock": 455,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2352,6 +2527,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -2405,7 +2585,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.56,
       "usdtPrice": 0.38,
-      "stock": 456,
+      "stock": 455,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2414,6 +2594,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -2612,7 +2797,7 @@
       "landedPriceCny": 6.76,
       "usdtPrice": 1.01,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2637,7 +2822,7 @@
       "landedPriceCny": 6.76,
       "usdtPrice": 1.01,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2754,7 +2939,7 @@
       "landedPriceCny": 24.8,
       "usdtPrice": 3.71,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2785,7 +2970,7 @@
       "landedPriceCny": 25.62,
       "usdtPrice": 3.84,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2816,7 +3001,7 @@
       "landedPriceCny": 26.61,
       "usdtPrice": 3.98,
       "stock": 1,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3351,7 +3536,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s396388-residential-ip-G10538798",
@@ -3382,7 +3567,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s393579-residential-ip-G18045400",
@@ -3526,7 +3711,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s396388-residential-ip-G16784688",
@@ -3562,7 +3747,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s440585-residential-ip-G60468020",

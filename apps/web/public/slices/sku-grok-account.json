@@ -42,7 +42,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s989312-grok-account-G41890656",
@@ -243,7 +243,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 100.33,
       "usdtPrice": 15.02,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "无质保/不退换",
@@ -378,7 +378,7 @@
       "landedPriceCny": 56.37,
       "usdtPrice": 8.44,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -409,7 +409,7 @@
       "landedPriceCny": 69.7,
       "usdtPrice": 10.43,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -417,6 +417,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_15d",
+          "label": "质保15天",
+          "tone": "warn"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -501,6 +506,48 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-bgj-peipeiai-cc-grok-account-ld-m5u08n",
+      "skuId": "grok-account",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-m5u08n",
+      "title": "【长效高权普号】Gr0K稳定普号/长效微软邮箱/适合开订阅/可开票",
+      "rawPriceCny": 18.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 19.13,
+      "usdtPrice": 2.86,
+      "stock": 22,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "疑似空号/天卡引流",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "疑似空号/天卡引流",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-lccd-grok-account-G76520882",
       "skuId": "grok-account",
       "merchantId": "16688-lccd",
@@ -531,6 +578,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -575,6 +627,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -615,6 +672,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -659,6 +721,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -666,7 +733,7 @@
       ],
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-lufei-grok-account-G61110955",
@@ -699,6 +766,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -743,6 +815,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -754,10 +831,10 @@
     }
   ],
   "officialCny": 200.4,
-  "quotesCount": 21,
+  "quotesCount": 22,
   "inStockCount": 11,
   "outOfStockCount": 8,
-  "filteredBaitCount": 8,
+  "filteredBaitCount": 9,
   "minLandedCny": 57.38,
   "minRawLandedCny": 0.02,
   "medianLandedCny": 90.12,
@@ -765,7 +842,7 @@
   "minSafeLandedCny": 57.38,
   "lowestMerchantId": "peipeiai-cc",
   "lowestMerchantName": "佩佩 AI",
-  "lowestMerchantGrade": "B",
+  "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "Gr0k Premium 4X | Gr0k Bot | Gr0k Build | 8倍额度 | 14天独享成品号",
   "priceHistory30d": [
     {

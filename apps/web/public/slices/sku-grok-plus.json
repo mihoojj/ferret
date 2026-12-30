@@ -88,7 +88,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 42.13,
       "usdtPrice": 6.31,
-      "stock": 1,
+      "stock": 24,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -113,7 +113,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 43.23,
       "usdtPrice": 6.47,
-      "stock": 1,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -146,7 +146,13 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -886,7 +892,7 @@
       "landedPriceCny": 57.5,
       "usdtPrice": 8.61,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -911,7 +917,7 @@
       "landedPriceCny": 57.5,
       "usdtPrice": 8.61,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -936,7 +942,7 @@
       "landedPriceCny": 57.5,
       "usdtPrice": 8.61,
       "stock": 216,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1366,7 +1372,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s396388-grok-plus-G28741758",
@@ -1407,7 +1413,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s692880-grok-plus-G55628043",
@@ -1448,7 +1454,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s393579-grok-plus-G36234056",
@@ -1536,7 +1542,7 @@
       "landedPriceCny": 58.43,
       "usdtPrice": 8.75,
       "stock": 100,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1561,7 +1567,7 @@
       "landedPriceCny": 58.43,
       "usdtPrice": 8.75,
       "stock": 100,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1689,7 +1695,7 @@
       "landedPriceCny": 61.29,
       "usdtPrice": 9.18,
       "stock": 100,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2021,7 +2027,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s496823-grok-plus-G17035829",
@@ -2221,7 +2227,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-peipeiai-cc-grok-plus-ld-zhuw4s",
@@ -2246,7 +2252,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-liandong-grok-plus-202",
@@ -2370,7 +2376,7 @@
       "landedPriceCny": 69.91,
       "usdtPrice": 10.47,
       "stock": 7,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2411,7 +2417,7 @@
       "landedPriceCny": 69.91,
       "usdtPrice": 10.47,
       "stock": 7,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2559,7 +2565,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s440585-grok-plus-G28880501",
@@ -2764,7 +2770,7 @@
       "landedPriceCny": 71.75,
       "usdtPrice": 10.74,
       "stock": 1,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2830,7 +2836,7 @@
       "landedPriceCny": 72.77,
       "usdtPrice": 10.89,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3035,7 +3041,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s440585-grok-plus-G64667797",
@@ -3153,7 +3159,7 @@
       "landedPriceCny": 76.67,
       "usdtPrice": 11.48,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3194,7 +3200,7 @@
       "landedPriceCny": 78.93,
       "usdtPrice": 11.82,
       "stock": 11,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3219,7 +3225,7 @@
       "landedPriceCny": 78.93,
       "usdtPrice": 11.82,
       "stock": 11,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3244,7 +3250,7 @@
       "landedPriceCny": 78.93,
       "usdtPrice": 11.82,
       "stock": 11,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3294,7 +3300,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lufei-grok-plus-G78949582",
@@ -3428,7 +3434,7 @@
       "landedPriceCny": 80.16,
       "usdtPrice": 12,
       "stock": 1,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3469,7 +3475,7 @@
       "landedPriceCny": 82,
       "usdtPrice": 12.28,
       "stock": 7,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3577,7 +3583,7 @@
       "landedPriceCny": 91.23,
       "usdtPrice": 13.66,
       "stock": 11,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,

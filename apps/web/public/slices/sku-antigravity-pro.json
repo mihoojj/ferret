@@ -136,6 +136,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "bank_card",
           "label": "银行卡充",
           "tone": "neutral"
@@ -192,6 +197,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "bank_card",
           "label": "银行卡充",
           "tone": "neutral"
@@ -223,7 +233,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-faith6-online-antigravity-pro-42-56",
@@ -303,6 +313,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -459,14 +474,20 @@
       "landedPriceCny": 66.63,
       "usdtPrice": 9.97,
       "stock": 21,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -720,7 +741,7 @@
       "landedPriceCny": 106.44,
       "usdtPrice": 15.93,
       "stock": 4,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -751,7 +772,7 @@
       "landedPriceCny": 107.11,
       "usdtPrice": 16.03,
       "stock": 4,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -962,7 +983,7 @@
       "landedPriceCny": 112.75,
       "usdtPrice": 16.88,
       "stock": 4,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1127,7 +1148,7 @@
       "landedPriceCny": 124.03,
       "usdtPrice": 18.57,
       "stock": 6,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1228,6 +1249,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -1395,7 +1421,7 @@
       "landedPriceCny": 140.94,
       "usdtPrice": 21.1,
       "stock": 4,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1439,6 +1465,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -1498,7 +1529,7 @@
       "landedPriceCny": 156.03,
       "usdtPrice": 23.36,
       "stock": 70,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1529,7 +1560,7 @@
       "landedPriceCny": 187.66,
       "usdtPrice": 28.09,
       "stock": 715,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1560,7 +1591,7 @@
       "landedPriceCny": 187.66,
       "usdtPrice": 28.09,
       "stock": 715,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1591,7 +1622,7 @@
       "landedPriceCny": 246,
       "usdtPrice": 36.83,
       "stock": 49,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1616,7 +1647,7 @@
       "landedPriceCny": 405.9,
       "usdtPrice": 60.76,
       "stock": 1185,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1774,7 +1805,7 @@
       "landedPriceCny": 31.56,
       "usdtPrice": 4.72,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1845,7 +1876,7 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-catfk-catfk-ggbondai-antigravity-pro-zwyvit",
@@ -1861,7 +1892,7 @@
       "landedPriceCny": 33.86,
       "usdtPrice": 5.07,
       "stock": 0,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1954,7 +1985,7 @@
       "landedPriceCny": 36.08,
       "usdtPrice": 5.4,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1979,7 +2010,7 @@
       "landedPriceCny": 36.48,
       "usdtPrice": 5.46,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2010,7 +2041,7 @@
       "landedPriceCny": 37.2,
       "usdtPrice": 5.57,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2072,7 +2103,7 @@
       "landedPriceCny": 39.9,
       "usdtPrice": 5.97,
       "stock": 0,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2159,7 +2190,7 @@
       "landedPriceCny": 42.63,
       "usdtPrice": 6.38,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2364,6 +2395,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -2451,6 +2487,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -2518,9 +2559,9 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -2545,7 +2586,7 @@
       "landedPriceCny": 115.82,
       "usdtPrice": 17.34,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2616,9 +2657,9 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -2674,7 +2715,7 @@
       "landedPriceCny": 3.36,
       "usdtPrice": 0.5,
       "stock": 18,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2769,7 +2810,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-shuishui-antigravity-pro-G83921238",
@@ -2802,6 +2843,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -2839,6 +2885,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -2876,6 +2927,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -2913,6 +2969,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -2950,11 +3011,16 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s915775-antigravity-pro-G31836491",
@@ -2987,6 +3053,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3024,6 +3095,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3061,6 +3137,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -3434,7 +3515,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-cat-mengzeshop-16688-antigravity-pro-416",
+      "id": "live-cat-mengzeshop-16688-antigravity-pro-417",
       "skuId": "antigravity-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -3626,7 +3707,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s764490-antigravity-pro-G65839402",
@@ -3895,7 +3976,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lufei-antigravity-pro-G69666691",
@@ -4154,7 +4235,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-peipeiai-cc-antigravity-pro-ld-8x78oo",
@@ -4186,7 +4267,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-bgj-peipeiai-cc-antigravity-pro-ld-orifrc",
@@ -4218,7 +4299,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s393579-antigravity-pro-G88214064",
@@ -4827,7 +4908,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lccd-antigravity-pro-G87100363",
@@ -5321,7 +5402,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-aizuidijia-antigravity-pro-G53948015",
@@ -5790,7 +5871,7 @@
       ],
       "isBait": true,
       "baitReason": "远低于官价底线",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 133.5,

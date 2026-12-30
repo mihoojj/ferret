@@ -69,6 +69,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": false,
@@ -154,7 +159,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 0.34,
       "usdtPrice": 0.05,
-      "stock": 31359,
+      "stock": 31328,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -423,7 +428,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-xai-overseas-email-G14744185",
@@ -769,7 +774,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s915775-overseas-email-G19974676",
@@ -862,7 +867,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-pifa-overseas-email-G25262815",
@@ -1115,7 +1120,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-xai-overseas-email-G67718848",
@@ -1197,7 +1202,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s379487-overseas-email-G41919812",
@@ -1325,7 +1330,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.63,
       "usdtPrice": 0.09,
-      "stock": 380,
+      "stock": 375,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1423,7 +1428,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s186302-overseas-email-G32677730",
@@ -1536,7 +1541,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-nnnn-overseas-email-G52448779",
@@ -1999,7 +2004,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-16688-overseas-email-406",
@@ -2014,7 +2019,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 253,
+      "stock": 153,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -2385,7 +2390,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.86,
       "usdtPrice": 0.13,
-      "stock": 17,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2576,7 +2581,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.9,
       "usdtPrice": 0.13,
-      "stock": 17,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2690,7 +2695,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-chuangxing-overseas-email-G72143581",
@@ -2762,7 +2767,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s401613-overseas-email-G20822671",
@@ -2939,7 +2944,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.71,
       "usdtPrice": 0.41,
-      "stock": 84,
+      "stock": 64,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2970,7 +2975,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.82,
       "usdtPrice": 0.42,
-      "stock": 84,
+      "stock": 64,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -3718,6 +3723,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -3791,7 +3801,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-s379487-overseas-email-G23214913",
@@ -3846,6 +3856,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -4075,7 +4090,7 @@
       "landedPriceCny": 18.45,
       "usdtPrice": 2.76,
       "stock": 2,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4109,6 +4124,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4131,7 +4151,7 @@
       "landedPriceCny": 19.35,
       "usdtPrice": 2.9,
       "stock": 328,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4187,7 +4207,7 @@
       "landedPriceCny": 20.29,
       "usdtPrice": 3.04,
       "stock": 328,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4335,7 +4355,7 @@
       "landedPriceCny": 30.75,
       "usdtPrice": 4.6,
       "stock": 100,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4371,7 +4391,7 @@
       "landedPriceCny": 35.88,
       "usdtPrice": 5.37,
       "stock": 8,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4396,7 +4416,7 @@
       "landedPriceCny": 38.33,
       "usdtPrice": 5.74,
       "stock": 8,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4421,7 +4441,7 @@
       "landedPriceCny": 39.91,
       "usdtPrice": 5.97,
       "stock": 8,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4477,7 +4497,7 @@
       "landedPriceCny": 168,
       "usdtPrice": 25.15,
       "stock": 29,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4508,7 +4528,7 @@
       "landedPriceCny": 180.22,
       "usdtPrice": 26.98,
       "stock": 29,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4687,7 +4707,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-chuangxing-overseas-email-G94787574",
@@ -4939,7 +4959,7 @@
       "landedPriceCny": 1.46,
       "usdtPrice": 0.22,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4964,7 +4984,7 @@
       "landedPriceCny": 1.99,
       "usdtPrice": 0.3,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4998,6 +5018,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -5028,6 +5053,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -5060,6 +5090,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -5091,6 +5126,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -5113,7 +5153,7 @@
       "landedPriceCny": 3.23,
       "usdtPrice": 0.48,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5244,7 +5284,7 @@
       "landedPriceCny": 4.5,
       "usdtPrice": 0.67,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5319,7 +5359,7 @@
       "landedPriceCny": 5.13,
       "usdtPrice": 0.77,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5524,7 +5564,7 @@
       "landedPriceCny": 9.57,
       "usdtPrice": 1.43,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5681,6 +5721,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -5739,7 +5784,7 @@
       "landedPriceCny": 11.91,
       "usdtPrice": 1.78,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5878,7 +5923,7 @@
       "landedPriceCny": 12.49,
       "usdtPrice": 1.87,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5939,7 +5984,7 @@
       "landedPriceCny": 13.3,
       "usdtPrice": 1.99,
       "stock": 0,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,

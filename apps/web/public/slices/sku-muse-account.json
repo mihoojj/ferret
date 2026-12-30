@@ -35,6 +35,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -65,6 +70,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -97,6 +107,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -128,6 +143,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -149,7 +169,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.82,
       "usdtPrice": 0.42,
-      "stock": 61,
+      "stock": 60,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -158,6 +178,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -299,7 +324,7 @@
       "landedPriceCny": 4.51,
       "usdtPrice": 0.68,
       "stock": 308,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -361,7 +386,7 @@
       "landedPriceCny": 4.84,
       "usdtPrice": 0.72,
       "stock": 308,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -392,7 +417,7 @@
       "landedPriceCny": 5.13,
       "usdtPrice": 0.77,
       "stock": 308,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -423,7 +448,7 @@
       "landedPriceCny": 5.33,
       "usdtPrice": 0.8,
       "stock": 4,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -454,7 +479,7 @@
       "landedPriceCny": 5.64,
       "usdtPrice": 0.84,
       "stock": 45,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -485,7 +510,7 @@
       "landedPriceCny": 6.66,
       "usdtPrice": 1,
       "stock": 308,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -516,7 +541,7 @@
       "landedPriceCny": 6.76,
       "usdtPrice": 1.01,
       "stock": 28,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -547,7 +572,7 @@
       "landedPriceCny": 7.26,
       "usdtPrice": 1.09,
       "stock": 28,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -578,7 +603,7 @@
       "landedPriceCny": 7.89,
       "usdtPrice": 1.18,
       "stock": 50,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -603,7 +628,7 @@
       "landedPriceCny": 7.89,
       "usdtPrice": 1.18,
       "stock": 28,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -634,7 +659,7 @@
       "landedPriceCny": 8.2,
       "usdtPrice": 1.23,
       "stock": 50,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -659,7 +684,7 @@
       "landedPriceCny": 8.2,
       "usdtPrice": 1.23,
       "stock": 28,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -690,7 +715,7 @@
       "landedPriceCny": 8.47,
       "usdtPrice": 1.27,
       "stock": 50,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -745,7 +770,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 11.25,
       "usdtPrice": 1.68,
-      "stock": 28,
+      "stock": 27,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -770,7 +795,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 11.79,
       "usdtPrice": 1.76,
-      "stock": 28,
+      "stock": 27,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -795,7 +820,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 12.3,
       "usdtPrice": 1.84,
-      "stock": 16,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -826,7 +851,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 12.81,
       "usdtPrice": 1.92,
-      "stock": 28,
+      "stock": 27,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -851,7 +876,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 12.81,
       "usdtPrice": 1.92,
-      "stock": 28,
+      "stock": 27,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -877,7 +902,7 @@
       "landedPriceCny": 15.37,
       "usdtPrice": 2.3,
       "stock": 50,
-      "verifiedMinutesAgo": 121,
+      "verifiedMinutesAgo": 241,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -885,6 +910,42 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-changhong-muse-account-G81761219",
+      "skuId": "muse-account",
+      "merchantId": "16688-changhong",
+      "merchantName": "长虹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5800,
+      "merchantUrl": "https://www.16688.com.cn/goods/G81761219",
+      "title": "Msue 310亿成品号，MUSE 310亿满级号 CDK自动兑换账号，质保发货后1小时，",
+      "rawPriceCny": 15.12,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 15.5,
+      "usdtPrice": 2.32,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -902,7 +963,7 @@
       "landedPriceCny": 16.91,
       "usdtPrice": 2.53,
       "stock": 50,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -927,7 +988,7 @@
       "landedPriceCny": 16.93,
       "usdtPrice": 2.53,
       "stock": 50,
-      "verifiedMinutesAgo": 181,
+      "verifiedMinutesAgo": 301,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1022,6 +1083,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -1600,6 +1666,11 @@
       "dataOrigin": "live",
       "tags": [
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
@@ -1727,6 +1798,11 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
         {
           "code": "auto_deliver",
           "label": "自动发货",
@@ -2139,37 +2215,6 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-changhong-muse-account-G39524890",
-      "skuId": "muse-account",
-      "merchantId": "16688-changhong",
-      "merchantName": "长虹AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 5800,
-      "merchantUrl": "https://www.16688.com.cn/goods/G39524890",
-      "title": "Muse Ai 310亿老外纯手搓成品号 实卡过验证0封号 稳定质保（看封面图） 超稳独家渠道，可换绑邮箱",
-      "rawPriceCny": 100.66,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 103.18,
-      "usdtPrice": 15.45,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-lccd-muse-account-G54507407",
       "skuId": "muse-account",
       "merchantId": "16688-lccd",
@@ -2182,7 +2227,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2224,7 +2269,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2266,7 +2311,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2308,7 +2353,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2335,7 +2380,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s186302-muse-account-G19441028",
@@ -2350,7 +2395,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2392,7 +2437,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2434,7 +2479,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2476,7 +2521,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.15,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2518,7 +2563,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.16,
       "usdtPrice": 0.02,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2560,7 +2605,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.17,
       "usdtPrice": 0.03,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2602,7 +2647,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.17,
       "usdtPrice": 0.03,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2644,7 +2689,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.17,
       "usdtPrice": 0.03,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2686,7 +2731,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.18,
       "usdtPrice": 0.03,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2728,7 +2773,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.18,
       "usdtPrice": 0.03,
-      "stock": 39499,
+      "stock": 39495,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2797,7 +2842,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s814032-muse-account-G65511827",
@@ -2812,7 +2857,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.19,
       "usdtPrice": 0.03,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2854,7 +2899,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.19,
       "usdtPrice": 0.03,
-      "stock": 1892,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2881,7 +2926,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s545395-muse-account-G20323565",
@@ -2896,7 +2941,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.19,
       "usdtPrice": 0.03,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2938,7 +2983,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.19,
       "usdtPrice": 0.03,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3007,7 +3052,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s814032-muse-account-G19754252",
@@ -3022,7 +3067,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.21,
       "usdtPrice": 0.03,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3064,7 +3109,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.21,
       "usdtPrice": 0.03,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3106,7 +3151,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.21,
       "usdtPrice": 0.03,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3148,7 +3193,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.21,
       "usdtPrice": 0.03,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3190,7 +3235,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.21,
       "usdtPrice": 0.03,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3232,7 +3277,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.22,
       "usdtPrice": 0.03,
-      "stock": 252,
+      "stock": 249,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3274,7 +3319,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.22,
       "usdtPrice": 0.03,
-      "stock": 221,
+      "stock": 220,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3316,7 +3361,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.22,
       "usdtPrice": 0.03,
-      "stock": 252,
+      "stock": 249,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3358,7 +3403,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.22,
       "usdtPrice": 0.03,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3400,7 +3445,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.22,
       "usdtPrice": 0.03,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3442,7 +3487,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.23,
       "usdtPrice": 0.03,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3484,7 +3529,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.23,
       "usdtPrice": 0.03,
-      "stock": 1892,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3526,7 +3571,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.23,
       "usdtPrice": 0.03,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3568,7 +3613,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.23,
       "usdtPrice": 0.03,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3610,7 +3655,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.23,
       "usdtPrice": 0.03,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3652,7 +3697,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 1969,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "仅保首登",
@@ -3694,7 +3739,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 1892,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3736,7 +3781,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 1892,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3778,7 +3823,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 252,
+      "stock": 249,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3820,7 +3865,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3862,7 +3907,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 252,
+      "stock": 250,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3904,7 +3949,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 252,
+      "stock": 250,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3946,7 +3991,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3988,7 +4033,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.24,
       "usdtPrice": 0.04,
-      "stock": 1887,
+      "stock": 1861,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4030,7 +4075,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 131,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(1小时)",
@@ -4072,7 +4117,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4114,7 +4159,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4156,7 +4201,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 129,
+      "stock": 128,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4198,7 +4243,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.25,
       "usdtPrice": 0.04,
-      "stock": 252,
+      "stock": 249,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4267,7 +4312,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-qiyue-muse-account-G16565061",
@@ -4282,7 +4327,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.26,
       "usdtPrice": 0.04,
-      "stock": 252,
+      "stock": 249,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4366,7 +4411,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.26,
       "usdtPrice": 0.04,
-      "stock": 252,
+      "stock": 249,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4450,7 +4495,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.26,
       "usdtPrice": 0.04,
-      "stock": 252,
+      "stock": 249,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4492,7 +4537,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.31,
       "usdtPrice": 0.05,
-      "stock": 353,
+      "stock": 343,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -4554,6 +4599,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -4561,7 +4611,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-aizuidijia-muse-account-G64468929",
@@ -4594,6 +4644,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -4638,6 +4693,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -4680,6 +4740,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -4720,6 +4785,11 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -4786,7 +4856,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.43,
       "usdtPrice": 0.06,
-      "stock": 124,
+      "stock": 122,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4823,7 +4893,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.43,
       "usdtPrice": 0.06,
-      "stock": 124,
+      "stock": 122,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4860,7 +4930,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.45,
       "usdtPrice": 0.07,
-      "stock": 721,
+      "stock": 718,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(1小时)",
@@ -4897,7 +4967,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.48,
       "usdtPrice": 0.07,
-      "stock": 124,
+      "stock": 122,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -4934,7 +5004,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.49,
       "usdtPrice": 0.07,
-      "stock": 124,
+      "stock": 122,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -5003,7 +5073,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.54,
       "usdtPrice": 0.08,
-      "stock": 192,
+      "stock": 191,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -5025,7 +5095,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-liandong-muse-account-294",
@@ -5077,7 +5147,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.64,
       "usdtPrice": 0.1,
-      "stock": 192,
+      "stock": 191,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -5129,6 +5199,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -5141,7 +5216,7 @@
       ],
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s199969-muse-account-G65164409",
@@ -5156,7 +5231,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.65,
       "usdtPrice": 0.1,
-      "stock": 192,
+      "stock": 191,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -5208,6 +5283,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -5248,6 +5328,11 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -5312,6 +5397,11 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "reg_us",
@@ -5391,6 +5481,11 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         }
       ],
       "isBait": true,
@@ -5462,6 +5557,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -5499,6 +5599,11 @@
           "tone": "risk"
         },
         {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
@@ -5534,6 +5639,11 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -5608,6 +5718,11 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
+        },
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
         },
         {
           "code": "exclusive",
@@ -6286,13 +6401,13 @@
   ],
   "officialCny": 66.8,
   "quotesCount": 173,
-  "inStockCount": 52,
-  "outOfStockCount": 35,
+  "inStockCount": 53,
+  "outOfStockCount": 34,
   "filteredBaitCount": 102,
   "minLandedCny": 2.12,
   "minRawLandedCny": 0.15,
   "medianLandedCny": 15.37,
-  "maxLandedCny": 103.18,
+  "maxLandedCny": 94.58,
   "minSafeLandedCny": 2.12,
   "lowestMerchantId": "16688-xai",
   "lowestMerchantName": "XAI 全品类超市",
