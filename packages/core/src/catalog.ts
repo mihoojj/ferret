@@ -23,45 +23,6 @@ import type {
   SubscriptionQuote,
 } from "./types.js";
 
-function generateBaselineHistory(
-  skuId: string,
-  minLandedCny: number,
-  safeMinCny: number,
-  medianLandedCny: number,
-  days = 30,
-): PriceHistoryPoint[] {
-  let seed = 0;
-  for (let i = 0; i < skuId.length; i += 1) {
-    seed = (seed * 31 + skuId.charCodeAt(i)) % 997;
-  }
-  const now = new Date();
-  const points: PriceHistoryPoint[] = [];
-  for (let offset = days - 1; offset >= 0; offset -= 1) {
-    const d = new Date(now);
-    d.setUTCDate(d.getUTCDate() - offset);
-    const date = d.toISOString().slice(0, 10);
-    if (offset === 0) {
-      points.push({
-        date,
-        minCny: round1(minLandedCny),
-        safeMinCny: round1(safeMinCny),
-        medianCny: round1(medianLandedCny),
-      });
-      continue;
-    }
-    const wave = Math.sin((offset + seed) * 0.42) * 0.032 + Math.cos((offset * 1.7 + seed) * 0.23) * 0.018;
-    const drift = (offset / days) * 0.025;
-    const factor = 1 + wave + drift;
-    points.push({
-      date,
-      minCny: round1(Math.max(1, minLandedCny * factor)),
-      safeMinCny: round1(Math.max(1, safeMinCny * (1 + wave * 0.7 + drift * 0.8))),
-      medianCny: round1(Math.max(1, medianLandedCny * (1 + wave * 0.55 + drift * 0.6))),
-    });
-  }
-  return points;
-}
-
 export function recomputeSkuMetrics(
   base: Omit<
     SkuItem,
@@ -158,11 +119,9 @@ export function recomputeSkuMetrics(
   const minRawLandedCny = rawInStock[0]?.landedPriceCny ?? analyzedQuotes[0]?.landedPriceCny ?? 0;
 
   const cleanInStock = inStockQuotes
-    .filter((q) => !q.isBait && q.merchantGrade !== "D")
+    .filter((q) => !q.isBait)
     .sort((a, b) => a.landedPriceCny - b.landedPriceCny);
-  const cleanFallback = nonBaitQuotes
-    .filter((q) => q.merchantGrade !== "D")
-    .sort((a, b) => a.landedPriceCny - b.landedPriceCny);
+  const cleanFallback = [...nonBaitQuotes].sort((a, b) => a.landedPriceCny - b.landedPriceCny);
   const pool =
     cleanInStock.length > 0
       ? cleanInStock
@@ -173,7 +132,7 @@ export function recomputeSkuMetrics(
           : analyzedQuotes;
 
   const safePool = pool.filter(
-    (q) => !q.firstLoginOnly && !q.isAnomalyLow && !q.isBait,
+    (q) => !q.firstLoginOnly && !q.isAnomalyLow && !q.isBait && q.merchantGrade !== "D",
   );
   const bestQuote = pool[0];
   const minLandedCny = bestQuote?.landedPriceCny ?? 0;
@@ -196,10 +155,7 @@ export function recomputeSkuMetrics(
     lowestMerchantName: bestQuote?.merchantName,
     lowestMerchantGrade: bestQuote?.merchantGrade,
     lowestQuoteTitle: bestQuote?.title,
-    priceHistory30d:
-      historyOverride && historyOverride.length > 0
-        ? historyOverride
-        : generateBaselineHistory(base.id, minLandedCny, minSafeLandedCny, medianLandedCny),
+    priceHistory30d: historyOverride ?? [],
     quotes: analyzedQuotes,
   };
 }
@@ -1419,16 +1375,16 @@ export const SKUS: SkuItem[] = CANONICAL_SKU_ORDER.flatMap((cfg) => {
 });
 
 export const MARQUEE_PRODUCTS: MarqueeProduct[] = [
-  { id: "mq-gpt", brand: "openai", label: "ChatGPT Plus", sublabel: "OpenAI", targetSkuId: "chatgpt-plus", minPriceCny: SKUS.find((s) => s.id === "chatgpt-plus")!.minSafeLandedCny },
-  { id: "mq-claude", brand: "claude", label: "Claude Pro / Max", sublabel: "Anthropic", targetSkuId: "claude-pro", minPriceCny: SKUS.find((s) => s.id === "claude-pro")!.minSafeLandedCny },
-  { id: "mq-gemini", brand: "gemini", label: "Gemini AI Pro", sublabel: "Google", targetSkuId: "gemini-ai-pro", minPriceCny: SKUS.find((s) => s.id === "gemini-ai-pro")!.minSafeLandedCny },
-  { id: "mq-cursor", brand: "cursor", label: "Cursor Pro", sublabel: "AI IDE", targetSkuId: "cursor-pro", minPriceCny: SKUS.find((s) => s.id === "cursor-pro")!.minSafeLandedCny },
-  { id: "mq-grok", brand: "grok", label: "SuperGrok", sublabel: "xAI", targetSkuId: "supergrok", minPriceCny: SKUS.find((s) => s.id === "supergrok")!.minSafeLandedCny },
-  { id: "mq-kiro", brand: "kiro", label: "Kiro Pro", sublabel: "AWS IDE", targetSkuId: "kiro-pro", minPriceCny: SKUS.find((s) => s.id === "kiro-pro")!.minSafeLandedCny },
-  { id: "mq-copilot", brand: "copilot", label: "Copilot Pro", sublabel: "GitHub", targetSkuId: "copilot-pro", minPriceCny: SKUS.find((s) => s.id === "copilot-pro")!.minSafeLandedCny },
-  { id: "mq-pplx", brand: "perplexity", label: "Perplexity Pro", sublabel: "AI Search", targetSkuId: "perplexity-pro", minPriceCny: SKUS.find((s) => s.id === "perplexity-pro")!.minSafeLandedCny },
-  { id: "mq-muse", brand: "muse", label: "Muse 账号", sublabel: "AI Creation", targetSkuId: "muse-account", minPriceCny: SKUS.find((s) => s.id === "muse-account")!.minSafeLandedCny },
-  { id: "mq-ag", brand: "antigravity", label: "Antigravity Ultra", sublabel: "Google", targetSkuId: "gemini-ai-ultra", minPriceCny: SKUS.find((s) => s.id === "gemini-ai-ultra")!.minSafeLandedCny },
+  { id: "mq-gpt", brand: "openai", label: "ChatGPT Plus", sublabel: "OpenAI", targetSkuId: "chatgpt-plus", minPriceCny: SKUS.find((s) => s.id === "chatgpt-plus")!.minLandedCny },
+  { id: "mq-claude", brand: "claude", label: "Claude Pro / Max", sublabel: "Anthropic", targetSkuId: "claude-pro", minPriceCny: SKUS.find((s) => s.id === "claude-pro")!.minLandedCny },
+  { id: "mq-gemini", brand: "gemini", label: "Gemini AI Pro", sublabel: "Google", targetSkuId: "gemini-ai-pro", minPriceCny: SKUS.find((s) => s.id === "gemini-ai-pro")!.minLandedCny },
+  { id: "mq-cursor", brand: "cursor", label: "Cursor Pro", sublabel: "AI IDE", targetSkuId: "cursor-pro", minPriceCny: SKUS.find((s) => s.id === "cursor-pro")!.minLandedCny },
+  { id: "mq-grok", brand: "grok", label: "SuperGrok", sublabel: "xAI", targetSkuId: "supergrok", minPriceCny: SKUS.find((s) => s.id === "supergrok")!.minLandedCny },
+  { id: "mq-kiro", brand: "kiro", label: "Kiro Pro", sublabel: "AWS IDE", targetSkuId: "kiro-pro", minPriceCny: SKUS.find((s) => s.id === "kiro-pro")!.minLandedCny },
+  { id: "mq-copilot", brand: "copilot", label: "Copilot Pro", sublabel: "GitHub", targetSkuId: "copilot-pro", minPriceCny: SKUS.find((s) => s.id === "copilot-pro")!.minLandedCny },
+  { id: "mq-pplx", brand: "perplexity", label: "Perplexity Pro", sublabel: "AI Search", targetSkuId: "perplexity-pro", minPriceCny: SKUS.find((s) => s.id === "perplexity-pro")!.minLandedCny },
+  { id: "mq-muse", brand: "muse", label: "Muse 账号", sublabel: "AI Creation", targetSkuId: "muse-account", minPriceCny: SKUS.find((s) => s.id === "muse-account")!.minLandedCny },
+  { id: "mq-ag", brand: "antigravity", label: "Antigravity Ultra", sublabel: "Google", targetSkuId: "gemini-ai-ultra", minPriceCny: SKUS.find((s) => s.id === "gemini-ai-ultra")!.minLandedCny },
 ];
 
 export const RELAY_PROVIDERS: RelayProvider[] = [
@@ -1552,7 +1508,6 @@ export function buildSummarySlice(
   const marquee = MARQUEE_PRODUCTS.map((m) => ({
     ...m,
     minPriceCny:
-      skuMap.get(m.targetSkuId)?.minSafeLandedCny ||
       skuMap.get(m.targetSkuId)?.minLandedCny ||
       m.minPriceCny,
   }));
@@ -1565,7 +1520,6 @@ export function buildSummarySlice(
     relayCount: relaysInput.length,
     totalQuotesCount,
     filteredBaitTotal,
-    verifiedMinutesAgo: 2,
     marquee,
     skus: skusInput.map(({ quotes: _quotes, ...meta }) => meta),
   };

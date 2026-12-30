@@ -12,6 +12,7 @@ import {
 } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
 import { SkuDecisionDeck } from "./SkuDecisionDeck";
+import { formatAge } from "@/lib/freshness";
 import { buildOutboundUrl } from "@/lib/outbound";
 
 interface QuoteTableProps {
@@ -19,6 +20,8 @@ interface QuoteTableProps {
   allSkus: SkuItem[];
   regions: OfficialRegionOffer[];
   fxUsdCny: number;
+  generatedAt: string;
+  now: number | null;
   currency: "CNY" | "USDT";
   onChangeCurrency: (next: "CNY" | "USDT") => void;
   compareIds: string[];
@@ -28,18 +31,30 @@ interface QuoteTableProps {
   onOpenRelays: () => void;
 }
 
-const RESET_BANNER_COPY: Record<ResetPlatformKey, string> = {
-  codex: "OpenAI Codex 近 90 天已记录多次官方额度重置与重置卡发放",
-  claude: "Anthropic Claude 官方 Pro / Max / Claude Code 额度重置实时追踪中",
-  antigravity: "Google Antigravity 官方账号每周配额刷新与补偿动态追踪中",
-  grok: "xAI Grok Bot / SuperGrok 限额刷新动态实时追踪中",
-};
+interface MerchantGroup {
+  primary: SubscriptionQuote;
+  extras: SubscriptionQuote[];
+}
+
+/** Group duplicate quotes from the same merchant so one store doesn't spam multiple rows. */
+function groupByMerchant(quotes: SubscriptionQuote[]): MerchantGroup[] {
+  const groups = new Map<string, MerchantGroup>();
+  for (const q of quotes) {
+    const key = `${q.merchantId}:${q.merchantName}`;
+    const existing = groups.get(key);
+    if (existing) existing.extras.push(q);
+    else groups.set(key, { primary: q, extras: [] });
+  }
+  return Array.from(groups.values());
+}
 
 export function QuoteTable({
   sku,
   allSkus,
   regions,
   fxUsdCny,
+  generatedAt,
+  now,
   currency,
   onChangeCurrency,
   compareIds,
@@ -56,57 +71,54 @@ export function QuoteTable({
   const [showAllTags, setShowAllTags] = useState(false);
   const [expandedMerchants, setExpandedMerchants] = useState<Record<string, boolean>>({});
 
+  const baseQuotes = useMemo(
+    () =>
+      sku.quotes.filter((q) => {
+        if (onlyInStock && q.stock <= 0) return false;
+        if (excludeBait && q.isBait) return false;
+        if (excludeFirstLogin && q.firstLoginOnly) return false;
+        if (excludePassword && q.requiresPassword) return false;
+        return true;
+      }),
+    [sku.quotes, onlyInStock, excludeBait, excludeFirstLogin, excludePassword],
+  );
+
+  // Counted after the filters above, so a tag never promises rows that clicking it won't show
   const availableTags = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const q of sku.quotes) {
+    for (const q of baseQuotes) {
       for (const t of q.tags) {
         counts.set(t.label, (counts.get(t.label) ?? 0) + 1);
       }
     }
     return Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
-  }, [sku]);
+  }, [baseQuotes]);
 
   const visibleTags = showAllTags ? availableTags : availableTags.slice(0, 9);
   const hiddenTagCount = Math.max(0, availableTags.length - 9);
 
-  const filteredQuotes = useMemo(() => {
-    return sku.quotes.filter((q) => {
-      if (onlyInStock && q.stock <= 0) return false;
-      if (excludeBait && q.isBait) return false;
-      if (excludeFirstLogin && q.firstLoginOnly) return false;
-      if (excludePassword && q.requiresPassword) return false;
-      if (selectedTag !== "all" && !q.tags.some((t) => t.label === selectedTag)) return false;
-      return true;
-    });
-  }, [sku.quotes, onlyInStock, excludeBait, excludeFirstLogin, excludePassword, selectedTag]);
+  const filteredQuotes = useMemo(
+    () =>
+      selectedTag === "all"
+        ? baseQuotes
+        : baseQuotes.filter((q) => q.tags.some((t) => t.label === selectedTag)),
+    [baseQuotes, selectedTag],
+  );
 
-  // Group duplicate quotes from the same merchant so one store doesn't spam multiple rows
-  const groupedMerchants = useMemo(() => {
-    const groups: Array<{ primary: SubscriptionQuote; extras: SubscriptionQuote[] }> = [];
-    const byMerchant = new Map<string, number>();
-    for (const q of filteredQuotes) {
-      const key = `${q.merchantId}:${q.merchantName}`;
-      const existingIdx = byMerchant.get(key);
-      if (existingIdx === undefined) {
-        byMerchant.set(key, groups.length);
-        groups.push({ primary: q, extras: [] });
-      } else {
-        groups[existingIdx]!.extras.push(q);
-      }
-    }
-    return groups;
-  }, [filteredQuotes]);
+  const groupedMerchants = useMemo(() => groupByMerchant(filteredQuotes), [filteredQuotes]);
 
   const toggleMerchantExpand = (key: string) => {
     setExpandedMerchants((prev) => ({ ...prev, [key]: !prev[key] }));
   };
 
-  const currentMin =
-    filteredQuotes.length > 0
-      ? currency === "CNY"
-        ? filteredQuotes[0]!.landedPriceCny
-        : filteredQuotes[0]!.usdtPrice
-      : 0;
+  const headlineQuote = filteredQuotes[0];
+  const currentMin = headlineQuote
+    ? currency === "CNY"
+      ? headlineQuote.landedPriceCny
+      : headlineQuote.usdtPrice
+    : 0;
+  const formatKpi = (cny: number) =>
+    currency === "CNY" ? `¥${cny.toFixed(0)}` : `$${(cny / fxUsdCny).toFixed(1)}`;
 
   const quotaRef = SKU_QUOTA_REFERENCES[sku.id];
 
@@ -201,14 +213,14 @@ export function QuoteTable({
           <div>
             <div className="text-xs text-[var(--ink-muted)]">市场中位价</div>
             <div className="font-mono-num mt-1 text-[16px] leading-tight font-medium text-[var(--ink-primary)]">
-              ¥{sku.medianLandedCny.toFixed(0)}
+              {formatKpi(sku.medianLandedCny)}
             </div>
           </div>
 
           <div>
             <div className="text-xs text-[var(--ink-muted)]">最高报价</div>
             <div className="font-mono-num mt-1 text-[16px] leading-tight font-medium text-[var(--ink-primary)]">
-              ¥{sku.maxLandedCny.toFixed(0)}
+              {formatKpi(sku.maxLandedCny)}
             </div>
           </div>
 
@@ -232,65 +244,44 @@ export function QuoteTable({
         </div>
 
         {/* Restrained 1-line Official Quota Reference (for key subscription tiers) */}
-        {quotaRef ? (
+        {quotaRef || sku.resetPlatformRef ? (
           <div
             className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t pt-3 text-xs"
             style={{ borderColor: "var(--border-subtle)" }}
           >
-            <div className="flex flex-wrap items-center gap-1.5 text-[var(--ink-secondary)]">
-              <span className="text-[var(--ink-muted)]">官方额度参考</span>
-              {quotaRef.pills.map((pill) => (
-                <span
-                  key={pill}
-                  className="qt-tag-neutral font-mono-num inline-flex h-[22px] items-center rounded-[5px] px-2 text-xs"
+            {quotaRef ? (
+              <div className="flex flex-wrap items-center gap-1.5 text-[var(--ink-secondary)]">
+                <span className="text-[var(--ink-muted)]">官方额度参考</span>
+                {quotaRef.pills.map((pill) => (
+                  <span
+                    key={pill}
+                    className="qt-tag-neutral font-mono-num inline-flex h-[22px] items-center rounded-[5px] px-2 text-xs"
+                  >
+                    {pill}
+                  </span>
+                ))}
+                <span className="hidden text-[var(--ink-muted)] xl:inline">{quotaRef.note}</span>
+              </div>
+            ) : null}
+            <div className="flex items-center gap-4 font-medium text-[var(--brand-glow)]">
+              {sku.resetPlatformRef ? (
+                <button
+                  type="button"
+                  onClick={() => onJumpReset(sku.resetPlatformRef!)}
+                  className="py-1 hover:underline"
                 >
-                  {pill}
-                </span>
-              ))}
-              <span className="hidden text-[var(--ink-muted)] xl:inline">{quotaRef.note}</span>
+                  90 天重置日历 ›
+                </button>
+              ) : null}
+              {quotaRef ? (
+                <button type="button" onClick={onOpenRelays} className="py-1 hover:underline">
+                  对比中转 API ›
+                </button>
+              ) : null}
             </div>
-            <button
-              type="button"
-              onClick={onOpenRelays}
-              className="text-xs font-medium hover:underline"
-              style={{ color: "var(--brand-glow)" }}
-            >
-              对比中转 API ›
-            </button>
           </div>
         ) : null}
       </div>
-
-      {/* 2. Contextual Reset Monitor Strip */}
-      {sku.resetPlatformRef ? (
-        <div
-          className="flex flex-wrap items-center justify-between gap-2 rounded-[10px] border px-4 py-2.5 text-[13px]"
-          style={{
-            backgroundColor: "var(--bg-surface-1)",
-            borderColor: "var(--border-subtle)",
-            color: "var(--ink-secondary)",
-          }}
-        >
-          <span className="flex items-center gap-2">
-            <span
-              className="h-1.5 w-1.5 rounded-full"
-              style={{ backgroundColor: "var(--status-ok)" }}
-            />
-            <span>
-              <strong className="font-medium text-[var(--ink-primary)]">重置动态：</strong>
-              {RESET_BANNER_COPY[sku.resetPlatformRef]}
-            </span>
-          </span>
-          <button
-            type="button"
-            onClick={() => onJumpReset(sku.resetPlatformRef!)}
-            className="text-[12.5px] font-medium hover:underline"
-            style={{ color: "var(--brand-glow)" }}
-          >
-            查看 90 天重置日历 ›
-          </button>
-        </div>
-      ) : null}
 
       {/* 3. Quote Table — Rich 26-Tag Taxonomy + Clean Dot-Separated Row Metadata */}
       <div className="quote-table-scope overflow-hidden rounded-xl">
@@ -323,7 +314,7 @@ export function QuoteTable({
 
           {/* Rich attribute tag filter strip (collapsible cleanly like shuita.xyz) */}
           {availableTags.length > 0 ? (
-            <div className="flex flex-wrap items-center gap-1.5">
+            <div className="no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4 *:shrink-0 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
               <button
                 type="button"
                 onClick={() => setSelectedTag("all")}
@@ -398,7 +389,7 @@ export function QuoteTable({
           <span className="text-right">对比 / 直达</span>
         </div>
 
-        {groupedMerchants.length === 0 ? (
+        {filteredQuotes.length === 0 ? (
           <div className="flex flex-col items-center justify-center gap-2 px-6 py-12 text-center">
             <ShieldAlert className="h-5 w-5 text-[var(--ink-muted)]" />
             <p className="text-[13px] text-[var(--ink-secondary)]">
@@ -588,7 +579,13 @@ export function QuoteTable({
                         <span>{rowQuote.stock === 0 ? "暂缺货" : `库存 ${rowQuote.stock}`}</span>
                       </div>
                       <div className="font-mono-num text-xs text-[var(--ink-muted)] lg:mt-0.5">
-                        {rowQuote.verifiedMinutesAgo} 分钟前
+                        {formatAge(
+                          rowQuote.verifiedAt ??
+                            new Date(
+                              Date.parse(generatedAt) - rowQuote.verifiedMinutesAgo * 60_000,
+                            ).toISOString(),
+                          now,
+                        )}
                       </div>
                     </div>
 

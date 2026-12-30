@@ -303,7 +303,7 @@ export interface PitfallAnalysis {
 
 /**
  * Transparent rule-based AI pitfall detector.
- * Flags hidden terms in merchant titles and abnormal low-price outliers.
+ * Flags hidden terms in merchant titles; a low price alone is not labelled.
  */
 export function analyzeQuotePitfalls(params: {
   title: string;
@@ -353,7 +353,6 @@ export function analyzeQuotePitfalls(params: {
   const isAnomalyLow = medianLandedCny > 0 && landedPriceCny < medianLandedCny * 0.65;
 
   // Risk & warning tags first (always highlighted)
-  if (isAnomalyLow) tags.push({ code: "anomaly_low", label: "异常低价预警", tone: "risk" });
   if (firstLoginOnly) tags.push({ code: "first_login_only", label: "仅保首登", tone: "warn" });
   if (noBanWarranty) tags.push({ code: "no_ban_warranty", label: "封号不保", tone: "warn" });
   if (existingSubOnly) tags.push({ code: "existing_sub_only", label: "限老号续费", tone: "warn" });

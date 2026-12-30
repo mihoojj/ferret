@@ -268,7 +268,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
       {/* Section 2: Exact Image #3 Unified 4-Column Horizontal Stats Strip */}
       <div>
         <div
-          className="surface-card grid grid-cols-2 divide-y rounded-xl sm:grid-cols-4 sm:divide-x sm:divide-y-0"
+          className="surface-card grid grid-cols-2 divide-y divide-[var(--border-subtle)] rounded-xl sm:grid-cols-4 sm:divide-x sm:divide-y-0"
           style={{ borderColor: "var(--border-subtle)" }}
         >
           <StatCell label="近 90 天额度重置" value={`${stats.quotaResets90d} 次`} />
@@ -292,7 +292,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
         </div>
 
         <div
-          className="surface-card grid grid-cols-1 divide-y overflow-hidden rounded-2xl lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:divide-x lg:divide-y-0"
+          className="surface-card grid grid-cols-1 divide-y divide-[var(--border-subtle)] overflow-hidden rounded-2xl lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:divide-x lg:divide-y-0"
           style={{ borderColor: "var(--border-subtle)" }}
         >
           {/* Left: Real Monthly Calendar Grid */}

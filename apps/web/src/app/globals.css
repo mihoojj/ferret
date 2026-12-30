@@ -16,7 +16,7 @@
 
   --ink-primary: #f4f4f5;
   --ink-secondary: #a1a1aa;
-  --ink-muted: #71717a;
+  --ink-muted: #8b8b94;
 
   --border-subtle: rgba(255, 255, 255, 0.08);
   --border-strong: rgba(255, 255, 255, 0.16);
@@ -43,9 +43,6 @@
   /* Hero Neutral Radar Atmosphere */
   --hero-radial: rgba(16, 185, 129, 0.055);
   --hero-grid: rgba(255, 255, 255, 0.026);
-  --hero-vignette: #09090b;
-  --ghost-bg: rgba(17, 17, 19, 0.78);
-  --ghost-opacity: 0.24;
 
   --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.62);
   --watermark-ink: rgba(255, 255, 255, 0.032);
@@ -98,7 +95,7 @@
 
   --ink-primary: #09090b;
   --ink-secondary: #52525b;
-  --ink-muted: #71717a;
+  --ink-muted: #696972;
 
   --border-subtle: rgba(9, 9, 11, 0.085);
   --border-strong: rgba(9, 9, 11, 0.18);
@@ -121,9 +118,6 @@
 
   --hero-radial: rgba(5, 150, 105, 0.06);
   --hero-grid: rgba(9, 9, 11, 0.032);
-  --hero-vignette: #fafafa;
-  --ghost-bg: rgba(255, 255, 255, 0.85);
-  --ghost-opacity: 0.45;
 
   --shadow-float: 0 12px 28px rgba(9, 9, 11, 0.14);
   --watermark-ink: rgba(9, 9, 11, 0.045);
@@ -251,7 +245,7 @@ body {
 /* Compact Neutral Radar Banner */
 .f-radar-banner {
   position: relative;
-  padding: 26px 0 22px;
+  padding: 16px 0 14px;
   overflow: hidden;
   background:
     radial-gradient(ellipse 52% 110% at 50% 0%, var(--hero-radial), transparent 70%),
@@ -260,27 +254,6 @@ body {
     var(--bg-canvas);
   background-size: 100% 100%, 40px 40px, 40px 40px, 100% 100%;
 }
-
-.f-hero-vignette::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse 46% 90% at 50% 50%, transparent 18%, var(--hero-vignette) 96%);
-  pointer-events: none;
-}
-
-@keyframes f-float-l {
-  0%, 100% { transform: rotate(-3.5deg) translateY(0); }
-  50% { transform: rotate(-3.5deg) translateY(-5px); }
-}
-
-@keyframes f-float-r {
-  0%, 100% { transform: rotate(3.2deg) translateY(0); }
-  50% { transform: rotate(3.2deg) translateY(-5px); }
-}
-
-.f-ghost-l { animation: f-float-l 13s ease-in-out infinite; }
-.f-ghost-r { animation: f-float-r 12s ease-in-out infinite; }
 
 /* Single-Row Product Marquee (pauses on hover) */
 @keyframes ferret-marquee {
@@ -376,9 +349,7 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
-  .pulse-ok,
-  .f-ghost-l,
-  .f-ghost-r {
+  .pulse-ok {
     animation: none;
   }
 }

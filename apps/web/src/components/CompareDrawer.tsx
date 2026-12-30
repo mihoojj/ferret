@@ -51,7 +51,7 @@ export function CompareDrawer({
 
   const copyForAiAdvisor = async () => {
     const lines = [
-      "请帮我从以下 AI 订阅报价中选出最稳妥且性价比最高的方案（重点权衡到手价、质保条款、是否需交密码和异常低价风险）：",
+      "请帮我从以下 AI 订阅报价中选出最稳妥且性价比最高的方案（重点权衡到手价、质保条款、是否需交密码）：",
       "",
       ...items.map(
         ({ skuName, quote }, idx) =>
@@ -421,14 +421,6 @@ export function CompareDrawer({
                             }}
                           >
                             {quote.requiresPassword ? "需交密码" : "免交密码"}
-                          </span>
-                          <span className="text-[var(--ink-muted)] opacity-50">·</span>
-                          <span
-                            style={{
-                              color: quote.isAnomalyLow ? "var(--status-danger)" : "var(--qt-accent-ink)",
-                            }}
-                          >
-                            {quote.isAnomalyLow ? "异常低价预警" : "价格区间正常"}
                           </span>
                         </div>
                       </td>

@@ -45,11 +45,12 @@ interface InboxResponse {
 }
 
 export function FeedbackWidget({
-  offsetUp = false,
+  hideTrigger = false,
   externalOpen,
   onExternalClose,
 }: {
-  offsetUp?: boolean;
+  /** Set where the floating pill would cover row actions; open it through externalOpen. */
+  hideTrigger?: boolean;
   externalOpen?: boolean;
   onExternalClose?: () => void;
 }) {
@@ -71,6 +72,12 @@ export function FeedbackWidget({
     setInternalOpen(false);
     onExternalClose?.();
   };
+
+  useEffect(() => {
+    if (!externalOpen) return;
+    setReceipt(null);
+    setErrorMsg(null);
+  }, [externalOpen]);
 
   useEffect(() => {
     if (!open) return;
@@ -131,29 +138,27 @@ export function FeedbackWidget({
   return (
     <>
       {/* Subtle bottom-right floating feedback pill */}
-      <div
-        className={`fixed right-5 z-40 transition-all duration-200 ${
-          offsetUp ? "bottom-[66px]" : "bottom-5"
-        }`}
-      >
-        <button
-          type="button"
-          onClick={() => {
-            setReceipt(null);
-            setErrorMsg(null);
-            setInternalOpen(true);
-          }}
-          className="inline-flex h-9 items-center gap-1.5 rounded-full border px-3.5 text-xs font-medium text-[var(--ink-secondary)] shadow-lg backdrop-blur-md transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
-          style={{
-            borderColor: "var(--border-subtle)",
-            backgroundColor: "color-mix(in srgb, var(--bg-surface-1) 92%, transparent)",
-            boxShadow: "var(--shadow-float)",
-          }}
-        >
-          <MessageSquarePlus className="h-3.5 w-3.5 text-[var(--ink-muted)]" />
-          <span>反馈建议</span>
-        </button>
-      </div>
+      {hideTrigger ? null : (
+        <div className="fixed right-5 bottom-5 z-40">
+          <button
+            type="button"
+            onClick={() => {
+              setReceipt(null);
+              setErrorMsg(null);
+              setInternalOpen(true);
+            }}
+            className="inline-flex h-9 items-center gap-1.5 rounded-full border px-3.5 text-xs font-medium text-[var(--ink-secondary)] shadow-lg backdrop-blur-md transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+            style={{
+              borderColor: "var(--border-subtle)",
+              backgroundColor: "color-mix(in srgb, var(--bg-surface-1) 92%, transparent)",
+              boxShadow: "var(--shadow-float)",
+            }}
+          >
+            <MessageSquarePlus className="h-3.5 w-3.5 text-[var(--ink-muted)]" />
+            <span>反馈建议</span>
+          </button>
+        </div>
+      )}
 
       {/* Centered Clean Feedback Modal */}
       {open ? (

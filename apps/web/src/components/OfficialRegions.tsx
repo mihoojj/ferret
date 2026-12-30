@@ -70,7 +70,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
               </span>
             </div>
             <p className="mt-1 text-[13px] text-[var(--ink-muted)]">
-              全部基于 2026 核验后的厂商官方原币价与当日实时汇率折算（土区 Plus/Claude 均已按 ₺999.99 更新），直接对照卡网稳妥底价。
+              全部基于 2026 核验后的厂商官方原币价与当日实时汇率折算（土区 Plus/Claude 均已按 ₺999.99 更新），直接对照卡网最低价。
             </p>
           </div>
 
@@ -201,7 +201,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
 
           <div className="divide-y" style={{ borderColor: "var(--qt-border)" }}>
             {summaryRows.map((row) => {
-              const cardMin = row.matchedSku?.minSafeLandedCny;
+              const cardMin = row.matchedSku?.minLandedCny;
               const officialBetter = cardMin !== undefined && row.lowest.cnyPrice + 2 < cardMin;
               const cardBetter = cardMin !== undefined && cardMin + 2 < row.lowest.cnyPrice;
 
@@ -253,7 +253,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
                         onClick={() => onSelectSku(row.matchedSku!.id)}
                         className="hover:underline"
                       >
-                        ¥{row.matchedSku.minSafeLandedCny.toFixed(1)} ›
+                        ¥{row.matchedSku.minLandedCny.toFixed(1)} ›
                       </button>
                     ) : cardMin !== undefined ? (
                       `¥${cardMin.toFixed(1)}`

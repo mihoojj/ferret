@@ -12,6 +12,7 @@ import type {
   CatalogSummarySlice,
   MerchantDirectorySlice,
   OfficialRegionOffer,
+  PriceHistorySlice,
   RelayProvider,
   SkuItem,
   SyncMetaSlice,
@@ -59,18 +60,27 @@ export async function loadSyncMetaSlice(): Promise<SyncMetaSlice | null> {
   return readSliceJson<SyncMetaSlice>("sync-meta.json");
 }
 
-export async function loadSkuSlice(skuId: string): Promise<SkuItem | null> {
+export async function loadPriceHistorySlice(): Promise<PriceHistorySlice | null> {
+  return readSliceJson<PriceHistorySlice>("price-history.json");
+}
+
+/** price-history.json is the only source of history: older sku slices embed estimated points. */
+export async function loadSkuSlice(
+  skuId: string,
+  history: Promise<PriceHistorySlice | null> = loadPriceHistorySlice(),
+): Promise<SkuItem | null> {
   const safeId = skuId.replace(/[^a-z0-9-]/gi, "");
   if (!safeId) return null;
-  const fromDisk = await readSliceJson<SkuItem>(`sku-${safeId}.json`);
-  if (fromDisk) return fromDisk;
-  return getSkuById(safeId) ?? null;
+  const sku = (await readSliceJson<SkuItem>(`sku-${safeId}.json`)) ?? getSkuById(safeId) ?? null;
+  if (!sku) return null;
+  return { ...sku, priceHistory30d: ((await history)?.skus[safeId] ?? []).slice(-30) };
 }
 
 export async function loadAllSkuSlices(): Promise<SkuItem[]> {
   const summary = await loadSummarySlice();
   const ids = summary.skus.length > 0 ? summary.skus.map((s) => s.id) : SKUS.map((s) => s.id);
-  const loaded = await Promise.all(ids.map((id) => loadSkuSlice(id)));
+  const history = loadPriceHistorySlice();
+  const loaded = await Promise.all(ids.map((id) => loadSkuSlice(id, history)));
   const valid = loaded.filter((item): item is SkuItem => item !== null);
   return valid.length > 0 ? valid : SKUS;
 }

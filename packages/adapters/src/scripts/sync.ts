@@ -13,7 +13,13 @@ import {
   recomputeSkuMetrics,
   round2,
 } from "@ferret/core";
-import type { RelayProvider, SkuItem, SubscriptionQuote, SyncMetaSlice } from "@ferret/core";
+import type {
+  PriceHistorySlice,
+  RelayProvider,
+  SkuItem,
+  SubscriptionQuote,
+  SyncMetaSlice,
+} from "@ferret/core";
 import { fetchAcgFakaQuotes } from "../adapters/acgfaka.js";
 import { fetchBigejiaQuotes, matchSubscriptionSku } from "../adapters/bigejia.js";
 import { fetchCatfkQuotes } from "../adapters/catfk.js";
@@ -82,6 +88,10 @@ async function main() {
   // 2. Load previous live quotes per merchant from existing slices (stale-while-revalidate fallback
   //    so transient HTTP 522 / timeout / cloud-IP hiccups never wipe out previously healthy shops)
   const prevQuotesByMerchant = new Map<string, SubscriptionQuote[]>();
+  const prevSummary = await readJsonSafe<{ generatedAt?: string }>(
+    path.join(slicesDir, "summary.json"),
+  );
+  const prevGeneratedAt = prevSummary?.generatedAt ?? startedAt;
   try {
     const existingFiles = await readdir(slicesDir);
     for (const f of existingFiles) {
@@ -211,7 +221,7 @@ async function main() {
         liveMerchantsSynced += 1;
         for (const q of quotes) {
           const list = liveQuotesBySku.get(q.skuId) ?? [];
-          list.push(q);
+          list.push({ ...q, verifiedAt: startedAt });
           liveQuotesBySku.set(q.skuId, list);
         }
         adapterSummary.push({
@@ -233,9 +243,14 @@ async function main() {
           liveMerchantsSynced += 1;
           for (const q of cached) {
             const list = liveQuotesBySku.get(q.skuId) ?? [];
+            const verifiedAt = q.verifiedAt ?? prevGeneratedAt;
             list.push({
               ...q,
-              verifiedMinutesAgo: Math.min(1440, (q.verifiedMinutesAgo || 1) + 60),
+              verifiedAt,
+              verifiedMinutesAgo: Math.max(
+                1,
+                Math.round((Date.parse(startedAt) - Date.parse(verifiedAt)) / 60000),
+              ),
             });
             liveQuotesBySku.set(q.skuId, list);
           }
@@ -377,7 +392,7 @@ async function main() {
     );
   });
 
-  // Compute transparent A/B/C/D public-signal grades and re-score SKUs (excluding D-grade from min price)
+  // Compute transparent A/B/C/D public-signal grades and re-score SKUs
   const { gradeByMerchantId } = computeMerchantDirectory(pass1Skus, registryHints);
   const hydratedSkus: SkuItem[] = pass1Skus.map((sku) =>
     recomputeSkuMetrics(
@@ -404,7 +419,7 @@ async function main() {
     ),
   );
 
-  // 5. Persist into SQLite & load canonical 30d history back
+  // 5. Persist into SQLite & append today's observed prices to the history slice
   store.upsertCatalogSnapshot(hydratedSkus, mergedRelays, startedAt);
   store.recordSyncRun({
     generatedAt: startedAt,
@@ -414,10 +429,24 @@ async function main() {
     liveRelays: liveRelaysProbed,
   });
 
-  const finalSkus: SkuItem[] = hydratedSkus.map((sku) => ({
-    ...sku,
-    priceHistory30d: store.getPriceHistory30d(sku.id),
-  }));
+  const prevHistory = await readJsonSafe<PriceHistorySlice>(
+    path.join(slicesDir, "price-history.json"),
+  );
+  const today = startedAt.slice(0, 10);
+  const history: PriceHistorySlice = { generatedAt: startedAt, skus: {} };
+  const finalSkus: SkuItem[] = hydratedSkus.map((sku) => {
+    const points = (prevHistory?.skus[sku.id] ?? []).filter((p) => p.date !== today);
+    if (sku.quotes.length > 0) {
+      points.push({
+        date: today,
+        minCny: sku.minLandedCny,
+        safeMinCny: sku.minSafeLandedCny,
+        medianCny: sku.medianLandedCny,
+      });
+    }
+    if (points.length > 0) history.skus[sku.id] = points.slice(-90);
+    return { ...sku, priceHistory30d: points.slice(-30) };
+  });
   store.close();
 
   // 6. Apply live FX to Official Regions & write static JSON slices
@@ -445,6 +474,7 @@ async function main() {
   }
 
   await writeFile(path.join(slicesDir, "summary.json"), JSON.stringify(summary, null, 2), "utf8");
+  await writeFile(path.join(slicesDir, "price-history.json"), JSON.stringify(history), "utf8");
   await writeFile(
     path.join(slicesDir, "merchants.json"),
     JSON.stringify(merchantDirectory, null, 2),

@@ -116,7 +116,7 @@ export function CommandSearch({
                   <span className="font-medium">{sku.name}</span>
                 </span>
                 <span className="font-mono-num text-[var(--brand-glow)]">
-                  安全最低 ¥{sku.minSafeLandedCny.toFixed(1)}
+                  最低 ¥{sku.minLandedCny.toFixed(1)}
                 </span>
               </button>
             ))}

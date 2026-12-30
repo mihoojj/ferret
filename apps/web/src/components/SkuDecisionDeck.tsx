@@ -34,7 +34,7 @@ export function SkuDecisionDeck({
     const toDisplay = (cny: number) =>
       currency === "CNY" ? cny : Math.round((cny / fxUsdCny) * 100) / 100;
 
-    const values = history.map((p) => toDisplay(p.safeMinCny));
+    const values = history.map((p) => toDisplay(p.minCny));
     const officialRef = toDisplay(sku.officialCny);
     const minVal = Math.min(...values);
     const maxVal = Math.max(...values);
@@ -123,6 +123,10 @@ export function SkuDecisionDeck({
       .sort((a, b) => a.cnyPrice - b.cnyPrice);
   }, [sku.id, regions]);
 
+  // History holds observed days only, so say how many there are instead of implying 30
+  const historyDays = sku.priceHistory30d?.length ?? 0;
+  const spanLabel = historyDays >= 30 ? "近 30 天" : `近 ${historyDays} 天`;
+
   const guide = BRAND_BUYING_GUIDES[sku.categoryGroup];
   const skuMap = useMemo(() => new Map(allSkus.map((s) => [s.id, s])), [allSkus]);
 
@@ -150,7 +154,7 @@ export function SkuDecisionDeck({
               <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5">
                   <span className="text-sm font-semibold text-[var(--ink-primary)]">
-                    近 30 天最低到手价
+                    {spanLabel}最低到手价
                   </span>
                   <span className="font-mono-num text-xs text-[var(--ink-muted)]">
                     {activePoint.date.slice(5)} ·{" "}
@@ -186,7 +190,7 @@ export function SkuDecisionDeck({
                 className="h-[148px] w-full overflow-visible"
                 onMouseLeave={() => setHoverIdx(null)}
                 role="img"
-                aria-label="30 天稳妥底价走势折线图"
+                aria-label={`${spanLabel}最低到手价走势折线图`}
               >
                 <defs>
                   <linearGradient id={`ferretArea-${sku.id}`} x1="0" y1="0" x2="0" y2="1">
@@ -272,7 +276,14 @@ export function SkuDecisionDeck({
                 </text>
 
                 {/* X-axis 4 date labels */}
-                {[0, Math.floor(chart.coords.length / 3), Math.floor((chart.coords.length * 2) / 3), chart.coords.length - 1].map(
+                {[
+                  ...new Set([
+                    0,
+                    Math.floor(chart.coords.length / 3),
+                    Math.floor((chart.coords.length * 2) / 3),
+                    chart.coords.length - 1,
+                  ]),
+                ].map(
                   (idx) => {
                     const c = chart.coords[idx];
                     if (!c) return null;
@@ -310,7 +321,7 @@ export function SkuDecisionDeck({
             <div className="flex flex-col justify-between gap-3.5 p-4 sm:px-5">
               <div className="flex items-center justify-between">
                 <span className="text-sm font-semibold text-[var(--ink-primary)]">
-                  30 天行情速览
+                  {spanLabel}行情
                 </span>
                 <span className="font-mono-num text-xs text-[var(--ink-muted)]">
                   {sku.quotesCount} 条在售报价
@@ -319,14 +330,14 @@ export function SkuDecisionDeck({
 
               <div className="grid grid-cols-2 gap-x-4 gap-y-3">
                 <div>
-                  <div className="text-xs text-[var(--ink-muted)]">近 30 天中位价</div>
+                  <div className="text-xs text-[var(--ink-muted)]">中位价</div>
                   <div className="font-mono-num mt-0.5 text-[16px] font-semibold text-[var(--ink-primary)]">
                     {symbol}
                     {chart.medianVal.toFixed(digits)}
                   </div>
                 </div>
                 <div>
-                  <div className="text-xs text-[var(--ink-muted)]">近 30 天变化</div>
+                  <div className="text-xs text-[var(--ink-muted)]">期间变化</div>
                   <div
                     className="font-mono-num mt-0.5 text-[16px] font-semibold"
                     style={{
@@ -340,14 +351,14 @@ export function SkuDecisionDeck({
                   </div>
                 </div>
                 <div>
-                  <div className="text-xs text-[var(--ink-muted)]">近 30 天最低</div>
+                  <div className="text-xs text-[var(--ink-muted)]">期间最低</div>
                   <div className="font-mono-num mt-0.5 text-[15px] font-medium text-[var(--ink-primary)]">
                     {symbol}
                     {chart.minVal.toFixed(digits)}
                   </div>
                 </div>
                 <div>
-                  <div className="text-xs text-[var(--ink-muted)]">近 30 天最高</div>
+                  <div className="text-xs text-[var(--ink-muted)]">期间最高</div>
                   <div className="font-mono-num mt-0.5 text-[15px] font-medium text-[var(--ink-primary)]">
                     {symbol}
                     {chart.maxVal.toFixed(digits)}
