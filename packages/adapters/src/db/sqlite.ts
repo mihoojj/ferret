@@ -1,7 +1,7 @@
 import { mkdirSync } from "node:fs";
 import path from "node:path";
 import { DatabaseSync } from "node:sqlite";
-import type { PriceHistoryPoint, RelayProvider, SkuItem } from "@ferret/core";
+import type { RelayProvider, SkuItem } from "@ferret/core";
 import type { RelayProbeOutcome } from "../adapters/relay-probe.js";
 
 /**
@@ -215,20 +215,7 @@ export class FerretSqliteStore {
           );
         }
 
-        // Seed baseline 30d history once if table has fewer than 5 points for this SKU, then always record today
-        const existingCount = this.countHistoryPoints(sku.id);
-        if (existingCount < 5 && sku.priceHistory30d) {
-          for (const pt of sku.priceHistory30d) {
-            upsertHistory.run(
-              `${sku.id}:${pt.date}`,
-              sku.id,
-              pt.date,
-              pt.minCny,
-              pt.safeMinCny,
-              pt.medianCny,
-            );
-          }
-        }
+        if (sku.quotes.length === 0) continue;
         const today = nowIso.slice(0, 10);
         upsertHistory.run(
           `${sku.id}:${today}`,
@@ -302,41 +289,6 @@ export class FerretSqliteStore {
       avgTtftMs: Math.round(Number(row?.avg_ttft ?? 0)),
       samples: total,
     };
-  }
-
-  private countHistoryPoints(skuId: string): number {
-    const row = this.db
-      .prepare(`SELECT COUNT(*) AS cnt FROM price_history WHERE sku_id = ?`)
-      .get(skuId) as { cnt?: number } | undefined;
-    return Number(row?.cnt ?? 0);
-  }
-
-  public getPriceHistory30d(skuId: string): PriceHistoryPoint[] {
-    const rows = this.db
-      .prepare(
-        `
-        SELECT date, min_cny, safe_min_cny, median_cny
-        FROM price_history
-        WHERE sku_id = ?
-        ORDER BY date DESC
-        LIMIT 30
-      `,
-      )
-      .all(skuId) as Array<{
-      date: string;
-      min_cny: number;
-      safe_min_cny: number;
-      median_cny: number;
-    }>;
-
-    return rows
-      .reverse()
-      .map((r) => ({
-        date: r.date,
-        minCny: r.min_cny,
-        safeMinCny: r.safe_min_cny,
-        medianCny: r.median_cny,
-      }));
   }
 
   public recordSyncRun(params: {

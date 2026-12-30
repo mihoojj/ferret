@@ -8,6 +8,7 @@ import {
   convertToUsdt,
   detectBaitQuote,
   inferSkuForm,
+  isSafeQuote,
   round1,
 } from "./pricing.js";
 import type {
@@ -22,45 +23,6 @@ import type {
   SkuItem,
   SubscriptionQuote,
 } from "./types.js";
-
-function generateBaselineHistory(
-  skuId: string,
-  minLandedCny: number,
-  safeMinCny: number,
-  medianLandedCny: number,
-  days = 30,
-): PriceHistoryPoint[] {
-  let seed = 0;
-  for (let i = 0; i < skuId.length; i += 1) {
-    seed = (seed * 31 + skuId.charCodeAt(i)) % 997;
-  }
-  const now = new Date();
-  const points: PriceHistoryPoint[] = [];
-  for (let offset = days - 1; offset >= 0; offset -= 1) {
-    const d = new Date(now);
-    d.setUTCDate(d.getUTCDate() - offset);
-    const date = d.toISOString().slice(0, 10);
-    if (offset === 0) {
-      points.push({
-        date,
-        minCny: round1(minLandedCny),
-        safeMinCny: round1(safeMinCny),
-        medianCny: round1(medianLandedCny),
-      });
-      continue;
-    }
-    const wave = Math.sin((offset + seed) * 0.42) * 0.032 + Math.cos((offset * 1.7 + seed) * 0.23) * 0.018;
-    const drift = (offset / days) * 0.025;
-    const factor = 1 + wave + drift;
-    points.push({
-      date,
-      minCny: round1(Math.max(1, minLandedCny * factor)),
-      safeMinCny: round1(Math.max(1, safeMinCny * (1 + wave * 0.7 + drift * 0.8))),
-      medianCny: round1(Math.max(1, medianLandedCny * (1 + wave * 0.55 + drift * 0.6))),
-    });
-  }
-  return points;
-}
 
 export function recomputeSkuMetrics(
   base: Omit<
@@ -172,9 +134,7 @@ export function recomputeSkuMetrics(
           ? rawInStock
           : analyzedQuotes;
 
-  const safePool = pool.filter(
-    (q) => !q.firstLoginOnly && !q.isAnomalyLow && !q.isBait,
-  );
+  const safePool = pool.filter(isSafeQuote);
   const bestQuote = pool[0];
   const minLandedCny = bestQuote?.landedPriceCny ?? 0;
   const minSafeLandedCny = safePool[0]?.landedPriceCny ?? minLandedCny;
@@ -196,10 +156,7 @@ export function recomputeSkuMetrics(
     lowestMerchantName: bestQuote?.merchantName,
     lowestMerchantGrade: bestQuote?.merchantGrade,
     lowestQuoteTitle: bestQuote?.title,
-    priceHistory30d:
-      historyOverride && historyOverride.length > 0
-        ? historyOverride
-        : generateBaselineHistory(base.id, minLandedCny, minSafeLandedCny, medianLandedCny),
+    priceHistory30d: historyOverride ?? [],
     quotes: analyzedQuotes,
   };
 }
@@ -1565,7 +1522,6 @@ export function buildSummarySlice(
     relayCount: relaysInput.length,
     totalQuotesCount,
     filteredBaitTotal,
-    verifiedMinutesAgo: 2,
     marquee,
     skus: skusInput.map(({ quotes: _quotes, ...meta }) => meta),
   };

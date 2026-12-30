@@ -5,6 +5,7 @@ import type {
   PitfallTag,
   SkuForm,
   SkuItem,
+  SubscriptionQuote,
 } from "./types.js";
 
 export const DEFAULT_USD_CNY_RATE = 7.24;
@@ -299,6 +300,13 @@ export interface PitfallAnalysis {
   firstLoginOnly: boolean;
   isAnomalyLow: boolean;
   tags: PitfallTag[];
+}
+
+/** Quotes that may be promoted as "the lowest price": no bait, no abnormal low price, no first-login-only cover, no D-grade shop. */
+export function isSafeQuote(
+  q: Pick<SubscriptionQuote, "isBait" | "isAnomalyLow" | "firstLoginOnly" | "merchantGrade">,
+): boolean {
+  return !q.isBait && !q.isAnomalyLow && !q.firstLoginOnly && q.merchantGrade !== "D";
 }
 
 /**

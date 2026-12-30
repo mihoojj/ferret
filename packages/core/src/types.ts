@@ -49,7 +49,10 @@ export interface SubscriptionQuote {
   landedPriceCny: number;
   usdtPrice: number;
   stock: number;
+  /** Age at the moment the slice was generated; use verifiedAt for display. */
   verifiedMinutesAgo: number;
+  /** ISO time the source shop last answered with this quote. */
+  verifiedAt?: string;
   deliveryType: "card_key" | "direct_topup" | "account_handover" | "team_invite";
   warrantyLabel: string;
   requiresPassword: boolean;
@@ -310,6 +313,12 @@ export interface MerchantDirectorySlice {
   items: MerchantDirectoryEntry[];
 }
 
+/** Observed daily prices only, never back-filled with estimates. Kept in its own slice so CI, which has no database, can carry it forward. */
+export interface PriceHistorySlice {
+  generatedAt: string;
+  skus: Record<string, PriceHistoryPoint[]>;
+}
+
 export interface CatalogSummarySlice {
   generatedAt: string;
   fxUsdCny: number;
@@ -318,7 +327,6 @@ export interface CatalogSummarySlice {
   relayCount: number;
   totalQuotesCount?: number;
   filteredBaitTotal?: number;
-  verifiedMinutesAgo: number;
   marquee: MarqueeProduct[];
   skus: Array<Omit<SkuItem, "quotes">>;
 }
