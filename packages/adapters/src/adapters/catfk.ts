@@ -188,7 +188,7 @@ export async function fetchCatfkQuotes(
 
       const rawUrl = item.link && item.link.startsWith("http") ? item.link : entry.siteUrl;
       quotes.push({
-        id: `live-catfk-${entry.id}-${skuId}-${key}`,
+        id: `qt-catfk-${entry.id}-${skuId}-${key}`,
         skuId,
         merchantId: entry.id,
         merchantName: entry.name,

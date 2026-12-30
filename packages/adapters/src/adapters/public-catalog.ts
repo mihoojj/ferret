@@ -140,7 +140,7 @@ export async function fetchPublicCatalogQuotes(
       const rawUrl = it.buyerUrl || it.shopUrl || entry.siteUrl;
 
       quotes.push({
-        id: `live-cat-${merchantId}-${skuId}-${i}`,
+        id: `qt-cat-${merchantId}-${skuId}-${i}`,
         skuId,
         merchantId,
         merchantName: shopLabel,

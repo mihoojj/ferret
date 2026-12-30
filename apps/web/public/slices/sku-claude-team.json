@@ -14,7 +14,7 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-acg-an-ai-com-cn-claude-team-114",
+      "id": "qt-acg-an-ai-com-cn-claude-team-114",
       "skuId": "claude-team",
       "merchantId": "an-ai-com-cn",
       "merchantName": "安银 AI 小店",
@@ -39,7 +39,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-ggbondai-claude-max-5x-8wlafe",
+      "id": "qt-catfk-catfk-ggbondai-claude-max-5x-8wlafe",
       "skuId": "claude-team",
       "merchantId": "catfk-ggbondai",
       "merchantName": "肖恩 AI",
@@ -51,6 +51,31 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1178.75,
       "usdtPrice": 176.46,
+      "stock": 11,
+      "verifiedMinutesAgo": 481,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-catfk-catfk-wuapi-claude-max-5x-9659re",
+      "skuId": "claude-team",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/9659re",
+      "title": "Claude Max 5X Team 6.25额度｜质保首登",
+      "rawPriceCny": 1152,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1180.8,
+      "usdtPrice": 176.77,
       "stock": 11,
       "verifiedMinutesAgo": 421,
       "deliveryType": "team_invite",
@@ -64,32 +89,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-wuapi-claude-max-5x-9659re",
-      "skuId": "claude-team",
-      "merchantId": "catfk-wuapi",
-      "merchantName": "武 API 中转铺",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 8200,
-      "merchantUrl": "https://catfk.com/item/9659re",
-      "title": "Claude Max 5X Team 6.25额度｜质保首登",
-      "rawPriceCny": 1152,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1180.8,
-      "usdtPrice": 176.77,
-      "stock": 11,
-      "verifiedMinutesAgo": 361,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-cat-mengzeshop-liandong-claude-team-119",
+      "id": "qt-cat-mengzeshop-liandong-claude-team-119",
       "skuId": "claude-team",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -125,7 +125,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-claude-team-125",
+      "id": "qt-cat-mengzeshop-liandong-claude-team-125",
       "skuId": "claude-team",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -166,7 +166,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-s440585-claude-team-G94675583",
+      "id": "qt-16688-16688-s440585-claude-team-G94675583",
       "skuId": "claude-team",
       "merchantId": "16688-s440585",
       "merchantName": "爱搜 AISO（16688）",
@@ -191,7 +191,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lccd-claude-team-G23836489",
+      "id": "qt-16688-16688-lccd-claude-team-G23836489",
       "skuId": "claude-team",
       "merchantId": "16688-lccd",
       "merchantName": "奶小崽专卖小铺",
@@ -216,7 +216,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-pingtouge-claude-team-G12303289",
+      "id": "qt-16688-16688-pingtouge-claude-team-G12303289",
       "skuId": "claude-team",
       "merchantId": "16688-pingtouge",
       "merchantName": "平头哥 AI 源头直供",
@@ -241,7 +241,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-s496823-claude-team-G93889554",
+      "id": "qt-16688-16688-s496823-claude-team-G93889554",
       "skuId": "claude-team",
       "merchantId": "16688-s496823",
       "merchantName": "AI 源头代充大店",
@@ -266,7 +266,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-dj-maihao-ai-claude-team-42618-46832",
+      "id": "qt-dj-maihao-ai-claude-team-42618-46832",
       "skuId": "claude-team",
       "merchantId": "maihao-ai",
       "merchantName": "Maihao AI",
@@ -297,7 +297,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-s186302-claude-team-G96146376",
+      "id": "qt-16688-16688-s186302-claude-team-G96146376",
       "skuId": "claude-team",
       "merchantId": "16688-s186302",
       "merchantName": "土豆 AI 批发",
@@ -328,7 +328,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-shuishui-claude-team-G49454428",
+      "id": "qt-16688-16688-shuishui-claude-team-G49454428",
       "skuId": "claude-team",
       "merchantId": "16688-shuishui",
       "merchantName": "水水 AI 小铺",
@@ -359,7 +359,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-lccd-claude-team-G73807974",
+      "id": "qt-16688-16688-lccd-claude-team-G73807974",
       "skuId": "claude-team",
       "merchantId": "16688-lccd",
       "merchantName": "奶小崽专卖小铺",
@@ -395,7 +395,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-xai-claude-team-G18214072",
+      "id": "qt-16688-16688-xai-claude-team-G18214072",
       "skuId": "claude-team",
       "merchantId": "16688-xai",
       "merchantName": "XAI 全品类超市",
@@ -431,7 +431,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-zhushi-claude-team-G23978605",
+      "id": "qt-16688-16688-zhushi-claude-team-G23978605",
       "skuId": "claude-team",
       "merchantId": "16688-zhushi",
       "merchantName": "珠世AI",
@@ -467,7 +467,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-pingtouge-claude-team-G70984162",
+      "id": "qt-16688-16688-pingtouge-claude-team-G70984162",
       "skuId": "claude-team",
       "merchantId": "16688-pingtouge",
       "merchantName": "平头哥 AI 源头直供",
@@ -503,7 +503,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-s401613-claude-team-G86407278",
+      "id": "qt-16688-16688-s401613-claude-team-G86407278",
       "skuId": "claude-team",
       "merchantId": "16688-s401613",
       "merchantName": "LLCUIO AI 大店",
@@ -534,7 +534,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-s393579-claude-team-G67737914",
+      "id": "qt-16688-16688-s393579-claude-team-G67737914",
       "skuId": "claude-team",
       "merchantId": "16688-s393579",
       "merchantName": "速速上车 AI 源头",
@@ -570,7 +570,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-chuangxing-claude-team-G33860740",
+      "id": "qt-16688-16688-chuangxing-claude-team-G33860740",
       "skuId": "claude-team",
       "merchantId": "16688-chuangxing",
       "merchantName": "AI 创星源头铺",
@@ -601,7 +601,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-s496823-claude-team-G36689300",
+      "id": "qt-16688-16688-s496823-claude-team-G36689300",
       "skuId": "claude-team",
       "merchantId": "16688-s496823",
       "merchantName": "AI 源头代充大店",
@@ -637,7 +637,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-shuishui-claude-team-G23580418",
+      "id": "qt-16688-16688-shuishui-claude-team-G23580418",
       "skuId": "claude-team",
       "merchantId": "16688-shuishui",
       "merchantName": "水水 AI 小铺",
@@ -662,7 +662,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-chuangxing-claude-team-G15456748",
+      "id": "qt-16688-16688-chuangxing-claude-team-G15456748",
       "skuId": "claude-team",
       "merchantId": "16688-chuangxing",
       "merchantName": "AI 创星源头铺",
@@ -687,7 +687,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-chuangxing-claude-team-G28666191",
+      "id": "qt-16688-16688-chuangxing-claude-team-G28666191",
       "skuId": "claude-team",
       "merchantId": "16688-chuangxing",
       "merchantName": "AI 创星源头铺",
@@ -712,7 +712,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-dj-maihao-ai-claude-team-42280-46494",
+      "id": "qt-dj-maihao-ai-claude-team-42280-46494",
       "skuId": "claude-team",
       "merchantId": "maihao-ai",
       "merchantName": "Maihao AI",
@@ -743,7 +743,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-kotori-claude-team-G19517154",
+      "id": "qt-16688-16688-kotori-claude-team-G19517154",
       "skuId": "claude-team",
       "merchantId": "16688-kotori",
       "merchantName": "小鸟 AI",
@@ -768,7 +768,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-s186302-claude-team-G84338591",
+      "id": "qt-16688-16688-s186302-claude-team-G84338591",
       "skuId": "claude-team",
       "merchantId": "16688-s186302",
       "merchantName": "土豆 AI 批发",
@@ -793,7 +793,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-xai-claude-team-G99913739",
+      "id": "qt-16688-16688-xai-claude-team-G99913739",
       "skuId": "claude-team",
       "merchantId": "16688-xai",
       "merchantName": "XAI 全品类超市",
@@ -818,7 +818,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-s440585-claude-team-G13184153",
+      "id": "qt-16688-16688-s440585-claude-team-G13184153",
       "skuId": "claude-team",
       "merchantId": "16688-s440585",
       "merchantName": "爱搜 AISO（16688）",
@@ -843,7 +843,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-s401613-claude-team-G63066268",
+      "id": "qt-16688-16688-s401613-claude-team-G63066268",
       "skuId": "claude-team",
       "merchantId": "16688-s401613",
       "merchantName": "LLCUIO AI 大店",
@@ -868,7 +868,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-chuangxing-claude-team-G34207480",
+      "id": "qt-16688-16688-chuangxing-claude-team-G34207480",
       "skuId": "claude-team",
       "merchantId": "16688-chuangxing",
       "merchantName": "AI 创星源头铺",
@@ -893,7 +893,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-s496823-claude-team-G84812089",
+      "id": "qt-16688-16688-s496823-claude-team-G84812089",
       "skuId": "claude-team",
       "merchantId": "16688-s496823",
       "merchantName": "AI 源头代充大店",
@@ -918,7 +918,7 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-shuishui-claude-team-G84209997",
+      "id": "qt-16688-16688-shuishui-claude-team-G84209997",
       "skuId": "claude-team",
       "merchantId": "16688-shuishui",
       "merchantName": "水水 AI 小铺",
@@ -949,7 +949,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-s989312-claude-team-G37021493",
+      "id": "qt-16688-16688-s989312-claude-team-G37021493",
       "skuId": "claude-team",
       "merchantId": "16688-s989312",
       "merchantName": "open 科技",
@@ -986,7 +986,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-shuishui-claude-team-G27568873",
+      "id": "qt-16688-16688-shuishui-claude-team-G27568873",
       "skuId": "claude-team",
       "merchantId": "16688-shuishui",
       "merchantName": "水水 AI 小铺",
@@ -1023,7 +1023,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-maihao-ai-claude-team-42279-46493",
+      "id": "qt-dj-maihao-ai-claude-team-42279-46493",
       "skuId": "claude-team",
       "merchantId": "maihao-ai",
       "merchantName": "Maihao AI",

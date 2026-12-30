@@ -242,7 +242,7 @@ export async function fetchDujiaoPublicQuotes(
         const buyUrl = appendAffParam(rawBuyUrl, entry.affParam);
 
         quotes.push({
-          id: `live-dj-${entry.id}-${skuId}-${item.id ?? i}-${skuRow?.id ?? j}`,
+          id: `qt-dj-${entry.id}-${skuId}-${item.id ?? i}-${skuRow?.id ?? j}`,
           skuId,
           merchantId: entry.id,
           merchantName: entry.name,

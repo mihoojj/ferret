@@ -219,7 +219,7 @@ export async function fetchJsonLdQuotes(
       }
 
       quotes.push({
-        id: `live-ld-${entry.id}-${skuId}-${i}`,
+        id: `qt-ld-${entry.id}-${skuId}-${i}`,
         skuId,
         merchantId: entry.id,
         merchantName: entry.name,

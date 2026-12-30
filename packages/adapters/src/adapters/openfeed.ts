@@ -199,7 +199,7 @@ export function openFeedReportToQuotes(
     .map((item, idx) => {
       const inferred = inferQuoteMetadata(item.title);
       return {
-        id: `live-${m.id}-${item.skuId}-${idx}`,
+        id: `qt-${m.id}-${item.skuId}-${idx}`,
         skuId: item.skuId,
         merchantId: m.id,
         merchantName: m.name,

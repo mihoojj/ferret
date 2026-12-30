@@ -166,7 +166,7 @@ export async function fetchAcgFakaQuotes(
 
       const buyUrl = appendAffParam(`${origin}/item/${item.id ?? ""}`, entry.affParam);
       quotes.push({
-        id: `live-acg-${entry.id}-${skuId}-${itemKey}`,
+        id: `qt-acg-${entry.id}-${skuId}-${itemKey}`,
         skuId,
         merchantId: entry.id,
         merchantName: entry.name,

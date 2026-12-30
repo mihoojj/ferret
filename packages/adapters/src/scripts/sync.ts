@@ -227,7 +227,7 @@ async function main() {
           const remapped = matchSubscriptionSku(q.title, { price: q.rawPriceCny });
           const nextSkuId = remapped && validSkuIds.has(remapped) ? remapped : q.skuId;
           if (remapped === null || !validSkuIds.has(nextSkuId)) return [];
-          return [{ ...q, skuId: nextSkuId }];
+          return [{ ...q, id: q.id.replace(/^live-/, "qt-"), skuId: nextSkuId }];
         });
         if (cached.length > 0) {
           liveMerchantsSynced += 1;

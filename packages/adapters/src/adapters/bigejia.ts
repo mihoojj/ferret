@@ -66,7 +66,7 @@ export function matchSubscriptionSku(
   // ── Infrastructure & Utilities (high-precision first) ──────────────
   if (
     brand === "sms" ||
-    (/(?<!已|未|要|自己)接[码马🐴]|协助接|短信验证|收码|otp\s*号码|codex\s*(?:登录)?验证|手机号注册|长效手机号|邮箱验证\s*\d+次/i.test(
+    (/(?<!已|未|要|自己)接[码马🐴]|协助接|短信验证|收码|otp\s*号码|codex\s*(?:登录|授权)?验证|手机号注册|长效手机号|邮箱验证\s*\d+次/i.test(
       title,
     ) &&
       ((!/plus|成品号|独享号|pro\b/i.test(title)) ||
@@ -96,7 +96,7 @@ export function matchSubscriptionSku(
   }
   if (
     /住宅\s*ip|静态住宅|美国\s*ip|isp\s*节点/i.test(title) &&
-    !/普号|白号|成品号|plus|pro\b|claude|gemini|2fa|未接/i.test(title)
+    !/普号|白号|成品号|自动注册账号|chatgpt|plus|pro\b|claude|gemini|2fa|未接/i.test(title)
   ) {
     return "residential-ip";
   }
@@ -465,7 +465,7 @@ export async function fetchBigejiaQuotes(
 
       const rawUrl = it.url ? new URL(it.url, entry.siteUrl).toString() : entry.siteUrl;
       quotes.push({
-        id: `live-bgj-${entry.id}-${skuId}-${it.id ?? i}`,
+        id: `qt-bgj-${entry.id}-${skuId}-${it.id ?? i}`,
         skuId,
         merchantId: entry.id,
         merchantName: entry.name,
