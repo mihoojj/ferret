@@ -34,7 +34,7 @@ export function SkuDecisionDeck({
     const toDisplay = (cny: number) =>
       currency === "CNY" ? cny : Math.round((cny / fxUsdCny) * 100) / 100;
 
-    const values = history.map((p) => toDisplay(p.safeMinCny));
+    const values = history.map((p) => toDisplay(p.minCny));
     const officialRef = toDisplay(sku.officialCny);
     const minVal = Math.min(...values);
     const maxVal = Math.max(...values);
@@ -154,7 +154,7 @@ export function SkuDecisionDeck({
               <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5">
                   <span className="text-sm font-semibold text-[var(--ink-primary)]">
-                    {spanLabel}稳妥最低价
+                    {spanLabel}最低到手价
                   </span>
                   <span className="font-mono-num text-xs text-[var(--ink-muted)]">
                     {activePoint.date.slice(5)} ·{" "}
@@ -190,7 +190,7 @@ export function SkuDecisionDeck({
                 className="h-[148px] w-full overflow-visible"
                 onMouseLeave={() => setHoverIdx(null)}
                 role="img"
-                aria-label={`${spanLabel}稳妥最低价走势折线图`}
+                aria-label={`${spanLabel}最低到手价走势折线图`}
               >
                 <defs>
                   <linearGradient id={`ferretArea-${sku.id}`} x1="0" y1="0" x2="0" y2="1">
@@ -415,14 +415,14 @@ export function SkuDecisionDeck({
                     <th className="px-4 py-2 text-right font-medium">原币标价</th>
                     <th className="px-4 py-2 text-right font-medium">实时折合人民币</th>
                     <th className="px-4 py-2 text-right font-medium sm:px-5">
-                      较本站底价 (¥{sku.minSafeLandedCny.toFixed(1)})
+                      较本站底价 (¥{sku.minLandedCny.toFixed(1)})
                     </th>
                   </tr>
                 </thead>
                 <tbody className="divide-y text-[13px]" style={{ borderColor: "var(--border-subtle)" }}>
                   {matchingRegions.map((r) => {
-                    const diff = sku.minSafeLandedCny - r.cnyPrice;
-                    const savePct = r.cnyPrice > 0 ? Math.round(((r.cnyPrice - sku.minSafeLandedCny) / r.cnyPrice) * 100) : 0;
+                    const diff = sku.minLandedCny - r.cnyPrice;
+                    const savePct = r.cnyPrice > 0 ? Math.round(((r.cnyPrice - sku.minLandedCny) / r.cnyPrice) * 100) : 0;
                     return (
                       <tr
                         key={r.id}
@@ -512,7 +512,7 @@ export function SkuDecisionDeck({
                       <td className="px-4 py-2.5 text-[var(--ink-secondary)]">{row.delivery}</td>
                       <td className="font-mono-num px-4 py-2.5 whitespace-nowrap text-[var(--qt-accent-ink)]">
                         {targetSku
-                          ? `¥${targetSku.minSafeLandedCny.toFixed(0)} ~ ¥${targetSku.maxLandedCny.toFixed(0)}`
+                          ? `¥${targetSku.minLandedCny.toFixed(0)} ~ ¥${targetSku.maxLandedCny.toFixed(0)}`
                           : "—"}
                       </td>
                       <td className="px-4 py-2.5 text-[var(--ink-secondary)]">{row.audience}</td>

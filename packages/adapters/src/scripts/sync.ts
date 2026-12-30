@@ -392,7 +392,7 @@ async function main() {
     );
   });
 
-  // Compute transparent A/B/C/D public-signal grades and re-score SKUs (excluding D-grade from min price)
+  // Compute transparent A/B/C/D public-signal grades and re-score SKUs
   const { gradeByMerchantId } = computeMerchantDirectory(pass1Skus, registryHints);
   const hydratedSkus: SkuItem[] = pass1Skus.map((sku) =>
     recomputeSkuMetrics(

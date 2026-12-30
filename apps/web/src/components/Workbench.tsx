@@ -308,7 +308,7 @@ export function Workbench({
                   <span>
                     {CHANNEL_SIDEBAR_TITLE[activeBrandChannel]} · {channelSkus.length}
                   </span>
-                  <span>稳妥底价</span>
+                  <span>最低价</span>
                 </div>
 
                 <div className="space-y-1.5">
@@ -361,7 +361,7 @@ export function Workbench({
                                 ? "—"
                                 : item.inStockCount === 0
                                   ? "缺货"
-                                  : `¥${item.minSafeLandedCny.toFixed(1)}`}
+                                  : `¥${item.minLandedCny.toFixed(1)}`}
                               </span>
                             </a>
                           );

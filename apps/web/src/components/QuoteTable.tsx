@@ -5,7 +5,6 @@ import NumberFlow from "@number-flow/react";
 import { ArrowUpRight, Check, ChevronDown, Scale, ShieldAlert } from "lucide-react";
 import {
   SKU_QUOTA_REFERENCES,
-  isSafeQuote,
   type OfficialRegionOffer,
   type ResetPlatformKey,
   type SkuItem,
@@ -31,10 +30,6 @@ interface QuoteTableProps {
   onJumpReset: (platform: ResetPlatformKey) => void;
   onOpenRelays: () => void;
 }
-
-/** Too cheap to be typical, or from a shop with weak public signals: folded, never ranked first. */
-const isSuspectQuote = (q: SubscriptionQuote) =>
-  q.isAnomalyLow || Boolean(q.isBait) || q.merchantGrade === "D";
 
 interface MerchantGroup {
   primary: SubscriptionQuote;
@@ -75,7 +70,6 @@ export function QuoteTable({
   const [selectedTag, setSelectedTag] = useState<string>("all");
   const [showAllTags, setShowAllTags] = useState(false);
   const [expandedMerchants, setExpandedMerchants] = useState<Record<string, boolean>>({});
-  const [showSuspect, setShowSuspect] = useState(false);
 
   const baseQuotes = useMemo(
     () =>
@@ -111,21 +105,13 @@ export function QuoteTable({
     [baseQuotes, selectedTag],
   );
 
-  const { suspectGroups, regularGroups, suspectQuotes } = useMemo(() => {
-    const suspect = filteredQuotes.filter(isSuspectQuote);
-    return {
-      suspectQuotes: suspect,
-      suspectGroups: groupByMerchant(suspect),
-      regularGroups: groupByMerchant(filteredQuotes.filter((q) => !isSuspectQuote(q))),
-    };
-  }, [filteredQuotes]);
+  const groupedMerchants = useMemo(() => groupByMerchant(filteredQuotes), [filteredQuotes]);
 
   const toggleMerchantExpand = (key: string) => {
     setExpandedMerchants((prev) => ({ ...prev, [key]: !prev[key] }));
   };
 
-  const safeBest = filteredQuotes.find(isSafeQuote);
-  const headlineQuote = safeBest ?? filteredQuotes[0];
+  const headlineQuote = filteredQuotes[0];
   const currentMin = headlineQuote
     ? currency === "CNY"
       ? headlineQuote.landedPriceCny
@@ -133,11 +119,6 @@ export function QuoteTable({
     : 0;
   const formatKpi = (cny: number) =>
     currency === "CNY" ? `¥${cny.toFixed(0)}` : `$${(cny / fxUsdCny).toFixed(1)}`;
-  // Nothing trustworthy to rank: show the suspect rows instead of an empty table
-  const suspectOpen = showSuspect || regularGroups.length === 0;
-  const suspectMin = Math.min(
-    ...suspectQuotes.map((q) => (currency === "CNY" ? q.landedPriceCny : q.usdtPrice)),
-  );
 
   const quotaRef = SKU_QUOTA_REFERENCES[sku.id];
 
@@ -207,9 +188,7 @@ export function QuoteTable({
           style={{ borderColor: "var(--border-subtle)" }}
         >
           <div>
-            <div className="text-xs text-[var(--ink-muted)]">
-              {safeBest ? "稳妥最低价" : "最低到手价"}
-            </div>
+            <div className="text-xs text-[var(--ink-muted)]">最低到手价</div>
             <div
               className="font-mono-num mt-1 text-[21px] leading-tight font-semibold"
               style={{ color: "var(--qt-accent-ink)" }}
@@ -410,29 +389,6 @@ export function QuoteTable({
           <span className="text-right">对比 / 直达</span>
         </div>
 
-        {suspectGroups.length > 0 && regularGroups.length > 0 ? (
-          <button
-            type="button"
-            onClick={() => setShowSuspect((v) => !v)}
-            aria-expanded={suspectOpen}
-            className="flex min-h-10 w-full items-center gap-2 border-b px-4 py-2 text-left text-[13px] text-[var(--ink-secondary)] transition-colors hover:bg-[var(--qt-row-hover)] sm:px-5"
-            style={{ borderColor: "var(--qt-border)" }}
-          >
-            <ShieldAlert className="h-4 w-4 shrink-0 text-[var(--qt-tag-risk-ink)]" />
-            <span className="min-w-0 flex-1">
-              {suspectQuotes.length} 条异常低价或信号较弱的报价未计入排名
-              <span className="font-mono-num ml-1.5 text-xs text-[var(--ink-muted)]">
-                {currency === "CNY" ? "¥" : "$"}
-                {suspectMin.toFixed(currency === "CNY" ? 1 : 2)} 起
-              </span>
-            </span>
-            <span className="shrink-0 text-xs">{suspectOpen ? "收起" : "展开查看"}</span>
-            <ChevronDown
-              className={`h-3.5 w-3.5 shrink-0 transition-transform ${suspectOpen ? "rotate-180" : ""}`}
-            />
-          </button>
-        ) : null}
-
         {filteredQuotes.length === 0 ? (
           <div className="flex flex-col items-center justify-center gap-2 px-6 py-12 text-center">
             <ShieldAlert className="h-5 w-5 text-[var(--ink-muted)]" />
@@ -442,12 +398,9 @@ export function QuoteTable({
           </div>
         ) : (
           <div className="divide-y" style={{ borderColor: "var(--qt-border)" }}>
-            {[
-              ...(suspectOpen ? suspectGroups.map((g) => ({ ...g, rank: null })) : []),
-              ...regularGroups.map((g, i) => ({ ...g, rank: i + 1 })),
-            ].map(({ primary: q, extras, rank }) => {
-              const isTop = q.id === safeBest?.id;
-              const groupKey = `${rank === null ? "suspect" : "ranked"}:${sku.id}:${q.merchantId}:${q.merchantName}`;
+            {groupedMerchants.map(({ primary: q, extras }, index) => {
+              const isTop = index === 0;
+              const groupKey = `${sku.id}:${q.merchantId}:${q.merchantName}`;
               const isExpanded = Boolean(expandedMerchants[groupKey]);
               const extraMin =
                 extras.length > 0 ? Math.min(...extras.map((e) => e.landedPriceCny)) : 0;
@@ -505,7 +458,7 @@ export function QuoteTable({
                         </span>
                       ) : (
                         <span className="font-mono-num text-[11px] text-[var(--ink-muted)] opacity-50">
-                          {isSubRow ? "└" : "–"}
+                          └
                         </span>
                       )}
                     </div>
@@ -711,7 +664,7 @@ export function QuoteTable({
 
               return (
                 <div key={groupKey} style={{ borderColor: "var(--qt-border)" }}>
-                  {renderRow(q, rank, isTop, false)}
+                  {renderRow(q, index + 1, isTop, false)}
                   {isExpanded ? extras.map((ex) => renderRow(ex, null, false, true)) : null}
                 </div>
               );

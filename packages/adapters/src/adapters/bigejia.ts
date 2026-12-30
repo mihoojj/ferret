@@ -8,6 +8,7 @@ import {
 } from "@ferret/core";
 import type { MerchantRegistryEntry, SubscriptionQuote } from "@ferret/core";
 import { appendAffParam, assertSafePublicUrl } from "../security.js";
+import { refineSku } from "./sku-refine.js";
 
 const SKU_MAP = new Map(SKUS.map((s) => [s.id, s]));
 
@@ -31,10 +32,19 @@ function normalizeObfuscatedTitle(raw: string): string {
     .replace(/cod[,.\s*·|_-]?ex/gi, "Codex");
 }
 
-export function matchSubscriptionSku(
-  rawTitle: string,
-  hints?: { brand?: string | null; plan?: string | null; fulfillment?: string | null; price?: number },
-): string | null {
+interface MatchHints {
+  brand?: string | null;
+  plan?: string | null;
+  fulfillment?: string | null;
+  price?: number;
+}
+
+export function matchSubscriptionSku(rawTitle: string, hints?: MatchHints): string | null {
+  const skuId = matchByTitle(rawTitle, hints);
+  return skuId && refineSku(skuId, normalizeObfuscatedTitle(rawTitle));
+}
+
+function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
   const title = normalizeObfuscatedTitle(rawTitle);
   if (EXCLUDE_ADMIN_PATTERN.test(title)) return null;
 
