@@ -14,68 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-16688-16688-lccd-grok-short-G76520882",
-      "skuId": "grok-short",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "【成品号】Gr0k Super 9-10天【质保3天】",
-      "rawPriceCny": 21.45,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 21.99,
-      "usdtPrice": 3.29,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-xai-grok-short-G70871126",
-      "skuId": "grok-short",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
-      "title": "【成品号】Gr0k Super 9-10天【质保3天】",
-      "rawPriceCny": 21.45,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 21.99,
-      "usdtPrice": 3.29,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-pingtouge-grok-short-G13710861",
       "skuId": "grok-short",
       "merchantId": "16688-pingtouge",
@@ -105,51 +43,20 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lufei-grok-short-G61110955",
-      "skuId": "grok-short",
-      "merchantId": "16688-lufei",
-      "merchantName": "路飞AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9800,
-      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "title": "【成品号】Gr0k Super 9-10天【质保3天】",
-      "rawPriceCny": 24.38,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 24.99,
-      "usdtPrice": 3.74,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
     }
   ],
   "officialCny": 33.4,
-  "quotesCount": 4,
+  "quotesCount": 1,
   "inStockCount": 0,
-  "outOfStockCount": 4,
+  "outOfStockCount": 1,
   "filteredBaitCount": 0,
   "minLandedCny": 21.99,
   "minRawLandedCny": 21.99,
   "medianLandedCny": 21.99,
-  "maxLandedCny": 24.99,
+  "maxLandedCny": 21.99,
   "minSafeLandedCny": 21.99,
-  "lowestMerchantId": "16688-lccd",
-  "lowestMerchantName": "奶小崽专卖小铺",
+  "lowestMerchantId": "16688-pingtouge",
+  "lowestMerchantName": "平头哥 AI 源头直供",
   "lowestMerchantGrade": "B",
   "lowestQuoteTitle": "【成品号】Gr0k Super 9-10天【质保3天】",
   "priceHistory30d": [

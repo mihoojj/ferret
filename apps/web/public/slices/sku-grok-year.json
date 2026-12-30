@@ -14,19 +14,55 @@
   "billingCycle": "年付",
   "quotes": [
     {
-      "id": "live-16688-16688-maidangxie-grok-year-G31688396",
+      "id": "live-acg-aisou-pro-grok-year-74",
       "skuId": "grok-year",
-      "merchantId": "16688-maidangxie",
-      "merchantName": "麦当蟹AI",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/74",
+      "title": "X-Twitter Premium  自助充值年卡（ 旧版 ）",
+      "rawPriceCny": 315,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 321.3,
+      "usdtPrice": 48.1,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-grok-year-G89273087",
+      "skuId": "grok-year",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 8200,
-      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
-      "title": "【官方卡冲】美区 Gork Premium 年费会员（含SuperGork＋推.特蓝V+＋Cursor Pro）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 2088.32,
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
+      "rawPriceCny": 599.4,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 2140.53,
-      "usdtPrice": 320.44,
-      "stock": 50,
+      "landedPriceCny": 614.38,
+      "usdtPrice": 91.97,
+      "stock": 49,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -55,19 +91,101 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-lccd-grok-year-G57661341",
+      "id": "live-16688-16688-changhong-grok-year-G76217356",
       "skuId": "grok-year",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
+      "merchantId": "16688-changhong",
+      "merchantName": "长虹AI",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "【官方卡冲】美区 Gork Premium 年费会员（含SuperGork＋推.特蓝V+＋Cursor Pro）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 2204.8,
+      "merchantSales": 5800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S981397",
+      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
+      "rawPriceCny": 610.5,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 2259.92,
-      "usdtPrice": 338.31,
-      "stock": 50,
+      "landedPriceCny": 625.76,
+      "usdtPrice": 93.68,
+      "stock": 49,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-grok-year-218",
+      "skuId": "grok-year",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G14369806",
+      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
+      "rawPriceCny": 610.5,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 627.59,
+      "usdtPrice": 93.95,
+      "stock": 49,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "no_ban_warranty",
+          "label": "封号不保",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-grok-year-s16-G98473721",
+      "skuId": "grok-year",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G98473721",
+      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
+      "rawPriceCny": 693.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 707.63,
+      "usdtPrice": 105.93,
+      "stock": 49,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -178,37 +296,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-catfk-catfk-yujia-grok-year-ua9rxx",
-      "skuId": "grok-year",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/ua9rxx",
-      "title": "【自营】gro Premium 4x 30刀正价年卡【质保订阅】",
-      "rawPriceCny": 2261,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 2317.52,
-      "usdtPrice": 346.93,
-      "stock": 2,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-changhong-grok-year-G28523394",
       "skuId": "grok-year",
       "merchantId": "16688-changhong",
@@ -216,47 +303,6 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 5800,
       "merchantUrl": "https://www.16688.com.cn/shop/S981397",
-      "title": "【官方卡冲】美区 Gork Premium 年费会员（含SuperGork＋推.特蓝V+＋Cursor Pro）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 2288,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 2345.2,
-      "usdtPrice": 351.08,
-      "stock": 50,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-s814032-grok-year-G74223037",
-      "skuId": "grok-year",
-      "merchantId": "16688-s814032",
-      "merchantName": "源头AI充值一站式",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 12500,
-      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
       "title": "【官方卡冲】美区 Gork Premium 年费会员（含SuperGork＋推.特蓝V+＋Cursor Pro）｜一年订阅，掉订阅质保30天，封号不保",
       "rawPriceCny": 2288,
       "paymentFeeRate": 0.025,
@@ -330,753 +376,202 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lufei-grok-year-G30714834",
-      "skuId": "grok-year",
-      "merchantId": "16688-lufei",
-      "merchantName": "路飞AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9800,
-      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
-      "title": "【官方卡冲】美区 Gork Premium 年费会员（含SuperGork＋推.特蓝V+＋Cursor Pro）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 2600,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 2665,
-      "usdtPrice": 398.95,
-      "stock": 50,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-grok-year-a9sjpo",
-      "skuId": "grok-year",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/a9sjpo",
-      "title": "【自营】gro Super 15x 正价100刀年卡【质保订阅】",
-      "rawPriceCny": 7800,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 7995,
-      "usdtPrice": 1196.86,
-      "stock": 2,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-grok-year-isnbk3",
-      "skuId": "grok-year",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/isnbk3",
-      "title": "【自营】Xai Ultra 正价50X 新版年卡【质保订阅】",
-      "rawPriceCny": 15400,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 15785,
-      "usdtPrice": 2363.02,
-      "stock": 2,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-acg-aisou-pro-grok-year-74",
-      "skuId": "grok-year",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/74",
-      "title": "X-Twitter Premium  自助充值年卡（ 旧版 ）",
-      "rawPriceCny": 315,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 321.3,
-      "usdtPrice": 48.1,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-maidangxie-grok-year-G74919542",
-      "skuId": "grok-year",
-      "merchantId": "16688-maidangxie",
-      "merchantName": "麦当蟹AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8200,
-      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
-      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 578.87,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 593.34,
-      "usdtPrice": 88.82,
-      "stock": 49,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-lccd-grok-year-G52668092",
-      "skuId": "grok-year",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
-      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 599.4,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 614.38,
-      "usdtPrice": 91.97,
-      "stock": 49,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-pingtouge-grok-year-G89273087",
-      "skuId": "grok-year",
-      "merchantId": "16688-pingtouge",
-      "merchantName": "平头哥 AI 源头直供",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
-      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 599.4,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 614.38,
-      "usdtPrice": 91.97,
-      "stock": 49,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-changhong-grok-year-G76217356",
-      "skuId": "grok-year",
-      "merchantId": "16688-changhong",
-      "merchantName": "长虹AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 5800,
-      "merchantUrl": "https://www.16688.com.cn/shop/S981397",
-      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 610.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 625.76,
-      "usdtPrice": 93.68,
-      "stock": 49,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-s814032-grok-year-G64479019",
-      "skuId": "grok-year",
-      "merchantId": "16688-s814032",
-      "merchantName": "源头AI充值一站式",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 12500,
-      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
-      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 610.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 625.76,
-      "usdtPrice": 93.68,
-      "stock": 49,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-cat-mengzeshop-16688-grok-year-218",
-      "skuId": "grok-year",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G14369806",
-      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 610.5,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 627.59,
-      "usdtPrice": 93.95,
-      "stock": 49,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-catfk-catfk-yujia-grok-year-xqozf2",
-      "skuId": "grok-year",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/xqozf2",
-      "title": "【自营】Xai Plus 年卡 质保订阅",
-      "rawPriceCny": 650,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 666.25,
-      "usdtPrice": 99.74,
-      "stock": 2,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-bgj-peipeiai-cc-grok-year-s16-G98473721",
-      "skuId": "grok-year",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-s16-G98473721",
-      "title": "【官方卡冲】美区 Gork Plus 年费会员（含推.特蓝V＋Cursor）｜一年订阅，掉订阅质保30天，封号不保",
-      "rawPriceCny": 693.75,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 707.63,
-      "usdtPrice": 105.93,
-      "stock": 49,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
     }
   ],
   "officialCny": 641.3,
-  "quotesCount": 20,
-  "inStockCount": 11,
+  "quotesCount": 9,
+  "inStockCount": 9,
   "outOfStockCount": 0,
-  "filteredBaitCount": 9,
-  "minLandedCny": 2140.53,
+  "filteredBaitCount": 0,
+  "minLandedCny": 321.3,
   "minRawLandedCny": 321.3,
-  "medianLandedCny": 2345.2,
-  "maxLandedCny": 15785,
-  "minSafeLandedCny": 2140.53,
-  "lowestMerchantId": "16688-maidangxie",
-  "lowestMerchantName": "麦当蟹AI",
-  "lowestMerchantGrade": "B",
-  "lowestQuoteTitle": "【官方卡冲】美区 Gork Premium 年费会员（含SuperGork＋推.特蓝V+＋Cursor Pro）｜一年订阅，掉订阅质保30天，封号不保",
+  "medianLandedCny": 707.63,
+  "maxLandedCny": 2652,
+  "minSafeLandedCny": 614.38,
+  "lowestMerchantId": "aisou-pro",
+  "lowestMerchantName": "Aisou 智充",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "X-Twitter Premium  自助充值年卡（ 旧版 ）",
   "priceHistory30d": [
     {
       "date": "2026-12-01",
-      "minCny": 2142.2,
-      "safeMinCny": 2146.9,
-      "medianCny": 2349.1
+      "minCny": 321.6,
+      "safeMinCny": 616.2,
+      "medianCny": 708.8
     },
     {
       "date": "2026-12-02",
-      "minCny": 2169,
-      "safeMinCny": 2165.4,
-      "medianCny": 2365.1
+      "minCny": 325.6,
+      "safeMinCny": 621.5,
+      "medianCny": 713.6
     },
     {
       "date": "2026-12-03",
-      "minCny": 2200.1,
-      "safeMinCny": 2187,
-      "medianCny": 2383.7
+      "minCny": 330.2,
+      "safeMinCny": 627.7,
+      "medianCny": 719.3
     },
     {
       "date": "2026-12-04",
-      "minCny": 2230,
-      "safeMinCny": 2207.8,
-      "medianCny": 2401.6
+      "minCny": 334.7,
+      "safeMinCny": 633.7,
+      "medianCny": 724.7
     },
     {
       "date": "2026-12-05",
-      "minCny": 2253.3,
-      "safeMinCny": 2223.9,
-      "medianCny": 2415.6
+      "minCny": 338.2,
+      "safeMinCny": 638.3,
+      "medianCny": 728.9
     },
     {
       "date": "2026-12-06",
-      "minCny": 2265.6,
-      "safeMinCny": 2232.3,
-      "medianCny": 2422.9
+      "minCny": 340.1,
+      "safeMinCny": 640.7,
+      "medianCny": 731.1
     },
     {
       "date": "2026-12-07",
-      "minCny": 2264.2,
-      "safeMinCny": 2231.2,
-      "medianCny": 2422
+      "minCny": 339.9,
+      "safeMinCny": 640.4,
+      "medianCny": 730.8
     },
     {
       "date": "2026-12-08",
-      "minCny": 2248.8,
-      "safeMinCny": 2220.3,
-      "medianCny": 2412.6
+      "minCny": 337.6,
+      "safeMinCny": 637.3,
+      "medianCny": 728
     },
     {
       "date": "2026-12-09",
-      "minCny": 2221.5,
-      "safeMinCny": 2201,
-      "medianCny": 2396.1
+      "minCny": 333.5,
+      "safeMinCny": 631.7,
+      "medianCny": 723
     },
     {
       "date": "2026-12-10",
-      "minCny": 2186.3,
-      "safeMinCny": 2176.2,
-      "medianCny": 2374.7
+      "minCny": 328.2,
+      "safeMinCny": 624.6,
+      "medianCny": 716.5
     },
     {
       "date": "2026-12-11",
-      "minCny": 2148.8,
-      "safeMinCny": 2149.7,
-      "medianCny": 2352
+      "minCny": 322.5,
+      "safeMinCny": 617,
+      "medianCny": 709.7
     },
     {
       "date": "2026-12-12",
-      "minCny": 2114.9,
-      "safeMinCny": 2125.8,
-      "medianCny": 2331.5
+      "minCny": 317.5,
+      "safeMinCny": 610.1,
+      "medianCny": 703.5
     },
     {
       "date": "2026-12-13",
-      "minCny": 2090.2,
-      "safeMinCny": 2108.3,
-      "medianCny": 2316.5
+      "minCny": 313.7,
+      "safeMinCny": 605.1,
+      "medianCny": 699
     },
     {
       "date": "2026-12-14",
-      "minCny": 2078.6,
-      "safeMinCny": 2100.1,
-      "medianCny": 2309.5
+      "minCny": 312,
+      "safeMinCny": 602.8,
+      "medianCny": 696.8
     },
     {
       "date": "2026-12-15",
-      "minCny": 2082.2,
-      "safeMinCny": 2102.3,
-      "medianCny": 2311.5
+      "minCny": 312.5,
+      "safeMinCny": 603.4,
+      "medianCny": 697.5
     },
     {
       "date": "2026-12-16",
-      "minCny": 2100.1,
-      "safeMinCny": 2114.7,
-      "medianCny": 2322.2
+      "minCny": 315.2,
+      "safeMinCny": 607,
+      "medianCny": 700.7
     },
     {
       "date": "2026-12-17",
-      "minCny": 2129.4,
-      "safeMinCny": 2135,
-      "medianCny": 2339.7
+      "minCny": 319.6,
+      "safeMinCny": 612.8,
+      "medianCny": 706
     },
     {
       "date": "2026-12-18",
-      "minCny": 2164.9,
-      "safeMinCny": 2159.7,
-      "medianCny": 2361.1
+      "minCny": 325,
+      "safeMinCny": 619.9,
+      "medianCny": 712.4
     },
     {
       "date": "2026-12-19",
-      "minCny": 2200.5,
-      "safeMinCny": 2184.5,
-      "medianCny": 2382.4
+      "minCny": 330.3,
+      "safeMinCny": 627,
+      "medianCny": 718.9
     },
     {
       "date": "2026-12-20",
-      "minCny": 2229.9,
-      "safeMinCny": 2204.9,
-      "medianCny": 2400
+      "minCny": 334.7,
+      "safeMinCny": 632.8,
+      "medianCny": 724.2
     },
     {
       "date": "2026-12-21",
-      "minCny": 2247.7,
-      "safeMinCny": 2217.2,
-      "medianCny": 2410.7
+      "minCny": 337.4,
+      "safeMinCny": 636.4,
+      "medianCny": 727.4
     },
     {
       "date": "2026-12-22",
-      "minCny": 2250.5,
-      "safeMinCny": 2218.9,
-      "medianCny": 2412.3
+      "minCny": 337.8,
+      "safeMinCny": 636.9,
+      "medianCny": 727.9
     },
     {
       "date": "2026-12-23",
-      "minCny": 2237.4,
-      "safeMinCny": 2209.6,
-      "medianCny": 2404.2
+      "minCny": 335.8,
+      "safeMinCny": 634.2,
+      "medianCny": 725.4
     },
     {
       "date": "2026-12-24",
-      "minCny": 2209.9,
-      "safeMinCny": 2190.2,
-      "medianCny": 2387.6
+      "minCny": 331.7,
+      "safeMinCny": 628.6,
+      "medianCny": 720.4
     },
     {
       "date": "2026-12-25",
-      "minCny": 2172.4,
-      "safeMinCny": 2163.7,
-      "medianCny": 2364.9
+      "minCny": 326.1,
+      "safeMinCny": 621,
+      "medianCny": 713.6
     },
     {
       "date": "2026-12-26",
-      "minCny": 2130.5,
-      "safeMinCny": 2134.3,
-      "medianCny": 2339.6
+      "minCny": 319.8,
+      "safeMinCny": 612.6,
+      "medianCny": 705.9
     },
     {
       "date": "2026-12-27",
-      "minCny": 2091.1,
-      "safeMinCny": 2106.5,
-      "medianCny": 2315.7
+      "minCny": 313.9,
+      "safeMinCny": 604.6,
+      "medianCny": 698.7
     },
     {
       "date": "2026-12-28",
-      "minCny": 2060.4,
-      "safeMinCny": 2084.8,
-      "medianCny": 2297.1
+      "minCny": 309.3,
+      "safeMinCny": 598.4,
+      "medianCny": 693.1
     },
     {
       "date": "2026-12-29",
-      "minCny": 2043.4,
-      "safeMinCny": 2072.7,
-      "medianCny": 2286.8
+      "minCny": 306.7,
+      "safeMinCny": 594.9,
+      "medianCny": 690
     },
     {
       "date": "2026-12-30",
-      "minCny": 2140.53,
-      "safeMinCny": 2140.53,
-      "medianCny": 2345.2
+      "minCny": 321.3,
+      "safeMinCny": 614.38,
+      "medianCny": 707.63
     }
   ]
 }
