@@ -1,8 +1,16 @@
+import { timingSafeEqual } from "node:crypto";
 import { NextResponse } from "next/server";
 import { isUpstashConfigured, upstashPipeline } from "@/lib/upstash";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+
+function safeKeyEquals(a: string, b: string): boolean {
+  const bufA = Buffer.from(a, "utf8");
+  const bufB = Buffer.from(b, "utf8");
+  if (bufA.length !== bufB.length) return false;
+  return timingSafeEqual(bufA, bufB);
+}
 
 function parseHashReply(raw: unknown): Record<string, number> {
   if (!Array.isArray(raw)) return {};
@@ -22,7 +30,7 @@ export async function GET(req: Request) {
     new URL(req.url).searchParams.get("key")?.trim() ||
     "";
 
-  if (!adminKey || provided !== adminKey) {
+  if (!adminKey || !safeKeyEquals(provided, adminKey)) {
     return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
   }
 

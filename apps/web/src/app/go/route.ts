@@ -106,9 +106,12 @@ function applyAffiliateOverride(destUrl: URL, id: string, affMap: Record<string,
   return next;
 }
 
+const ALLOWED_GO_TYPES = new Set(["quote", "relay", "partner", "region"]);
+
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
-  const type = (searchParams.get("type") || "quote").slice(0, 16);
+  const rawType = (searchParams.get("type") || "quote").slice(0, 16);
+  const type = ALLOWED_GO_TYPES.has(rawType) ? rawType : "quote";
   const id = (searchParams.get("id") || "unknown").replace(/[^a-zA-Z0-9._-]/g, "").slice(0, 64);
   const sku = (searchParams.get("sku") || "").replace(/[^a-zA-Z0-9._-]/g, "").slice(0, 64);
   const rawTarget = searchParams.get("u")?.trim() || "";

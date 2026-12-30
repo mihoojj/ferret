@@ -123,18 +123,47 @@ export async function fetchAndValidateOpenFeedUrl(
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const res = await fetch(safeUrl.toString(), {
-      headers: {
-        Accept: "application/json",
-        "User-Agent": "FerretPriceBot/0.1 (+https://github.com/mihoojj/ferret; MIT)",
-      },
-      signal: controller.signal,
-    });
+    let currentUrl = safeUrl;
+    let res: Response | null = null;
+    for (let hop = 0; hop <= 2; hop++) {
+      res = await fetch(currentUrl.toString(), {
+        headers: {
+          Accept: "application/json",
+          "User-Agent": "FerretPriceBot/0.1 (+https://github.com/mihoojj/ferret; AGPL-3.0)",
+        },
+        redirect: "manual",
+        signal: controller.signal,
+      });
 
-    if (!res.ok) {
+      if (res.status >= 300 && res.status < 400) {
+        const location = res.headers.get("location");
+        if (!location || hop === 2) {
+          return {
+            ok: false,
+            errors: ["Feed 重定向次数过多或缺少 Location 头"],
+            warnings: [],
+            items: [],
+          };
+        }
+        try {
+          currentUrl = assertSafePublicUrl(new URL(location, currentUrl).toString());
+        } catch (err) {
+          return {
+            ok: false,
+            errors: [err instanceof Error ? err.message : "重定向目标地址不安全"],
+            warnings: [],
+            items: [],
+          };
+        }
+        continue;
+      }
+      break;
+    }
+
+    if (!res || !res.ok) {
       return {
         ok: false,
-        errors: [`拉取 Feed 失败：HTTP ${res.status} ${res.statusText}`],
+        errors: [`拉取 Feed 失败：HTTP ${res?.status ?? 0} ${res?.statusText ?? ""}`.trim()],
         warnings: [],
         items: [],
       };

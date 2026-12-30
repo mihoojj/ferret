@@ -31,6 +31,10 @@ export function assertSafePublicUrl(rawUrl: string): URL {
     throw new Error("仅允许 http:// 或 https:// 协议");
   }
 
+  if (parsed.username || parsed.password) {
+    throw new Error("URL 不允许包含用户名或密码");
+  }
+
   const host = parsed.hostname.toLowerCase().replace(/^\[|\]$/g, "");
   if (!host || BLOCKED_HOSTS.has(host) || host.endsWith(".local") || host.endsWith(".internal")) {
     throw new Error("禁止访问本机或内网域名");
@@ -43,11 +47,12 @@ export function assertSafePublicUrl(rawUrl: string): URL {
   if (
     host === "::1" ||
     host === "::" ||
+    host.startsWith("::ffff:") ||
     host.startsWith("fc") ||
     host.startsWith("fd") ||
-    host.startsWith("fe80:")
+    /^fe[89ab][0-9a-f]:/.test(host)
   ) {
-    throw new Error("禁止访问本机或链路本地 IPv6 地址");
+    throw new Error("禁止访问本机、IPv4 映射或链路本地 IPv6 地址");
   }
 
   return parsed;
