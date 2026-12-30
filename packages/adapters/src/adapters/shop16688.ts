@@ -52,7 +52,7 @@ export async function fetchShop16688Quotes(
   entry: MerchantRegistryEntry,
   options: { timeoutMs?: number; fxUsdCny?: number } = {},
 ): Promise<{ ok: boolean; quotes: SubscriptionQuote[]; note?: string }> {
-  const { timeoutMs = 10000, fxUsdCny = DEFAULT_USD_CNY_RATE } = options;
+  const { timeoutMs = 14000, fxUsdCny = DEFAULT_USD_CNY_RATE } = options;
 
   let apiUrl: URL;
   try {
@@ -87,7 +87,9 @@ export async function fetchShop16688Quotes(
           body: JSON.stringify({ shop_no: shopNo }),
           signal: AbortSignal.timeout(timeoutMs),
         });
-        if (res.status !== 429 && res.status !== 503 && res.status !== 502) break;
+        if (res.status !== 429 && res.status !== 503 && res.status !== 502 && res.status !== 522 && res.status !== 524) {
+          break;
+        }
       } catch (e) {
         if (attempt === 2) throw e;
       }

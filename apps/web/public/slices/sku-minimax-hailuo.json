@@ -13,37 +13,6 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "live-dj-aivora-cn-minimax-hailuo-132-138",
-      "skuId": "minimax-hailuo",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/minimax-m3-coding-plan-packages",
-      "title": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Monthly Plan · 250M total tokens / 月卡 2.5亿 Token 总额度 / 月卡 2.5億 Token 總額度]",
-      "rawPriceCny": 19.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 20.3,
-      "usdtPrice": 3.04,
-      "stock": 6,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-0",
       "skuId": "minimax-hailuo",
       "merchantId": "aisourceshop",
@@ -62,9 +31,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -98,9 +72,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -123,9 +103,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "card_key",
           "label": "卡密兑换",
@@ -139,6 +124,88 @@
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s989312-minimax-hailuo-G68803180",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
+      "rawPriceCny": 57.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 59.44,
+      "usdtPrice": 8.9,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-minimax-hailuo-G39486094",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
+      "rawPriceCny": 58.29,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 59.75,
+      "usdtPrice": 8.94,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-2",
@@ -177,6 +244,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-chuangxing-minimax-hailuo-G90448641",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "🎙️【AI语音·300K积分】MiniMax 按量兑换码 Vibi秒发 质保30天",
+      "rawPriceCny": 63.59,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 65.18,
+      "usdtPrice": 9.76,
+      "stock": 9,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-bgj-aisourceshop-minimax-hailuo-1000027-3",
       "skuId": "minimax-hailuo",
       "merchantId": "aisourceshop",
@@ -213,6 +321,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-lccd-minimax-hailuo-G30385308",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "MiniMaxH3优化版导演台 短剧漫剧视频编辑音乐跳舞无限时长数字人",
+      "rawPriceCny": 110,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 112.75,
+      "usdtPrice": 16.88,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-minimax-hailuo-G61679041",
       "skuId": "minimax-hailuo",
       "merchantId": "16688-pingtouge",
@@ -238,6 +371,56 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-chuangxing-minimax-hailuo-G90135651",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "MiniMaxH3优化版导演台 短剧漫剧视频编辑音乐跳舞无限时长数字人",
+      "rawPriceCny": 120,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 123,
+      "usdtPrice": 18.41,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lccd-minimax-hailuo-G28680603",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "MiniMax-H3魔改导演台长视频 短剧漫剧 人脸不崩无限时长无缝接龙",
+      "rawPriceCny": 165,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 169.12,
+      "usdtPrice": 25.32,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-minimax-hailuo-G79635096",
       "skuId": "minimax-hailuo",
       "merchantId": "16688-pingtouge",
@@ -250,6 +433,31 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 169.12,
       "usdtPrice": 25.32,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-minimax-hailuo-G40697010",
+      "skuId": "minimax-hailuo",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "MiniMax-H3魔改导演台长视频 短剧漫剧 人脸不崩无限时长无缝接龙",
+      "rawPriceCny": 180,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 184.5,
+      "usdtPrice": 27.62,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -298,202 +506,239 @@
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-aivora-cn-minimax-hailuo-132-138",
+      "skuId": "minimax-hailuo",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/minimax-m3-coding-plan-packages",
+      "title": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Monthly Plan · 250M total tokens / 月卡 2.5亿 Token 总额度 / 月卡 2.5億 Token 總額度]",
+      "rawPriceCny": 19.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 20.3,
+      "usdtPrice": 3.04,
+      "stock": 6,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
     }
   ],
   "officialCny": 66.8,
-  "quotesCount": 9,
-  "inStockCount": 6,
-  "outOfStockCount": 2,
-  "filteredBaitCount": 1,
-  "minLandedCny": 20.3,
+  "quotesCount": 16,
+  "inStockCount": 8,
+  "outOfStockCount": 6,
+  "filteredBaitCount": 2,
+  "minLandedCny": 26.52,
   "minRawLandedCny": 11.12,
-  "medianLandedCny": 63.24,
-  "maxLandedCny": 169.12,
-  "minSafeLandedCny": 26.52,
-  "lowestMerchantId": "aivora-cn",
-  "lowestMerchantName": "Aivora 卡网",
+  "medianLandedCny": 112.75,
+  "maxLandedCny": 184.5,
+  "minSafeLandedCny": 59.44,
+  "lowestMerchantId": "aisourceshop",
+  "lowestMerchantName": "AI源头批发站",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "MiniMax M3.1 Flash / M3｜Coding Plan 中转 [Monthly Plan · 250M total tokens / 月卡 2.5亿 Token 总额度 / 月卡 2.5億 Token 總額度]",
+  "lowestQuoteTitle": "MiniMax 海螺 AI 积分兑换码（10万 / 13.1万 / 30万 / 100万积分 · 秒发） · MiniMax 10万积分兑换码",
   "priceHistory30d": [
     {
+      "date": "2026-11-30",
+      "minCny": 26.3,
+      "safeMinCny": 38.7,
+      "medianCny": 38.7
+    },
+    {
       "date": "2026-12-01",
-      "minCny": 21.4,
-      "safeMinCny": 27.6,
-      "medianCny": 65.2
+      "minCny": 25.9,
+      "safeMinCny": 38.3,
+      "medianCny": 38.4
     },
     {
       "date": "2026-12-02",
-      "minCny": 21,
-      "safeMinCny": 27.2,
-      "medianCny": 64.5
+      "minCny": 25.7,
+      "safeMinCny": 38.1,
+      "medianCny": 38.2
     },
     {
       "date": "2026-12-03",
-      "minCny": 20.6,
-      "safeMinCny": 26.8,
-      "medianCny": 63.8
+      "minCny": 25.7,
+      "safeMinCny": 38.1,
+      "medianCny": 38.2
     },
     {
       "date": "2026-12-04",
-      "minCny": 20.2,
-      "safeMinCny": 26.5,
-      "medianCny": 63.1
+      "minCny": 25.9,
+      "safeMinCny": 38.3,
+      "medianCny": 38.4
     },
     {
       "date": "2026-12-05",
-      "minCny": 19.9,
-      "safeMinCny": 26.2,
-      "medianCny": 62.6
+      "minCny": 26.3,
+      "safeMinCny": 38.7,
+      "medianCny": 38.7
     },
     {
       "date": "2026-12-06",
-      "minCny": 19.7,
-      "safeMinCny": 26,
-      "medianCny": 62.3
+      "minCny": 26.8,
+      "safeMinCny": 39.2,
+      "medianCny": 39.1
     },
     {
       "date": "2026-12-07",
-      "minCny": 19.7,
-      "safeMinCny": 26,
-      "medianCny": 62.3
+      "minCny": 27.3,
+      "safeMinCny": 39.7,
+      "medianCny": 39.5
     },
     {
       "date": "2026-12-08",
-      "minCny": 19.9,
-      "safeMinCny": 26.2,
-      "medianCny": 62.6
+      "minCny": 27.8,
+      "safeMinCny": 40.2,
+      "medianCny": 39.8
     },
     {
       "date": "2026-12-09",
-      "minCny": 20.2,
-      "safeMinCny": 26.4,
-      "medianCny": 63.1
+      "minCny": 28.1,
+      "safeMinCny": 40.5,
+      "medianCny": 40.1
     },
     {
       "date": "2026-12-10",
-      "minCny": 20.5,
-      "safeMinCny": 26.8,
-      "medianCny": 63.7
+      "minCny": 28.2,
+      "safeMinCny": 40.6,
+      "medianCny": 40.2
     },
     {
       "date": "2026-12-11",
-      "minCny": 20.9,
-      "safeMinCny": 27.1,
-      "medianCny": 64.4
+      "minCny": 28,
+      "safeMinCny": 40.4,
+      "medianCny": 40.1
     },
     {
       "date": "2026-12-12",
-      "minCny": 21.3,
-      "safeMinCny": 27.4,
-      "medianCny": 64.9
+      "minCny": 27.7,
+      "safeMinCny": 40.1,
+      "medianCny": 39.8
     },
     {
       "date": "2026-12-13",
-      "minCny": 21.5,
-      "safeMinCny": 27.7,
-      "medianCny": 65.3
+      "minCny": 27.3,
+      "safeMinCny": 39.6,
+      "medianCny": 39.4
     },
     {
       "date": "2026-12-14",
-      "minCny": 21.6,
-      "safeMinCny": 27.7,
-      "medianCny": 65.5
+      "minCny": 26.7,
+      "safeMinCny": 39.1,
+      "medianCny": 39
     },
     {
       "date": "2026-12-15",
-      "minCny": 21.5,
-      "safeMinCny": 27.6,
-      "medianCny": 65.3
+      "minCny": 26.2,
+      "safeMinCny": 38.5,
+      "medianCny": 38.6
     },
     {
       "date": "2026-12-16",
-      "minCny": 21.2,
-      "safeMinCny": 27.4,
-      "medianCny": 64.9
+      "minCny": 25.7,
+      "safeMinCny": 38.1,
+      "medianCny": 38.2
     },
     {
       "date": "2026-12-17",
-      "minCny": 20.9,
-      "safeMinCny": 27.1,
-      "medianCny": 64.3
+      "minCny": 25.5,
+      "safeMinCny": 37.8,
+      "medianCny": 38
     },
     {
       "date": "2026-12-18",
-      "minCny": 20.5,
-      "safeMinCny": 26.7,
-      "medianCny": 63.6
+      "minCny": 25.4,
+      "safeMinCny": 37.7,
+      "medianCny": 37.9
     },
     {
       "date": "2026-12-19",
-      "minCny": 20.1,
-      "safeMinCny": 26.3,
-      "medianCny": 62.9
+      "minCny": 25.5,
+      "safeMinCny": 37.8,
+      "medianCny": 38
     },
     {
       "date": "2026-12-20",
-      "minCny": 19.7,
-      "safeMinCny": 26,
-      "medianCny": 62.3
+      "minCny": 25.9,
+      "safeMinCny": 38.2,
+      "medianCny": 38.3
     },
     {
       "date": "2026-12-21",
-      "minCny": 19.5,
-      "safeMinCny": 25.8,
-      "medianCny": 61.9
+      "minCny": 26.3,
+      "safeMinCny": 38.6,
+      "medianCny": 38.7
     },
     {
       "date": "2026-12-22",
-      "minCny": 19.5,
-      "safeMinCny": 25.8,
-      "medianCny": 61.8
+      "minCny": 26.8,
+      "safeMinCny": 39.1,
+      "medianCny": 39.1
     },
     {
       "date": "2026-12-23",
-      "minCny": 19.6,
-      "safeMinCny": 25.9,
-      "medianCny": 62
+      "minCny": 27.3,
+      "safeMinCny": 39.6,
+      "medianCny": 39.4
     },
     {
       "date": "2026-12-24",
-      "minCny": 19.8,
-      "safeMinCny": 26.1,
-      "medianCny": 62.4
+      "minCny": 27.6,
+      "safeMinCny": 39.9,
+      "medianCny": 39.7
     },
     {
       "date": "2026-12-25",
-      "minCny": 20.2,
-      "safeMinCny": 26.4,
-      "medianCny": 63
+      "minCny": 27.7,
+      "safeMinCny": 40.1,
+      "medianCny": 39.8
     },
     {
       "date": "2026-12-26",
-      "minCny": 20.5,
-      "safeMinCny": 26.7,
-      "medianCny": 63.7
+      "minCny": 26.5,
+      "safeMinCny": 26.5,
+      "medianCny": 38.8
     },
     {
       "date": "2026-12-27",
-      "minCny": 20.9,
-      "safeMinCny": 27.1,
-      "medianCny": 64.2
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 21.1,
-      "safeMinCny": 27.3,
-      "medianCny": 64.7
+      "minCny": 26.52,
+      "safeMinCny": 26.52,
+      "medianCny": 38.76
     },
     {
       "date": "2026-12-29",
-      "minCny": 21.3,
-      "safeMinCny": 27.4,
-      "medianCny": 64.9
+      "minCny": 26.52,
+      "safeMinCny": 59.44,
+      "medianCny": 112.75
     },
     {
       "date": "2026-12-30",
-      "minCny": 20.3,
-      "safeMinCny": 26.52,
-      "medianCny": 63.24
+      "minCny": 26.52,
+      "safeMinCny": 59.44,
+      "medianCny": 112.75
     }
   ]
 }

@@ -11,197 +11,396 @@
   "officialUsd": 100,
   "lowRegionNote": "大额高频编码直充",
   "billingCycle": "月付",
-  "quotes": [],
+  "quotes": [
+    {
+      "id": "live-16688-16688-kotori-copilot-max-G74867633",
+      "skuId": "copilot-max",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "【可开票】GitHub Copilot max官方正价充值 / 质保订阅30天 / 100刀套餐",
+      "rawPriceCny": 610,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 625.25,
+      "usdtPrice": 93.6,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-copilot-max-G20036515",
+      "skuId": "copilot-max",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【可开票】GitHub Copilot max官方正价充值 / 质保订阅30天 / 100刀套餐",
+      "rawPriceCny": 720,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 738,
+      "usdtPrice": 110.48,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s205325-copilot-max-G86020752",
+      "skuId": "copilot-max",
+      "merchantId": "16688-s205325",
+      "merchantName": "AI 奥特曼源头批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S205325",
+      "title": "GitHub Copilot max 官方正价充值【提供30天订阅质保】100刀月套餐",
+      "rawPriceCny": 630,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 645.75,
+      "usdtPrice": 96.67,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-copilot-max-G96883771",
+      "skuId": "copilot-max",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【可开票】GitHub Copilot max官方正价成品号 / 质保订阅30天 / 100刀套餐",
+      "rawPriceCny": 756,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 774.9,
+      "usdtPrice": 116,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-copilot-max-G72702734",
+      "skuId": "copilot-max",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "GitHub Copilot max 官方正价充值【提供30天订阅质保】100刀月套餐",
+      "rawPriceCny": 756,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 774.9,
+      "usdtPrice": 116,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-copilot-max-G48187643",
+      "skuId": "copilot-max",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【独家渠道--质保一个月】GitHub Copilot max (100刀) 质保30天",
+      "rawPriceCny": 826.79,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 847.46,
+      "usdtPrice": 126.87,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    }
+  ],
   "officialCny": 668,
-  "quotesCount": 0,
-  "inStockCount": 0,
-  "outOfStockCount": 0,
+  "quotesCount": 6,
+  "inStockCount": 2,
+  "outOfStockCount": 4,
   "filteredBaitCount": 0,
-  "minLandedCny": 0,
-  "minRawLandedCny": 0,
-  "medianLandedCny": 0,
-  "maxLandedCny": 0,
-  "minSafeLandedCny": 0,
+  "minLandedCny": 625.25,
+  "minRawLandedCny": 625.25,
+  "medianLandedCny": 774.9,
+  "maxLandedCny": 847.46,
+  "minSafeLandedCny": 625.25,
+  "lowestMerchantId": "16688-kotori",
+  "lowestMerchantName": "小鸟 AI",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "【可开票】GitHub Copilot max官方正价充值 / 质保订阅30天 / 100刀套餐",
   "priceHistory30d": [
     {
       "date": "2026-12-01",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 627.9,
+      "safeMinCny": 628.6,
+      "medianCny": 627.5
     },
     {
       "date": "2026-12-02",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 625.9,
+      "safeMinCny": 627.1,
+      "medianCny": 626.3
     },
     {
       "date": "2026-12-03",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 626.3,
+      "safeMinCny": 627.4,
+      "medianCny": 626.5
     },
     {
       "date": "2026-12-04",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 629.1,
+      "safeMinCny": 629.2,
+      "medianCny": 628
     },
     {
       "date": "2026-12-05",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 633.6,
+      "safeMinCny": 632.4,
+      "medianCny": 630.5
     },
     {
       "date": "2026-12-06",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 639.2,
+      "safeMinCny": 636.2,
+      "medianCny": 633.5
     },
     {
       "date": "2026-12-07",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 644.6,
+      "safeMinCny": 639.9,
+      "medianCny": 636.5
     },
     {
       "date": "2026-12-08",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 648.9,
+      "safeMinCny": 642.9,
+      "medianCny": 638.8
     },
     {
       "date": "2026-12-09",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 651.1,
+      "safeMinCny": 644.4,
+      "medianCny": 640
     },
     {
       "date": "2026-12-10",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 650.6,
+      "safeMinCny": 644,
+      "medianCny": 639.7
     },
     {
       "date": "2026-12-11",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 647.4,
+      "safeMinCny": 641.7,
+      "medianCny": 637.9
     },
     {
       "date": "2026-12-12",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 641.8,
+      "safeMinCny": 637.7,
+      "medianCny": 634.8
     },
     {
       "date": "2026-12-13",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 634.6,
+      "safeMinCny": 632.6,
+      "medianCny": 630.8
     },
     {
       "date": "2026-12-14",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 627,
+      "safeMinCny": 627.2,
+      "medianCny": 626.6
     },
     {
       "date": "2026-12-15",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 620.2,
+      "safeMinCny": 622.4,
+      "medianCny": 622.8
     },
     {
       "date": "2026-12-16",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 615.4,
+      "safeMinCny": 619,
+      "medianCny": 620.1
     },
     {
       "date": "2026-12-17",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 613.3,
+      "safeMinCny": 617.5,
+      "medianCny": 619
     },
     {
       "date": "2026-12-18",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 614.4,
+      "safeMinCny": 618.2,
+      "medianCny": 619.6
     },
     {
       "date": "2026-12-19",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 618.4,
+      "safeMinCny": 621,
+      "medianCny": 621.7
     },
     {
       "date": "2026-12-20",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 624.7,
+      "safeMinCny": 625.3,
+      "medianCny": 625.2
     },
     {
       "date": "2026-12-21",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 632.1,
+      "safeMinCny": 630.5,
+      "medianCny": 629.2
     },
     {
       "date": "2026-12-22",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 639.3,
+      "safeMinCny": 635.5,
+      "medianCny": 633.2
     },
     {
       "date": "2026-12-23",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 645,
+      "safeMinCny": 639.4,
+      "medianCny": 636.3
     },
     {
       "date": "2026-12-24",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 648,
+      "safeMinCny": 641.4,
+      "medianCny": 637.9
     },
     {
       "date": "2026-12-25",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 647.5,
+      "safeMinCny": 641.1,
+      "medianCny": 637.6
     },
     {
       "date": "2026-12-26",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 643.7,
+      "safeMinCny": 638.3,
+      "medianCny": 635.4
     },
     {
       "date": "2026-12-27",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 636.8,
+      "safeMinCny": 633.4,
+      "medianCny": 631.6
     },
     {
       "date": "2026-12-28",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 627.9,
+      "safeMinCny": 627.2,
+      "medianCny": 626.7
     },
     {
       "date": "2026-12-29",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
+      "minCny": 625.25,
+      "safeMinCny": 625.25,
+      "medianCny": 774.9
     },
     {
       "date": "2026-12-30",
-      "minCny": 0,
-      "safeMinCny": 0,
-      "medianCny": 0
+      "minCny": 625.25,
+      "safeMinCny": 625.25,
+      "medianCny": 774.9
     }
   ]
 }

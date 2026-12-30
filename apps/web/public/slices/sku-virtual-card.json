@@ -13,6 +13,42 @@
   "billingCycle": "额度包",
   "quotes": [
     {
+      "id": "live-16688-16688-lccd-virtual-card-G21026328",
+      "skuId": "virtual-card",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Codex授权验证卡密 质保首登 对接11111",
+      "rawPriceCny": 2.19,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.24,
+      "usdtPrice": 0.34,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-virtual-card-G11343946",
       "skuId": "virtual-card",
       "merchantId": "16688-pingtouge",
@@ -47,6 +83,114 @@
       ],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-virtual-card-G28804873",
+      "skuId": "virtual-card",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Codex授权验证卡密 质保首登 对接11111",
+      "rawPriceCny": 2.39,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.45,
+      "usdtPrice": 0.37,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lufei-virtual-card-G42269179",
+      "skuId": "virtual-card",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "Codex授权验证卡密 质保首登 对接11111",
+      "rawPriceCny": 2.49,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.55,
+      "usdtPrice": 0.38,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-qiyue-virtual-card-G16199016",
+      "skuId": "virtual-card",
+      "merchantId": "16688-qiyue",
+      "merchantName": "七月AI服务商",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S329009",
+      "title": "Codex授权验证卡密 质保首登 对接11111",
+      "rawPriceCny": 2.49,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.55,
+      "usdtPrice": 0.38,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-pingtouge-virtual-card-G31661308",
@@ -85,6 +229,67 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-qiyue-virtual-card-G68559230",
+      "skuId": "virtual-card",
+      "merchantId": "16688-qiyue",
+      "merchantName": "七月AI服务商",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S329009",
+      "title": "Codex授权验证卡密",
+      "rawPriceCny": 4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.1,
+      "usdtPrice": 0.61,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-virtual-card-G69110564",
+      "skuId": "virtual-card",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "MUSE代绑卡验证(解决出绑卡验证的账号)",
+      "rawPriceCny": 13.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 13.53,
+      "usdtPrice": 2.03,
+      "stock": 20,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-virtual-card-G56952577",
       "skuId": "virtual-card",
       "merchantId": "16688-pingtouge",
@@ -97,6 +302,31 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 13.53,
       "usdtPrice": 2.03,
+      "stock": 20,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-virtual-card-G63472029",
+      "skuId": "virtual-card",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "MUSE代绑卡验证(解决出绑卡验证的账号)",
+      "rawPriceCny": 14.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 14.76,
+      "usdtPrice": 2.21,
       "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -135,6 +365,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-xai-virtual-card-G63695947",
+      "skuId": "virtual-card",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "自营 Muse 10亿Token 老号 独享 稳定版 需自行绑卡",
+      "rawPriceCny": 16.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 16.91,
+      "usdtPrice": 2.53,
+      "stock": 133,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-changhong-virtual-card-G80627714",
       "skuId": "virtual-card",
       "merchantId": "16688-changhong",
@@ -142,6 +403,37 @@
       "merchantPlatform": "16688发卡",
       "merchantSales": 5800,
       "merchantUrl": "https://www.16688.com.cn/shop/S981397",
+      "title": "自营 Muse 10亿Token 老号 独享 稳定版 需自行绑卡",
+      "rawPriceCny": 16.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 16.91,
+      "usdtPrice": 2.53,
+      "stock": 133,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-virtual-card-G74485904",
+      "skuId": "virtual-card",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
       "title": "自营 Muse 10亿Token 老号 独享 稳定版 需自行绑卡",
       "rawPriceCny": 16.5,
       "paymentFeeRate": 0.025,
@@ -197,19 +489,50 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-shuishui-virtual-card-G75298243",
+      "id": "live-16688-16688-chuangxing-virtual-card-G61156341",
       "skuId": "virtual-card",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "Muse【质保首登】310亿成品(都绑卡了 超级无敌稳定！)商品描述和说明一定要看！",
-      "rawPriceCny": 17.58,
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【质保五天】优质Muse Ai成品号10亿|已绑卡验证",
+      "rawPriceCny": 18,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 18.02,
-      "usdtPrice": 2.7,
-      "stock": 3,
+      "landedPriceCny": 18.45,
+      "usdtPrice": 2.76,
+      "stock": 177,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-virtual-card-G55063907",
+      "skuId": "virtual-card",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "自营 Muse 10亿Token 老号 独享 稳定版 需自行绑卡",
+      "rawPriceCny": 18,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 18.45,
+      "usdtPrice": 2.76,
+      "stock": 133,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -217,9 +540,15 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-maichanren-virtual-card-G71576067",
@@ -253,6 +582,99 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-maidangxie-virtual-card-G20252360",
+      "skuId": "virtual-card",
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "【质保五天】优质Muse Ai成品号10亿|已绑卡验证",
+      "rawPriceCny": 18.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 19.22,
+      "usdtPrice": 2.88,
+      "stock": 177,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-pifa-virtual-card-G73727444",
+      "skuId": "virtual-card",
+      "merchantId": "16688-pifa",
+      "merchantName": "AI批发杂货店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S854674",
+      "title": "自营 Muse 10亿Token 老号 独享 稳定版 需自行绑卡",
+      "rawPriceCny": 18.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 19.22,
+      "usdtPrice": 2.88,
+      "stock": 133,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-virtual-card-G89563743",
+      "skuId": "virtual-card",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "自营 Muse 310亿Token 成品号 独享 绝版 需自行绑卡",
+      "rawPriceCny": 35.2,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 36.08,
+      "usdtPrice": 5.4,
+      "stock": 23,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-changhong-virtual-card-G19286720",
       "skuId": "virtual-card",
       "merchantId": "16688-changhong",
@@ -284,6 +706,130 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-pifa-virtual-card-G18488558",
+      "skuId": "virtual-card",
+      "merchantId": "16688-pifa",
+      "merchantName": "AI批发杂货店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S854674",
+      "title": "自营 Muse 310亿Token 成品号 独享 绝版 需自行绑卡",
+      "rawPriceCny": 40,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 41,
+      "usdtPrice": 6.14,
+      "stock": 23,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-virtual-card-G12917800",
+      "skuId": "virtual-card",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【独家绑卡绝版号】Muse310亿成品｜绝版｜绑卡过验｜个人独享",
+      "rawPriceCny": 50.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 51.56,
+      "usdtPrice": 7.72,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-virtual-card-G75460273",
+      "skuId": "virtual-card",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【独家绑卡绝版号】Muse310亿成品｜绝版｜绑卡过验｜个人独享",
+      "rawPriceCny": 53.68,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 55.02,
+      "usdtPrice": 8.24,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s814032-virtual-card-G91268137",
+      "skuId": "virtual-card",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【独家绑卡绝版号】Muse310亿成品｜绝版｜绑卡过验｜个人独享",
+      "rawPriceCny": 53.68,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 55.02,
+      "usdtPrice": 8.24,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-maichanren-virtual-card-G60119408",
       "skuId": "virtual-card",
       "merchantId": "16688-maichanren",
@@ -296,6 +842,37 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 62.02,
       "usdtPrice": 9.28,
+      "stock": 98,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lufei-virtual-card-G66965600",
+      "skuId": "virtual-card",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "【独家绑卡绝版号】Muse310亿成品｜绝版｜绑卡过验｜个人独享",
+      "rawPriceCny": 61,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 62.52,
+      "usdtPrice": 9.36,
       "stock": 98,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -382,14 +959,50 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-shuishui-virtual-card-G46546571",
+      "id": "live-16688-16688-xai-virtual-card-G19036985",
       "skuId": "virtual-card",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "Muse丨过年龄专用卡丨虚拟卡丨一刀卡丨质保5小时，人工一对一指导",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "自营 ⭐ MUSE AI 10亿 Token 成品号 需自行绑卡",
+      "rawPriceCny": 8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 8.2,
+      "usdtPrice": 1.23,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-virtual-card-G36742238",
+      "skuId": "virtual-card",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "Muse【质保首登】310亿成品(都绑卡了 超级无敌稳定！)商品描述和说明一定要看！",
       "rawPriceCny": 17.6,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 18.04,
@@ -404,197 +1017,222 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-kotori-virtual-card-G94820042",
+      "skuId": "virtual-card",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "Muse【质保首登】310亿成品(都绑卡了 超级无敌稳定！)商品描述和说明一定要看！",
+      "rawPriceCny": 18.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 18.96,
+      "usdtPrice": 2.84,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
       "merchantGrade": "A"
     }
   ],
   "officialCny": 13.4,
-  "quotesCount": 13,
-  "inStockCount": 11,
-  "outOfStockCount": 2,
+  "quotesCount": 33,
+  "inStockCount": 29,
+  "outOfStockCount": 4,
   "filteredBaitCount": 0,
   "minLandedCny": 2.24,
   "minRawLandedCny": 2.24,
   "medianLandedCny": 17.73,
   "maxLandedCny": 112.75,
   "minSafeLandedCny": 13.53,
-  "lowestMerchantId": "16688-pingtouge",
-  "lowestMerchantName": "平头哥 AI 源头直供",
+  "lowestMerchantId": "16688-lccd",
+  "lowestMerchantName": "奶小崽专卖小铺",
   "lowestMerchantGrade": "B",
   "lowestQuoteTitle": "Codex授权验证卡密 质保首登 对接11111",
   "priceHistory30d": [
     {
+      "date": "2026-11-30",
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.8
+    },
+    {
       "date": "2026-12-01",
-      "minCny": 2.3,
-      "safeMinCny": 13.7,
-      "medianCny": 17.9
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-02",
-      "minCny": 2.3,
-      "safeMinCny": 13.7,
-      "medianCny": 17.9
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-03",
-      "minCny": 2.3,
-      "safeMinCny": 13.6,
-      "medianCny": 17.8
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-04",
-      "minCny": 2.3,
-      "safeMinCny": 13.6,
-      "medianCny": 17.8
+      "minCny": 9,
+      "safeMinCny": 9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-05",
-      "minCny": 2.3,
-      "safeMinCny": 13.6,
-      "medianCny": 17.8
+      "minCny": 9.1,
+      "safeMinCny": 9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-06",
-      "minCny": 2.3,
-      "safeMinCny": 13.7,
-      "medianCny": 17.9
+      "minCny": 9.1,
+      "safeMinCny": 9,
+      "medianCny": 9
     },
     {
       "date": "2026-12-07",
-      "minCny": 2.3,
-      "safeMinCny": 13.7,
-      "medianCny": 17.9
+      "minCny": 9.1,
+      "safeMinCny": 9,
+      "medianCny": 9
     },
     {
       "date": "2026-12-08",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18
+      "minCny": 9,
+      "safeMinCny": 9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-09",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-10",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18.1
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-11",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18
+      "minCny": 8.9,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-12",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-13",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18
+      "minCny": 8.7,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-14",
-      "minCny": 2.3,
-      "safeMinCny": 13.7,
-      "medianCny": 17.9
+      "minCny": 8.7,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-15",
-      "minCny": 2.3,
-      "safeMinCny": 13.6,
-      "medianCny": 17.8
+      "minCny": 8.7,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-16",
-      "minCny": 2.2,
-      "safeMinCny": 13.5,
-      "medianCny": 17.7
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-17",
-      "minCny": 2.2,
-      "safeMinCny": 13.5,
-      "medianCny": 17.7
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-18",
-      "minCny": 2.2,
-      "safeMinCny": 13.5,
-      "medianCny": 17.7
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-19",
-      "minCny": 2.2,
-      "safeMinCny": 13.5,
-      "medianCny": 17.7
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-20",
-      "minCny": 2.2,
-      "safeMinCny": 13.5,
-      "medianCny": 17.7
+      "minCny": 9,
+      "safeMinCny": 9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-21",
-      "minCny": 2.3,
-      "safeMinCny": 13.6,
-      "medianCny": 17.8
+      "minCny": 9,
+      "safeMinCny": 9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-22",
-      "minCny": 2.3,
-      "safeMinCny": 13.7,
-      "medianCny": 17.9
+      "minCny": 9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-23",
-      "minCny": 2.3,
-      "safeMinCny": 13.7,
-      "medianCny": 17.9
+      "minCny": 8.9,
+      "safeMinCny": 8.9,
+      "medianCny": 8.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18
+      "minCny": 8.9,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-25",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-26",
-      "minCny": 2.3,
-      "safeMinCny": 13.8,
-      "medianCny": 18
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-27",
-      "minCny": 2.3,
-      "safeMinCny": 13.7,
-      "medianCny": 17.9
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 2.3,
-      "safeMinCny": 13.6,
-      "medianCny": 17.8
+      "minCny": 8.8,
+      "safeMinCny": 8.8,
+      "medianCny": 8.8
     },
     {
       "date": "2026-12-29",
-      "minCny": 2.2,
-      "safeMinCny": 13.5,
-      "medianCny": 17.7
+      "minCny": 2.24,
+      "safeMinCny": 9.02,
+      "medianCny": 9.02
     },
     {
       "date": "2026-12-30",

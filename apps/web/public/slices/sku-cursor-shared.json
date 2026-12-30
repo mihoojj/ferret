@@ -93,9 +93,15 @@
       "warrantyLabel": "售后见详情",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -118,9 +124,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -173,6 +185,68 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-maidangxie-cursor-shared-G28474642",
+      "skuId": "cursor-shared",
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "可生成视频 G.rok Premium+Cursor（G.rok build）+G.rok bot 独享成品号周卡7天 $30/档 原SuperG.rok 质保12小时",
+      "rawPriceCny": 31.81,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 32.61,
+      "usdtPrice": 4.88,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-cursor-shared-G76910553",
+      "skuId": "cursor-shared",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "可生成视频 G.rok Premium+Cursor（G.rok build）+G.rok bot 独享成品号周卡7天 $30/档 原SuperG.rok 质保12小时",
+      "rawPriceCny": 34.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 34.95,
+      "usdtPrice": 5.23,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-changhong-cursor-shared-G88691828",
@@ -237,6 +311,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-lufei-cursor-shared-G31813656",
+      "skuId": "cursor-shared",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "可生成视频 G.rok Premium+Cursor（G.rok build）+G.rok bot 独享成品号周卡7天 $30/档 原SuperG.rok 质保12小时",
+      "rawPriceCny": 38.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 39.72,
+      "usdtPrice": 5.95,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-shuishui-cursor-shared-G87402776",
       "skuId": "cursor-shared",
       "merchantId": "16688-shuishui",
@@ -272,6 +377,43 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-cursor-shared-G26109681",
+      "skuId": "cursor-shared",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
+      "rawPriceCny": 1.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.64,
+      "usdtPrice": 0.25,
+      "stock": 1000,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-pingtouge-cursor-shared-G11269630",
@@ -312,15 +454,15 @@
     }
   ],
   "officialCny": 33.4,
-  "quotesCount": 10,
+  "quotesCount": 14,
   "inStockCount": 6,
-  "outOfStockCount": 2,
-  "filteredBaitCount": 2,
+  "outOfStockCount": 5,
+  "filteredBaitCount": 3,
   "minLandedCny": 3.98,
   "minRawLandedCny": 1.6,
-  "medianLandedCny": 24.38,
-  "maxLandedCny": 34.95,
-  "minSafeLandedCny": 11.33,
+  "medianLandedCny": 31.51,
+  "maxLandedCny": 39.72,
+  "minSafeLandedCny": 24.38,
   "lowestMerchantId": "aivora-cn",
   "lowestMerchantName": "Aivora 卡网",
   "lowestMerchantGrade": "A",
@@ -328,183 +470,183 @@
   "priceHistory30d": [
     {
       "date": "2026-12-01",
-      "minCny": 4.1,
-      "safeMinCny": 11.5,
-      "medianCny": 24.7
+      "minCny": 11.5,
+      "safeMinCny": 24.7,
+      "medianCny": 32.9
     },
     {
       "date": "2026-12-02",
-      "minCny": 4,
-      "safeMinCny": 11.5,
-      "medianCny": 24.6
+      "minCny": 11.4,
+      "safeMinCny": 24.6,
+      "medianCny": 32.8
     },
     {
       "date": "2026-12-03",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.5
+      "minCny": 11.4,
+      "safeMinCny": 24.5,
+      "medianCny": 32.8
     },
     {
       "date": "2026-12-04",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.5
+      "minCny": 11.4,
+      "safeMinCny": 24.5,
+      "medianCny": 32.7
     },
     {
       "date": "2026-12-05",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.5
+      "minCny": 11.4,
+      "safeMinCny": 24.6,
+      "medianCny": 32.8
     },
     {
       "date": "2026-12-06",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.5
+      "minCny": 11.5,
+      "safeMinCny": 24.7,
+      "medianCny": 32.9
     },
     {
       "date": "2026-12-07",
-      "minCny": 4,
-      "safeMinCny": 11.5,
-      "medianCny": 24.6
+      "minCny": 11.5,
+      "safeMinCny": 24.8,
+      "medianCny": 33
     },
     {
       "date": "2026-12-08",
-      "minCny": 4.1,
-      "safeMinCny": 11.5,
-      "medianCny": 24.7
+      "minCny": 11.6,
+      "safeMinCny": 24.8,
+      "medianCny": 33.1
     },
     {
       "date": "2026-12-09",
-      "minCny": 4.1,
-      "safeMinCny": 11.5,
-      "medianCny": 24.7
+      "minCny": 11.7,
+      "safeMinCny": 24.9,
+      "medianCny": 33.2
     },
     {
       "date": "2026-12-10",
-      "minCny": 4.1,
-      "safeMinCny": 11.6,
-      "medianCny": 24.8
+      "minCny": 11.7,
+      "safeMinCny": 24.9,
+      "medianCny": 33.2
     },
     {
       "date": "2026-12-11",
-      "minCny": 4.1,
-      "safeMinCny": 11.6,
-      "medianCny": 24.8
+      "minCny": 11.7,
+      "safeMinCny": 24.9,
+      "medianCny": 33.1
     },
     {
       "date": "2026-12-12",
-      "minCny": 4.1,
-      "safeMinCny": 11.6,
-      "medianCny": 24.8
+      "minCny": 11.6,
+      "safeMinCny": 24.8,
+      "medianCny": 33.1
     },
     {
       "date": "2026-12-13",
-      "minCny": 4.1,
-      "safeMinCny": 11.5,
-      "medianCny": 24.7
+      "minCny": 11.5,
+      "safeMinCny": 24.7,
+      "medianCny": 33
     },
     {
       "date": "2026-12-14",
-      "minCny": 4.1,
-      "safeMinCny": 11.5,
-      "medianCny": 24.6
+      "minCny": 11.5,
+      "safeMinCny": 24.6,
+      "medianCny": 32.8
     },
     {
       "date": "2026-12-15",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.5
+      "minCny": 11.4,
+      "safeMinCny": 24.5,
+      "medianCny": 32.7
     },
     {
       "date": "2026-12-16",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.4
+      "minCny": 11.3,
+      "safeMinCny": 24.4,
+      "medianCny": 32.6
     },
     {
       "date": "2026-12-17",
-      "minCny": 4,
-      "safeMinCny": 11.3,
-      "medianCny": 24.4
+      "minCny": 11.3,
+      "safeMinCny": 24.3,
+      "medianCny": 32.6
     },
     {
       "date": "2026-12-18",
-      "minCny": 4,
-      "safeMinCny": 11.3,
-      "medianCny": 24.3
+      "minCny": 11.3,
+      "safeMinCny": 24.3,
+      "medianCny": 32.6
     },
     {
       "date": "2026-12-19",
-      "minCny": 4,
-      "safeMinCny": 11.3,
-      "medianCny": 24.3
+      "minCny": 11.3,
+      "safeMinCny": 24.4,
+      "medianCny": 32.6
     },
     {
       "date": "2026-12-20",
-      "minCny": 4,
-      "safeMinCny": 11.3,
-      "medianCny": 24.4
+      "minCny": 11.4,
+      "safeMinCny": 24.5,
+      "medianCny": 32.7
     },
     {
       "date": "2026-12-21",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.4
+      "minCny": 11.4,
+      "safeMinCny": 24.6,
+      "medianCny": 32.8
     },
     {
       "date": "2026-12-22",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.5
+      "minCny": 11.5,
+      "safeMinCny": 24.6,
+      "medianCny": 32.9
     },
     {
       "date": "2026-12-23",
-      "minCny": 4,
-      "safeMinCny": 11.5,
-      "medianCny": 24.6
+      "minCny": 11.5,
+      "safeMinCny": 24.7,
+      "medianCny": 32.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 4.1,
-      "safeMinCny": 11.5,
-      "medianCny": 24.6
+      "minCny": 11.6,
+      "safeMinCny": 24.7,
+      "medianCny": 33
     },
     {
       "date": "2026-12-25",
-      "minCny": 4.1,
-      "safeMinCny": 11.5,
-      "medianCny": 24.7
+      "minCny": 11.5,
+      "safeMinCny": 24.7,
+      "medianCny": 32.9
     },
     {
       "date": "2026-12-26",
-      "minCny": 4.1,
-      "safeMinCny": 11.5,
-      "medianCny": 24.6
+      "minCny": 11.5,
+      "safeMinCny": 24.6,
+      "medianCny": 32.9
     },
     {
       "date": "2026-12-27",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.6
+      "minCny": 11.4,
+      "safeMinCny": 24.5,
+      "medianCny": 32.7
     },
     {
       "date": "2026-12-28",
-      "minCny": 4,
-      "safeMinCny": 11.4,
-      "medianCny": 24.5
+      "minCny": 11.3,
+      "safeMinCny": 24.4,
+      "medianCny": 32.6
     },
     {
       "date": "2026-12-29",
-      "minCny": 4,
-      "safeMinCny": 11.3,
-      "medianCny": 24.4
+      "minCny": 3.98,
+      "safeMinCny": 24.38,
+      "medianCny": 32.61
     },
     {
       "date": "2026-12-30",
       "minCny": 3.98,
-      "safeMinCny": 11.33,
-      "medianCny": 24.38
+      "safeMinCny": 24.38,
+      "medianCny": 31.51
     }
   ]
 }

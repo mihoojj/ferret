@@ -14,19 +14,19 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-catfk-catfk-yujia-gemini-ai-pro-h55zou",
+      "id": "live-16688-16688-shuishui-gemini-ai-pro-G64322090",
       "skuId": "gemini-ai-pro",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/h55zou",
-      "title": "【Gemini Pro 可用最新模型】【质保6H内首登】gemini pro【不包GCP】",
-      "rawPriceCny": 68.2,
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "✨Gemini API 100M积分CDK 按次扣费不按Token 长文档神器 30天按余保🔥",
+      "rawPriceCny": 44.67,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 69.91,
-      "usdtPrice": 10.47,
-      "stock": 21,
+      "landedPriceCny": 45.79,
+      "usdtPrice": 6.85,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -39,10 +39,56 @@
           "code": "anomaly_low",
           "label": "异常低价预警",
           "tone": "risk"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-bgj-peipeiai-cc-gemini-ai-pro-ld-48zwk9",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-48zwk9",
+      "title": "【国内直连号池站】Gemini Pro 月会员(赠Gr0k)兑换码【质保30天】",
+      "rawPriceCny": 50,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 51,
+      "usdtPrice": 7.63,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "live-catfk-catfk-ggbondai-gemini-ai-pro-m4l0ou",
@@ -58,7 +104,7 @@
       "landedPriceCny": 74.99,
       "usdtPrice": 11.23,
       "stock": 21,
-      "verifiedMinutesAgo": 1,
+      "verifiedMinutesAgo": 61,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -89,7 +135,7 @@
       "landedPriceCny": 75.85,
       "usdtPrice": 11.35,
       "stock": 21,
-      "verifiedMinutesAgo": 1,
+      "verifiedMinutesAgo": 61,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -184,6 +230,310 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-kotori-gemini-ai-pro-G44822466",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "【可开票】Gemini Pro / 官方充值 / 直冲自己账号 / 质保订阅30天",
+      "rawPriceCny": 100,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 102.5,
+      "usdtPrice": 15.34,
+      "stock": 93,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-shuishui-gemini-ai-pro-G36266501",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【官方实付】Gemini Pro月卡代充 质保订阅30天",
+      "rawPriceCny": 100.48,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 102.99,
+      "usdtPrice": 15.42,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-gemini-ai-pro-G40166198",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【官方实付】Gemini Pro月卡代充 质保订阅30天",
+      "rawPriceCny": 101.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 104.04,
+      "usdtPrice": 15.57,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-gemini-ai-pro-G39491002",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【可开票】Gemini Pro / 官方充值 / 直冲自己账号 / 质保订阅30天",
+      "rawPriceCny": 102,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 104.55,
+      "usdtPrice": 15.65,
+      "stock": 93,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-gemini-ai-pro-11r74j",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/11r74j",
+      "title": "【官充】Gemini Pro月卡代充 质保订阅30日",
+      "rawPriceCny": 107.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 110.49,
+      "usdtPrice": 16.54,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-gemini-ai-pro-G43028258",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "【官方实付】Gemini Pro月卡代充 质保订阅30天",
+      "rawPriceCny": 108.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 111.62,
+      "usdtPrice": 16.71,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-maidangxie-gemini-ai-pro-G29033217",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "[I0S渠道】Gemini Google AI Pro 20刀月卡[质保订阅30天】",
+      "rawPriceCny": 109.18,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 111.91,
+      "usdtPrice": 16.75,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-gemini-ai-pro-G66440068",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "[I0S渠道】Gemini Google AI Pro 20刀月卡[质保订阅30天】",
+      "rawPriceCny": 113,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 115.82,
+      "usdtPrice": 17.34,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s644467-gemini-ai-pro-G97868544",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-s644467",
+      "merchantName": "天青优质 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S644467",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "rawPriceCny": 113.36,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 116.19,
+      "usdtPrice": 17.39,
+      "stock": 203,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-nnnn-gemini-ai-pro-G72887896",
       "skuId": "gemini-ai-pro",
       "merchantId": "16688-nnnn",
@@ -227,7 +577,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 116.86,
       "usdtPrice": 17.49,
-      "stock": 204,
+      "stock": 203,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -292,6 +642,109 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-kotori-gemini-ai-pro-G33238071",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/shop/KOTORI",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "rawPriceCny": 115,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 117.87,
+      "usdtPrice": 17.65,
+      "stock": 203,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-gemini-ai-pro-G51872627",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "rawPriceCny": 116,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 118.9,
+      "usdtPrice": 17.8,
+      "stock": 203,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-gemini-ai-pro-G14009753",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "[I0S渠道】Gemini Google AI Pro 20刀月卡[质保订阅30天】",
+      "rawPriceCny": 116.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 119.51,
+      "usdtPrice": 17.89,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-morimm-shop-gemini-ai-pro-15-15",
       "skuId": "gemini-ai-pro",
       "merchantId": "morimm-shop",
@@ -340,7 +793,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 122.4,
       "usdtPrice": 18.32,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -369,6 +822,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-xai-gemini-ai-pro-G46147306",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "rawPriceCny": 119.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 122.9,
+      "usdtPrice": 18.4,
+      "stock": 203,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-changhong-gemini-ai-pro-G10645907",
       "skuId": "gemini-ai-pro",
       "merchantId": "16688-changhong",
@@ -381,7 +870,43 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 122.9,
       "usdtPrice": 18.4,
-      "stock": 204,
+      "stock": 203,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-qiyue-gemini-ai-pro-G56793653",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-qiyue",
+      "merchantName": "七月AI服务商",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S329009",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "rawPriceCny": 119.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 122.9,
+      "usdtPrice": 18.4,
+      "stock": 203,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -417,7 +942,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 122.9,
       "usdtPrice": 18.4,
-      "stock": 204,
+      "stock": 203,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -441,7 +966,74 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s394476-gemini-ai-pro-G54121222",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "rawPriceCny": 119.9,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 122.9,
+      "usdtPrice": 18.4,
+      "stock": 203,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-gemini-ai-pro-177",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G41374061",
+      "title": "【官方实付】Gemini Pro月卡代充 质保订阅30天",
+      "rawPriceCny": 120.78,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 124.16,
+      "usdtPrice": 18.59,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-cat-mengzeshop-16688-gemini-ai-pro-178",
       "skuId": "gemini-ai-pro",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -484,7 +1076,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 125.5,
       "usdtPrice": 18.79,
-      "stock": 204,
+      "stock": 203,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保订阅30天·封号不保",
@@ -508,6 +1100,37 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-lufei-gemini-ai-pro-G44244344",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "【官方实付】Gemini Pro月卡代充 质保订阅30天",
+      "rawPriceCny": 123.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 126.84,
+      "usdtPrice": 18.99,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-beibei-shop-gemini-ai-pro-ceb1f8ffbaf89b1d11ad0f095-0",
       "skuId": "gemini-ai-pro",
       "merchantId": "beibei-shop",
@@ -520,7 +1143,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 127.5,
       "usdtPrice": 19.09,
-      "stock": 3,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -623,7 +1246,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 132.6,
       "usdtPrice": 19.85,
-      "stock": 152,
+      "stock": 151,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -749,27 +1372,228 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-16688-gemini-ai-pro-178",
+      "id": "live-16688-16688-s814032-gemini-ai-pro-G24349650",
       "skuId": "gemini-ai-pro",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G56647789",
-      "title": "Gemini Pro官网直充一个月",
-      "rawPriceCny": 136.8,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 140.63,
-      "usdtPrice": 21.05,
-      "stock": 11,
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "【卡冲官方充值】Gemini Pro 5TB 一个月（质保订阅）",
+      "rawPriceCny": 131.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 134.53,
+      "usdtPrice": 20.14,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s814032-gemini-ai-pro-G30742151",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S814032",
+      "title": "Gemini Pro 5TB 官方充值--正规卡充非IOS---全自动充值【质保一个月订阅】",
+      "rawPriceCny": 131.94,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 135.24,
+      "usdtPrice": 20.25,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-zhushi-gemini-ai-pro-G34406094",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-zhushi",
+      "merchantName": "珠世AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7600,
+      "merchantUrl": "https://www.16688.com.cn/shop/S265669",
+      "title": "Gemini Google AI Pro 20刀 月卡【充值卡IOS渠道】质保订阅",
+      "rawPriceCny": 132,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 135.3,
+      "usdtPrice": 20.25,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lufei-gemini-ai-pro-G54724394",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "[I0S渠道】Gemini Google AI Pro 20刀月卡[质保订阅30天】",
+      "rawPriceCny": 132.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 135.81,
+      "usdtPrice": 20.33,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-pifa-gemini-ai-pro-G73486577",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-pifa",
+      "merchantName": "AI批发杂货店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S854674",
+      "title": "[I0S渠道】Gemini Google AI Pro 20刀月卡[质保订阅30天】",
+      "rawPriceCny": 132.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 135.81,
+      "usdtPrice": 20.33,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-maidangxie-gemini-ai-pro-G40119204",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "Gemini Pro 5TB 官方充值--正规卡充非IOS---全自动充值【质保一个月订阅】",
+      "rawPriceCny": 134.38,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 137.74,
+      "usdtPrice": 20.62,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -789,7 +1613,7 @@
       "stock": 164,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
-      "warrantyLabel": "保订阅30天·封号不保",
+      "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
@@ -1005,7 +1829,7 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-192",
+      "id": "live-cat-mengzeshop-liandong-gemini-ai-pro-193",
       "skuId": "gemini-ai-pro",
       "merchantId": "mengzeshop-liandong",
       "merchantName": "梦泽AI",
@@ -1049,7 +1873,7 @@
       "landedPriceCny": 148.63,
       "usdtPrice": 22.25,
       "stock": 24,
-      "verifiedMinutesAgo": 1,
+      "verifiedMinutesAgo": 61,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1139,6 +1963,42 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-pifa-gemini-ai-pro-G49882041",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-pifa",
+      "merchantName": "AI批发杂货店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S854674",
+      "title": "Gemini Google AI Pro 20刀 月卡【充值卡IOS渠道】质保订阅",
+      "rawPriceCny": 150,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 153.75,
+      "usdtPrice": 23.02,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-buygpt-pro-gemini-ai-pro-28-49",
       "skuId": "gemini-ai-pro",
       "merchantId": "buygpt-pro",
@@ -1210,6 +2070,52 @@
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-pifa-gemini-ai-pro-G41300220",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-pifa",
+      "merchantName": "AI批发杂货店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S854674",
+      "title": "Gemini Pro 5TB 官方充值--正规卡充非IOS---全自动充值【质保一个月订阅】",
+      "rawPriceCny": 160.12,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 164.12,
+      "usdtPrice": 24.57,
+      "stock": 2,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
         }
       ],
       "isBait": false,
@@ -1379,35 +2285,81 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-shuishui-gemini-ai-pro-G81004814",
+      "id": "live-dj-playcar-vip-gemini-ai-pro-83-126",
       "skuId": "gemini-ai-pro",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
+      "merchantId": "playcar-vip",
+      "merchantName": "PlayCar AI 铺",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 4800,
+      "merchantUrl": "https://shop.playcar.vip/products/jk-gemini-pro-monthly",
+      "title": "【官方直充】Gemini Pro 月卡｜卡密自助充值【质保订阅】",
+      "rawPriceCny": 38,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 38.76,
+      "usdtPrice": 5.8,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-gemini-ai-pro-G35946340",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
       "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "{源头}Gemini Pro官网代充一个月Gemini Pro 代充解锁Pro权益（正规代充 质保一个月订阅）",
-      "rawPriceCny": 109.99,
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Gemini  普号带FREE，能过Gemini 4 Hydrogen，已过二验 带RT",
+      "rawPriceCny": 50.4,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 112.74,
-      "usdtPrice": 16.88,
+      "landedPriceCny": 51.66,
+      "usdtPrice": 7.73,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-dj-zynexus-ai-gemini-ai-pro-16-38",
@@ -1438,7 +2390,79 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-gemini-ai-pro-G19445512",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "Gemini pro自助充值卡密（iOS渠道）",
+      "rawPriceCny": 130,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 133.25,
+      "usdtPrice": 19.95,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-s351467-gemini-ai-pro-G66041861",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-s351467",
+      "merchantName": "AI 梦龙源头店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S351467",
+      "title": "Gemini Pro 20刀 【质保订阅30天】月套餐月卡【独享正价】",
+      "rawPriceCny": 130,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 133.25,
+      "usdtPrice": 19.95,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "C"
     },
     {
       "id": "live-acg-aisou-pro-gemini-ai-pro-101",
@@ -1472,6 +2496,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-apihub-gemini-ai-pro-G33093034",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-apihub",
+      "merchantName": "APIHub 订阅批发站",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7200,
+      "merchantUrl": "https://www.16688.com.cn/shop/APIHUB",
+      "title": "【质保订阅30天】Gemini AI Pro 月卡 iOS 卡密充值 个人账号",
+      "rawPriceCny": 140,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 143.5,
+      "usdtPrice": 21.48,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-zynexus-ai-gemini-ai-pro-16-24",
       "skuId": "gemini-ai-pro",
       "merchantId": "zynexus-ai",
@@ -1500,7 +2565,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-web3chirou-gemini-ai-pro-705",
@@ -1534,6 +2599,57 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-maichanren-gemini-ai-pro-G86469355",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
+      "title": "【可开票】Gemini Pro / 卡付官方充值 / 美区 / 日区 / 欧区 / 质保订阅30天",
+      "rawPriceCny": 159.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 163.49,
+      "usdtPrice": 24.47,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-acg-id99cc-gemini-ai-pro-21842",
       "skuId": "gemini-ai-pro",
       "merchantId": "id99cc",
@@ -1565,19 +2681,127 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-bgj-peipeiai-cc-gemini-ai-pro-ld-a3oifw",
+      "id": "live-16688-16688-s351467-gemini-ai-pro-G51439830",
       "skuId": "gemini-ai-pro",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-ld-a3oifw",
-      "title": "【⚡全网底价】Gemini/Google注册专用邮箱接马 CDK 1次｜微软邮箱4秒自动提码",
-      "rawPriceCny": 0.04,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 0.04,
-      "usdtPrice": 0.01,
-      "stock": 46,
+      "merchantId": "16688-s351467",
+      "merchantName": "AI 梦龙源头店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S351467",
+      "title": "Gemini Pro 100刀 【质保订阅30天】月套餐月卡【独享正价】",
+      "rawPriceCny": 630,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 645.75,
+      "usdtPrice": 96.67,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "C"
+    },
+    {
+      "id": "live-16688-16688-s351467-gemini-ai-pro-G75400899",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-s351467",
+      "merchantName": "AI 梦龙源头店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S351467",
+      "title": "Gemini Pro 200刀 【质保订阅30天】月套餐月卡【独享正价】",
+      "rawPriceCny": 1300,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1332.5,
+      "usdtPrice": 199.48,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "C"
+    },
+    {
+      "id": "live-16688-16688-s394476-gemini-ai-pro-G86959273",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "【卡充】Gemini Google AI 200刀 月卡【质保订阅】",
+      "rawPriceCny": 1650,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1691.25,
+      "usdtPrice": 253.18,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-gemini-ai-pro-G61084486",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【全网底价】Gemini/Google注册专用邮箱收信 CDK 1次｜微软邮箱4秒自动取码",
+      "rawPriceCny": 0.02,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.02,
+      "usdtPrice": 0,
+      "stock": 1000,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1718,48 +2942,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-bgj-peipeiai-cc-gemini-ai-pro-ld-3e0u3w",
-      "skuId": "gemini-ai-pro",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-ld-3e0u3w",
-      "title": "【🔥高稳实卡】Google/Gemini英印实卡接马 CDK 1次",
-      "rawPriceCny": 2.3,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 2.35,
-      "usdtPrice": 0.35,
-      "stock": 20,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-catfk-catfk-yujia-gemini-ai-pro-kwg44c",
       "skuId": "gemini-ai-pro",
       "merchantId": "catfk-yujia",
@@ -1886,6 +3068,157 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-bgj-peipeiai-cc-gemini-ai-pro-ld-ejsuqa",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-ejsuqa",
+      "title": "双人共享日本IP（可续费可用gemini）",
+      "rawPriceCny": 25,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 25.5,
+      "usdtPrice": 3.82,
+      "stock": 96,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "reg_jp",
+          "label": "日区",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s989312-gemini-ai-pro-G12561410",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "💎【按量高稳·免封号】Gemini API $10 额度包 Vibi兑换码 现货秒发 质保30天",
+      "rawPriceCny": 26.49,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 27.15,
+      "usdtPrice": 4.06,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-gemini-ai-pro-G65813408",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "💎【按量高稳·免封号】Gemini API $10 额度包 Vibi兑换码 现货秒发 质保30天",
+      "rawPriceCny": 28.19,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 28.89,
+      "usdtPrice": 4.32,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-cat-mengzeshop-16688-gemini-ai-pro-358",
       "skuId": "gemini-ai-pro",
       "merchantId": "mengzeshop-16688",
@@ -1938,6 +3271,43 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-lccd-gemini-ai-pro-G30242896",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【教程】Google Gemini 4解锁与生态玩法保姆指南 | 2026年11月深度版 6步解决地区报错+5TB Pro权益+Flow模板",
+      "rawPriceCny": 1.32,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.35,
+      "usdtPrice": 0.2,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-gemini-ai-pro-G48954923",
       "skuId": "gemini-ai-pro",
       "merchantId": "16688-pingtouge",
@@ -1975,6 +3345,80 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-s394476-gemini-ai-pro-G96828155",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/shop/s394476",
+      "title": "【教程】Google Gemini 4解锁与生态玩法保姆指南 | 2026年11月深度版 6步解决地区报错+5TB Pro权益+Flow模板",
+      "rawPriceCny": 1.32,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.35,
+      "usdtPrice": 0.2,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-gemini-ai-pro-G88700779",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "谷歌geminipro12-18个月会员盲盒，该盲盒有可能是账号完好能登录含会员，有可能是登录不进去需要绑定手机号码（可以试国内手机号码也可以是海外平台号码）。有可能会需要扫码，情况会有很多种，运气好买到的可以完全登录不需要扫码也不需要电话号码，运气不会可能会登录不进去，盲盒账号不售后，考虑清楚再买。",
+      "rawPriceCny": 3.17,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.25,
+      "usdtPrice": 0.49,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-pingtouge-gemini-ai-pro-G74442436",
       "skuId": "gemini-ai-pro",
       "merchantId": "16688-pingtouge",
@@ -1987,6 +3431,80 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3.25,
       "usdtPrice": 0.49,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-zhushi-gemini-ai-pro-G11806427",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-zhushi",
+      "merchantName": "珠世AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7600,
+      "merchantUrl": "https://www.16688.com.cn/shop/S265669",
+      "title": "Gemini 18个月激活链接 | 无需绑卡 | 直接激活 |",
+      "rawPriceCny": 3.81,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.91,
+      "usdtPrice": 0.59,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lccd-gemini-ai-pro-G85993470",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "【教程】NotebookLM与Gemini 4科研学习深度全攻略 | 2026深度版 3种中文播客模式+Deep Research研报+三工具协同",
+      "rawPriceCny": 4.18,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.28,
+      "usdtPrice": 0.64,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -2123,6 +3641,80 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-chuangxing-gemini-ai-pro-G11561005",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【教程】NotebookLM与Gemini 4科研学习深度全攻略 | 2026深度版 3种中文播客模式+Deep Research研报+三工具协同",
+      "rawPriceCny": 4.56,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.67,
+      "usdtPrice": 0.7,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-lufei-gemini-ai-pro-G39238133",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "Gemini 18个月激活链接 | 无需绑卡 | 直接激活 |",
+      "rawPriceCny": 4.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.87,
+      "usdtPrice": 0.73,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-maihao-ai-gemini-ai-pro-42437-46651",
       "skuId": "gemini-ai-pro",
       "merchantId": "maihao-ai",
@@ -2160,6 +3752,80 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-zhushi-gemini-ai-pro-G95235611",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-zhushi",
+      "merchantName": "珠世AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7600,
+      "merchantUrl": "https://www.16688.com.cn/shop/S265669",
+      "title": "Gemini JIO PRO 18个月激活链接 | 无需绑卡 | 直接激活",
+      "rawPriceCny": 10.01,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 10.26,
+      "usdtPrice": 1.54,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-zhushi-gemini-ai-pro-G91973574",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-zhushi",
+      "merchantName": "珠世AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7600,
+      "merchantUrl": "https://www.16688.com.cn/shop/S265669",
+      "title": "Gemini PRO激活链接 | 无需绑卡 | 直接激活 | 高质量链接 |",
+      "rawPriceCny": 10.01,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 10.26,
+      "usdtPrice": 1.54,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-16688-16688-maichanren-gemini-ai-pro-G65238606",
       "skuId": "gemini-ai-pro",
       "merchantId": "16688-maichanren",
@@ -2172,6 +3838,85 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 11.27,
       "usdtPrice": 1.69,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-acg-id99cc-gemini-ai-pro-9281",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/9281",
+      "title": "【混合IP个人谷歌】-【20-24年注册的账号】-【2FA登录】-【GCP大概率有，不包反重力，项目自测，项目问题不售后！有价值邮箱自行改密，只质保3天内首登！】",
+      "rawPriceCny": 11.96,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 12.2,
+      "usdtPrice": 1.83,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-gemini-ai-pro-G35956565",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "Gemini PRO激活链接 | 无需绑卡 | 直接激活 | 高质量链接 |",
+      "rawPriceCny": 12,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 12.3,
+      "usdtPrice": 1.84,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -2239,6 +3984,43 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-16688-16688-lufei-gemini-ai-pro-G14381563",
+      "skuId": "gemini-ai-pro",
+      "merchantId": "16688-lufei",
+      "merchantName": "路飞AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9800,
+      "merchantUrl": "https://www.16688.com.cn/shop/LUFEI",
+      "title": "Gemini JIO PRO 18个月激活链接 | 无需绑卡 | 直接激活",
+      "rawPriceCny": 12.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 12.81,
+      "usdtPrice": 1.92,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-catfk-catfk-wuapi-gemini-ai-pro-eo86tl",
       "skuId": "gemini-ai-pro",
       "merchantId": "catfk-wuapi",
@@ -2274,43 +4056,6 @@
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-maichanren-gemini-ai-pro-G77597872",
-      "skuId": "gemini-ai-pro",
-      "merchantId": "16688-maichanren",
-      "merchantName": "AI 卖铲人",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8800,
-      "merchantUrl": "https://www.16688.com.cn/shop/S358946",
-      "title": "Gemini18个月Pro激活链接|质保1小时|无需绑卡|直接激活|",
-      "rawPriceCny": 14.28,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 14.64,
-      "usdtPrice": 2.19,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "远低于官价底线",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "远低于官价底线",
-      "merchantGrade": "B"
     },
     {
       "id": "live-dj-maihao-ai-gemini-ai-pro-42722-46936",
@@ -2427,252 +4172,200 @@
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-playcar-vip-gemini-ai-pro-83-126",
-      "skuId": "gemini-ai-pro",
-      "merchantId": "playcar-vip",
-      "merchantName": "PlayCar AI 铺",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 4800,
-      "merchantUrl": "https://shop.playcar.vip/products/jk-gemini-pro-monthly",
-      "title": "【官方直充】Gemini Pro 月卡｜卡密自助充值【质保订阅】",
-      "rawPriceCny": 38,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 38.76,
-      "usdtPrice": 5.8,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "card_key",
-      "warrantyLabel": "官方通道质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "偏离中位价过低",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "偏离中位价过低",
-      "merchantGrade": "B"
     }
   ],
   "officialCny": 133.5,
-  "quotesCount": 68,
-  "inStockCount": 39,
-  "outOfStockCount": 20,
-  "filteredBaitCount": 23,
-  "minLandedCny": 69.91,
-  "minRawLandedCny": 0.04,
+  "quotesCount": 113,
+  "inStockCount": 64,
+  "outOfStockCount": 38,
+  "filteredBaitCount": 35,
+  "minLandedCny": 45.79,
+  "minRawLandedCny": 0.02,
   "medianLandedCny": 132.6,
-  "maxLandedCny": 747.66,
+  "maxLandedCny": 1691.25,
   "minSafeLandedCny": 87,
-  "lowestMerchantId": "catfk-yujia",
-  "lowestMerchantName": "哈哈哈的云小店",
+  "lowestMerchantId": "16688-shuishui",
+  "lowestMerchantName": "水水 AI 小铺",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【Gemini Pro 可用最新模型】【质保6H内首登】gemini pro【不包GCP】",
+  "lowestQuoteTitle": "✨Gemini API 100M积分CDK 按次扣费不按Token 长文档神器 30天按余保🔥",
   "priceHistory30d": [
     {
+      "date": "2026-11-30",
+      "minCny": 28.7,
+      "safeMinCny": 54.3,
+      "medianCny": 54.2
+    },
+    {
       "date": "2026-12-01",
-      "minCny": 70,
-      "safeMinCny": 87.3,
-      "medianCny": 132.9
+      "minCny": 28.9,
+      "safeMinCny": 54.6,
+      "medianCny": 54.4
     },
     {
       "date": "2026-12-02",
-      "minCny": 69.8,
-      "safeMinCny": 87.1,
-      "medianCny": 132.6
+      "minCny": 29.2,
+      "safeMinCny": 54.9,
+      "medianCny": 54.7
     },
     {
       "date": "2026-12-03",
-      "minCny": 69.9,
-      "safeMinCny": 87.1,
-      "medianCny": 132.7
+      "minCny": 29.4,
+      "safeMinCny": 55.2,
+      "medianCny": 54.9
     },
     {
       "date": "2026-12-04",
-      "minCny": 70.2,
-      "safeMinCny": 87.4,
-      "medianCny": 133
+      "minCny": 29.6,
+      "safeMinCny": 55.4,
+      "medianCny": 55.1
     },
     {
       "date": "2026-12-05",
-      "minCny": 70.7,
-      "safeMinCny": 87.9,
-      "medianCny": 133.6
+      "minCny": 29.7,
+      "safeMinCny": 55.5,
+      "medianCny": 55.2
     },
     {
       "date": "2026-12-06",
-      "minCny": 71.4,
-      "safeMinCny": 88.4,
-      "medianCny": 134.3
+      "minCny": 29.7,
+      "safeMinCny": 55.5,
+      "medianCny": 55.2
     },
     {
       "date": "2026-12-07",
-      "minCny": 72,
-      "safeMinCny": 88.9,
-      "medianCny": 134.9
+      "minCny": 29.5,
+      "safeMinCny": 55.3,
+      "medianCny": 55
     },
     {
       "date": "2026-12-08",
-      "minCny": 72.4,
-      "safeMinCny": 89.3,
-      "medianCny": 135.3
+      "minCny": 29.3,
+      "safeMinCny": 55,
+      "medianCny": 54.8
     },
     {
       "date": "2026-12-09",
-      "minCny": 72.6,
-      "safeMinCny": 89.5,
-      "medianCny": 135.5
+      "minCny": 29.1,
+      "safeMinCny": 54.7,
+      "medianCny": 54.5
     },
     {
       "date": "2026-12-10",
-      "minCny": 72.5,
-      "safeMinCny": 89.4,
-      "medianCny": 135.4
+      "minCny": 28.8,
+      "safeMinCny": 54.3,
+      "medianCny": 54.3
     },
     {
       "date": "2026-12-11",
-      "minCny": 72.2,
-      "safeMinCny": 89.1,
-      "medianCny": 135.1
+      "minCny": 28.6,
+      "safeMinCny": 54.1,
+      "medianCny": 54
     },
     {
       "date": "2026-12-12",
-      "minCny": 71.7,
-      "safeMinCny": 88.7,
-      "medianCny": 134.6
+      "minCny": 28.4,
+      "safeMinCny": 53.9,
+      "medianCny": 53.9
     },
     {
       "date": "2026-12-13",
-      "minCny": 71.1,
-      "safeMinCny": 88.1,
-      "medianCny": 133.9
+      "minCny": 28.4,
+      "safeMinCny": 53.8,
+      "medianCny": 53.8
     },
     {
       "date": "2026-12-14",
-      "minCny": 70.4,
-      "safeMinCny": 87.6,
-      "medianCny": 133.2
+      "minCny": 28.4,
+      "safeMinCny": 53.8,
+      "medianCny": 53.9
     },
     {
       "date": "2026-12-15",
-      "minCny": 69.9,
-      "safeMinCny": 87.1,
-      "medianCny": 132.7
+      "minCny": 28.6,
+      "safeMinCny": 54,
+      "medianCny": 54
     },
     {
       "date": "2026-12-16",
-      "minCny": 69.5,
-      "safeMinCny": 86.8,
-      "medianCny": 132.3
+      "minCny": 28.7,
+      "safeMinCny": 54.2,
+      "medianCny": 54.2
     },
     {
       "date": "2026-12-17",
-      "minCny": 69.4,
-      "safeMinCny": 86.7,
-      "medianCny": 132.2
+      "minCny": 28.9,
+      "safeMinCny": 54.5,
+      "medianCny": 54.4
     },
     {
       "date": "2026-12-18",
-      "minCny": 69.5,
-      "safeMinCny": 86.8,
-      "medianCny": 132.3
+      "minCny": 29.1,
+      "safeMinCny": 54.7,
+      "medianCny": 54.5
     },
     {
       "date": "2026-12-19",
-      "minCny": 69.8,
+      "minCny": 29.2,
+      "safeMinCny": 54.8,
+      "medianCny": 54.6
+    },
+    {
+      "date": "2026-12-20",
+      "minCny": 29.2,
+      "safeMinCny": 54.8,
+      "medianCny": 54.6
+    },
+    {
+      "date": "2026-12-21",
+      "minCny": 29.1,
+      "safeMinCny": 54.7,
+      "medianCny": 54.5
+    },
+    {
+      "date": "2026-12-22",
+      "minCny": 29,
+      "safeMinCny": 54.5,
+      "medianCny": 54.4
+    },
+    {
+      "date": "2026-12-23",
+      "minCny": 28.8,
+      "safeMinCny": 54.2,
+      "medianCny": 54.2
+    },
+    {
+      "date": "2026-12-24",
+      "minCny": 28.5,
+      "safeMinCny": 53.9,
+      "medianCny": 53.9
+    },
+    {
+      "date": "2026-12-25",
+      "minCny": 28.4,
+      "safeMinCny": 53.7,
+      "medianCny": 53.8
+    },
+    {
+      "date": "2026-12-26",
+      "minCny": 29.2,
+      "safeMinCny": 120,
+      "medianCny": 124.4
+    },
+    {
+      "date": "2026-12-27",
+      "minCny": 29.46,
+      "safeMinCny": 87,
+      "medianCny": 127.5
+    },
+    {
+      "date": "2026-12-29",
+      "minCny": 87,
       "safeMinCny": 87,
       "medianCny": 132.6
     },
     {
-      "date": "2026-12-20",
-      "minCny": 70.3,
-      "safeMinCny": 87.4,
-      "medianCny": 133
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 70.7,
-      "safeMinCny": 87.8,
-      "medianCny": 133.5
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 71.1,
-      "safeMinCny": 88.1,
-      "medianCny": 133.9
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 71.3,
-      "safeMinCny": 88.3,
-      "medianCny": 134.1
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 71.3,
-      "safeMinCny": 88.3,
-      "medianCny": 134.1
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 71.1,
-      "safeMinCny": 88.1,
-      "medianCny": 133.9
-    },
-    {
-      "date": "2026-12-26",
-      "minCny": 70.8,
-      "safeMinCny": 87.8,
-      "medianCny": 133.5
-    },
-    {
-      "date": "2026-12-27",
-      "minCny": 70.3,
-      "safeMinCny": 87.4,
-      "medianCny": 133
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 69.8,
-      "safeMinCny": 86.9,
-      "medianCny": 132.5
-    },
-    {
-      "date": "2026-12-29",
-      "minCny": 69.3,
-      "safeMinCny": 86.5,
-      "medianCny": 132
-    },
-    {
       "date": "2026-12-30",
-      "minCny": 69.91,
+      "minCny": 45.79,
       "safeMinCny": 87,
       "medianCny": 132.6
     }

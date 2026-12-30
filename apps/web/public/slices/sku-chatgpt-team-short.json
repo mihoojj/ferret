@@ -14,118 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-16688-16688-shuishui-chatgpt-team-short-G75840393",
-      "skuId": "chatgpt-team-short",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "人气热卖 仅反代 仅提供sub2/cpa格式 无账密 Plus team标准席位支持6.3codex",
-      "rawPriceCny": 5.34,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 5.47,
-      "usdtPrice": 0.82,
-      "stock": 13,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-pingtouge-chatgpt-team-short-G49346530",
-      "skuId": "chatgpt-team-short",
-      "merchantId": "16688-pingtouge",
-      "merchantName": "平头哥 AI 源头直供",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
-      "title": "人气热卖 仅反代 仅提供sub2/cpa格式 无账密 Plus team标准席位支持6.3codex",
-      "rawPriceCny": 5.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 5.64,
-      "usdtPrice": 0.84,
-      "stock": 13,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-shuishui-chatgpt-team-short-G54855705",
-      "skuId": "chatgpt-team-short",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "【自营】🔥【仅反代无账密】已绑定 📱 codex 1X Team 桌面已绑 ｜📦仅提供sub2/cpa格式下载｜📌请看商品简介",
-      "rawPriceCny": 10.1,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 10.35,
-      "usdtPrice": 1.55,
-      "stock": 720,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-pingtouge-chatgpt-team-short-G85636361",
-      "skuId": "chatgpt-team-short",
-      "merchantId": "16688-pingtouge",
-      "merchantName": "平头哥 AI 源头直供",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
-      "title": "【自营】🔥【仅反代无账密】已绑定 📱 codex 1X Team 桌面已绑 ｜📦仅提供sub2/cpa格式下载｜📌请看商品简介",
-      "rawPriceCny": 10.4,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 10.66,
-      "usdtPrice": 1.6,
-      "stock": 720,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-catfk-catfk-2l361b33-chatgpt-team-short-bftgkz",
       "skuId": "chatgpt-team-short",
       "merchantId": "catfk-2l361b33",
@@ -144,9 +32,14 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
         {
           "code": "exclusive",
           "label": "独享",
@@ -175,9 +68,15 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -218,18 +117,18 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-dj-maihao-ai-chatgpt-team-short-42553-46767",
+      "id": "live-16688-16688-aizuidijia-chatgpt-team-short-G54223307",
       "skuId": "chatgpt-team-short",
-      "merchantId": "maihao-ai",
-      "merchantName": "Maihao AI",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 14500,
-      "merchantUrl": "https://maihao.ai/products/chatgpt-business-admin-5-slots-p42553",
-      "title": "ChatGPT Business 管理员 5 个席位",
-      "rawPriceCny": 15.39,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 15.7,
-      "usdtPrice": 2.35,
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "{源头}【正规车位保上车7天】team车位周卡codex Team 周卡Business 标准席位x1 拉你号上车",
+      "rawPriceCny": 48.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 49.71,
+      "usdtPrice": 7.44,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
@@ -238,9 +137,15 @@
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-catfk-catfk-yujia-chatgpt-team-short-56kr8h",
@@ -274,6 +179,99 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-16688-16688-aizuidijia-chatgpt-team-short-G51903727",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "GP丅 Team 7天周卡Business codex席位x1 拉你号上车【正规车位】（可随时上车7天到期下车）",
+      "rawPriceCny": 49.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 50.74,
+      "usdtPrice": 7.6,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-chatgpt-team-short-G93088861",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "{源头}【正规车位保上车7天】team车位周卡codex Team 周卡Business 标准席位x1 拉你号上车",
+      "rawPriceCny": 51.7,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 52.99,
+      "usdtPrice": 7.93,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-team-short-G96101038",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "{源头}【正规车位保上车7天】team车位周卡codex Team 周卡Business 标准席位x1 拉你号上车",
+      "rawPriceCny": 56.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 57.81,
+      "usdtPrice": 8.65,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
       "id": "live-dj-maihao-ai-chatgpt-team-short-6427-6427",
       "skuId": "chatgpt-team-short",
       "merchantId": "maihao-ai",
@@ -302,6 +300,397 @@
         }
       ],
       "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-chatgpt-team-short-G16090066",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "team车位月卡codex Team 周卡Business 标准席位x1 拉你号上车【正规车位保上车30天】",
+      "rawPriceCny": 116.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 119.91,
+      "usdtPrice": 17.95,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-aizuidijia-chatgpt-team-short-G72870183",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-aizuidijia",
+      "merchantName": "AI低价源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 13500,
+      "merchantUrl": "https://www.16688.com.cn/shop/AIZUIDIJIA",
+      "title": "Apen Ai Team车位月卡可续费codex Team周卡Business 标准席位x1 拉你号上车【正规车位保上车30天】",
+      "rawPriceCny": 117,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 119.92,
+      "usdtPrice": 17.95,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-chatgpt-team-short-G38120802",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "Apen Ai Team车位月卡可续费codex Team周卡Business 标准席位x1 拉你号上车【正规车位保上车30天】",
+      "rawPriceCny": 121,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 124.03,
+      "usdtPrice": 18.57,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-xai-chatgpt-team-short-G79568702",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "{源头}【正规车位保上车30天】team车位月卡codex Team 周卡Business 标准席位x1 拉你号上车",
+      "rawPriceCny": 124.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 127.41,
+      "usdtPrice": 19.07,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-team-short-G42320090",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "team车位月卡codex Team 周卡Business 标准席位x1 拉你号上车【正规车位保上车30天】",
+      "rawPriceCny": 131.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 135.29,
+      "usdtPrice": 20.25,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-xai-chatgpt-team-short-G16737896",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S209643",
+      "title": "Business 标准席位x1 codex Team 月卡拉你号上车【25刀正规车位】可随时上车保30天 openAi",
+      "rawPriceCny": 132,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 135.3,
+      "usdtPrice": 20.25,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        },
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-chatgpt-team-short-G85636361",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "【自营】🔥【仅反代无账密】已绑定 📱 codex 1X Team 桌面已绑 ｜📦仅提供sub2/cpa格式下载｜📌请看商品简介",
+      "rawPriceCny": 10.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 10.66,
+      "usdtPrice": 1.6,
+      "stock": 717,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-team-short-G80136102",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "【自营】🔥【仅反代无账密】已绑定 📱 codex 1X Team 桌面已绑 ｜📦仅提供sub2/cpa格式下载｜📌请看商品简介",
+      "rawPriceCny": 11.34,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 11.62,
+      "usdtPrice": 1.74,
+      "stock": 717,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-maidangxie-chatgpt-team-short-G56804367",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/shop/S445214",
+      "title": "G-Free普号{（可用codex已过验证）账号-密码-2FA-AT-RT }可网页生图反代 可sub2api使用5.6-luna 5.6-team、6-luna  有号可补 质保首登",
+      "rawPriceCny": 0.53,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.54,
+      "usdtPrice": 0.08,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-lccd-chatgpt-team-short-G97594540",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-lccd",
+      "merchantName": "奶小崽专卖小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 16000,
+      "merchantUrl": "https://www.16688.com.cn/shop/LCCD",
+      "title": "G-Free普号{（可用codex已过验证）账号-密码-2FA-AT-RT }可网页生图反代 可sub2api使用5.6-luna 5.6-team、6-luna  有号可补 质保首登",
+      "rawPriceCny": 0.55,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.56,
+      "usdtPrice": 0.08,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-chuangxing-chatgpt-team-short-G74484555",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-chuangxing",
+      "merchantName": "AI 创星源头铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 19500,
+      "merchantUrl": "https://www.16688.com.cn/shop/S229772",
+      "title": "G-Free普号{（可用codex已过验证）账号-密码-2FA-AT-RT }可网页生图反代 可sub2api使用5.6-luna 5.6-team、6-luna  有号可补 质保首登",
+      "rawPriceCny": 0.6,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.61,
+      "usdtPrice": 0.09,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "极低引流标价",
       "merchantGrade": "B"
     },
     {
@@ -387,202 +776,350 @@
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-shuishui-chatgpt-team-short-G75840393",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "人气热卖 仅反代 仅提供sub2/cpa格式 无账密 Plus team标准席位支持6.3codex",
+      "rawPriceCny": 5.34,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 5.47,
+      "usdtPrice": 0.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-pingtouge-chatgpt-team-short-G49346530",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/shop/S151675",
+      "title": "人气热卖 仅反代 仅提供sub2/cpa格式 无账密 Plus team标准席位支持6.3codex",
+      "rawPriceCny": 5.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 5.64,
+      "usdtPrice": 0.84,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-qiyue-chatgpt-team-short-G99503729",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "16688-qiyue",
+      "merchantName": "七月AI服务商",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 5400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S329009",
+      "title": "人气热卖 仅反代 仅提供sub2/cpa格式 无账密 Plus team标准席位支持6.3codex",
+      "rawPriceCny": 6.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 6.41,
+      "usdtPrice": 0.96,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-dj-maihao-ai-chatgpt-team-short-42553-46767",
+      "skuId": "chatgpt-team-short",
+      "merchantId": "maihao-ai",
+      "merchantName": "Maihao AI",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 14500,
+      "merchantUrl": "https://maihao.ai/products/chatgpt-business-admin-5-slots-p42553",
+      "title": "ChatGPT Business 管理员 5 个席位",
+      "rawPriceCny": 15.39,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 15.7,
+      "usdtPrice": 2.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "B"
     }
   ],
   "officialCny": 66.8,
-  "quotesCount": 12,
-  "inStockCount": 7,
-  "outOfStockCount": 5,
-  "filteredBaitCount": 2,
-  "minLandedCny": 5.47,
-  "minRawLandedCny": 5.47,
-  "medianLandedCny": 17.42,
+  "quotesCount": 26,
+  "inStockCount": 3,
+  "outOfStockCount": 21,
+  "filteredBaitCount": 11,
+  "minLandedCny": 17.42,
+  "minRawLandedCny": 10.66,
+  "medianLandedCny": 60.25,
   "maxLandedCny": 152.21,
-  "minSafeLandedCny": 10.35,
-  "lowestMerchantId": "16688-shuishui",
-  "lowestMerchantName": "水水 AI 小铺",
+  "minSafeLandedCny": 152.21,
+  "lowestMerchantId": "catfk-2l361b33",
+  "lowestMerchantName": "云猫 AI 福利铺",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "人气热卖 仅反代 仅提供sub2/cpa格式 无账密 Plus team标准席位支持6.3codex",
+  "lowestQuoteTitle": "ChatGPT Business 临期成品号｜非轮转｜质保首登",
   "priceHistory30d": [
     {
+      "date": "2026-11-30",
+      "minCny": 25.1,
+      "safeMinCny": 24.8,
+      "medianCny": 24.6
+    },
+    {
       "date": "2026-12-01",
-      "minCny": 5.6,
-      "safeMinCny": 10.6,
-      "medianCny": 17.7
+      "minCny": 25,
+      "safeMinCny": 24.8,
+      "medianCny": 24.6
     },
     {
       "date": "2026-12-02",
-      "minCny": 5.7,
-      "safeMinCny": 10.6,
-      "medianCny": 17.8
+      "minCny": 24.9,
+      "safeMinCny": 24.7,
+      "medianCny": 24.5
     },
     {
       "date": "2026-12-03",
-      "minCny": 5.7,
-      "safeMinCny": 10.7,
-      "medianCny": 17.8
+      "minCny": 24.7,
+      "safeMinCny": 24.5,
+      "medianCny": 24.4
     },
     {
       "date": "2026-12-04",
-      "minCny": 5.7,
-      "safeMinCny": 10.7,
-      "medianCny": 17.9
+      "minCny": 24.4,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-05",
-      "minCny": 5.7,
-      "safeMinCny": 10.7,
-      "medianCny": 17.8
+      "minCny": 24.2,
+      "safeMinCny": 24.2,
+      "medianCny": 24.1
     },
     {
       "date": "2026-12-06",
-      "minCny": 5.7,
-      "safeMinCny": 10.6,
-      "medianCny": 17.8
+      "minCny": 24,
+      "safeMinCny": 24.1,
+      "medianCny": 24
     },
     {
       "date": "2026-12-07",
-      "minCny": 5.6,
-      "safeMinCny": 10.6,
-      "medianCny": 17.7
+      "minCny": 23.9,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-08",
-      "minCny": 5.6,
-      "safeMinCny": 10.5,
-      "medianCny": 17.6
+      "minCny": 23.9,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-09",
-      "minCny": 5.5,
-      "safeMinCny": 10.4,
-      "medianCny": 17.5
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-10",
-      "minCny": 5.5,
-      "safeMinCny": 10.4,
-      "medianCny": 17.5
+      "minCny": 24.1,
+      "safeMinCny": 24.1,
+      "medianCny": 24.1
     },
     {
       "date": "2026-12-11",
-      "minCny": 5.5,
-      "safeMinCny": 10.3,
-      "medianCny": 17.4
+      "minCny": 24.3,
+      "safeMinCny": 24.2,
+      "medianCny": 24.2
     },
     {
       "date": "2026-12-12",
-      "minCny": 5.5,
-      "safeMinCny": 10.3,
-      "medianCny": 17.4
+      "minCny": 24.4,
+      "safeMinCny": 24.3,
+      "medianCny": 24.2
     },
     {
       "date": "2026-12-13",
-      "minCny": 5.5,
-      "safeMinCny": 10.4,
-      "medianCny": 17.4
+      "minCny": 24.5,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-14",
-      "minCny": 5.5,
-      "safeMinCny": 10.4,
-      "medianCny": 17.5
+      "minCny": 24.6,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-15",
-      "minCny": 5.5,
-      "safeMinCny": 10.4,
-      "medianCny": 17.5
+      "minCny": 24.6,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-16",
-      "minCny": 5.6,
-      "safeMinCny": 10.5,
-      "medianCny": 17.6
+      "minCny": 24.5,
+      "safeMinCny": 24.4,
+      "medianCny": 24.3
     },
     {
       "date": "2026-12-17",
-      "minCny": 5.6,
-      "safeMinCny": 10.5,
-      "medianCny": 17.6
+      "minCny": 24.4,
+      "safeMinCny": 24.3,
+      "medianCny": 24.2
     },
     {
       "date": "2026-12-18",
-      "minCny": 5.6,
-      "safeMinCny": 10.5,
-      "medianCny": 17.7
+      "minCny": 24.2,
+      "safeMinCny": 24.2,
+      "medianCny": 24.1
     },
     {
       "date": "2026-12-19",
-      "minCny": 5.6,
-      "safeMinCny": 10.5,
-      "medianCny": 17.7
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-20",
-      "minCny": 5.6,
-      "safeMinCny": 10.5,
-      "medianCny": 17.6
+      "minCny": 23.9,
+      "safeMinCny": 23.9,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-21",
-      "minCny": 5.6,
-      "safeMinCny": 10.5,
-      "medianCny": 17.6
+      "minCny": 23.8,
+      "safeMinCny": 23.9,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-22",
-      "minCny": 5.5,
-      "safeMinCny": 10.4,
-      "medianCny": 17.5
+      "minCny": 23.7,
+      "safeMinCny": 23.8,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-23",
-      "minCny": 5.5,
-      "safeMinCny": 10.4,
-      "medianCny": 17.4
+      "minCny": 23.8,
+      "safeMinCny": 23.8,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-24",
-      "minCny": 5.4,
-      "safeMinCny": 10.3,
-      "medianCny": 17.4
+      "minCny": 23.9,
+      "safeMinCny": 23.9,
+      "medianCny": 23.9
     },
     {
       "date": "2026-12-25",
-      "minCny": 5.4,
-      "safeMinCny": 10.3,
-      "medianCny": 17.3
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-26",
-      "minCny": 5.4,
-      "safeMinCny": 10.3,
-      "medianCny": 17.3
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-27",
-      "minCny": 5.4,
-      "safeMinCny": 10.3,
-      "medianCny": 17.3
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 5.4,
-      "safeMinCny": 10.3,
-      "medianCny": 17.4
+      "minCny": 24,
+      "safeMinCny": 24,
+      "medianCny": 24
     },
     {
       "date": "2026-12-29",
-      "minCny": 5.5,
-      "safeMinCny": 10.3,
-      "medianCny": 17.4
+      "minCny": 19.13,
+      "safeMinCny": 19.13,
+      "medianCny": 119.92
     },
     {
       "date": "2026-12-30",
-      "minCny": 5.47,
-      "safeMinCny": 10.35,
-      "medianCny": 17.42
+      "minCny": 17.42,
+      "safeMinCny": 152.21,
+      "medianCny": 60.25
     }
   ]
 }

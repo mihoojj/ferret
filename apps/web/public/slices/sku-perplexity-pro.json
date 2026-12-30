@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 315.12,
       "usdtPrice": 47.17,
-      "stock": 1,
+      "stock": 101,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -36,6 +36,37 @@
       "tags": [],
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-16688-16688-s989312-perplexity-pro-G57594964",
+      "skuId": "perplexity-pro",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/shop/S989312",
+      "title": "Perplexity Max 成品号 有效期10天以上 可用最新 Claude Opus 5.6 模型 全程质保",
+      "rawPriceCny": 506,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 518.65,
+      "usdtPrice": 77.64,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-shuishui-perplexity-pro-G13523134",
@@ -111,6 +142,43 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-dj-shopcloudrise-perplexity-pro-7078-7074",
+      "skuId": "perplexity-pro",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/perplexity-ai-account-high-quality-email-verified-ready-to-use",
+      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证 | 即开即用",
+      "rawPriceCny": 10.2,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 10.4,
+      "usdtPrice": 1.56,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-acg-id99cc-perplexity-pro-21144",
       "skuId": "perplexity-pro",
       "merchantId": "id99cc",
@@ -183,6 +251,43 @@
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
+    },
+    {
+      "id": "live-dj-shopcloudrise-perplexity-pro-5949-5945",
+      "skuId": "perplexity-pro",
+      "merchantId": "shopcloudrise",
+      "merchantName": "云启 CloudRise",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 12000,
+      "merchantUrl": "https://shopcloudrise.com/products/perplexity-ai-account-high-quality-email-verified",
+      "title": "Perplexity AI 账号 | 高品质 | 邮箱已验证",
+      "rawPriceCny": 22.44,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 22.89,
+      "usdtPrice": 3.43,
+      "stock": 4,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
     },
     {
       "id": "live-acg-id99cc-perplexity-pro-17754",
@@ -353,11 +458,6 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
       "isBait": true,
@@ -366,13 +466,13 @@
     }
   ],
   "officialCny": 1336,
-  "quotesCount": 10,
+  "quotesCount": 13,
   "inStockCount": 1,
-  "outOfStockCount": 2,
-  "filteredBaitCount": 8,
+  "outOfStockCount": 3,
+  "filteredBaitCount": 10,
   "minLandedCny": 315.12,
   "minRawLandedCny": 7.93,
-  "medianLandedCny": 550.2,
+  "medianLandedCny": 518.65,
   "maxLandedCny": 550.2,
   "minSafeLandedCny": 315.12,
   "lowestMerchantId": "maihao-ai",
@@ -381,184 +481,184 @@
   "lowestQuoteTitle": "Perplexity Pro 12 个月密钥",
   "priceHistory30d": [
     {
+      "date": "2026-11-30",
+      "minCny": 133.7,
+      "safeMinCny": 133.1,
+      "medianCny": 132.5
+    },
+    {
       "date": "2026-12-01",
-      "minCny": 315.6,
-      "safeMinCny": 316.2,
-      "medianCny": 551.3
+      "minCny": 135,
+      "safeMinCny": 134,
+      "medianCny": 133.2
     },
     {
       "date": "2026-12-02",
-      "minCny": 317.1,
-      "safeMinCny": 317.2,
-      "medianCny": 552.7
+      "minCny": 136.1,
+      "safeMinCny": 134.7,
+      "medianCny": 133.7
     },
     {
       "date": "2026-12-03",
-      "minCny": 319.6,
-      "safeMinCny": 319,
-      "medianCny": 555.1
+      "minCny": 136.7,
+      "safeMinCny": 135.1,
+      "medianCny": 134.1
     },
     {
       "date": "2026-12-04",
-      "minCny": 322.7,
-      "safeMinCny": 321.1,
-      "medianCny": 558.1
+      "minCny": 136.6,
+      "safeMinCny": 135.1,
+      "medianCny": 134
     },
     {
       "date": "2026-12-05",
-      "minCny": 325.8,
-      "safeMinCny": 323.3,
-      "medianCny": 561.1
+      "minCny": 136,
+      "safeMinCny": 134.6,
+      "medianCny": 133.7
     },
     {
       "date": "2026-12-06",
-      "minCny": 328.3,
-      "safeMinCny": 325,
-      "medianCny": 563.4
+      "minCny": 134.7,
+      "safeMinCny": 133.7,
+      "medianCny": 133
     },
     {
       "date": "2026-12-07",
-      "minCny": 329.7,
-      "safeMinCny": 326,
-      "medianCny": 564.8
+      "minCny": 133.1,
+      "safeMinCny": 132.6,
+      "medianCny": 132.1
     },
     {
       "date": "2026-12-08",
-      "minCny": 329.7,
-      "safeMinCny": 325.9,
-      "medianCny": 564.7
+      "minCny": 131.4,
+      "safeMinCny": 131.4,
+      "medianCny": 131.1
     },
     {
       "date": "2026-12-09",
-      "minCny": 328.1,
-      "safeMinCny": 324.7,
-      "medianCny": 563.1
+      "minCny": 129.8,
+      "safeMinCny": 130.2,
+      "medianCny": 130.3
     },
     {
       "date": "2026-12-10",
-      "minCny": 325.1,
-      "safeMinCny": 322.6,
-      "medianCny": 560.3
+      "minCny": 128.6,
+      "safeMinCny": 129.4,
+      "medianCny": 129.6
     },
     {
       "date": "2026-12-11",
-      "minCny": 321.2,
-      "safeMinCny": 319.9,
-      "medianCny": 556.5
+      "minCny": 128.1,
+      "safeMinCny": 129,
+      "medianCny": 129.3
     },
     {
       "date": "2026-12-12",
-      "minCny": 317,
-      "safeMinCny": 316.9,
-      "medianCny": 552.5
+      "minCny": 128.2,
+      "safeMinCny": 129.1,
+      "medianCny": 129.4
     },
     {
       "date": "2026-12-13",
-      "minCny": 313.2,
-      "safeMinCny": 314.2,
-      "medianCny": 548.7
+      "minCny": 129,
+      "safeMinCny": 129.6,
+      "medianCny": 129.8
     },
     {
       "date": "2026-12-14",
-      "minCny": 310.4,
-      "safeMinCny": 312.2,
-      "medianCny": 546
+      "minCny": 130.4,
+      "safeMinCny": 130.6,
+      "medianCny": 130.6
     },
     {
       "date": "2026-12-15",
-      "minCny": 309,
-      "safeMinCny": 311.2,
-      "medianCny": 544.7
+      "minCny": 132.1,
+      "safeMinCny": 131.7,
+      "medianCny": 131.5
     },
     {
       "date": "2026-12-16",
-      "minCny": 309.3,
-      "safeMinCny": 311.4,
-      "medianCny": 545
+      "minCny": 133.7,
+      "safeMinCny": 132.9,
+      "medianCny": 132.4
     },
     {
       "date": "2026-12-17",
-      "minCny": 311.3,
-      "safeMinCny": 312.8,
-      "medianCny": 546.8
+      "minCny": 135.1,
+      "safeMinCny": 133.9,
+      "medianCny": 133.1
     },
     {
       "date": "2026-12-18",
-      "minCny": 314.6,
-      "safeMinCny": 315.1,
-      "medianCny": 550
+      "minCny": 135.9,
+      "safeMinCny": 134.4,
+      "medianCny": 133.6
     },
     {
       "date": "2026-12-19",
-      "minCny": 318.7,
-      "safeMinCny": 317.9,
-      "medianCny": 553.9
+      "minCny": 136,
+      "safeMinCny": 134.5,
+      "medianCny": 133.6
     },
     {
       "date": "2026-12-20",
-      "minCny": 322.7,
-      "safeMinCny": 320.7,
-      "medianCny": 557.7
+      "minCny": 135.3,
+      "safeMinCny": 133.9,
+      "medianCny": 133.2
     },
     {
       "date": "2026-12-21",
-      "minCny": 326,
-      "safeMinCny": 323,
-      "medianCny": 560.9
+      "minCny": 133.8,
+      "safeMinCny": 132.9,
+      "medianCny": 132.4
     },
     {
       "date": "2026-12-22",
-      "minCny": 328,
-      "safeMinCny": 324.3,
-      "medianCny": 562.7
+      "minCny": 131.9,
+      "safeMinCny": 131.6,
+      "medianCny": 131.4
     },
     {
       "date": "2026-12-23",
-      "minCny": 328.1,
-      "safeMinCny": 324.4,
-      "medianCny": 562.9
+      "minCny": 129.8,
+      "safeMinCny": 130.1,
+      "medianCny": 130.2
     },
     {
       "date": "2026-12-24",
-      "minCny": 326.4,
-      "safeMinCny": 323.2,
-      "medianCny": 561.2
+      "minCny": 127.8,
+      "safeMinCny": 128.7,
+      "medianCny": 129.1
     },
     {
       "date": "2026-12-25",
-      "minCny": 323,
-      "safeMinCny": 320.7,
-      "medianCny": 557.8
+      "minCny": 126.3,
+      "safeMinCny": 127.6,
+      "medianCny": 128.3
     },
     {
       "date": "2026-12-26",
-      "minCny": 318.3,
-      "safeMinCny": 317.5,
-      "medianCny": 553.4
+      "minCny": 140.8,
+      "safeMinCny": 140.8,
+      "medianCny": 140.8
     },
     {
       "date": "2026-12-27",
-      "minCny": 313.2,
-      "safeMinCny": 313.9,
-      "medianCny": 548.5
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 308.5,
-      "safeMinCny": 310.5,
-      "medianCny": 543.9
+      "minCny": 140.76,
+      "safeMinCny": 140.76,
+      "medianCny": 140.76
     },
     {
       "date": "2026-12-29",
-      "minCny": 304.8,
-      "safeMinCny": 307.9,
-      "medianCny": 540.3
+      "minCny": 315.12,
+      "safeMinCny": 315.12,
+      "medianCny": 518.65
     },
     {
       "date": "2026-12-30",
       "minCny": 315.12,
       "safeMinCny": 315.12,
-      "medianCny": 550.2
+      "medianCny": 518.65
     }
   ]
 }

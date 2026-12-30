@@ -79,7 +79,28 @@ async function main() {
     note: `USD/CNY=${fx.usdCny} (${fx.source})`,
   });
 
-  // 2. Load community merchant registry & fetch enabled feeds concurrently (pool of 8)
+  // 2. Load previous live quotes per merchant from existing slices (stale-while-revalidate fallback
+  //    so transient HTTP 522 / timeout / cloud-IP hiccups never wipe out previously healthy shops)
+  const prevQuotesByMerchant = new Map<string, SubscriptionQuote[]>();
+  try {
+    const existingFiles = await readdir(slicesDir);
+    for (const f of existingFiles) {
+      if (!f.startsWith("sku-") || !f.endsWith(".json")) continue;
+      const slice = await readJsonSafe<SkuItem>(path.join(slicesDir, f));
+      if (!slice || !Array.isArray(slice.quotes)) continue;
+      for (const q of slice.quotes) {
+        if (q.dataOrigin === "demo") continue;
+        const arr = prevQuotesByMerchant.get(q.merchantId) ?? [];
+        arr.push(q);
+        prevQuotesByMerchant.set(q.merchantId, arr);
+      }
+    }
+  } catch {
+    // fresh build without previous slices
+  }
+
+  // Load community merchant registry & fetch enabled feeds concurrently
+  // Throttle shop16688 separately (pool of 3) to avoid origin HTTP 522 connection storms
   const liveQuotesBySku = new Map<string, SubscriptionQuote[]>();
   const registryHints = new Map<
     string,
@@ -91,7 +112,9 @@ async function main() {
   const merchantReg = MerchantRegistrySchema.safeParse(merchantRegRaw);
 
   if (merchantReg.success) {
-    const enabledEntries = [];
+    type RegEntry = (typeof merchantReg.data.merchants)[number];
+    const enabledGeneral: RegEntry[] = [];
+    const enabled16688: RegEntry[] = [];
     for (const entry of merchantReg.data.merchants) {
       registryHints.set(entry.id, {
         siteUrl: entry.siteUrl,
@@ -108,84 +131,118 @@ async function main() {
           latencyMs: 0,
           note: "registry 中未启用（enabled: false）",
         });
+      } else if (entry.adapter === "shop16688") {
+        enabled16688.push(entry);
       } else {
-        enabledEntries.push(entry);
+        enabledGeneral.push(entry);
       }
     }
 
-    const CONCURRENCY = 10;
-    for (let idx = 0; idx < enabledEntries.length; idx += CONCURRENCY) {
-      const batch = enabledEntries.slice(idx, idx + CONCURRENCY);
-      const batchResults = await Promise.all(
-        batch.map(async (entry) => {
-          const t0 = performance.now();
-          let quotes: SubscriptionQuote[] = [];
-          let ok = false;
-          let note: string | undefined;
+    const runEntry = async (entry: (typeof merchantReg.data.merchants)[number]) => {
+      const t0 = performance.now();
+      let quotes: SubscriptionQuote[] = [];
+      let ok = false;
+      let note: string | undefined;
 
-          if (entry.adapter === "openfeed") {
-            const report = await fetchAndValidateOpenFeedUrl(entry.feedUrl, {
-              fxUsdCny: fx.usdCny,
-            });
-            quotes = openFeedReportToQuotes(report, entry.estimatedSales, entry.affParam);
-            ok = report.ok && quotes.length > 0;
-            note = report.errors[0] || `解析 ${quotes.length} 条`;
-          } else if (entry.adapter === "dujiao") {
-            const res = await fetchDujiaoPublicQuotes(entry, { fxUsdCny: fx.usdCny });
-            quotes = res.quotes;
-            ok = res.ok && quotes.length > 0;
-            note = res.note;
-          } else if (entry.adapter === "acgfaka") {
-            const res = await fetchAcgFakaQuotes(entry, { fxUsdCny: fx.usdCny });
-            quotes = res.quotes;
-            ok = res.ok && quotes.length > 0;
-            note = res.note;
-          } else if (entry.adapter === "shop16688") {
-            const res = await fetchShop16688Quotes(entry, { fxUsdCny: fx.usdCny });
-            quotes = res.quotes;
-            ok = res.ok && quotes.length > 0;
-            note = res.note;
-          } else if (entry.adapter === "catfk") {
-            const res = await fetchCatfkQuotes(entry, { fxUsdCny: fx.usdCny });
-            quotes = res.quotes;
-            ok = res.ok && quotes.length > 0;
-            note = res.note;
-          } else if (entry.adapter === "bigejia") {
-            const res = await fetchBigejiaQuotes(entry, { fxUsdCny: fx.usdCny });
-            quotes = res.quotes;
-            ok = res.ok && quotes.length > 0;
-            note = res.note;
-          } else if (entry.adapter === "public-catalog") {
-            const res = await fetchPublicCatalogQuotes(entry, { fxUsdCny: fx.usdCny });
-            quotes = res.quotes;
-            ok = res.ok && quotes.length > 0;
-            note = res.note;
-          } else if (entry.adapter === "jsonld") {
-            const res = await fetchJsonLdQuotes(entry, { fxUsdCny: fx.usdCny });
-            quotes = res.quotes;
-            ok = res.ok && quotes.length > 0;
-            note = res.note;
-          }
+      if (entry.adapter === "openfeed") {
+        const report = await fetchAndValidateOpenFeedUrl(entry.feedUrl, {
+          fxUsdCny: fx.usdCny,
+        });
+        quotes = openFeedReportToQuotes(report, entry.estimatedSales, entry.affParam);
+        ok = report.ok && quotes.length > 0;
+        note = report.errors[0] || `解析 ${quotes.length} 条`;
+      } else if (entry.adapter === "dujiao") {
+        const res = await fetchDujiaoPublicQuotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      } else if (entry.adapter === "acgfaka") {
+        const res = await fetchAcgFakaQuotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      } else if (entry.adapter === "shop16688") {
+        const res = await fetchShop16688Quotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      } else if (entry.adapter === "catfk") {
+        const res = await fetchCatfkQuotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      } else if (entry.adapter === "bigejia") {
+        const res = await fetchBigejiaQuotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      } else if (entry.adapter === "public-catalog") {
+        const res = await fetchPublicCatalogQuotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      } else if (entry.adapter === "jsonld") {
+        const res = await fetchJsonLdQuotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      }
 
-          return { entry, quotes, ok, note, latencyMs: Math.round(performance.now() - t0) };
-        }),
-      );
+      return { entry, quotes, ok, note, latencyMs: Math.round(performance.now() - t0) };
+    };
 
-      for (const { entry, quotes, ok, note, latencyMs } of batchResults) {
-        if (ok) {
+    const runPool = async (entries: typeof enabledGeneral, concurrency: number) => {
+      const out = [];
+      for (let idx = 0; idx < entries.length; idx += concurrency) {
+        const batch = entries.slice(idx, idx + concurrency);
+        out.push(...(await Promise.all(batch.map(runEntry))));
+      }
+      return out;
+    };
+
+    const [generalResults, shop16688Results] = await Promise.all([
+      runPool(enabledGeneral, 8),
+      runPool(enabled16688, 3),
+    ]);
+
+    const validSkuIds = new Set(SKUS.map((s) => s.id));
+    for (const { entry, quotes, ok, note, latencyMs } of [...generalResults, ...shop16688Results]) {
+      if (ok) {
+        liveMerchantsSynced += 1;
+        for (const q of quotes) {
+          const list = liveQuotesBySku.get(q.skuId) ?? [];
+          list.push(q);
+          liveQuotesBySku.set(q.skuId, list);
+        }
+        adapterSummary.push({
+          sourceId: entry.id,
+          adapter: entry.adapter,
+          status: "ok",
+          itemsCount: quotes.length,
+          latencyMs,
+          note,
+        });
+      } else {
+        const cached = (prevQuotesByMerchant.get(entry.id) ?? []).filter((q) =>
+          validSkuIds.has(q.skuId),
+        );
+        if (cached.length > 0) {
           liveMerchantsSynced += 1;
-          for (const q of quotes) {
+          for (const q of cached) {
             const list = liveQuotesBySku.get(q.skuId) ?? [];
-            list.push(q);
+            list.push({
+              ...q,
+              verifiedMinutesAgo: Math.min(1440, (q.verifiedMinutesAgo || 1) + 60),
+            });
             liveQuotesBySku.set(q.skuId, list);
           }
           adapterSummary.push({
             sourceId: entry.id,
             adapter: entry.adapter,
             status: "ok",
-            itemsCount: quotes.length,
+            itemsCount: cached.length,
             latencyMs,
-            note,
+            note: `${note || "源站波动"}（已保留上次有效缓存 ${cached.length} 条）`,
           });
         } else {
           adapterSummary.push({
