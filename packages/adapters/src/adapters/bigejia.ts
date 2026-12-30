@@ -16,7 +16,7 @@ const SKU_MAP = new Map(SKUS.map((s) => [s.id, s]));
  * Only excludes store admin items (agency upgrades, difference top-ups, test listings).
  */
 const EXCLUDE_ADMIN_PATTERN =
-  /代理|合伙人|补差价|续费链接专拍|测试商品|通用余额充值兑换码|体验充值码|标准充值码|编程主力码|进阶充值码|团队大额码|尊享批发码|国内镜像|镜像站|镜像月卡|镜像账号|共享镜像|公益镜像|中转镜像|国内直连|号池站|无限助手|环境配置方案|一图流|教程文档|生图点数|openai-image|优惠码.*印度|手动别购买|反重力扫码验证/i;
+  /代理|合伙人|补差价|续费链接专拍|测试商品|通用余额充值兑换码|体验充值码|标准充值码|编程主力码|进阶充值码|团队大额码|尊享批发码|国内镜像|镜像站|镜像月卡|镜像账号|共享镜像|公益镜像|中转镜像|国内直连|号池站|无限助手|环境配置方案|环境配置软件|防封.*软件|一图流|教程|验证方法|从0到1拆解|短视频|破甲工具|升级查价|扫码处理|秒解.*扫码|反重力.*扫码|扫码.*代过|登录扫码|配套自助工具|邮箱收信\s*cdk|收信\s*cdk|接验证码邮箱|换绑邮箱|过.{0,3}机验证\s*cdk|不是成品plus|生图点数|openai-image|优惠码.*印度|手动别购买/i;
 
 function normalizeObfuscatedTitle(raw: string): string {
   return raw
@@ -45,8 +45,19 @@ export function matchSubscriptionSku(rawTitle: string, hints?: MatchHints): stri
 }
 
 function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
-  const title = normalizeObfuscatedTitle(rawTitle);
-  if (EXCLUDE_ADMIN_PATTERN.test(title)) return null;
+  const fullTitle = normalizeObfuscatedTitle(rawTitle);
+  if (EXCLUDE_ADMIN_PATTERN.test(fullTitle)) return null;
+
+  // Dujiao multi-variant titles look like "Parent (Plus / Pro / Ultra 5X·20X) · Gemini Plus 月卡 · 卡充（保30天）".
+  // Prefer the specific variant slice after the first " · " when it names a distinct product/tier.
+  let title = fullTitle;
+  const parts = fullTitle.split(" · ");
+  if (parts.length >= 2) {
+    const tail = parts.slice(1).join(" · ").trim();
+    if (/(?:gemini|grok|chatgpt|gpt|claude|cursor|grammarly|wispr|kling|copilot)/i.test(tail)) {
+      title = tail;
+    }
+  }
 
   const brand = (hints?.brand || "").toLowerCase();
   const plan = (hints?.plan || "").toLowerCase();
@@ -59,7 +70,7 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
   );
   const isAccount =
     /独享成品|成品号|成品|白号|独立账号|新号/.test(fulfillment) ||
-    /成品号|成品|独享号|白号|账密2fa|稳定老号/i.test(title) ||
+    /(?<!非|不是)成品号|(?<!非|不是)成品|独享号|白号|账密2fa|稳定老号/i.test(title) ||
     ((/plus\s*账号|pro\s*账号|plus\s*老号|pro\s*老号|(?:icloud|gmail|微软|谷歌)邮箱|已接[码马🐴]|未接[码马🐴]/i.test(
       title,
     )) &&
@@ -93,8 +104,11 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
       return "overseas-email";
     }
   }
-  if (/gmail|protonmail|gmx邮箱|雅虎邮箱|yahoo\.com|onet\.pl|波兰邮箱|海外邮箱|谷歌邮箱/i.test(title)) {
-    if (!/plus|pro\b|ultra|max\b|apple\s*id|facebook|instagram|ads|接码/i.test(title)) {
+  if (/gmail|protonmail|gmx邮箱|雅虎邮箱|yahoo\.com|onet\.pl|波兰邮箱|海外邮箱|谷歌邮箱|mail\.com\s*邮箱/i.test(title)) {
+    if (
+      /无\s*pro|不含\s*pro|普通邮箱/i.test(title) ||
+      !/plus|pro\b|ultra|max\b|apple\s*id|facebook|instagram|ads|接码/i.test(title)
+    ) {
       return "overseas-email";
     }
   }
@@ -105,12 +119,12 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     return "us-apple-id";
   }
   if (
-    /住宅\s*ip|静态住宅|美国\s*ip|isp\s*节点/i.test(title) &&
-    !/普号|白号|成品号|自动注册账号|chatgpt|plus|pro\b|claude|gemini|2fa|未接/i.test(title)
+    /住宅\s*ip|静态住宅|美国\s*ip|日本\s*ip|共享.*ip|isp\s*节点/i.test(title) &&
+    !/普号|白号|成品号|自动注册账号|chatgpt|plus|pro\b|claude|2fa|未接/i.test(title)
   ) {
     return "residential-ip";
   }
-  if (/虚拟卡|验证卡(?!密)|绑卡/i.test(title) && !/plus|pro|gemini|claude|codex/i.test(title)) {
+  if (/0刀卡|零刀卡/i.test(title) || (/虚拟卡|验证卡(?!密)|绑卡/i.test(title) && !/plus|pro|gemini|claude|codex/i.test(title))) {
     return "virtual-card";
   }
   if (/telegram\s*premium|tg\s*大会员|电报会员/i.test(title)) {
@@ -119,7 +133,7 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
 
   // ── Muse & Video / Audio / Design tools ────────────────────────────
   if (brand === "muse" || /\bmuse\b/i.test(title)) {
-    if (/助力|邀请|积分包|boost/i.test(title)) return "muse-boost";
+    if (/助力|邀请|积分包|boost|不是成品|非成品/i.test(title)) return "muse-boost";
     return "muse-account";
   }
   if (/deepseek.*api|openai.*api.*额度|官方\s*api\s*额度/i.test(title)) {
@@ -152,7 +166,7 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
   if (/gamma/i.test(title)) {
     return "gamma-ppt";
   }
-  if (/grammarly|wispr/i.test(title)) {
+  if (/grammarly/i.test(title)) {
     return "grammarly-pro";
   }
   if (/notion/i.test(title)) {
@@ -168,12 +182,14 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     return "opencode-pro";
   }
   if (/kiro/i.test(title)) {
+    if (/普号|白号|free|体验卡|api\s*满血|支持.*claude/i.test(title)) return null;
     return "kiro-pro";
   }
   if (/trae/i.test(title)) {
     return "trae-pro";
   }
   if (/perplexity/i.test(title)) {
+    if (!/\bpro\b|会员|订阅|年卡|月卡/i.test(title) || /普号|白号|\bfree\b/i.test(title)) return null;
     return "perplexity-pro";
   }
   if (/windsurf/i.test(title)) {
@@ -186,6 +202,7 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     return "copilot-pro-plus";
   }
   if (/copilot/i.test(title)) {
+    if (/普号|白号|\bfree\b/i.test(title)) return null;
     return "copilot-pro";
   }
   if (/cursor\s*ultra/i.test(title)) {
@@ -222,7 +239,11 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     ) {
       return "claude-api-credits";
     }
-    if (/免费|白号|普通账?号|普号|空号|未订阅/.test(title) && (price === 0 || price < 60)) {
+    if (
+      (/\bfree\b|免费|白号|普通账?号|普号|空号|未订阅|速刷底座测试账号/i.test(title) &&
+        !/\b(?:pro|max|team)\b/i.test(title)) ||
+      (isAccount && !/\b(?:pro|max|team)\b|会员|订阅|月卡|年卡/i.test(title))
+    ) {
       return "claude-free-account";
     }
     if (/team/i.test(text)) return "claude-team";
@@ -235,6 +256,7 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     if (/年卡|年付|12个月|包年|年费/i.test(title) && (price === 0 || price >= 600)) {
       return "claude-pro-year";
     }
+    if (!/\bpro\b|会员|订阅|月卡|直充|代充/i.test(text)) return null;
     if (isAccount) return "claude-pro-account";
     return "claude-pro";
   }
@@ -254,17 +276,17 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     }
     if (/ultra|20x|30tb/i.test(text) && !/单人\s*pro\s*席位|1x/i.test(title)) return "gemini-ai-ultra";
     if (/(?<!非)家庭组|(?<!非)拼车|车位|5人组/i.test(text)) return "gemini-ai-pro-family";
+    if (/ai\s*plus|\bplus\b/i.test(plan) || /google\s*ai\s*plus|gemini\s*(?:\d+个月)?\s*plus|plus\s*激活链接/i.test(title)) {
+      return "google-ai-plus";
+    }
     if (
       /反重力|antigravity/i.test(text) &&
-      !/不包反重力|无反重力|反重力已封禁|不可用反重力|不带\s*pro/i.test(title)
+      !/不包反重力|无反重力|反重力已封禁|反重力不可用|不可用反重力|不带\s*pro|无\s*pro|不含\s*pro/i.test(title)
     ) {
       return "antigravity-pro";
     }
     if (/3个月|6个月|12个月|年卡|年付|季卡|半年|一年/i.test(title) && !/学生|教育/i.test(title)) {
       return "gemini-pro-year";
-    }
-    if (/ai\s*plus|\bplus\b/i.test(plan) || /google\s*ai\s*plus|gemini\s*plus/i.test(title)) {
-      return "google-ai-plus";
     }
     if (
       isShort ||
@@ -278,7 +300,14 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
   }
 
   // ── xAI / Grok ─────────────────────────────────────────────────────
-  if (brand === "grok" || /grok|gr0k/i.test(text)) {
+  if (brand === "grok" || /grok|gr0k|\bgro\s*(?:普号|稳定成品)/i.test(text)) {
+    if (
+      (/\bfree\b|普号|白号|普通账?号/i.test(title) &&
+        !/plus|super|heavy|ultra|premium|月卡|年卡/i.test(title)) ||
+      !/super|plus|heavy|ultra|premium|会员|订阅|月卡|年卡|年费|1m\b|30天/i.test(title)
+    ) {
+      return null;
+    }
     if (/年费|年卡|年付|一年订阅|12个月/i.test(title) && (price === 0 || price >= 300)) {
       return "grok-year";
     }
@@ -304,16 +333,31 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
   }
   if (
     brand === "openai" ||
-    /chatgpt|gpt|codex|openai|(?:20x|10x|5x|2x|1x)\s*team|team\s*(?:20x|10x|5x|2x|1x)/i.test(text)
+    /chatgpt|gpt|codex|openai|\bg\s*free\b|(?:20x|10x|5x|2x|1x)\s*team|team\s*(?:20x|10x|5x|2x|1x)/i.test(text)
   ) {
     if (/cyber|安全研究|安全认证/i.test(title)) {
       return "gpt-cyber";
     }
-    if (/plus.*(?:邀请额度|好友邀请|邀请助力)|(?:邀请额度|邀请助力).*plus/i.test(title)) {
+    if (
+      /plus.*(?:邀请额度|好友邀请|邀请助力)|(?:邀请额度|邀请助力).*plus|好友邀请奖励|自助邀请.*额度/i.test(
+        title,
+      )
+    ) {
       return "gpt-plus-invite";
     }
     if (/学生|教育优惠|edu.*认证/i.test(title)) {
       return "chatgpt-plus-student";
+    }
+    if (
+      /(?:(?:g|gpt|openai|chatgpt|codex)\s*free\b|\bfree\b[^a-z]*(?:账密|成品号|独享|2fa|账号)|免费账?号|免费试用账号|未开通\s*plus|有免费\s*plus\s*资格|free\s*成品号|白号|普通账?号|普号|谱号|手工新号|未订阅|半价.{0,8}资格号?|仅半价资格|自带半价资格|不含\s*plus)/i.test(
+        title,
+      ) &&
+      (!/plus|pro|team/i.test(title) ||
+        /未开通\s*plus|免费试用|有免费\s*plus\s*资格|free\s*成品号|半价.{0,8}资格号?|仅半价资格|自带半价资格|不含\s*plus/i.test(
+          title,
+        ))
+    ) {
+      return "gpt-free-account";
     }
     if (/codex.*(额度|积分|250|500|1000|2000|2500)|额度.*codex|点数.*credits|credits.*充值/i.test(title)) {
       return "codex-credits";
@@ -396,10 +440,10 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     if (price > 320) {
       return null;
     }
-    if (isAccount) {
+    if (isAccount && /plus/i.test(text)) {
       return "chatgpt-plus-account";
     }
-    if (/plus|codex/i.test(text)) {
+    if (/plus/i.test(text)) {
       return "chatgpt-plus";
     }
   }

@@ -5,7 +5,7 @@
  */
 const REFINERS: Record<string, (title: string) => string | null> = {
   "muse-boost": (t) => {
-    if (/非代邀请|注册邀请/.test(t)) return null;
+    if (/非代邀请|注册邀请|^muse\s*(?:ai\s*)?邀请码/i.test(t)) return null;
     if (/邀请码/.test(t) && !/助力|词元|token|自助邀请|代邀请|一次|1次|\d+亿/i.test(t)) return null;
     return "muse-boost";
   },
