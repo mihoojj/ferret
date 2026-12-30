@@ -35,6 +35,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -52,7 +53,7 @@
       "landedPriceCny": 1178.75,
       "usdtPrice": 176.46,
       "stock": 11,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -61,10 +62,11 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
-      "id": "qt-catfk-catfk-wuapi-claude-max-5x-9659re",
+      "id": "qt-catfk-catfk-wuapi-claude-team-9659re",
       "skuId": "claude-team",
       "merchantId": "catfk-wuapi",
       "merchantName": "武 API 中转铺",
@@ -77,7 +79,7 @@
       "landedPriceCny": 1180.8,
       "usdtPrice": 176.77,
       "stock": 11,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -85,6 +87,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -121,6 +124,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -162,6 +166,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -187,6 +192,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -212,6 +218,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -237,6 +244,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -262,6 +270,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -286,15 +295,36 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-shuishui-claude-team-G49454428",
+      "skuId": "claude-team",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/goods/G49454428",
+      "title": "Claude Team 6.25x 权益开通",
+      "rawPriceCny": 161.76,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 165.8,
+      "usdtPrice": 24.82,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-s186302-claude-team-G96146376",
@@ -317,44 +347,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-shuishui-claude-team-G49454428",
-      "skuId": "claude-team",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G49454428",
-      "title": "Claude Team 6.25x 权益开通",
-      "rawPriceCny": 164.75,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 168.87,
-      "usdtPrice": 25.28,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "team_invite",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -381,16 +375,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -417,16 +407,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -453,16 +439,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -489,16 +471,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -523,13 +501,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -556,16 +529,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -590,13 +559,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -623,16 +587,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -658,6 +618,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -683,6 +644,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -708,6 +670,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -739,6 +702,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -764,6 +728,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -789,6 +754,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -814,6 +780,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -839,6 +806,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -864,6 +832,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -889,6 +858,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -914,6 +884,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -945,6 +916,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -974,13 +946,9 @@
           "code": "bait_filtered",
           "label": "偏离中位价过低",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
@@ -1011,13 +979,9 @@
           "code": "bait_filtered",
           "label": "偏离中位价过低",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
@@ -1050,16 +1014,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "warranty_short",
           "label": "短周期质保",
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "B"
@@ -1080,174 +1040,6 @@
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "Claude Team 席位（英国、加拿大、新加坡）｜Standard 1.25× 369 起 / Premium 6.25× 1399 起｜每席每月｜三档质保可选｜人工开通",
   "priceHistory30d": [
-    {
-      "date": "2026-11-30",
-      "minCny": 162.6,
-      "safeMinCny": 164.2,
-      "medianCny": 164.6
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 163.3,
-      "safeMinCny": 164.7,
-      "medianCny": 165
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 165.2,
-      "safeMinCny": 166,
-      "medianCny": 166.1
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 167.9,
-      "safeMinCny": 167.9,
-      "medianCny": 167.5
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 171,
-      "safeMinCny": 170,
-      "medianCny": 169.2
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 173.9,
-      "safeMinCny": 172,
-      "medianCny": 170.8
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 176.1,
-      "safeMinCny": 173.5,
-      "medianCny": 172
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 177.2,
-      "safeMinCny": 174.3,
-      "medianCny": 172.6
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 177,
-      "safeMinCny": 174.2,
-      "medianCny": 172.5
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 175.5,
-      "safeMinCny": 173.1,
-      "medianCny": 171.7
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 173,
-      "safeMinCny": 171.3,
-      "medianCny": 170.3
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 169.7,
-      "safeMinCny": 169,
-      "medianCny": 168.5
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 166.3,
-      "safeMinCny": 166.6,
-      "medianCny": 166.6
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 163.2,
-      "safeMinCny": 164.4,
-      "medianCny": 164.9
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 161,
-      "safeMinCny": 162.9,
-      "medianCny": 163.7
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 160,
-      "safeMinCny": 162.2,
-      "medianCny": 163.1
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 160.4,
-      "safeMinCny": 162.4,
-      "medianCny": 163.3
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 162.1,
-      "safeMinCny": 163.6,
-      "medianCny": 164.2
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 164.7,
-      "safeMinCny": 165.4,
-      "medianCny": 165.7
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 167.9,
-      "safeMinCny": 167.6,
-      "medianCny": 167.4
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 171,
-      "safeMinCny": 169.8,
-      "medianCny": 169.1
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 173.6,
-      "safeMinCny": 171.6,
-      "medianCny": 170.5
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 175.1,
-      "safeMinCny": 172.7,
-      "medianCny": 171.4
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 175.4,
-      "safeMinCny": 172.8,
-      "medianCny": 171.5
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 174.3,
-      "safeMinCny": 172,
-      "medianCny": 170.9
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 172,
-      "safeMinCny": 170.4,
-      "medianCny": 169.6
-    },
-    {
-      "date": "2026-12-26",
-      "minCny": 166.7,
-      "safeMinCny": 166.7,
-      "medianCny": 166.7
-    },
-    {
-      "date": "2026-12-27",
-      "minCny": 166.65,
-      "safeMinCny": 166.65,
-      "medianCny": 166.65
-    },
     {
       "date": "2026-12-29",
       "minCny": 64.06,

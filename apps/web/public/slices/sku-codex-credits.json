@@ -14,114 +14,6 @@
   "billingCycle": "额度包",
   "quotes": [
     {
-      "id": "qt-bgj-peipeiai-cc-codex-credits-ld-47lhqt",
-      "skuId": "codex-credits",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-ld-47lhqt",
-      "title": "Codex 中转平台额度卡 50刀不限时",
-      "rawPriceCny": 25,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 25.5,
-      "usdtPrice": 3.82,
-      "stock": 37,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-cat-mengzeshop-16688-codex-credits-358",
-      "skuId": "codex-credits",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G13409141",
-      "title": "⚡【入门尝鲜·VIP2专线】Codex API 编程额度 10M Token CDK秒发 质保30天按余保",
-      "rawPriceCny": 25,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 25.7,
-      "usdtPrice": 3.85,
-      "stock": 12,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-dj-aivora-cn-codex-credits-135-148",
-      "skuId": "codex-credits",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/codex-relay-credit-packages",
-      "title": "CodeX 中转 [Pro Credits | Monthly | $100 total / Pro 额度｜月卡·共100刀 / Pro 額度｜月卡·共100刀]",
-      "rawPriceCny": 35.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 36.62,
-      "usdtPrice": 5.48,
-      "stock": 11,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "qt-16688-16688-nnnn-codex-credits-G45472450",
       "skuId": "codex-credits",
       "merchantId": "16688-nnnn",
@@ -144,11 +36,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -164,8 +51,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-shuishui-codex-credits-G57625587",
@@ -190,11 +78,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -210,42 +93,7 @@
           "tone": "neutral"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-shuishui-codex-credits-G16262993",
-      "skuId": "codex-credits",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G16262993",
-      "title": "【官方充值】Codex 100额度 充个人账号 非Api",
-      "rawPriceCny": 38.19,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 39.14,
-      "usdtPrice": 5.86,
-      "stock": 6,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -272,11 +120,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -292,6 +135,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -318,11 +162,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -338,6 +177,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -364,16 +204,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -390,7 +226,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 41.51,
       "usdtPrice": 6.21,
-      "stock": 1,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -400,16 +236,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -436,11 +268,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -456,52 +283,7 @@
           "tone": "neutral"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s692880-codex-credits-G81572617",
-      "skuId": "codex-credits",
-      "merchantId": "16688-s692880",
-      "merchantName": "商家 2222 AI 铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 4404,
-      "merchantUrl": "https://www.16688.com.cn/goods/G81572617",
-      "title": "🔥【日常开发·VIP2专线】Codex API 编程额度 50M Token CDK秒发 质保30天按余保",
-      "rawPriceCny": 40.94,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 41.96,
-      "usdtPrice": 6.28,
-      "stock": 9,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -528,16 +310,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -564,11 +342,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -584,6 +357,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -610,11 +384,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -630,6 +399,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -646,7 +416,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 43.05,
       "usdtPrice": 6.44,
-      "stock": 1,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -656,16 +426,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -692,16 +458,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -718,7 +480,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 43.56,
       "usdtPrice": 6.52,
-      "stock": 1,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -728,16 +490,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -754,7 +512,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 45.66,
       "usdtPrice": 6.84,
-      "stock": 1,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -764,16 +522,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -790,7 +544,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 46.12,
       "usdtPrice": 6.9,
-      "stock": 1,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -800,18 +554,46 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-shuishui-codex-credits-G91129771",
+      "skuId": "codex-credits",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/goods/G91129771",
+      "title": "【官方充值】Codex 150额度 充个人账号 非Api",
+      "rawPriceCny": 45.21,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 46.34,
+      "usdtPrice": 6.94,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
         {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "qt-bgj-peipeiai-cc-codex-credits-s16-G11153872",
@@ -836,62 +618,81 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
     {
-      "id": "qt-cat-mengzeshop-16688-codex-credits-359",
+      "id": "qt-bgj-peipeiai-cc-codex-credits-ld-dd2zem",
       "skuId": "codex-credits",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G68533607",
-      "title": "🔥【日常开发·VIP2专线】Codex API 编程额度 50M Token CDK秒发 质保30天按余保",
-      "rawPriceCny": 47.57,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 48.9,
-      "usdtPrice": 7.32,
-      "stock": 9,
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-dd2zem",
+      "title": "【官方直充】Codex 额度充值 150点数(6美刀) | 非API | 直充自己账号 | 自助卡密",
+      "rawPriceCny": 48.75,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 49.73,
+      "usdtPrice": 7.44,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
         },
         {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
-        },
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-bgj-peipeiai-cc-codex-credits-s16-G61630505",
+      "skuId": "codex-credits",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-s16-G61630505",
+      "title": "【官方充值】Codex 150额度 充个人账号 非Api",
+      "rawPriceCny": 50.63,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 51.64,
+      "usdtPrice": 7.73,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
         {
-          "code": "auto_deliver",
-          "label": "自动发货",
+          "code": "self_account",
+          "label": "充自己号",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -908,7 +709,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 51.9,
       "usdtPrice": 7.77,
-      "stock": 1,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -923,6 +724,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -964,6 +766,39 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s692880-codex-credits-G97413771",
+      "skuId": "codex-credits",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G97413771",
+      "title": "【官方充值】Codex 200额度 充个人账号 非Api",
+      "rawPriceCny": 59.51,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 61,
+      "usdtPrice": 9.13,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -980,7 +815,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 61.5,
       "usdtPrice": 9.21,
-      "stock": 2,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -995,23 +830,24 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
     {
-      "id": "qt-16688-16688-nnnn-codex-credits-G48901647",
+      "id": "qt-16688-16688-nnnn-codex-credits-G23643315",
       "skuId": "codex-credits",
       "merchantId": "16688-nnnn",
       "merchantName": "小河君 AI",
       "merchantPlatform": "16688发卡",
       "merchantSales": 8400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G48901647",
+      "merchantUrl": "https://www.16688.com.cn/goods/G23643315",
       "title": "【🔥官方直充🔥全区支持🔥】Codex 额度充值 250点数｜非API｜直充自己账号｜24h全自动卡密 | codex额度",
       "rawPriceCny": 66.53,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 68.19,
       "usdtPrice": 10.21,
-      "stock": 9,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "官方通道质保",
@@ -1036,8 +872,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s989312-codex-credits-G46515457",
@@ -1077,6 +914,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1108,6 +946,49 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s814032-codex-credits-G27871927",
+      "skuId": "codex-credits",
+      "merchantId": "16688-s814032",
+      "merchantName": "源头AI充值一站式",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 12500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G27871927",
+      "title": "【🔥官方直充🔥全区支持🔥】Codex 额度充值 250点数｜非API｜直充自己账号｜24h全自动卡密 | codex额度",
+      "rawPriceCny": 66.86,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 68.53,
+      "usdtPrice": 10.26,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1144,6 +1025,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1160,7 +1042,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 69.05,
       "usdtPrice": 10.34,
-      "stock": 2,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1175,6 +1057,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1191,7 +1074,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 69.32,
       "usdtPrice": 10.38,
-      "stock": 2,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1206,6 +1089,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1237,6 +1121,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1262,6 +1147,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1278,7 +1164,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 69.73,
       "usdtPrice": 10.44,
-      "stock": 2,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1293,6 +1179,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1329,6 +1216,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1360,6 +1248,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1376,7 +1265,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 71.1,
       "usdtPrice": 10.64,
-      "stock": 2,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1391,31 +1280,49 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
-      "id": "qt-dj-aivora-cn-codex-credits-135-149",
+      "id": "qt-16688-16688-s692880-codex-credits-G38603040",
       "skuId": "codex-credits",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/codex-relay-credit-packages",
-      "title": "CodeX 中转 [Pro Credits | Monthly | $200 total / Pro 额度｜月卡·共200刀 / Pro 額度｜月卡·共200刀]",
-      "rawPriceCny": 69.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 71.3,
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G38603040",
+      "title": "【🔥官方直充🔥全区支持🔥】Codex 额度充值 250点数｜非API｜直充自己账号｜24h全自动卡密 | codex额度",
+      "rawPriceCny": 69.51,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 71.25,
       "usdtPrice": 10.67,
-      "stock": 13,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1441,6 +1348,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1457,7 +1365,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 71.4,
       "usdtPrice": 10.69,
-      "stock": 83,
+      "stock": 82,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1472,6 +1380,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1503,6 +1412,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1519,7 +1429,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 72.47,
       "usdtPrice": 10.85,
-      "stock": 2,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1534,6 +1444,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1550,7 +1461,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 72.47,
       "usdtPrice": 10.85,
-      "stock": 2,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1565,6 +1476,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1581,7 +1493,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 72.47,
       "usdtPrice": 10.85,
-      "stock": 2,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1596,6 +1508,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1621,6 +1534,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1662,6 +1576,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1693,6 +1608,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1709,7 +1625,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 74.46,
       "usdtPrice": 11.15,
-      "stock": 310,
+      "stock": 309,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1718,6 +1634,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1743,6 +1660,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1768,6 +1686,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1799,6 +1718,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1830,6 +1750,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1846,7 +1767,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 75.2,
       "usdtPrice": 11.26,
-      "stock": 2,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1861,6 +1782,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1877,7 +1799,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 75.2,
       "usdtPrice": 11.26,
-      "stock": 2,
+      "stock": 10,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1892,6 +1814,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1923,6 +1846,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1954,6 +1878,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1979,6 +1904,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2004,6 +1930,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2029,6 +1956,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2054,6 +1982,49 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s454502-codex-credits-G48703625",
+      "skuId": "codex-credits",
+      "merchantId": "16688-s454502",
+      "merchantName": "嘟嘟 AI 很给力",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G48703625",
+      "title": "【🔥官方直充🔥全区支持🔥】Codex 额度充值 250点数｜非API｜直充自己账号｜24h全自动卡密 | codex额度",
+      "rawPriceCny": 74.81,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 76.68,
+      "usdtPrice": 11.48,
+      "stock": 8,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2090,6 +2061,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2115,6 +2087,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2146,6 +2119,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2177,6 +2151,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2208,6 +2183,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2244,49 +2220,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "qt-cat-mengzeshop-16688-codex-credits-360",
-      "skuId": "codex-credits",
-      "merchantId": "mengzeshop-16688",
-      "merchantName": "Muse海贼团",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 18500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G61079317",
-      "title": "🚀【高频编码·VIP2专线】Codex API 编程额度 100M Token CDK秒发 质保30天按余保",
-      "rawPriceCny": 77.99,
-      "paymentFeeRate": 0.028,
-      "landedPriceCny": 80.17,
-      "usdtPrice": 12,
-      "stock": 8,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "质保30天",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "qt-bgj-aisourceshop-codex-credits-1000048-0",
@@ -2316,6 +2252,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2362,6 +2299,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2393,6 +2331,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2418,6 +2357,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2464,6 +2404,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2495,6 +2436,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2520,99 +2462,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-codex-credits-22jkw8",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/22jkw8",
-      "title": "【官方充值】Codex 250额度点数 非Api",
-      "rawPriceCny": 80.3,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 82.31,
-      "usdtPrice": 12.32,
-      "stock": 98,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-codex-credits-jvb9wt",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/jvb9wt",
-      "title": "【官方充值】Codex 250额度 非Api",
-      "rawPriceCny": 80.3,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 82.31,
-      "usdtPrice": 12.32,
-      "stock": 10,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-codex-credits-v9smhz",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/v9smhz",
-      "title": "【官方充值】Codex额度充值 | 250额度 | 非API",
-      "rawPriceCny": 80.3,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 82.31,
-      "usdtPrice": 12.32,
-      "stock": 3,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2644,6 +2494,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2680,6 +2531,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2705,6 +2557,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2736,6 +2589,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2772,6 +2626,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2797,68 +2652,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-codex-credits-lf3j0c",
-      "skuId": "codex-credits",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/lf3j0c",
-      "title": "【小店自营 250codex额度  主推】官方充值",
-      "rawPriceCny": 82.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 84.56,
-      "usdtPrice": 12.66,
-      "stock": 1,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s814032-codex-credits-G53565999",
-      "skuId": "codex-credits",
-      "merchantId": "16688-s814032",
-      "merchantName": "源头AI充值一站式",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 12500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G53565999",
-      "title": "【官方直充】Codex 250点使用额度｜非API额度｜直充自己号｜官方点数补充",
-      "rawPriceCny": 82.5,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 84.56,
-      "usdtPrice": 12.66,
-      "stock": 61,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "官方通道质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "self_account",
-          "label": "充自己号",
-          "tone": "neutral"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2884,6 +2678,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2909,6 +2704,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2940,6 +2736,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2986,6 +2783,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3011,6 +2809,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3042,6 +2841,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3067,6 +2867,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3092,6 +2893,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3117,6 +2919,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3142,6 +2945,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3167,6 +2971,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3192,6 +2997,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3228,6 +3034,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3259,6 +3066,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3295,6 +3103,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3326,6 +3135,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3357,6 +3167,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3382,6 +3193,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3418,6 +3230,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3443,6 +3256,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3468,6 +3282,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3493,6 +3308,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3509,7 +3325,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 149.94,
       "usdtPrice": 22.45,
-      "stock": 147,
+      "stock": 146,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3524,6 +3340,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3555,6 +3372,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3591,6 +3409,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3622,6 +3441,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3647,6 +3467,33 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-dj-aivora-cn-codex-credits-145-186",
+      "skuId": "codex-credits",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/codex-quota-topup-self-service",
+      "title": "Codex 额度代充 [500 Quota (USD 20) / 500额度（20美元） / 500額度（20美元）]",
+      "rawPriceCny": 154.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 158,
+      "usdtPrice": 23.65,
+      "stock": 16,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3672,6 +3519,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3697,6 +3545,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3722,6 +3571,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3738,7 +3588,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 182.45,
       "usdtPrice": 27.31,
-      "stock": 3,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -3747,6 +3597,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3772,6 +3623,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3797,6 +3649,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3822,6 +3675,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3838,7 +3692,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 194.75,
       "usdtPrice": 29.15,
-      "stock": 3,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -3847,6 +3701,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3863,7 +3718,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 200.7,
       "usdtPrice": 30.04,
-      "stock": 3,
+      "stock": 8,
       "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
@@ -3872,6 +3727,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3897,6 +3753,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3922,6 +3779,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3947,6 +3805,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3972,6 +3831,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4003,6 +3863,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4039,6 +3900,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4064,6 +3926,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4095,6 +3958,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4126,6 +3990,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4151,6 +4016,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4176,6 +4042,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4201,8 +4068,35 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-dj-aivora-cn-codex-credits-145-187",
+      "skuId": "codex-credits",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/codex-quota-topup-self-service",
+      "title": "Codex 额度代充 [1000 Quota (USD 40) / 1000额度（40美元） / 1000額度（40美元）]",
+      "rawPriceCny": 294.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 300.8,
+      "usdtPrice": 45.03,
+      "stock": 23,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-s544283-codex-credits-G15921837",
@@ -4232,6 +4126,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4263,6 +4158,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4288,6 +4184,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4313,6 +4210,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4338,6 +4236,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4363,6 +4262,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4388,6 +4288,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4419,6 +4320,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4450,6 +4352,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4475,6 +4378,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4500,6 +4404,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4525,6 +4430,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4550,6 +4456,33 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-dj-aivora-cn-codex-credits-145-188",
+      "skuId": "codex-credits",
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/codex-quota-topup-self-service",
+      "title": "Codex 额度代充 [2500 Quota (USD 100) / 2500额度（100美元） / 2500額度（100美元）]",
+      "rawPriceCny": 719.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 734.3,
+      "usdtPrice": 109.93,
+      "stock": 3,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4575,6 +4508,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4600,6 +4534,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4631,6 +4566,49 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-cat-mengzeshop-16688-codex-credits-34",
+      "skuId": "codex-credits",
+      "merchantId": "mengzeshop-16688",
+      "merchantName": "Muse海贼团",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 18500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G42687949",
+      "title": "【质保订阅30天】codex 50x代充 pro500刀 [老25x] 智利卡充 50x直充",
+      "rawPriceCny": 3149.28,
+      "paymentFeeRate": 0.028,
+      "landedPriceCny": 3237.46,
+      "usdtPrice": 484.65,
+      "stock": 27,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "保订阅30天·封号不保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_cl",
+          "label": "智利区",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4667,6 +4645,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4713,8 +4692,61 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-catfk-catfk-yujia-codex-credits-hdyihz",
+      "skuId": "codex-credits",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/hdyihz",
+      "title": "【官方充值】Codex Pro 500刀（25x） [菲区] 24h自动充值 质保订阅 带账单邮件",
+      "rawPriceCny": 3360,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3444,
+      "usdtPrice": 515.57,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "receipt",
+          "label": "带账单",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "qt-catfk-catfk-wuapi-codex-credits-pmtsei",
@@ -4730,7 +4762,7 @@
       "landedPriceCny": 3747.4,
       "usdtPrice": 560.99,
       "stock": 126,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4749,6 +4781,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4766,7 +4799,7 @@
       "landedPriceCny": 3747.4,
       "usdtPrice": 560.99,
       "stock": 1200,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4774,6 +4807,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4791,7 +4825,7 @@
       "landedPriceCny": 3854,
       "usdtPrice": 576.95,
       "stock": 126,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4810,6 +4844,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4827,7 +4862,7 @@
       "landedPriceCny": 3946.25,
       "usdtPrice": 590.76,
       "stock": 1200,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "官方通道质保",
       "requiresPassword": false,
@@ -4846,6 +4881,44 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-catfk-catfk-yujia-codex-credits-au3arl",
+      "skuId": "codex-credits",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/au3arl",
+      "title": "GPT Pro50x codex一个月正规官方直充官方直充到个人账号 【500刀 质保30天不掉订阅 】openai",
+      "rawPriceCny": 3850,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3946.25,
+      "usdtPrice": 590.76,
+      "stock": 1200,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4887,6 +4960,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4928,6 +5002,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4969,6 +5044,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5000,6 +5076,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5025,6 +5102,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5066,6 +5144,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -5097,6 +5176,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5133,6 +5213,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5169,6 +5250,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5200,6 +5282,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5231,6 +5314,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5262,6 +5346,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5293,6 +5378,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5324,6 +5410,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5349,6 +5436,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5385,6 +5473,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5416,16 +5505,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -5458,16 +5543,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -5500,16 +5581,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -5542,16 +5619,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -5584,16 +5657,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -5626,16 +5695,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -5668,16 +5733,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -5695,7 +5756,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3.69,
       "usdtPrice": 0.55,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -5708,13 +5769,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -5732,7 +5789,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3.92,
       "usdtPrice": 0.59,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -5745,13 +5802,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -5769,7 +5822,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3.95,
       "usdtPrice": 0.59,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -5782,13 +5835,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -5806,7 +5855,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3.95,
       "usdtPrice": 0.59,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -5819,13 +5868,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -5843,7 +5888,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 3.95,
       "usdtPrice": 0.59,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -5856,16 +5901,12 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-chuangxing-codex-credits-G60682669",
@@ -5880,7 +5921,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 4.31,
       "usdtPrice": 0.65,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -5893,13 +5934,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -5917,7 +5954,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 4.31,
       "usdtPrice": 0.65,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -5930,13 +5967,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -5954,7 +5987,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 4.49,
       "usdtPrice": 0.67,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -5967,13 +6000,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -5991,7 +6020,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 4.49,
       "usdtPrice": 0.67,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -6004,13 +6033,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6028,7 +6053,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 4.49,
       "usdtPrice": 0.67,
-      "stock": 34,
+      "stock": 33,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -6041,53 +6066,12 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
-    },
-    {
-      "id": "qt-dj-aivora-cn-codex-credits-135-147",
-      "skuId": "codex-credits",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/codex-relay-credit-packages",
-      "title": "CodeX 中转 [Pro Credits | Monthly | $10 total / Pro 额度｜月卡·共10刀 / Pro 額度｜月卡·共10刀]",
-      "rawPriceCny": 4.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 5,
-      "usdtPrice": 0.75,
-      "stock": 12,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "异常低价卡密",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-maichanren-codex-credits-G41191864",
@@ -6115,13 +6099,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6152,13 +6132,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6189,13 +6165,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6226,13 +6198,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6263,13 +6231,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -6300,13 +6264,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6337,13 +6297,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6374,13 +6330,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6411,16 +6363,12 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s393579-codex-credits-G61361374",
@@ -6448,13 +6396,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6472,8 +6416,8 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 7.17,
       "usdtPrice": 1.07,
-      "stock": 22,
-      "verifiedMinutesAgo": 421,
+      "stock": 21,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -6485,13 +6429,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -6522,13 +6462,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6559,13 +6495,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -6583,8 +6515,8 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 7.69,
       "usdtPrice": 1.15,
-      "stock": 12,
-      "verifiedMinutesAgo": 421,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -6596,13 +6528,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -6633,13 +6561,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6670,13 +6594,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6707,13 +6627,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6744,16 +6660,12 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-catfk-catfk-2l361b33-codex-credits-m2h497",
@@ -6769,7 +6681,7 @@
       "landedPriceCny": 9.84,
       "usdtPrice": 1.47,
       "stock": 18,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -6781,13 +6693,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -6818,50 +6726,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
-      "isBait": true,
-      "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-bgj-peipeiai-cc-codex-credits-ld-1ord6x",
-      "skuId": "codex-credits",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-ld-1ord6x",
-      "title": "G/codex中转站【20美刀额度】",
-      "rawPriceCny": 10,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 10.2,
-      "usdtPrice": 1.53,
-      "stock": 32,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "异常低价卡密",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -6879,8 +6746,8 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 10.25,
       "usdtPrice": 1.53,
-      "stock": 91,
-      "verifiedMinutesAgo": 421,
+      "stock": 71,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -6892,13 +6759,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -6929,13 +6792,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -6966,13 +6825,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -7003,13 +6858,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -7040,13 +6891,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -7077,16 +6924,12 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s667305-codex-credits-G58708650",
@@ -7114,13 +6957,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -7151,13 +6990,9 @@
           "code": "bait_filtered",
           "label": "异常低价卡密",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
@@ -7190,11 +7025,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -7210,9 +7040,10 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-maidangxie-codex-credits-G41885348",
@@ -7242,16 +7073,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
@@ -7284,71 +7111,15 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-s692880-codex-credits-G70277982",
-      "skuId": "codex-credits",
-      "merchantId": "16688-s692880",
-      "merchantName": "商家 2222 AI 铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 4404,
-      "merchantUrl": "https://www.16688.com.cn/goods/G70277982",
-      "title": "⚡【入门尝鲜·VIP2专线】Codex API 编程额度 10M Token CDK秒发 质保30天按余保",
-      "rawPriceCny": 21.51,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 22.05,
-      "usdtPrice": 3.3,
-      "stock": 12,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "异常低价卡密",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-shuishui-codex-credits-G55710257",
@@ -7378,11 +7149,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -7398,182 +7164,27 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "异常低价卡密",
       "merchantGrade": "A"
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 223,
+  "quotesCount": 220,
   "inStockCount": 155,
   "outOfStockCount": 16,
-  "filteredBaitCount": 52,
-  "minLandedCny": 25.5,
+  "filteredBaitCount": 49,
+  "minLandedCny": 38.07,
   "minRawLandedCny": 0.79,
-  "medianLandedCny": 83.54,
+  "medianLandedCny": 84.56,
   "maxLandedCny": 3946.25,
-  "minSafeLandedCny": 51.9,
-  "lowestMerchantId": "peipeiai-cc",
-  "lowestMerchantName": "佩佩 AI",
-  "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Codex 中转平台额度卡 50刀不限时",
+  "minSafeLandedCny": 51.64,
+  "lowestMerchantId": "16688-nnnn",
+  "lowestMerchantName": "小河君 AI",
+  "lowestMerchantGrade": "B",
+  "lowestQuoteTitle": "【🔥官方直充🔥全区支持🔥】Codex 额度充值 100点数｜非API｜直充自己账号｜24h全自动卡密 | codex额度",
   "priceHistory30d": [
-    {
-      "date": "2026-11-30",
-      "minCny": 81.8,
-      "safeMinCny": 297.4,
-      "medianCny": 296.5
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 83,
-      "safeMinCny": 300.6,
-      "medianCny": 299
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 84.1,
-      "safeMinCny": 303.4,
-      "medianCny": 301.2
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 84.9,
-      "safeMinCny": 305.3,
-      "medianCny": 302.7
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 85.2,
-      "safeMinCny": 306.1,
-      "medianCny": 303.3
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 85,
-      "safeMinCny": 305.4,
-      "medianCny": 302.8
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 84.2,
-      "safeMinCny": 303.6,
-      "medianCny": 301.3
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 83.1,
-      "safeMinCny": 300.8,
-      "medianCny": 299.1
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 81.9,
-      "safeMinCny": 297.5,
-      "medianCny": 296.6
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 80.6,
-      "safeMinCny": 294.2,
-      "medianCny": 294
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 79.6,
-      "safeMinCny": 291.6,
-      "medianCny": 291.9
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 78.9,
-      "safeMinCny": 289.8,
-      "medianCny": 290.6
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 78.7,
-      "safeMinCny": 289.3,
-      "medianCny": 290.2
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 79,
-      "safeMinCny": 290,
-      "medianCny": 290.7
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 79.7,
-      "safeMinCny": 291.7,
-      "medianCny": 292.1
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 80.6,
-      "safeMinCny": 294.1,
-      "medianCny": 294
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 81.7,
-      "safeMinCny": 296.8,
-      "medianCny": 296.1
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 82.6,
-      "safeMinCny": 299.2,
-      "medianCny": 298
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 83.3,
-      "safeMinCny": 300.9,
-      "medianCny": 299.3
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 83.6,
-      "safeMinCny": 301.6,
-      "medianCny": 299.9
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 83.5,
-      "safeMinCny": 301.2,
-      "medianCny": 299.6
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 82.9,
-      "safeMinCny": 299.8,
-      "medianCny": 298.5
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 82,
-      "safeMinCny": 297.6,
-      "medianCny": 296.7
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 81,
-      "safeMinCny": 294.9,
-      "medianCny": 294.6
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 80,
-      "safeMinCny": 292.2,
-      "medianCny": 292.5
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 79.1,
-      "safeMinCny": 290,
-      "medianCny": 290.8
-    },
     {
       "date": "2026-12-26",
       "minCny": 80.6,
@@ -7583,20 +7194,26 @@
     {
       "date": "2026-12-27",
       "minCny": 25.7,
-      "safeMinCny": 80.17,
+      "safeMinCny": 75,
+      "medianCny": 90.78
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 25.7,
+      "safeMinCny": 75,
       "medianCny": 90.78
     },
     {
       "date": "2026-12-29",
       "minCny": 25.5,
       "safeMinCny": 51.9,
-      "medianCny": 84.56
+      "medianCny": 84.05
     },
     {
       "date": "2026-12-30",
-      "minCny": 25.5,
-      "safeMinCny": 51.9,
-      "medianCny": 83.54
+      "minCny": 38.07,
+      "safeMinCny": 51.64,
+      "medianCny": 84.56
     }
   ]
 }

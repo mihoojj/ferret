@@ -32,7 +32,7 @@
       "warrantyLabel": "质保30天",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -51,6 +51,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -73,7 +74,7 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -82,11 +83,44 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
     {
-      "id": "qt-cat-mengzeshop-16688-gemini-ai-pro-family-195",
+      "id": "qt-cat-mengzeshop-liandong-gemini-ai-pro-family-199",
+      "skuId": "gemini-ai-pro-family",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/d32mo6",
+      "title": "【1个月家庭席位·含反重力】Gemini Pro 官网正价订阅（30天质保｜24h自动）",
+      "rawPriceCny": 97.2,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 100.12,
+      "usdtPrice": 14.99,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "质保30天",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-cat-mengzeshop-16688-gemini-ai-pro-family-194",
       "skuId": "gemini-ai-pro-family",
       "merchantId": "mengzeshop-16688",
       "merchantName": "Muse海贼团",
@@ -118,6 +152,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -149,6 +184,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -180,192 +216,32 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "shared",
           "label": "拼车共享",
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 5,
-  "inStockCount": 3,
+  "quotesCount": 6,
+  "inStockCount": 4,
   "outOfStockCount": 1,
   "filteredBaitCount": 1,
   "minLandedCny": 23.2,
   "minRawLandedCny": 4.59,
   "medianLandedCny": 48.64,
   "maxLandedCny": 157.23,
-  "minSafeLandedCny": 23.2,
+  "minSafeLandedCny": 100.12,
   "lowestMerchantId": "mengzeshop-16688",
   "lowestMerchantName": "Muse海贼团",
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "【非正价渠道】【拼车月卡】家庭组席位邀请Gemini Pro【可能中途掉车】【质保订阅30天】【不包反重力】【全区可邀】【自动邀请】【可原家庭组续期】分销",
   "priceHistory30d": [
-    {
-      "date": "2026-11-30",
-      "minCny": 19.6,
-      "safeMinCny": 30.9,
-      "medianCny": 30.6
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 19.6,
-      "safeMinCny": 30.9,
-      "medianCny": 30.6
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 19.6,
-      "safeMinCny": 30.8,
-      "medianCny": 30.6
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 19.4,
-      "safeMinCny": 30.6,
-      "medianCny": 30.4
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 19.1,
-      "safeMinCny": 30.3,
-      "medianCny": 30.2
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 18.8,
-      "safeMinCny": 30,
-      "medianCny": 29.9
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 18.5,
-      "safeMinCny": 29.6,
-      "medianCny": 29.6
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 18.3,
-      "safeMinCny": 29.4,
-      "medianCny": 29.4
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 18.1,
-      "safeMinCny": 29.2,
-      "medianCny": 29.3
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 18.1,
-      "safeMinCny": 29.2,
-      "medianCny": 29.3
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 18.2,
-      "safeMinCny": 29.3,
-      "medianCny": 29.3
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 18.3,
-      "safeMinCny": 29.5,
-      "medianCny": 29.5
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 18.6,
-      "safeMinCny": 29.7,
-      "medianCny": 29.7
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 18.8,
-      "safeMinCny": 30,
-      "medianCny": 29.9
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 19.1,
-      "safeMinCny": 30.2,
-      "medianCny": 30.1
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 19.2,
-      "safeMinCny": 30.4,
-      "medianCny": 30.2
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 19.3,
-      "safeMinCny": 30.5,
-      "medianCny": 30.3
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 19.2,
-      "safeMinCny": 30.4,
-      "medianCny": 30.2
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 19.1,
-      "safeMinCny": 30.3,
-      "medianCny": 30.1
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 18.9,
-      "safeMinCny": 30,
-      "medianCny": 29.9
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 18.6,
-      "safeMinCny": 29.7,
-      "medianCny": 29.7
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 18.4,
-      "safeMinCny": 29.5,
-      "medianCny": 29.5
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 18.2,
-      "safeMinCny": 29.2,
-      "medianCny": 29.3
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 18,
-      "safeMinCny": 29.1,
-      "medianCny": 29.2
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 18,
-      "safeMinCny": 29,
-      "medianCny": 29.2
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 18,
-      "safeMinCny": 29.1,
-      "medianCny": 29.2
-    },
     {
       "date": "2026-12-26",
       "minCny": 18.7,
@@ -375,8 +251,14 @@
     {
       "date": "2026-12-27",
       "minCny": 18.81,
-      "safeMinCny": 107.86,
-      "medianCny": 107.86
+      "safeMinCny": 122.91,
+      "medianCny": 122.91
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 21.32,
+      "safeMinCny": 157.28,
+      "medianCny": 157.28
     },
     {
       "date": "2026-12-29",
@@ -387,7 +269,7 @@
     {
       "date": "2026-12-30",
       "minCny": 23.2,
-      "safeMinCny": 23.2,
+      "safeMinCny": 100.12,
       "medianCny": 48.64
     }
   ]

@@ -14,83 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "qt-ld-chonggrok-supergrok-0",
-      "skuId": "supergrok",
-      "merchantId": "chonggrok",
-      "merchantName": "ChongGrok",
-      "merchantPlatform": "独立站",
-      "merchantSales": 3800,
-      "merchantUrl": "https://chonggrok.com/x-subscription",
-      "title": "X 联合会员 · Grok、Cursor 与 X 联合订阅，按档位核对权益与共享用量。",
-      "rawPriceCny": 75,
-      "paymentFeeRate": 0,
-      "landedPriceCny": 75,
-      "usdtPrice": 11.23,
-      "stock": 99,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "shared",
-          "label": "拼车共享",
-          "tone": "warn"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-acg-web3chirou-supergrok-212",
-      "skuId": "supergrok",
-      "merchantId": "web3chirou",
-      "merchantName": "吃肉 AI 卡网",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 7100,
-      "merchantUrl": "https://web3chirou.com/item/212",
-      "title": "Super Grok 新版订阅-PLUS-卡付-美区",
-      "rawPriceCny": 80,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 81.6,
-      "usdtPrice": 12.22,
-      "stock": 3,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "qt-dj-jzai1688-supergrok-31-80",
       "skuId": "supergrok",
       "merchantId": "jzai1688",
@@ -113,11 +36,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -138,6 +56,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -162,13 +81,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -193,13 +107,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -224,13 +133,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -267,6 +171,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -298,6 +203,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -314,7 +220,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 198.9,
       "usdtPrice": 29.78,
-      "stock": 78,
+      "stock": 77,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -344,6 +250,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -360,7 +267,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 201.96,
       "usdtPrice": 30.23,
-      "stock": 37,
+      "stock": 36,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -369,6 +276,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -410,6 +318,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -451,6 +360,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -492,6 +402,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -533,6 +444,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -574,6 +486,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -615,6 +528,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -656,6 +570,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -697,8 +612,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-aizuidijia-supergrok-G73952656",
@@ -738,6 +654,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -779,6 +696,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -810,6 +728,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -827,7 +746,7 @@
       "landedPriceCny": 220.37,
       "usdtPrice": 32.99,
       "stock": 50,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -835,6 +754,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -852,7 +772,7 @@
       "landedPriceCny": 221.14,
       "usdtPrice": 33.1,
       "stock": 50,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -860,6 +780,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -901,6 +822,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -942,6 +864,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -983,6 +906,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1024,65 +948,25 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
     {
-      "id": "qt-catfk-catfk-yujia-supergrok-sfmmsa",
+      "id": "qt-catfk-catfk-plus-supergrok-sfqus0",
       "skuId": "supergrok",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
       "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/sfmmsa",
-      "title": "【旧版本】Grok-Super  30刀 1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票",
-      "rawPriceCny": 218.9,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 224.37,
-      "usdtPrice": 33.59,
-      "stock": 45,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "dual_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-supergrok-wcezk6",
-      "skuId": "supergrok",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/wcezk6",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/sfqus0",
       "title": "【质保订阅】Gr ok Premium30刀 1个月充值",
       "rawPriceCny": 220,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 225.5,
       "usdtPrice": 33.76,
       "stock": 25,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1096,6 +980,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1137,6 +1022,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1178,6 +1064,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1219,6 +1106,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1260,6 +1148,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1301,6 +1190,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1342,6 +1232,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1373,6 +1264,39 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-catfk-catfk-wuapi-supergrok-960wn5",
+      "skuId": "supergrok",
+      "merchantId": "catfk-wuapi",
+      "merchantName": "武 API 中转铺",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 8200,
+      "merchantUrl": "https://catfk.com/item/960wn5",
+      "title": "Grok Super 旧版 30刀 月卡｜质保30天",
+      "rawPriceCny": 223,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 228.58,
+      "usdtPrice": 34.22,
+      "stock": 45,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1404,6 +1328,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1445,6 +1370,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1486,6 +1412,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1517,6 +1444,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1548,6 +1476,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1573,6 +1502,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1598,6 +1528,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1629,6 +1560,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1646,7 +1578,7 @@
       "landedPriceCny": 235.75,
       "usdtPrice": 35.29,
       "stock": 50,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1655,7 +1587,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-16688-16688-s915775-supergrok-G63739591",
@@ -1695,6 +1628,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1712,7 +1646,7 @@
       "landedPriceCny": 236.77,
       "usdtPrice": 35.44,
       "stock": 77,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1731,6 +1665,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1756,6 +1691,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1792,6 +1728,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1809,7 +1746,7 @@
       "landedPriceCny": 240.87,
       "usdtPrice": 36.06,
       "stock": 1,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1818,7 +1755,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-cat-mengzeshop-16688-supergrok-229",
@@ -1842,6 +1780,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1878,6 +1817,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1914,6 +1854,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1945,6 +1886,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1986,6 +1928,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2027,6 +1970,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2068,6 +2012,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2093,6 +2038,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2118,6 +2064,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2154,6 +2101,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2190,6 +2138,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2231,6 +2180,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2272,6 +2222,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2313,6 +2264,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2354,6 +2306,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2395,6 +2348,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2431,6 +2385,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2467,8 +2422,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s440585-supergrok-G49523490",
@@ -2503,6 +2459,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2528,6 +2485,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2553,6 +2511,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2584,6 +2543,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2609,6 +2569,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2640,6 +2601,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2676,6 +2638,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2701,6 +2664,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2717,7 +2681,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 282.74,
       "usdtPrice": 42.33,
-      "stock": 37,
+      "stock": 36,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2726,6 +2690,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2762,6 +2727,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2787,6 +2753,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2823,6 +2790,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2859,6 +2827,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2884,6 +2853,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2915,6 +2885,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2961,6 +2932,59 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-bgj-aisourceshop-supergrok-1000002-3",
+      "skuId": "supergrok",
+      "merchantId": "aisourceshop",
+      "merchantName": "AI源头批发站",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 9600,
+      "merchantUrl": "https://aisourceshop.com/item/1000002",
+      "title": "Grok 官方直充月卡 CDK（Plus / Premium / Super / Ultra · 个人号独享） · Grok Super 月卡（美区卡充 · 保30天）",
+      "rawPriceCny": 698,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 711.96,
+      "usdtPrice": 106.58,
+      "stock": 99,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "官方通道质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "self_account",
+          "label": "充自己号",
+          "tone": "neutral"
+        },
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        },
+        {
+          "code": "bank_card",
+          "label": "银行卡充",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2978,7 +3002,7 @@
       "landedPriceCny": 95.84,
       "usdtPrice": 14.35,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -2986,11 +3010,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "warranty_30d",
           "label": "质保30天",
@@ -3002,6 +3021,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3019,20 +3039,15 @@
       "landedPriceCny": 106.6,
       "usdtPrice": 15.96,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3050,7 +3065,7 @@
       "landedPriceCny": 124.03,
       "usdtPrice": 18.57,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3059,16 +3074,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "card_key",
           "label": "卡密兑换",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3086,20 +3097,15 @@
       "landedPriceCny": 133.25,
       "usdtPrice": 19.95,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3141,6 +3147,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3182,6 +3189,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3223,6 +3231,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3264,6 +3273,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3300,6 +3310,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3329,13 +3340,9 @@
           "code": "bait_filtered",
           "label": "极低引流标价",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -3366,13 +3373,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -3403,13 +3406,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -3440,13 +3439,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
@@ -3477,13 +3472,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
@@ -3514,13 +3505,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -3551,15 +3538,49 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-catfk-catfk-plus-supergrok-64cc2s",
+      "skuId": "supergrok",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/64cc2s",
+      "title": "Twitte推X账号【2021-2025/邮箱不可用/2FA】",
+      "rawPriceCny": 46,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 47.15,
+      "usdtPrice": 7.06,
+      "stock": 71,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
+          "tone": "risk"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
     },
     {
@@ -3588,13 +3609,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -3627,11 +3644,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "self_account",
           "label": "充自己号",
           "tone": "neutral"
@@ -3652,6 +3664,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -3682,13 +3695,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
@@ -3719,13 +3728,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
@@ -3756,13 +3761,9 @@
           "code": "bait_filtered",
           "label": "偏离中位价过低",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
@@ -3793,13 +3794,9 @@
           "code": "bait_filtered",
           "label": "偏离中位价过低",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "B"
@@ -3807,175 +3804,19 @@
   ],
   "officialCny": 200.4,
   "quotesCount": 106,
-  "inStockCount": 84,
+  "inStockCount": 83,
   "outOfStockCount": 15,
-  "filteredBaitCount": 13,
-  "minLandedCny": 75,
+  "filteredBaitCount": 14,
+  "minLandedCny": 117.3,
   "minRawLandedCny": 1.27,
-  "medianLandedCny": 233.58,
-  "maxLandedCny": 663,
+  "medianLandedCny": 234.6,
+  "maxLandedCny": 711.96,
   "minSafeLandedCny": 184.88,
-  "lowestMerchantId": "chonggrok",
-  "lowestMerchantName": "ChongGrok",
-  "lowestMerchantGrade": "B",
-  "lowestQuoteTitle": "X 联合会员 · Grok、Cursor 与 X 联合订阅，按档位核对权益与共享用量。",
+  "lowestMerchantId": "jzai1688",
+  "lowestMerchantName": "九州 AI 1688",
+  "lowestMerchantGrade": "A",
+  "lowestQuoteTitle": "【官方充值】美区 卡充-Grok-全档位- CDK [Grok Premium半价优惠独享]",
   "priceHistory30d": [
-    {
-      "date": "2026-11-30",
-      "minCny": 167.9,
-      "safeMinCny": 168.8,
-      "medianCny": 177.7
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 169.8,
-      "safeMinCny": 170.1,
-      "medianCny": 178.7
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 172.3,
-      "safeMinCny": 171.8,
-      "medianCny": 180.2
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 174.9,
-      "safeMinCny": 173.7,
-      "medianCny": 181.7
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 177.3,
-      "safeMinCny": 175.3,
-      "medianCny": 183.1
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 179,
-      "safeMinCny": 176.5,
-      "medianCny": 184
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 179.6,
-      "safeMinCny": 176.9,
-      "medianCny": 184.4
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 179.1,
-      "safeMinCny": 176.5,
-      "medianCny": 184.1
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 177.4,
-      "safeMinCny": 175.3,
-      "medianCny": 183.1
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 174.8,
-      "safeMinCny": 173.5,
-      "medianCny": 181.6
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 171.8,
-      "safeMinCny": 171.4,
-      "medianCny": 179.8
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 168.7,
-      "safeMinCny": 169.2,
-      "medianCny": 178
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 166.1,
-      "safeMinCny": 167.4,
-      "medianCny": 176.5
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 164.4,
-      "safeMinCny": 166.2,
-      "medianCny": 175.5
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 163.9,
-      "safeMinCny": 165.8,
-      "medianCny": 175.2
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 164.6,
-      "safeMinCny": 166.3,
-      "medianCny": 175.6
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 166.5,
-      "safeMinCny": 167.6,
-      "medianCny": 176.7
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 169.1,
-      "safeMinCny": 169.4,
-      "medianCny": 178.2
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 172.1,
-      "safeMinCny": 171.5,
-      "medianCny": 180
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 175,
-      "safeMinCny": 173.5,
-      "medianCny": 181.6
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 177.1,
-      "safeMinCny": 175,
-      "medianCny": 182.8
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 178.2,
-      "safeMinCny": 175.7,
-      "medianCny": 183.4
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 178,
-      "safeMinCny": 175.6,
-      "medianCny": 183.3
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 176.5,
-      "safeMinCny": 174.5,
-      "medianCny": 182.4
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 173.9,
-      "safeMinCny": 172.7,
-      "medianCny": 180.9
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 170.7,
-      "safeMinCny": 170.4,
-      "medianCny": 179.1
-    },
     {
       "date": "2026-12-26",
       "minCny": 62.2,
@@ -3984,21 +3825,27 @@
     },
     {
       "date": "2026-12-27",
-      "minCny": 62.71,
-      "safeMinCny": 172.01,
+      "minCny": 55.51,
+      "safeMinCny": 227.19,
+      "medianCny": 230.72
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 56.44,
+      "safeMinCny": 177.05,
       "medianCny": 227.19
     },
     {
       "date": "2026-12-29",
       "minCny": 69.19,
       "safeMinCny": 184.88,
-      "medianCny": 225.5
+      "medianCny": 224.37
     },
     {
       "date": "2026-12-30",
-      "minCny": 75,
+      "minCny": 117.3,
       "safeMinCny": 184.88,
-      "medianCny": 233.58
+      "medianCny": 234.6
     }
   ]
 }

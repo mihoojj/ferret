@@ -41,6 +41,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -72,8 +73,9 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s401613-chatgpt-plus-shared-G90329009",
@@ -103,6 +105,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -134,6 +137,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -165,6 +169,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -196,6 +201,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -237,6 +243,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -268,6 +275,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -309,6 +317,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -350,8 +359,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-xai-chatgpt-plus-shared-G32525248",
@@ -391,6 +401,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -432,6 +443,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -473,6 +485,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -504,6 +517,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -535,8 +549,9 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s440585-chatgpt-plus-shared-G12125623",
@@ -566,6 +581,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -597,6 +613,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -628,6 +645,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -659,6 +677,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -690,6 +709,7 @@
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -721,16 +741,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "shared",
           "label": "拼车共享",
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "B"
@@ -751,174 +767,6 @@
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "OpenAI Plus拼车（3人车，30天）",
   "priceHistory30d": [
-    {
-      "date": "2026-12-01",
-      "minCny": 46.7,
-      "safeMinCny": 46.3,
-      "medianCny": 60.2
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 47.3,
-      "safeMinCny": 46.8,
-      "medianCny": 60.7
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 47.8,
-      "safeMinCny": 47.1,
-      "medianCny": 61
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 48,
-      "safeMinCny": 47.2,
-      "medianCny": 61.2
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 47.8,
-      "safeMinCny": 47.1,
-      "medianCny": 61
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 47.4,
-      "safeMinCny": 46.8,
-      "medianCny": 60.7
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 46.7,
-      "safeMinCny": 46.3,
-      "medianCny": 60.2
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 45.9,
-      "safeMinCny": 45.7,
-      "medianCny": 59.7
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 45.1,
-      "safeMinCny": 45.2,
-      "medianCny": 59.1
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 44.5,
-      "safeMinCny": 44.7,
-      "medianCny": 58.6
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 44.1,
-      "safeMinCny": 44.4,
-      "medianCny": 58.3
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 44,
-      "safeMinCny": 44.4,
-      "medianCny": 58.2
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 44.1,
-      "safeMinCny": 44.5,
-      "medianCny": 58.4
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 44.6,
-      "safeMinCny": 44.8,
-      "medianCny": 58.7
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 45.2,
-      "safeMinCny": 45.2,
-      "medianCny": 59.1
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 45.8,
-      "safeMinCny": 45.7,
-      "medianCny": 59.6
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 46.5,
-      "safeMinCny": 46.1,
-      "medianCny": 60
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 46.9,
-      "safeMinCny": 46.4,
-      "medianCny": 60.4
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 47.1,
-      "safeMinCny": 46.5,
-      "medianCny": 60.5
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 47,
-      "safeMinCny": 46.5,
-      "medianCny": 60.4
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 46.7,
-      "safeMinCny": 46.2,
-      "medianCny": 60.2
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 46.1,
-      "safeMinCny": 45.9,
-      "medianCny": 59.8
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 45.5,
-      "safeMinCny": 45.4,
-      "medianCny": 59.3
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 44.8,
-      "safeMinCny": 44.9,
-      "medianCny": 58.8
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 44.2,
-      "safeMinCny": 44.5,
-      "medianCny": 58.4
-    },
-    {
-      "date": "2026-12-26",
-      "minCny": 43.8,
-      "safeMinCny": 44.2,
-      "medianCny": 58.1
-    },
-    {
-      "date": "2026-12-27",
-      "minCny": 43.7,
-      "safeMinCny": 44.1,
-      "medianCny": 58
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 43.8,
-      "safeMinCny": 44.2,
-      "medianCny": 58.1
-    },
     {
       "date": "2026-12-29",
       "minCny": 45.1,

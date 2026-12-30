@@ -34,13 +34,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -58,20 +53,15 @@
       "landedPriceCny": 56.16,
       "usdtPrice": 8.41,
       "stock": 312,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -89,7 +79,7 @@
       "landedPriceCny": 56.37,
       "usdtPrice": 8.44,
       "stock": 312,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -98,16 +88,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -125,7 +111,7 @@
       "landedPriceCny": 56.37,
       "usdtPrice": 8.44,
       "stock": 312,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -134,16 +120,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -170,16 +152,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -204,13 +182,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -233,20 +206,16 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -264,25 +233,47 @@
       "landedPriceCny": 79.95,
       "usdtPrice": 11.97,
       "stock": 598,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": true,
+      "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-acg-aisou-pro-claude-kyc-53",
+      "skuId": "claude-kyc",
+      "merchantId": "aisou-pro",
+      "merchantName": "Aisou 智充",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 5200,
+      "merchantUrl": "https://aisou.pro/item/53",
+      "title": "Claude KYC 韩国认证",
+      "rawPriceCny": 80,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 81.6,
+      "usdtPrice": 12.22,
+      "stock": 16,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -300,7 +291,7 @@
       "landedPriceCny": 95.84,
       "usdtPrice": 14.35,
       "stock": 50,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -308,6 +299,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -333,6 +325,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -358,6 +351,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -383,6 +377,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -408,6 +403,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -433,6 +429,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -450,7 +447,7 @@
       "landedPriceCny": 102.5,
       "usdtPrice": 15.34,
       "stock": 5,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -458,6 +455,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -475,7 +473,7 @@
       "landedPriceCny": 106.09,
       "usdtPrice": 15.88,
       "stock": 22,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -483,6 +481,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -500,7 +499,7 @@
       "landedPriceCny": 106.09,
       "usdtPrice": 15.88,
       "stock": 11,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -508,31 +507,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-claude-kyc-etnanw",
-      "skuId": "claude-kyc",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/etnanw",
-      "title": "claude普通账号已过kyc认证 persona",
-      "rawPriceCny": 105.6,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 108.24,
-      "usdtPrice": 16.2,
-      "stock": 5,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -558,6 +533,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -583,6 +559,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -608,6 +585,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -633,6 +611,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -650,7 +629,7 @@
       "landedPriceCny": 116.11,
       "usdtPrice": 17.38,
       "stock": 5,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -659,7 +638,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-wqnioagz-claude-kyc-1piw0f",
@@ -675,7 +655,7 @@
       "landedPriceCny": 127.1,
       "usdtPrice": 19.03,
       "stock": 6,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -684,7 +664,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-wqnioagz-claude-kyc-mx3o20",
@@ -700,7 +681,7 @@
       "landedPriceCny": 138.38,
       "usdtPrice": 20.72,
       "stock": 1,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -715,7 +696,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-wqnioagz-claude-kyc-6v4n0s",
@@ -731,7 +713,7 @@
       "landedPriceCny": 148.63,
       "usdtPrice": 22.25,
       "stock": 1,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -740,7 +722,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-wqnioagz-claude-kyc-ri88x2",
@@ -756,7 +739,7 @@
       "landedPriceCny": 151.7,
       "usdtPrice": 22.71,
       "stock": 5,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -765,7 +748,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-2l361b33-claude-kyc-oqr7ap",
@@ -781,7 +765,7 @@
       "landedPriceCny": 174.25,
       "usdtPrice": 26.09,
       "stock": 365,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -789,6 +773,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -806,7 +791,7 @@
       "landedPriceCny": 178.35,
       "usdtPrice": 26.7,
       "stock": 365,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -814,52 +799,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-claude-kyc-1zn1fq",
-      "skuId": "claude-kyc",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/1zn1fq",
-      "title": "Claude Pro 代充｜成品号+129元免k，+189过kyc，有已过kyc的普号(质保订阅，不质保封号，可开发票)",
-      "rawPriceCny": 207.9,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 213.1,
-      "usdtPrice": 31.9,
-      "stock": 77,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "dual_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -877,7 +817,7 @@
       "landedPriceCny": 218.33,
       "usdtPrice": 32.68,
       "stock": 77,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -891,6 +831,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -908,7 +849,7 @@
       "landedPriceCny": 228.6,
       "usdtPrice": 34.22,
       "stock": 77,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -938,7 +879,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-wuapi-claude-kyc-fjt37n",
@@ -954,7 +896,7 @@
       "landedPriceCny": 235.74,
       "usdtPrice": 35.29,
       "stock": 32,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -962,6 +904,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1003,6 +946,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1044,8 +988,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s915775-claude-kyc-G88041115",
@@ -1085,6 +1030,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1126,6 +1072,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1167,6 +1114,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1208,6 +1156,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1239,6 +1188,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1256,7 +1206,7 @@
       "landedPriceCny": 348.5,
       "usdtPrice": 52.17,
       "stock": 36,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1276,53 +1226,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-claude-kyc-u3gn7e",
-      "skuId": "claude-kyc",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/u3gn7e",
-      "title": "Claude 成品号，免kyc，质保订阅和首登，不质保封号，可开发票",
-      "rawPriceCny": 341,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 349.53,
-      "usdtPrice": 52.32,
-      "stock": 72,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "no_ban_warranty",
-          "label": "封号不保",
-          "tone": "warn"
-        },
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "invoice",
-          "label": "可开发票",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-cat-mengzeshop-liandong-claude-kyc-101",
@@ -1367,6 +1272,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1398,6 +1304,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1429,6 +1336,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1475,6 +1383,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1511,6 +1420,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1542,6 +1452,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1573,6 +1484,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1590,7 +1502,7 @@
       "landedPriceCny": 408.98,
       "usdtPrice": 61.22,
       "stock": 37,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1610,7 +1522,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-ld-claude360-claude-kyc-1",
@@ -1640,6 +1553,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1676,6 +1590,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1701,6 +1616,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1726,6 +1642,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1751,6 +1668,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1776,6 +1694,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1801,6 +1720,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1826,33 +1746,9 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-claude-kyc-qe1i61",
-      "skuId": "claude-kyc",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/qe1i61",
-      "title": "[限时特价]KYC Claude普号",
-      "rawPriceCny": 341,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 349.53,
-      "usdtPrice": 52.32,
-      "stock": 0,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "qt-bgj-peipeiai-cc-claude-kyc-ld-2ewmpt",
@@ -1882,182 +1778,27 @@
           "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "引流/差价/咨询专拍",
       "merchantGrade": "A"
     }
   ],
   "officialCny": 66.8,
-  "quotesCount": 60,
-  "inStockCount": 52,
-  "outOfStockCount": 7,
+  "quotesCount": 57,
+  "inStockCount": 50,
+  "outOfStockCount": 6,
   "filteredBaitCount": 1,
   "minLandedCny": 51,
   "minRawLandedCny": 51,
-  "medianLandedCny": 127.1,
+  "medianLandedCny": 116.11,
   "maxLandedCny": 459,
-  "minSafeLandedCny": 95.84,
+  "minSafeLandedCny": 77.52,
   "lowestMerchantId": "beibei-shop",
   "lowestMerchantName": "贝贝 AI 卡网",
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "Claude KYC 验证服务",
   "priceHistory30d": [
-    {
-      "date": "2026-11-30",
-      "minCny": 63,
-      "safeMinCny": 314.5,
-      "medianCny": 348.9
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 62.5,
-      "safeMinCny": 312.5,
-      "medianCny": 347.3
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 61.6,
-      "safeMinCny": 309.3,
-      "medianCny": 344.5
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 60.5,
-      "safeMinCny": 305.4,
-      "medianCny": 341
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 59.4,
-      "safeMinCny": 301.3,
-      "medianCny": 337.4
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 58.4,
-      "safeMinCny": 297.7,
-      "medianCny": 334.2
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 57.7,
-      "safeMinCny": 295.2,
-      "medianCny": 332
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 57.4,
-      "safeMinCny": 294.2,
-      "medianCny": 331.2
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 57.5,
-      "safeMinCny": 294.8,
-      "medianCny": 331.7
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 58.2,
-      "safeMinCny": 296.9,
-      "medianCny": 333.6
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 59.1,
-      "safeMinCny": 300.2,
-      "medianCny": 336.4
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 60.2,
-      "safeMinCny": 304,
-      "medianCny": 339.8
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 61.2,
-      "safeMinCny": 307.7,
-      "medianCny": 343.1
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 62.1,
-      "safeMinCny": 310.7,
-      "medianCny": 345.7
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 62.5,
-      "safeMinCny": 312.4,
-      "medianCny": 347.2
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 62.6,
-      "safeMinCny": 312.5,
-      "medianCny": 347.3
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 62.1,
-      "safeMinCny": 310.9,
-      "medianCny": 345.9
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 61.3,
-      "safeMinCny": 307.8,
-      "medianCny": 343.2
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 60.2,
-      "safeMinCny": 303.8,
-      "medianCny": 339.7
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 58.9,
-      "safeMinCny": 299.4,
-      "medianCny": 335.8
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 57.8,
-      "safeMinCny": 295.4,
-      "medianCny": 332.3
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 56.9,
-      "safeMinCny": 292.3,
-      "medianCny": 329.6
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 56.5,
-      "safeMinCny": 290.7,
-      "medianCny": 328.2
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 56.5,
-      "safeMinCny": 290.8,
-      "medianCny": 328.3
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 57,
-      "safeMinCny": 292.6,
-      "medianCny": 329.9
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 57.9,
-      "safeMinCny": 295.7,
-      "medianCny": 332.6
-    },
     {
       "date": "2026-12-26",
       "minCny": 59.2,
@@ -2068,19 +1809,25 @@
       "date": "2026-12-27",
       "minCny": 51,
       "safeMinCny": 303.13,
-      "medianCny": 339.9
+      "medianCny": 303.13
+    },
+    {
+      "date": "2026-12-28",
+      "minCny": 51,
+      "safeMinCny": 303.13,
+      "medianCny": 303.13
     },
     {
       "date": "2026-12-29",
       "minCny": 51,
-      "safeMinCny": 71.3,
-      "medianCny": 109.65
+      "safeMinCny": 77.52,
+      "medianCny": 116.11
     },
     {
       "date": "2026-12-30",
       "minCny": 51,
-      "safeMinCny": 95.84,
-      "medianCny": 127.1
+      "safeMinCny": 77.52,
+      "medianCny": 116.11
     }
   ]
 }

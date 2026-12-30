@@ -27,7 +27,7 @@
       "landedPriceCny": 164,
       "usdtPrice": 24.55,
       "stock": 36,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -42,7 +42,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-wqnioagz-claude-pro-account-immhxy",
@@ -58,7 +59,7 @@
       "landedPriceCny": 169.12,
       "usdtPrice": 25.32,
       "stock": 36,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -73,7 +74,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-ld-gpt-alipay-claude-pro-account-8",
@@ -103,6 +105,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -134,6 +137,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -170,6 +174,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -206,6 +211,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -242,6 +248,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -278,6 +285,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -314,6 +322,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -350,6 +359,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -386,8 +396,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-dj-beibei-shop-claude-pro-account-c458d55e9f25919fdd647f89e-0",
@@ -417,6 +428,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -442,6 +454,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -478,6 +491,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -514,6 +528,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -550,6 +565,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -586,6 +602,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -622,6 +639,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -653,6 +671,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -689,47 +708,7 @@
           "tone": "neutral"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-claude-pro-account-7j56f4",
-      "skuId": "claude-pro-account",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/7j56f4",
-      "title": "Claude Pro 成品号/代充【质保一个月】美区",
-      "rawPriceCny": 297,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 304.42,
-      "usdtPrice": 45.57,
-      "stock": 5,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "warranty_30d",
-          "label": "质保30天",
-          "tone": "safe"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -755,6 +734,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -772,7 +752,7 @@
       "landedPriceCny": 307.5,
       "usdtPrice": 46.03,
       "stock": 11,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -787,7 +767,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-16688-16688-kotori-claude-pro-account-G93840316",
@@ -822,6 +803,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -853,6 +835,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -884,6 +867,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -901,7 +885,7 @@
       "landedPriceCny": 317.75,
       "usdtPrice": 47.57,
       "stock": 1,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -926,7 +910,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-wqnioagz-claude-pro-account-7ypj0i",
@@ -942,7 +927,7 @@
       "landedPriceCny": 328,
       "usdtPrice": 49.1,
       "stock": 11,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -957,7 +942,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-16688-16688-pifa-claude-pro-account-G13135756",
@@ -992,6 +978,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1028,6 +1015,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1064,6 +1052,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1100,6 +1089,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1136,6 +1126,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1153,7 +1144,7 @@
       "landedPriceCny": 338.25,
       "usdtPrice": 50.64,
       "stock": 47,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1168,7 +1159,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-dj-buygpt-pro-claude-pro-account-24-41",
@@ -1198,6 +1190,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1229,6 +1222,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1246,7 +1240,7 @@
       "landedPriceCny": 410,
       "usdtPrice": 61.38,
       "stock": 47,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1261,7 +1255,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-cat-mengzeshop-16688-claude-pro-account-120",
@@ -1291,6 +1286,7 @@
           "tone": "safe"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1322,6 +1318,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1347,6 +1344,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1372,6 +1370,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1403,6 +1402,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1420,7 +1420,7 @@
       "landedPriceCny": 248.05,
       "usdtPrice": 37.13,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1434,6 +1434,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1470,6 +1471,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1511,6 +1513,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1547,6 +1550,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1583,6 +1587,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1619,6 +1624,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1655,6 +1661,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1686,6 +1693,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1727,6 +1735,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1768,6 +1777,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1809,6 +1819,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1850,6 +1861,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1886,6 +1898,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1922,6 +1935,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1958,6 +1972,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1994,6 +2009,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2025,11 +2041,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -2045,6 +2056,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2062,7 +2074,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.74,
       "usdtPrice": 0.26,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2077,11 +2089,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2092,6 +2099,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2109,7 +2117,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.75,
       "usdtPrice": 0.26,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2124,8 +2132,46 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": true,
+      "baitReason": "极低引流标价",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-shuishui-claude-pro-account-G58713504",
+      "skuId": "claude-pro-account",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/goods/G58713504",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "rawPriceCny": 1.74,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.78,
+      "usdtPrice": 0.27,
+      "stock": 134,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "极低引流标价",
           "tone": "risk"
         },
         {
@@ -2139,6 +2185,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2156,7 +2203,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.8,
       "usdtPrice": 0.27,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2171,11 +2218,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2186,6 +2228,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2218,11 +2261,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2233,6 +2271,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -2250,7 +2289,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.83,
       "usdtPrice": 0.27,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2265,11 +2304,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2280,6 +2314,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2297,7 +2332,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.83,
       "usdtPrice": 0.27,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2312,11 +2347,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2327,6 +2357,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2344,7 +2375,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.88,
       "usdtPrice": 0.28,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2359,11 +2390,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2374,6 +2400,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -2391,7 +2418,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.89,
       "usdtPrice": 0.28,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2406,11 +2433,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2421,6 +2443,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2453,11 +2476,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2468,6 +2486,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -2485,7 +2504,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.92,
       "usdtPrice": 0.29,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2500,11 +2519,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2515,6 +2529,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -2547,11 +2562,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2562,56 +2572,10 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-shuishui-claude-pro-account-G58713504",
-      "skuId": "claude-pro-account",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G58713504",
-      "title": "Claude成品号Free版微软邮箱美国家宽注册",
-      "rawPriceCny": 1.87,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1.92,
-      "usdtPrice": 0.29,
-      "stock": 134,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "exclusive",
-          "label": "独享",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-s396388-claude-pro-account-G85235514",
@@ -2641,11 +2605,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2656,9 +2615,10 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s396388-claude-pro-account-G89622296",
@@ -2673,7 +2633,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.92,
       "usdtPrice": 0.29,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2688,11 +2648,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2703,9 +2658,10 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s186302-claude-pro-account-G84841290",
@@ -2735,11 +2691,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2750,6 +2701,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2782,11 +2734,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2797,6 +2744,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -2814,7 +2762,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 1.92,
       "usdtPrice": 0.29,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2829,11 +2777,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2844,6 +2787,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2876,11 +2820,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2891,6 +2830,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "A"
@@ -2923,11 +2863,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -2938,6 +2873,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -2970,11 +2906,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -2990,6 +2921,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3007,7 +2939,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.05,
       "usdtPrice": 0.31,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3022,11 +2954,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3037,6 +2964,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3069,11 +2997,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -3089,6 +3012,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3121,11 +3045,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3136,6 +3055,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -3153,7 +3073,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.09,
       "usdtPrice": 0.31,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3168,11 +3088,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3183,6 +3098,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -3200,7 +3116,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.09,
       "usdtPrice": 0.31,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3215,11 +3131,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3230,6 +3141,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -3247,7 +3159,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.09,
       "usdtPrice": 0.31,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3262,11 +3174,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3277,6 +3184,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -3309,11 +3217,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -3329,6 +3232,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3361,11 +3265,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3376,6 +3275,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3408,11 +3308,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3423,6 +3318,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3440,7 +3336,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.17,
       "usdtPrice": 0.32,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3455,11 +3351,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3470,6 +3361,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3502,11 +3394,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3517,6 +3404,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3534,7 +3422,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.18,
       "usdtPrice": 0.33,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3549,11 +3437,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3564,6 +3447,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3581,7 +3465,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.18,
       "usdtPrice": 0.33,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3596,11 +3480,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3611,6 +3490,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -3643,11 +3523,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3658,6 +3533,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -3675,7 +3551,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.18,
       "usdtPrice": 0.33,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -3690,11 +3566,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3705,6 +3576,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3737,11 +3609,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3752,6 +3619,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -3784,11 +3652,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3799,6 +3662,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3816,7 +3680,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 2.19,
       "usdtPrice": 0.33,
-      "stock": 675,
+      "stock": 674,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "质保24小时",
@@ -3831,11 +3695,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3846,6 +3705,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3878,11 +3738,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "reg_us",
           "label": "美区",
           "tone": "neutral"
@@ -3893,6 +3748,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3925,11 +3781,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -3945,6 +3796,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -3977,11 +3829,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -3997,6 +3844,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4029,11 +3877,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4049,6 +3892,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4081,11 +3925,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4101,9 +3940,10 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s393579-claude-pro-account-G16508006",
@@ -4133,11 +3973,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4153,6 +3988,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4185,11 +4021,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4205,6 +4036,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4237,11 +4069,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4257,6 +4084,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4289,11 +4117,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4309,6 +4132,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4341,11 +4165,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4361,6 +4180,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4393,11 +4213,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4413,6 +4228,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4445,11 +4261,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "no_ban_warranty",
           "label": "封号不保",
           "tone": "warn"
@@ -4465,6 +4276,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4502,6 +4314,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4539,6 +4352,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4571,6 +4385,7 @@
           "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4608,6 +4423,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4645,6 +4461,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4682,6 +4499,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4719,9 +4537,10 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s545395-claude-pro-account-G89861552",
@@ -4756,6 +4575,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4788,6 +4608,7 @@
           "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4825,6 +4646,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4862,6 +4684,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4899,6 +4722,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -4936,6 +4760,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -4968,6 +4793,7 @@
           "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -5000,6 +4826,7 @@
           "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -5032,16 +4859,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "exclusive",
           "label": "独享",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "极低引流标价",
       "merchantGrade": "B"
@@ -5072,13 +4895,9 @@
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -5109,13 +4928,9 @@
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -5146,13 +4961,9 @@
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -5183,13 +4994,9 @@
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -5220,13 +5027,9 @@
           "code": "bait_filtered",
           "label": "疑似空号/天卡引流",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "B"
@@ -5274,6 +5077,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -5321,6 +5125,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -5368,6 +5173,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -5410,6 +5216,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -5452,6 +5259,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "疑似空号/天卡引流",
       "merchantGrade": "A"
@@ -5470,7 +5278,7 @@
       "landedPriceCny": 287,
       "usdtPrice": 42.96,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5489,19 +5297,20 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "引流/差价/咨询专拍",
       "merchantGrade": "A"
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 136,
-  "inStockCount": 39,
+  "quotesCount": 135,
+  "inStockCount": 38,
   "outOfStockCount": 31,
   "filteredBaitCount": 78,
   "minLandedCny": 164,
   "minRawLandedCny": 1.53,
-  "medianLandedCny": 295.8,
+  "medianLandedCny": 293.15,
   "maxLandedCny": 2346,
   "minSafeLandedCny": 164,
   "lowestMerchantId": "catfk-ggbondai",
@@ -5509,162 +5318,6 @@
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "【GG自营】Claude pro  成品号｜【七天试用】",
   "priceHistory30d": [
-    {
-      "date": "2026-11-30",
-      "minCny": 2.3,
-      "safeMinCny": 4.1,
-      "medianCny": 5.2
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 2.3,
-      "safeMinCny": 4.1,
-      "medianCny": 5.2
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 2.3,
-      "safeMinCny": 4.2,
-      "medianCny": 5.3
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 2.3,
-      "safeMinCny": 4.2,
-      "medianCny": 5.3
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 2.3,
-      "safeMinCny": 4.2,
-      "medianCny": 5.3
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 2.3,
-      "safeMinCny": 4.2,
-      "medianCny": 5.3
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 2.3,
-      "safeMinCny": 4.1,
-      "medianCny": 5.2
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 2.2,
-      "safeMinCny": 4.1,
-      "medianCny": 5.2
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 2.2,
-      "safeMinCny": 4,
-      "medianCny": 5.1
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 2.2,
-      "safeMinCny": 4,
-      "medianCny": 5.1
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 2.1,
-      "safeMinCny": 3.9,
-      "medianCny": 5
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 2.1,
-      "safeMinCny": 3.9,
-      "medianCny": 5
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 2.1,
-      "safeMinCny": 3.9,
-      "medianCny": 5
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 2.1,
-      "safeMinCny": 3.9,
-      "medianCny": 5
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 2.2,
-      "safeMinCny": 4,
-      "medianCny": 5.1
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 2.2,
-      "safeMinCny": 4,
-      "medianCny": 5.1
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 2.3,
-      "safeMinCny": 4.1,
-      "medianCny": 5.2
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 2.3,
-      "safeMinCny": 4.1,
-      "medianCny": 5.2
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 2.3,
-      "safeMinCny": 4.2,
-      "medianCny": 5.3
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 2.3,
-      "safeMinCny": 4.2,
-      "medianCny": 5.3
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 2.3,
-      "safeMinCny": 4.1,
-      "medianCny": 5.2
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 2.3,
-      "safeMinCny": 4.1,
-      "medianCny": 5.2
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 2.2,
-      "safeMinCny": 4,
-      "medianCny": 5.1
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 2.2,
-      "safeMinCny": 4,
-      "medianCny": 5.1
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 2.1,
-      "safeMinCny": 3.9,
-      "medianCny": 5
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 2.1,
-      "safeMinCny": 3.9,
-      "medianCny": 5
-    },
     {
       "date": "2026-12-26",
       "minCny": 2.2,
@@ -5678,16 +5331,22 @@
       "medianCny": 29.61
     },
     {
+      "date": "2026-12-28",
+      "minCny": 2.19,
+      "safeMinCny": 29.61,
+      "medianCny": 29.61
+    },
+    {
       "date": "2026-12-29",
-      "minCny": 177,
-      "safeMinCny": 177,
+      "minCny": 164,
+      "safeMinCny": 164,
       "medianCny": 314.57
     },
     {
       "date": "2026-12-30",
       "minCny": 164,
       "safeMinCny": 164,
-      "medianCny": 295.8
+      "medianCny": 293.15
     }
   ]
 }

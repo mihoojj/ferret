@@ -41,6 +41,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "C"
     },
@@ -67,11 +68,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
@@ -82,11 +78,12 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "C"
     },
     {
-      "id": "qt-catfk-catfk-yujia-chatgpt-team-short-56kr8h",
+      "id": "qt-catfk-catfk-yujia-chatgpt-team-5x-rot-56kr8h",
       "skuId": "chatgpt-team-5x-rot",
       "merchantId": "catfk-yujia",
       "merchantName": "哈哈哈的云小店",
@@ -99,7 +96,7 @@
       "landedPriceCny": 50.74,
       "usdtPrice": 7.6,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "team_invite",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -113,6 +110,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -144,11 +142,6 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
@@ -159,6 +152,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "C"
@@ -179,180 +173,6 @@
   "lowestMerchantGrade": "C",
   "lowestQuoteTitle": "【5X Team 24h不间断 轮转车】头车长效｜质保0.5h降智｜g邮箱｜免费1.5x fast",
   "priceHistory30d": [
-    {
-      "date": "2026-12-01",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-26",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-27",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-29",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
     {
       "date": "2026-12-30",
       "minCny": 46.12,

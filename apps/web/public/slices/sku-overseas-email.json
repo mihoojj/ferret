@@ -25,7 +25,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.03,
       "usdtPrice": 0,
-      "stock": 7040,
+      "stock": 6920,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保2天",
@@ -33,13 +33,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -56,7 +51,7 @@
       "paymentFeeRate": 0.03,
       "landedPriceCny": 0.1,
       "usdtPrice": 0.01,
-      "stock": 2124,
+      "stock": 1924,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "质保7天",
@@ -66,16 +61,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "warranty_short",
           "label": "短周期质保",
           "tone": "warn"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -102,264 +93,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "warranty_30d",
           "label": "质保30天",
           "tone": "safe"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-acg-sff05-top-overseas-email-8597",
-      "skuId": "overseas-email",
-      "merchantId": "sff05-top",
-      "merchantName": "尚飞飞源头店",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 14000,
-      "merchantUrl": "https://sff05.top/item/8597",
-      "title": "Gmail 域名 1 小时拥有 Gmail",
-      "rawPriceCny": 0.26,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 0.27,
-      "usdtPrice": 0.04,
-      "stock": 1,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-acg-id99cc-overseas-email-7012",
-      "skuId": "overseas-email",
-      "merchantId": "id99cc",
-      "merchantName": "ID99 账号站",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 7800,
-      "merchantUrl": "https://id99.cc/item/7012",
-      "title": "注册国家：MIX。Gmail Education | 域名 (MIX)。邮箱使用时间：24小时。",
-      "rawPriceCny": 0.33,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 0.34,
-      "usdtPrice": 0.05,
-      "stock": 30839,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s989312-overseas-email-G28313992",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s989312",
-      "merchantName": "open 科技",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 7900,
-      "merchantUrl": "https://www.16688.com.cn/goods/G28313992",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.38,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.39,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-shuishui-overseas-email-G68839275",
-      "skuId": "overseas-email",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G68839275",
-      "title": "GitHub 注册专用短期 Gmail 邮箱（25分钟有效｜最多收2封邮件｜可退换）",
-      "rawPriceCny": 0.38,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.39,
-      "usdtPrice": 0.06,
-      "stock": 440,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s915775-overseas-email-G87871032",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s915775",
-      "merchantName": "白泽严选 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 15708,
-      "merchantUrl": "https://www.16688.com.cn/goods/G87871032",
-      "title": "OpenAI 注册专用短期 Gmail 邮箱（25分钟有效｜最多收3封邮件｜可退换）",
-      "rawPriceCny": 0.38,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.39,
-      "usdtPrice": 0.06,
-      "stock": 500,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-s915775-overseas-email-G93548077",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s915775",
-      "merchantName": "白泽严选 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 15708,
-      "merchantUrl": "https://www.16688.com.cn/goods/G93548077",
-      "title": "Claude 注册专用短期 Gmail 邮箱（25分钟有效｜1次登录邮件｜可退换）",
-      "rawPriceCny": 0.38,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.39,
-      "usdtPrice": 0.06,
-      "stock": 495,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-s915775-overseas-email-G13775422",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s915775",
-      "merchantName": "白泽严选 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 15708,
-      "merchantUrl": "https://www.16688.com.cn/goods/G13775422",
-      "title": "GitHub 注册专用短期 Gmail 邮箱（25分钟有效｜最多收2封邮件｜可退换）",
-      "rawPriceCny": 0.38,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.39,
-      "usdtPrice": 0.06,
-      "stock": 440,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-maidangxie-overseas-email-G80294118",
-      "skuId": "overseas-email",
-      "merchantId": "16688-maidangxie",
-      "merchantName": "麦当蟹AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8200,
-      "merchantUrl": "https://www.16688.com.cn/goods/G80294118",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.39,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.4,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -386,357 +125,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "auto_deliver",
           "label": "自动发货",
           "tone": "neutral"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s692880-overseas-email-G35284065",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s692880",
-      "merchantName": "商家 2222 AI 铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 4404,
-      "merchantUrl": "https://www.16688.com.cn/goods/G35284065",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.4,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.41,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-xai-overseas-email-G14744185",
-      "skuId": "overseas-email",
-      "merchantId": "16688-xai",
-      "merchantName": "XAI 全品类超市",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 11000,
-      "merchantUrl": "https://www.16688.com.cn/goods/G14744185",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-zhushi-overseas-email-G58874199",
-      "skuId": "overseas-email",
-      "merchantId": "16688-zhushi",
-      "merchantName": "珠世AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 7600,
-      "merchantUrl": "https://www.16688.com.cn/goods/G58874199",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-nnnn-overseas-email-G72832057",
-      "skuId": "overseas-email",
-      "merchantId": "16688-nnnn",
-      "merchantName": "小河君 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G72832057",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-pingtouge-overseas-email-G14452584",
-      "skuId": "overseas-email",
-      "merchantId": "16688-pingtouge",
-      "merchantName": "平头哥 AI 源头直供",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/goods/G14452584",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-maichanren-overseas-email-G94211894",
-      "skuId": "overseas-email",
-      "merchantId": "16688-maichanren",
-      "merchantName": "AI 卖铲人",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8800,
-      "merchantUrl": "https://www.16688.com.cn/goods/G94211894",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-s393579-overseas-email-G58882053",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s393579",
-      "merchantName": "速速上车 AI 源头",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 4284,
-      "merchantUrl": "https://www.16688.com.cn/goods/G58882053",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-s544283-overseas-email-G47255094",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s544283",
-      "merchantName": "Tibo 小店",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 2500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G47255094",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.43,
-      "usdtPrice": 0.06,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-pifa-overseas-email-G22564137",
-      "skuId": "overseas-email",
-      "merchantId": "16688-pifa",
-      "merchantName": "AI批发杂货店",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 6500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G22564137",
-      "title": "GitHub 注册专用短期 Gmail 邮箱（25分钟有效｜最多收2封邮件｜可退换）",
-      "rawPriceCny": 0.43,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.44,
-      "usdtPrice": 0.07,
-      "stock": 440,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s394476-overseas-email-G81373830",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s394476",
-      "merchantName": "AI 技术源头秒发",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8100,
-      "merchantUrl": "https://www.16688.com.cn/goods/G81373830",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.43,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.44,
-      "usdtPrice": 0.07,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s186302-overseas-email-G32450949",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s186302",
-      "merchantName": "土豆 AI 批发",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 4500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G32450949",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.43,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.44,
-      "usdtPrice": 0.07,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -763,233 +157,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s915775-overseas-email-G19974676",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s915775",
-      "merchantName": "白泽严选 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 15708,
-      "merchantUrl": "https://www.16688.com.cn/goods/G19974676",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.46,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.47,
-      "usdtPrice": 0.07,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-s667305-overseas-email-G69739667",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s667305",
-      "merchantName": "GG 的小店",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 2500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G69739667",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.46,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.47,
-      "usdtPrice": 0.07,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-bgj-peipeiai-cc-overseas-email-s16-G35310421",
-      "skuId": "overseas-email",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-s16-G35310421",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.48,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 0.49,
-      "usdtPrice": 0.07,
-      "stock": 164,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-pifa-overseas-email-G25262815",
-      "skuId": "overseas-email",
-      "merchantId": "16688-pifa",
-      "merchantName": "AI批发杂货店",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 6500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G25262815",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.48,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.49,
-      "usdtPrice": 0.07,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s496823-overseas-email-G62487580",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s496823",
-      "merchantName": "AI 源头代充大店",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 25000,
-      "merchantUrl": "https://www.16688.com.cn/goods/G62487580",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.48,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.49,
-      "usdtPrice": 0.07,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-s440585-overseas-email-G27739893",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s440585",
-      "merchantName": "爱搜 AISO（16688）",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9816,
-      "merchantUrl": "https://www.16688.com.cn/goods/G27739893",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.48,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.49,
-      "usdtPrice": 0.07,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s379487-overseas-email-G72721120",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s379487",
-      "merchantName": "悟道啦 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 2500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G72721120",
-      "title": "gmail 短效谷歌邮箱验证码（注册openai专用）",
-      "rawPriceCny": 0.48,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.49,
-      "usdtPrice": 0.07,
-      "stock": 152,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1014,13 +187,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1045,80 +213,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-shuishui-overseas-email-G68220316",
-      "skuId": "overseas-email",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G68220316",
-      "title": "RunningHub 注册专用短期 Gmail 邮箱（18-20分钟有效｜单次注册邮件）",
-      "rawPriceCny": 0.52,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.53,
-      "usdtPrice": 0.08,
-      "stock": 500,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-bgj-peipeiai-cc-overseas-email-ld-o0mp5z",
-      "skuId": "overseas-email",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-ld-o0mp5z",
-      "title": "GitHub注册专用Gmail临时邮箱｜1次验证码｜CDK自助兑换",
-      "rawPriceCny": 0.56,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 0.57,
-      "usdtPrice": 0.09,
-      "stock": 636,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
-          "code": "card_key",
-          "label": "卡密兑换",
-          "tone": "neutral"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1135,7 +231,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.59,
       "usdtPrice": 0.09,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1144,11 +240,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1160,6 +251,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1176,7 +268,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.59,
       "usdtPrice": 0.09,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1185,11 +277,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1201,37 +288,7 @@
           "tone": "neutral"
         }
       ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s379487-overseas-email-G41919812",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s379487",
-      "merchantName": "悟道啦 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 2500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G41919812",
-      "title": "Muse.ai 注册专用短期 Gmail 邮箱（20分钟有效｜单次注册邮件）",
-      "rawPriceCny": 0.6,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.61,
-      "usdtPrice": 0.09,
-      "stock": 500,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1248,7 +305,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.63,
       "usdtPrice": 0.09,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1257,11 +314,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1273,6 +325,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1289,7 +342,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.63,
       "usdtPrice": 0.09,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1298,11 +351,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1314,39 +362,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "qt-16688-16688-shuishui-overseas-email-G83483916",
-      "skuId": "overseas-email",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G83483916",
-      "title": "AWS 亚马逊云专用短期 Gmail 邮箱（25分钟有效｜最多收2封邮件｜可退换）",
-      "rawPriceCny": 0.61,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 0.63,
-      "usdtPrice": 0.09,
-      "stock": 375,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-maichanren-overseas-email-G10337253",
@@ -1361,7 +379,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.63,
       "usdtPrice": 0.09,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1370,11 +388,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1386,6 +399,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1402,7 +416,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.63,
       "usdtPrice": 0.09,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1411,11 +425,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1427,8 +436,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s186302-overseas-email-G32677730",
@@ -1443,7 +453,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.64,
       "usdtPrice": 0.1,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1452,11 +462,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1468,39 +473,46 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
     {
-      "id": "qt-cat-mengzeshop-liandong-overseas-email-385",
+      "id": "qt-16688-16688-s915775-overseas-email-G72774976",
       "skuId": "overseas-email",
-      "merchantId": "mengzeshop-liandong",
-      "merchantName": "梦泽AI",
-      "merchantPlatform": "链动小铺",
-      "merchantSales": 18500,
-      "merchantUrl": "https://wzyp.cn/item/7s751f",
-      "title": "【短效企业】Gmail谷歌邮箱 | 使用时长:24小时",
-      "rawPriceCny": 0.66,
-      "paymentFeeRate": 0.03,
-      "landedPriceCny": 0.68,
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G72774976",
+      "title": "codex free成品号-家宽gmail谷歌邮箱注册-账密2fa-可生图-谷歌邮箱注册高权重-1号1ip",
+      "rawPriceCny": 0.63,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.65,
       "usdtPrice": 0.1,
-      "stock": 460,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "仅保首登",
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        },
+        {
+          "code": "exclusive",
+          "label": "独享",
+          "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-bgj-peipeiai-cc-overseas-email-s16-G74554393",
@@ -1525,11 +537,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -1540,6 +547,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1556,7 +564,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.7,
       "usdtPrice": 0.1,
-      "stock": 53,
+      "stock": 43,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1564,15 +572,10 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-maidangxie-overseas-email-G87825267",
@@ -1587,7 +590,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.71,
       "usdtPrice": 0.11,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1597,16 +600,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1623,7 +622,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.71,
       "usdtPrice": 0.11,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1632,11 +631,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1648,6 +642,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1664,7 +659,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.71,
       "usdtPrice": 0.11,
-      "stock": 19,
+      "stock": 15,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -1673,11 +668,6 @@
       "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
         {
           "code": "has_2fa",
           "label": "含2FA",
@@ -1689,6 +679,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1705,7 +696,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.74,
       "usdtPrice": 0.11,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1715,16 +706,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1749,13 +736,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1772,7 +754,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.74,
       "usdtPrice": 0.11,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1782,16 +764,38 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-pingtouge-overseas-email-G55331503",
+      "skuId": "overseas-email",
+      "merchantId": "16688-pingtouge",
+      "merchantName": "平头哥 AI 源头直供",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 22000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G55331503",
+      "title": "github 新号 gmail邮箱注册",
+      "rawPriceCny": 0.72,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.74,
+      "usdtPrice": 0.11,
+      "stock": 43,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "account_handover",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1808,7 +812,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.74,
       "usdtPrice": 0.11,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1818,16 +822,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1854,16 +854,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1890,16 +886,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1916,7 +908,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.8,
       "usdtPrice": 0.12,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -1926,16 +918,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -1962,16 +950,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -1996,13 +980,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2019,7 +998,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 153,
+      "stock": 53,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "保首登(24小时)",
@@ -2027,13 +1006,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2058,13 +1032,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2081,7 +1050,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2091,16 +1060,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2117,7 +1082,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2127,18 +1092,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s496823-overseas-email-G77967233",
@@ -2153,7 +1114,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 53,
+      "stock": 43,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2161,13 +1122,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2184,7 +1140,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 53,
+      "stock": 43,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2192,13 +1148,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2215,7 +1166,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2225,16 +1176,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2251,7 +1198,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 18,
+      "stock": 7,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2261,16 +1208,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2287,7 +1230,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.83,
       "usdtPrice": 0.12,
-      "stock": 53,
+      "stock": 43,
       "verifiedMinutesAgo": 1,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
@@ -2295,13 +1238,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2328,18 +1266,14 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-chuangxing-overseas-email-G49021121",
@@ -2364,16 +1298,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2398,13 +1328,86 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-shuishui-overseas-email-G73618151",
+      "skuId": "overseas-email",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/goods/G73618151",
+      "title": "谷歌邮箱账号密码直接登录【全网最低价】",
+      "rawPriceCny": 0.85,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.87,
+      "usdtPrice": 0.13,
+      "stock": 70,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-shuishui-overseas-email-G28108424",
+      "skuId": "overseas-email",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/goods/G28108424",
+      "title": "免费 谷歌邮箱普号【全网最低价】",
+      "rawPriceCny": 0.85,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.87,
+      "usdtPrice": 0.13,
+      "stock": 63,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-shuishui-overseas-email-G22612103",
+      "skuId": "overseas-email",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/goods/G22612103",
+      "title": "Google 谷歌邮箱普号【全网最低价】",
+      "rawPriceCny": 0.85,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 0.87,
+      "usdtPrice": 0.13,
+      "stock": 19,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2431,16 +1434,12 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2457,7 +1456,7 @@
       "paymentFeeRate": 0.028,
       "landedPriceCny": 0.9,
       "usdtPrice": 0.13,
-      "stock": 71,
+      "stock": 70,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "保首登(30分钟)",
@@ -2465,13 +1464,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2488,7 +1482,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.9,
       "usdtPrice": 0.13,
-      "stock": 71,
+      "stock": 70,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2496,13 +1490,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2519,7 +1508,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.9,
       "usdtPrice": 0.13,
-      "stock": 78,
+      "stock": 63,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2527,13 +1516,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2550,7 +1534,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 0.9,
       "usdtPrice": 0.13,
-      "stock": 6,
+      "stock": 19,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -2558,13 +1542,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2589,13 +1568,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2622,18 +1596,40 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-acg-sff05-top-overseas-email-8596",
+      "skuId": "overseas-email",
+      "merchantId": "sff05-top",
+      "merchantName": "尚飞飞源头店",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 14000,
+      "merchantUrl": "https://sff05.top/item/8596",
+      "title": "Gmail 域名出租 24 小时 英文名 有Gmail",
+      "rawPriceCny": 0.89,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 0.91,
+      "usdtPrice": 0.14,
+      "stock": 61965,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-s401613-overseas-email-G53246365",
@@ -2656,13 +1652,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2687,15 +1678,36 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s915775-overseas-email-G33095650",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G33095650",
+      "title": "Gmail谷歌邮箱改区方法｜官方通道改区｜99%成功率  #024",
+      "rawPriceCny": 1.15,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.18,
+      "usdtPrice": 0.18,
+      "stock": 158,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-chuangxing-overseas-email-G72143581",
@@ -2718,13 +1730,8 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -2747,7 +1754,7 @@
       "warrantyLabel": "仅保首登",
       "requiresPassword": false,
       "firstLoginOnly": true,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -2766,6 +1773,44 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "qt-bgj-peipeiai-cc-overseas-email-ld-b2xgng",
+      "skuId": "overseas-email",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-b2xgng",
+      "title": "【满周老号·美区家宽】KIRO free 普号｜固定50额度｜Gmail四段式2FA｜可续费kirors json",
+      "rawPriceCny": 1.31,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 1.34,
+      "usdtPrice": 0.2,
+      "stock": 302,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2788,11 +1833,38 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-s692880-overseas-email-G75388445",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s692880",
+      "merchantName": "商家 2222 AI 铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4404,
+      "merchantUrl": "https://www.16688.com.cn/goods/G75388445",
+      "title": "Codex Free 只做高品质号【不用手机号验证（那两个字不让写）】Gmail邮箱账号【批发有优惠】【支持luna-6】【带格式转换】",
+      "rawPriceCny": 1.55,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.59,
+      "usdtPrice": 0.24,
+      "stock": 1,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-xai-overseas-email-G50958373",
@@ -2813,9 +1885,10 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2838,11 +1911,38 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s915775-overseas-email-G22570690",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G22570690",
+      "title": "谷歌邮箱Gmail登陆扫码解决｜实测99%成功率#024",
+      "rawPriceCny": 1.73,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 1.77,
+      "usdtPrice": 0.26,
+      "stock": 403,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-freelife-overseas-email-G91246196",
@@ -2863,9 +1963,10 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2888,7 +1989,7 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -2897,6 +1998,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2919,7 +2021,7 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -2928,6 +2030,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2944,13 +2047,13 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.71,
       "usdtPrice": 0.41,
-      "stock": 64,
+      "stock": 244,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -2959,6 +2062,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -2975,7 +2079,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 2.82,
       "usdtPrice": 0.42,
-      "stock": 64,
+      "stock": 244,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
       "warrantyLabel": "按店规质保",
@@ -2990,6 +2094,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3015,6 +2120,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3040,6 +2146,39 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-bgj-peipeiai-cc-overseas-email-ld-d73sd2",
+      "skuId": "overseas-email",
+      "merchantId": "peipeiai-cc",
+      "merchantName": "佩佩 AI",
+      "merchantPlatform": "OpenFeed",
+      "merchantSales": 6200,
+      "merchantUrl": "https://peipeiai.cc/#product-ld-d73sd2",
+      "title": "Gmail谷歌邮箱自带登录态｜账号-密码-URL ｜带Cookie|CDK兑换",
+      "rawPriceCny": 3.13,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.19,
+      "usdtPrice": 0.48,
+      "stock": 754,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3065,6 +2204,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3090,8 +2230,35 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-nnnn-overseas-email-G77475883",
+      "skuId": "overseas-email",
+      "merchantId": "16688-nnnn",
+      "merchantName": "小河君 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8400,
+      "merchantUrl": "https://www.16688.com.cn/goods/G77475883",
+      "title": "谷歌邮箱 Antigravity 反重力二次验证解决方法｜99%通过率",
+      "rawPriceCny": 3.62,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3.71,
+      "usdtPrice": 0.56,
+      "stock": 136,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-freelife-overseas-email-G59972719",
@@ -3115,6 +2282,33 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s186302-overseas-email-G39078477",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s186302",
+      "merchantName": "土豆 AI 批发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G39078477",
+      "title": "GMX邮箱 fr结尾 支持注册 G和 Claude",
+      "rawPriceCny": 4.32,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.43,
+      "usdtPrice": 0.66,
+      "stock": 61,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3131,7 +2325,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 4.45,
       "usdtPrice": 0.67,
-      "stock": 12,
+      "stock": 11,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3146,6 +2340,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3171,6 +2366,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3196,6 +2392,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3221,6 +2418,33 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-s393579-overseas-email-G11193809",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s393579",
+      "merchantName": "速速上车 AI 源头",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 4284,
+      "merchantUrl": "https://www.16688.com.cn/goods/G11193809",
+      "title": "onet.pl 波兰邮箱 可注册 G 和 Claude",
+      "rawPriceCny": 4.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.51,
+      "usdtPrice": 0.68,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3246,6 +2470,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3271,8 +2496,35 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-s440585-overseas-email-G50804932",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s440585",
+      "merchantName": "爱搜 AISO（16688）",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9816,
+      "merchantUrl": "https://www.16688.com.cn/goods/G50804932",
+      "title": "onet.pl 波兰邮箱 可注册 G 和 Claude",
+      "rawPriceCny": 4.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 4.61,
+      "usdtPrice": 0.69,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "qt-acg-id99cc-overseas-email-20354",
@@ -3296,6 +2548,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3321,8 +2574,61 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-pifa-overseas-email-G57107187",
+      "skuId": "overseas-email",
+      "merchantId": "16688-pifa",
+      "merchantName": "AI批发杂货店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G57107187",
+      "title": "GMX邮箱 fr结尾 支持注册 G和 Claude",
+      "rawPriceCny": 5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 5.13,
+      "usdtPrice": 0.77,
+      "stock": 61,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-pifa-overseas-email-G95223966",
+      "skuId": "overseas-email",
+      "merchantId": "16688-pifa",
+      "merchantName": "AI批发杂货店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G95223966",
+      "title": "onet.pl 波兰邮箱 可注册 G 和 Claude",
+      "rawPriceCny": 5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 5.13,
+      "usdtPrice": 0.77,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "qt-16688-16688-s379487-overseas-email-G91032185",
@@ -3346,6 +2652,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3371,6 +2678,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3396,6 +2704,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3421,6 +2730,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -3437,7 +2747,7 @@
       "paymentFeeRate": 0.02,
       "landedPriceCny": 5.55,
       "usdtPrice": 0.83,
-      "stock": 108,
+      "stock": 107,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3446,6 +2756,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3477,6 +2788,33 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-cat-mengzeshop-liandong-overseas-email-129",
+      "skuId": "overseas-email",
+      "merchantId": "mengzeshop-liandong",
+      "merchantName": "梦泽AI",
+      "merchantPlatform": "链动小铺",
+      "merchantSales": 18500,
+      "merchantUrl": "https://wzyp.cn/item/gghzp8",
+      "title": "claude 波兰邮箱onet.pl混合域名普号",
+      "rawPriceCny": 5.6,
+      "paymentFeeRate": 0.03,
+      "landedPriceCny": 5.77,
+      "usdtPrice": 0.86,
+      "stock": 11,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "仅保首登",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3508,8 +2846,73 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-s667305-overseas-email-G76323829",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s667305",
+      "merchantName": "GG 的小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G76323829",
+      "title": "Gmail谷歌邮箱-账号-密码-2fa 质保首登",
+      "rawPriceCny": 6.25,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 6.41,
+      "usdtPrice": 0.96,
+      "stock": 7,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-acg-id99cc-overseas-email-21923",
+      "skuId": "overseas-email",
+      "merchantId": "id99cc",
+      "merchantName": "ID99 账号站",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7800,
+      "merchantUrl": "https://id99.cc/item/21923",
+      "title": "美国苹果ID | 未开通 iCloud / ID后缀gmail.com | 年份2010-2021",
+      "rawPriceCny": 6.5,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 6.63,
+      "usdtPrice": 0.99,
+      "stock": 62,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "qt-dj-faith6-online-overseas-email-31-45",
@@ -3533,170 +2936,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s989312-overseas-email-G59311743",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s989312",
-      "merchantName": "open 科技",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 7900,
-      "merchantUrl": "https://www.16688.com.cn/goods/G59311743",
-      "title": "【渠道A+·美区2FA源头批发】个人谷歌Gmail白号｜电脑网页100%直登非手机残次号｜32位TOTP密钥（4段秒发）",
-      "rawPriceCny": 10.18,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 10.43,
-      "usdtPrice": 1.56,
-      "stock": 10,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-kotori-overseas-email-G55324502",
-      "skuId": "overseas-email",
-      "merchantId": "16688-kotori",
-      "merchantName": "小鸟 AI",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 8900,
-      "merchantUrl": "https://www.16688.com.cn/goods/G55324502",
-      "title": "【渠道A+·纯正美区2FA现货】个人谷歌Gmail白号｜电脑网页100%直登非手机残次号｜32位TOTP密钥（4段秒发）",
-      "rawPriceCny": 10.98,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 11.25,
-      "usdtPrice": 1.68,
-      "stock": 19,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-s989312-overseas-email-G49454381",
-      "skuId": "overseas-email",
-      "merchantId": "16688-s989312",
-      "merchantName": "open 科技",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 7900,
-      "merchantUrl": "https://www.16688.com.cn/goods/G49454381",
-      "title": "【渠道A+·纯正美区2FA现货】个人谷歌Gmail白号｜电脑网页100%直登非手机残次号｜32位TOTP密钥（4段秒发）",
-      "rawPriceCny": 10.98,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 11.25,
-      "usdtPrice": 1.68,
-      "stock": 19,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "qt-16688-16688-freelife-overseas-email-G64392681",
-      "skuId": "overseas-email",
-      "merchantId": "16688-freelife",
-      "merchantName": "Free-life AI小店",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 6900,
-      "merchantUrl": "https://www.16688.com.cn/goods/G64392681",
-      "title": "【渠道A+·纯正美区2FA现货】个人谷歌Gmail白号｜电脑网页100%直登非手机残次号｜32位TOTP密钥（4段秒发）",
-      "rawPriceCny": 12.48,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 12.79,
-      "usdtPrice": 1.91,
-      "stock": 19,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3713,7 +2953,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 15.34,
       "usdtPrice": 2.3,
-      "stock": 13,
+      "stock": 12,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3733,6 +2973,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3769,6 +3010,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3800,8 +3042,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s379487-overseas-email-G23214913",
@@ -3831,6 +3074,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3847,7 +3091,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 15.75,
       "usdtPrice": 2.36,
-      "stock": 13,
+      "stock": 12,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3867,6 +3111,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3883,7 +3128,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 16.4,
       "usdtPrice": 2.46,
-      "stock": 96,
+      "stock": 95,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -3903,8 +3148,46 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-maichanren-overseas-email-G85969174",
+      "skuId": "overseas-email",
+      "merchantId": "16688-maichanren",
+      "merchantName": "AI 卖铲人",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8800,
+      "merchantUrl": "https://www.16688.com.cn/goods/G85969174",
+      "title": "【Gmail邮箱精养尖货】个人Gmail+2FA｜全项目可测｜支持反重力/Claude/OpenAI/Gemini注册订阅(不含会员)｜质保6h",
+      "rawPriceCny": 16.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 16.5,
+      "usdtPrice": 2.47,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-s814032-overseas-email-G92775136",
@@ -3934,6 +3217,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -3970,6 +3254,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4006,6 +3291,44 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s379487-overseas-email-G98859873",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G98859873",
+      "title": "【Gmail邮箱精养尖货】个人Gmail+2FA｜全项目可测｜支持反重力/Claude/OpenAI/Gemini注册订阅(不含会员)｜质保6h",
+      "rawPriceCny": 17.4,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 17.83,
+      "usdtPrice": 2.67,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4042,6 +3365,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4073,6 +3397,44 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s379487-overseas-email-G92410844",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s379487",
+      "merchantName": "悟道啦 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G92410844",
+      "title": "【纯正美区个人】谷歌Gmail  | 2FA+辅助邮箱认证  | 稀缺货源 | 渠道A",
+      "rawPriceCny": 17.98,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 18.43,
+      "usdtPrice": 2.76,
+      "stock": 95,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4090,7 +3452,7 @@
       "landedPriceCny": 18.45,
       "usdtPrice": 2.76,
       "stock": 2,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4099,7 +3461,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-16688-16688-kotori-overseas-email-G78598783",
@@ -4134,6 +3497,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4151,7 +3515,7 @@
       "landedPriceCny": 19.35,
       "usdtPrice": 2.9,
       "stock": 328,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4159,6 +3523,44 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s989312-overseas-email-G70479488",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/goods/G70479488",
+      "title": "【渠道S+·旗舰原生0解封史】纯正美区个人谷歌Gmail高权重白号｜微软公邮辅邮·0绑手机｜自带32位2FA密钥（高权重主力严选）",
+      "rawPriceCny": 18.88,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 19.35,
+      "usdtPrice": 2.9,
+      "stock": 13,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4190,6 +3592,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4207,7 +3610,7 @@
       "landedPriceCny": 20.29,
       "usdtPrice": 3.04,
       "stock": 328,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4216,7 +3619,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-16688-16688-s454502-overseas-email-G46315015",
@@ -4240,6 +3644,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4271,6 +3676,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4287,7 +3693,7 @@
       "paymentFeeRate": 0.025,
       "landedPriceCny": 25.5,
       "usdtPrice": 3.82,
-      "stock": 626,
+      "stock": 615,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -4307,6 +3713,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4324,7 +3731,7 @@
       "landedPriceCny": 28,
       "usdtPrice": 4.19,
       "stock": 99,
-      "verifiedMinutesAgo": 1,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4339,7 +3746,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-2l361b33-overseas-email-utfjal",
@@ -4355,7 +3763,7 @@
       "landedPriceCny": 30.75,
       "usdtPrice": 4.6,
       "stock": 100,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4374,6 +3782,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4391,7 +3800,7 @@
       "landedPriceCny": 35.88,
       "usdtPrice": 5.37,
       "stock": 8,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4399,6 +3808,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4416,7 +3826,7 @@
       "landedPriceCny": 38.33,
       "usdtPrice": 5.74,
       "stock": 8,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4425,7 +3835,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-catfk-catfk-ggbondai-overseas-email-91u2vu",
@@ -4441,7 +3852,7 @@
       "landedPriceCny": 39.91,
       "usdtPrice": 5.97,
       "stock": 8,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4450,7 +3861,8 @@
       "dataOrigin": "live",
       "tags": [],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-dj-faith6-online-overseas-email-39-53",
@@ -4480,6 +3892,33 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-catfk-catfk-plus-overseas-email-impiik",
+      "skuId": "overseas-email",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/impiik",
+      "title": "随机区谷歌Gmail邮箱，12小时质保首登",
+      "rawPriceCny": 46,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 47.15,
+      "usdtPrice": 7.06,
+      "stock": 89,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4497,7 +3936,7 @@
       "landedPriceCny": 168,
       "usdtPrice": 25.15,
       "stock": 29,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4511,6 +3950,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4528,7 +3968,7 @@
       "landedPriceCny": 180.22,
       "usdtPrice": 26.98,
       "stock": 29,
-      "verifiedMinutesAgo": 481,
+      "verifiedMinutesAgo": 29,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -4543,7 +3983,8 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "A",
+      "verifiedAt": "2026-12-30T15:30:22.546Z"
     },
     {
       "id": "qt-16688-16688-lccd-overseas-email-G37742690",
@@ -4568,11 +4009,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4583,6 +4019,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4609,11 +4046,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4624,6 +4056,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4650,11 +4083,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4665,6 +4093,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4691,11 +4120,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4706,8 +4130,9 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "qt-16688-16688-chuangxing-overseas-email-G94787574",
@@ -4732,11 +4157,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4747,6 +4167,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4773,11 +4194,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4788,6 +4204,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4814,11 +4231,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4829,6 +4241,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -4855,11 +4268,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4870,6 +4278,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4896,11 +4305,6 @@
       "dataOrigin": "live",
       "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
@@ -4911,6 +4315,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -4935,40 +4340,10 @@
       "firstLoginOnly": false,
       "isAnomalyLow": true,
       "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
+      "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
-    },
-    {
-      "id": "qt-catfk-catfk-yujia-overseas-email-w5sjyu",
-      "skuId": "overseas-email",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/w5sjyu",
-      "title": "谷歌企业邮箱 混合域名 gmail （注册7天）业务自测 不售后",
-      "rawPriceCny": 1.42,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1.46,
-      "usdtPrice": 0.22,
-      "stock": 0,
-      "verifiedMinutesAgo": 421,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [],
-      "isBait": false,
-      "merchantGrade": "A"
     },
     {
       "id": "qt-catfk-catfk-wuapi-overseas-email-9hxuw1",
@@ -4984,14 +4359,15 @@
       "landedPriceCny": 1.99,
       "usdtPrice": 0.3,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5014,7 +4390,7 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -5028,6 +4404,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5050,7 +4427,7 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -5064,6 +4441,44 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-s915775-overseas-email-G38363367",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s915775",
+      "merchantName": "白泽严选 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 15708,
+      "merchantUrl": "https://www.16688.com.cn/goods/G38363367",
+      "title": "长效企业谷歌2FA登录企业邮箱/可做Youtube『可收邮件』『质保24小时，非教育企业，全新白号，后缀非@gmail.com",
+      "rawPriceCny": 2.3,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.36,
+      "usdtPrice": 0.35,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -5086,7 +4501,7 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -5100,6 +4515,44 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-s496823-overseas-email-G65382071",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s496823",
+      "merchantName": "AI 源头代充大店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 25000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G65382071",
+      "title": "长效企业谷歌2FA登录企业邮箱/可做Youtube『可收邮件』『质保24小时，非教育企业，全新白号，后缀非@gmail.com",
+      "rawPriceCny": 2.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 2.56,
+      "usdtPrice": 0.38,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_short",
+          "label": "短周期质保",
+          "tone": "warn"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -5122,7 +4575,7 @@
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
-      "isAnomalyLow": false,
+      "isAnomalyLow": true,
       "dataOrigin": "live",
       "tags": [
         {
@@ -5136,6 +4589,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5153,7 +4607,7 @@
       "landedPriceCny": 3.23,
       "usdtPrice": 0.48,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5167,6 +4621,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5192,6 +4647,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5217,6 +4673,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5242,6 +4699,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5267,24 +4725,25 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
     {
-      "id": "qt-catfk-catfk-yujia-overseas-email-72p3o7",
+      "id": "qt-16688-16688-xai-overseas-email-G44901510",
       "skuId": "overseas-email",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/72p3o7",
+      "merchantId": "16688-xai",
+      "merchantName": "XAI 全品类超市",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 11000,
+      "merchantUrl": "https://www.16688.com.cn/goods/G44901510",
       "title": "Gmail 邮箱 随机地区 注册15天 以上 包首登",
       "rawPriceCny": 4.39,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 4.5,
       "usdtPrice": 0.67,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5292,6 +4751,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5317,6 +4777,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5342,6 +4803,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5359,7 +4821,7 @@
       "landedPriceCny": 5.13,
       "usdtPrice": 0.77,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5373,6 +4835,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5398,6 +4861,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -5423,6 +4887,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -5454,6 +4919,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5485,6 +4951,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5516,6 +4983,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5547,31 +5015,39 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
     {
-      "id": "qt-catfk-catfk-yujia-overseas-email-be77oa",
+      "id": "qt-16688-16688-maidangxie-overseas-email-G74788557",
       "skuId": "overseas-email",
-      "merchantId": "catfk-yujia",
-      "merchantName": "哈哈哈的云小店",
-      "merchantPlatform": "云猫寄售",
-      "merchantSales": 13500,
-      "merchantUrl": "https://catfk.com/item/be77oa",
-      "title": "随机地区 Gmail 20-25年注册（适用于pixel）包首登",
-      "rawPriceCny": 9.34,
+      "merchantId": "16688-maidangxie",
+      "merchantName": "麦当蟹AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8200,
+      "merchantUrl": "https://www.16688.com.cn/goods/G74788557",
+      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "rawPriceCny": 9.23,
       "paymentFeeRate": 0.025,
-      "landedPriceCny": 9.57,
-      "usdtPrice": 1.43,
+      "landedPriceCny": 9.46,
+      "usdtPrice": 1.42,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
       "firstLoginOnly": false,
       "isAnomalyLow": false,
       "dataOrigin": "live",
-      "tags": [],
+      "tags": [
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5608,6 +5084,44 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s394476-overseas-email-G22555163",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s394476",
+      "merchantName": "AI 技术源头秒发",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8100,
+      "merchantUrl": "https://www.16688.com.cn/goods/G22555163",
+      "title": "【美区 Google 个人邮箱 2FA】谷歌 Gmail 精品 稳定",
+      "rawPriceCny": 9.35,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 9.58,
+      "usdtPrice": 1.43,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5639,6 +5153,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -5670,6 +5185,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5695,6 +5211,49 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s989312-overseas-email-G59311743",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/goods/G59311743",
+      "title": "【渠道A+·美区2FA源头批发】个人谷歌Gmail白号｜电脑网页100%直登非手机残次号｜32位TOTP密钥（4段秒发）",
+      "rawPriceCny": 10.18,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 10.43,
+      "usdtPrice": 1.56,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5736,6 +5295,91 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-kotori-overseas-email-G55324502",
+      "skuId": "overseas-email",
+      "merchantId": "16688-kotori",
+      "merchantName": "小鸟 AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 8900,
+      "merchantUrl": "https://www.16688.com.cn/goods/G55324502",
+      "title": "【渠道A+·纯正美区2FA现货】个人谷歌Gmail白号｜电脑网页100%直登非手机残次号｜32位TOTP密钥（4段秒发）",
+      "rawPriceCny": 10.98,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 11.25,
+      "usdtPrice": 1.68,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s989312-overseas-email-G49454381",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s989312",
+      "merchantName": "open 科技",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7900,
+      "merchantUrl": "https://www.16688.com.cn/goods/G49454381",
+      "title": "【渠道A+·纯正美区2FA现货】个人谷歌Gmail白号｜电脑网页100%直登非手机残次号｜32位TOTP密钥（4段秒发）",
+      "rawPriceCny": 10.98,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 11.25,
+      "usdtPrice": 1.68,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5767,6 +5411,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -5784,7 +5429,7 @@
       "landedPriceCny": 11.91,
       "usdtPrice": 1.78,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5798,6 +5443,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5834,6 +5480,44 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
+    },
+    {
+      "id": "qt-16688-16688-zhushi-overseas-email-G88859606",
+      "skuId": "overseas-email",
+      "merchantId": "16688-zhushi",
+      "merchantName": "珠世AI",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 7600,
+      "merchantUrl": "https://www.16688.com.cn/goods/G88859606",
+      "title": "【爆款4500单-纯新美区】谷歌Gmail  | 2FA验证  | 干净白号 | 做项目优质号 | 渠道C",
+      "rawPriceCny": 11.75,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 12.04,
+      "usdtPrice": 1.8,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -5870,6 +5554,39 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-catfk-catfk-plus-overseas-email-wfjm7p",
+      "skuId": "overseas-email",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/wfjm7p",
+      "title": "google邮箱Gmail【稳定老号】【20-24年随机地区】可做Pixel 家庭组",
+      "rawPriceCny": 11.99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 12.29,
+      "usdtPrice": 1.84,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "team_invite",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "shared",
+          "label": "拼车共享",
+          "tone": "warn"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5906,6 +5623,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5923,7 +5641,7 @@
       "landedPriceCny": 12.49,
       "usdtPrice": 1.87,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5931,6 +5649,49 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-freelife-overseas-email-G64392681",
+      "skuId": "overseas-email",
+      "merchantId": "16688-freelife",
+      "merchantName": "Free-life AI小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 6900,
+      "merchantUrl": "https://www.16688.com.cn/goods/G64392681",
+      "title": "【渠道A+·纯正美区2FA现货】个人谷歌Gmail白号｜电脑网页100%直登非手机残次号｜32位TOTP密钥（4段秒发）",
+      "rawPriceCny": 12.48,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 12.79,
+      "usdtPrice": 1.91,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "auto_deliver",
+          "label": "自动发货",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5967,6 +5728,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -5984,7 +5746,7 @@
       "landedPriceCny": 13.3,
       "usdtPrice": 1.99,
       "stock": 0,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -5998,8 +5760,46 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
+    },
+    {
+      "id": "qt-16688-16688-s544283-overseas-email-G52100958",
+      "skuId": "overseas-email",
+      "merchantId": "16688-s544283",
+      "merchantName": "Tibo 小店",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 2500,
+      "merchantUrl": "https://www.16688.com.cn/goods/G52100958",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "rawPriceCny": 13.1,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 13.43,
+      "usdtPrice": 2.01,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "reg_us",
+          "label": "美区",
+          "tone": "neutral"
+        },
+        {
+          "code": "has_2fa",
+          "label": "含2FA",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": false,
+      "merchantGrade": "B"
     },
     {
       "id": "qt-acg-web3chirou-overseas-email-222",
@@ -6023,6 +5823,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -6064,6 +5865,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -6095,6 +5897,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -6126,6 +5929,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -6157,186 +5961,31 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     }
   ],
   "officialCny": 6.7,
-  "quotesCount": 192,
-  "inStockCount": 142,
-  "outOfStockCount": 50,
+  "quotesCount": 191,
+  "inStockCount": 132,
+  "outOfStockCount": 59,
   "filteredBaitCount": 0,
   "minLandedCny": 0.03,
   "minRawLandedCny": 0.03,
-  "medianLandedCny": 1.93,
+  "medianLandedCny": 4.29,
   "maxLandedCny": 180.22,
-  "minSafeLandedCny": 1.43,
+  "minSafeLandedCny": 2.82,
   "lowestMerchantId": "mengzeshop-16688",
   "lowestMerchantName": "Muse海贼团",
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "iCloud隐私邮箱【全新一手 可分裂 无限收件 支持超高并发 2天质保 偶尔风控】",
   "priceHistory30d": [
     {
-      "date": "2026-11-30",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
       "date": "2026-12-26",
-      "minCny": 0,
-      "safeMinCny": 0.1,
-      "medianCny": 0.1
+      "minCny": 0.1,
+      "safeMinCny": 0.5,
+      "medianCny": 0.5
     },
     {
       "date": "2026-12-27",
@@ -6345,16 +5994,22 @@
       "medianCny": 12.24
     },
     {
+      "date": "2026-12-28",
+      "minCny": 0.1,
+      "safeMinCny": 10.2,
+      "medianCny": 12.24
+    },
+    {
       "date": "2026-12-29",
       "minCny": 0.1,
-      "safeMinCny": 0.59,
-      "medianCny": 0.9
+      "safeMinCny": 1.69,
+      "medianCny": 2.14
     },
     {
       "date": "2026-12-30",
       "minCny": 0.03,
-      "safeMinCny": 1.43,
-      "medianCny": 1.93
+      "safeMinCny": 2.82,
+      "medianCny": 4.29
     }
   ]
 }

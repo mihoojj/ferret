@@ -34,6 +34,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -65,6 +66,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -82,7 +84,7 @@
       "landedPriceCny": 305.45,
       "usdtPrice": 45.73,
       "stock": 68,
-      "verifiedMinutesAgo": 421,
+      "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -94,23 +96,52 @@
           "code": "bait_filtered",
           "label": "偏离中位价过低",
           "tone": "risk"
-        },
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": true,
+      "baitReason": "偏离中位价过低",
+      "merchantGrade": "A"
+    },
+    {
+      "id": "qt-catfk-catfk-plus-gpt-cyber-sexatz",
+      "skuId": "gpt-cyber",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/sexatz",
+      "title": "GPT 破甲工具 codex破甲工具【Windows/Mac通用】【GPT cyber效果】",
+      "rawPriceCny": 316.8,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 324.72,
+      "usdtPrice": 48.61,
+      "stock": 68,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
+          "code": "bait_filtered",
+          "label": "偏离中位价过低",
           "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 3,
+  "quotesCount": 4,
   "inStockCount": 2,
   "outOfStockCount": 0,
-  "filteredBaitCount": 1,
+  "filteredBaitCount": 2,
   "minLandedCny": 1275,
   "minRawLandedCny": 305.45,
   "medianLandedCny": 1530,
@@ -121,174 +152,6 @@
   "lowestMerchantGrade": "A",
   "lowestQuoteTitle": "OpenAi Blue Cyber代认证",
   "priceHistory30d": [
-    {
-      "date": "2026-12-01",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-26",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-27",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
-    {
-      "date": "2026-12-28",
-      "minCny": 1,
-      "safeMinCny": 1,
-      "medianCny": 1
-    },
     {
       "date": "2026-12-29",
       "minCny": 1275,

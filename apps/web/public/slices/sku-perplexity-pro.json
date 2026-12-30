@@ -34,6 +34,7 @@
       "isAnomalyLow": false,
       "dataOrigin": "live",
       "tags": [],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "B"
     },
@@ -65,6 +66,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -96,6 +98,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -127,6 +130,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": false,
       "merchantGrade": "A"
     },
@@ -158,16 +162,12 @@
           "tone": "risk"
         },
         {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        },
-        {
           "code": "has_2fa",
           "label": "含2FA",
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
@@ -198,13 +198,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -235,13 +231,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -272,13 +264,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
@@ -309,13 +297,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -346,13 +330,9 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -395,6 +375,7 @@
           "tone": "neutral"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -427,9 +408,48 @@
           "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
+    },
+    {
+      "id": "qt-catfk-catfk-plus-perplexity-pro-vksedk",
+      "skuId": "perplexity-pro",
+      "merchantId": "catfk-plus",
+      "merchantName": "爱上 AI（云猫大店）",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 15000,
+      "merchantUrl": "https://catfk.com/item/vksedk",
+      "title": "Perplexity Pro max功能都有，绿色软件，只支持安卓系统，可开发票",
+      "rawPriceCny": 198,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 202.95,
+      "usdtPrice": 30.38,
+      "stock": 12,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "远低于官价底线",
+          "tone": "risk"
+        },
+        {
+          "code": "invoice",
+          "label": "可开发票",
+          "tone": "neutral"
+        }
+      ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
+      "isBait": true,
+      "baitReason": "远低于官价底线",
+      "merchantGrade": "A"
     },
     {
       "id": "qt-bgj-peipeiai-cc-perplexity-pro-ld-p6d0yr",
@@ -459,6 +479,7 @@
           "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "A"
@@ -489,23 +510,19 @@
           "code": "bait_filtered",
           "label": "远低于官价底线",
           "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
         }
       ],
+      "verifiedAt": "2026-12-30T15:59:41.363Z",
       "isBait": true,
       "baitReason": "远低于官价底线",
       "merchantGrade": "B"
     }
   ],
   "officialCny": 1336,
-  "quotesCount": 14,
+  "quotesCount": 15,
   "inStockCount": 1,
   "outOfStockCount": 4,
-  "filteredBaitCount": 10,
+  "filteredBaitCount": 11,
   "minLandedCny": 315.12,
   "minRawLandedCny": 7.93,
   "medianLandedCny": 518.65,
@@ -517,162 +534,6 @@
   "lowestQuoteTitle": "Perplexity Pro 12 个月密钥",
   "priceHistory30d": [
     {
-      "date": "2026-11-30",
-      "minCny": 133.7,
-      "safeMinCny": 133.1,
-      "medianCny": 132.5
-    },
-    {
-      "date": "2026-12-01",
-      "minCny": 135,
-      "safeMinCny": 134,
-      "medianCny": 133.2
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 136.1,
-      "safeMinCny": 134.7,
-      "medianCny": 133.7
-    },
-    {
-      "date": "2026-12-03",
-      "minCny": 136.7,
-      "safeMinCny": 135.1,
-      "medianCny": 134.1
-    },
-    {
-      "date": "2026-12-04",
-      "minCny": 136.6,
-      "safeMinCny": 135.1,
-      "medianCny": 134
-    },
-    {
-      "date": "2026-12-05",
-      "minCny": 136,
-      "safeMinCny": 134.6,
-      "medianCny": 133.7
-    },
-    {
-      "date": "2026-12-06",
-      "minCny": 134.7,
-      "safeMinCny": 133.7,
-      "medianCny": 133
-    },
-    {
-      "date": "2026-12-07",
-      "minCny": 133.1,
-      "safeMinCny": 132.6,
-      "medianCny": 132.1
-    },
-    {
-      "date": "2026-12-08",
-      "minCny": 131.4,
-      "safeMinCny": 131.4,
-      "medianCny": 131.1
-    },
-    {
-      "date": "2026-12-09",
-      "minCny": 129.8,
-      "safeMinCny": 130.2,
-      "medianCny": 130.3
-    },
-    {
-      "date": "2026-12-10",
-      "minCny": 128.6,
-      "safeMinCny": 129.4,
-      "medianCny": 129.6
-    },
-    {
-      "date": "2026-12-11",
-      "minCny": 128.1,
-      "safeMinCny": 129,
-      "medianCny": 129.3
-    },
-    {
-      "date": "2026-12-12",
-      "minCny": 128.2,
-      "safeMinCny": 129.1,
-      "medianCny": 129.4
-    },
-    {
-      "date": "2026-12-13",
-      "minCny": 129,
-      "safeMinCny": 129.6,
-      "medianCny": 129.8
-    },
-    {
-      "date": "2026-12-14",
-      "minCny": 130.4,
-      "safeMinCny": 130.6,
-      "medianCny": 130.6
-    },
-    {
-      "date": "2026-12-15",
-      "minCny": 132.1,
-      "safeMinCny": 131.7,
-      "medianCny": 131.5
-    },
-    {
-      "date": "2026-12-16",
-      "minCny": 133.7,
-      "safeMinCny": 132.9,
-      "medianCny": 132.4
-    },
-    {
-      "date": "2026-12-17",
-      "minCny": 135.1,
-      "safeMinCny": 133.9,
-      "medianCny": 133.1
-    },
-    {
-      "date": "2026-12-18",
-      "minCny": 135.9,
-      "safeMinCny": 134.4,
-      "medianCny": 133.6
-    },
-    {
-      "date": "2026-12-19",
-      "minCny": 136,
-      "safeMinCny": 134.5,
-      "medianCny": 133.6
-    },
-    {
-      "date": "2026-12-20",
-      "minCny": 135.3,
-      "safeMinCny": 133.9,
-      "medianCny": 133.2
-    },
-    {
-      "date": "2026-12-21",
-      "minCny": 133.8,
-      "safeMinCny": 132.9,
-      "medianCny": 132.4
-    },
-    {
-      "date": "2026-12-22",
-      "minCny": 131.9,
-      "safeMinCny": 131.6,
-      "medianCny": 131.4
-    },
-    {
-      "date": "2026-12-23",
-      "minCny": 129.8,
-      "safeMinCny": 130.1,
-      "medianCny": 130.2
-    },
-    {
-      "date": "2026-12-24",
-      "minCny": 127.8,
-      "safeMinCny": 128.7,
-      "medianCny": 129.1
-    },
-    {
-      "date": "2026-12-25",
-      "minCny": 126.3,
-      "safeMinCny": 127.6,
-      "medianCny": 128.3
-    },
-    {
       "date": "2026-12-26",
       "minCny": 140.8,
       "safeMinCny": 140.8,
@@ -680,6 +541,12 @@
     },
     {
       "date": "2026-12-27",
+      "minCny": 140.76,
+      "safeMinCny": 140.76,
+      "medianCny": 140.76
+    },
+    {
+      "date": "2026-12-28",
       "minCny": 140.76,
       "safeMinCny": 140.76,
       "medianCny": 140.76
