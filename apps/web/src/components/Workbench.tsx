@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import type {
   CatalogSummarySlice,
   OfficialRegionOffer,
@@ -19,6 +20,7 @@ import { RelayTable } from "./RelayTable";
 import { ResetMonitorPanel } from "./ResetMonitorPanel";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader, type TopChannelKey } from "./SiteHeader";
+import { formatAge, useNow } from "@/lib/freshness";
 
 const CHANNEL_SIDEBAR_TITLE: Record<
   "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra",
@@ -107,6 +109,8 @@ export function Workbench({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const [skuListOpen, setSkuListOpen] = useState(false);
+  const now = useNow();
 
   const pushPath = (nextPath: string) => {
     if (typeof window !== "undefined" && window.location.pathname !== nextPath) {
@@ -188,6 +192,7 @@ export function Workbench({
 
   const handleSelectSku = (skuId: string) => {
     const target = skus.find((s) => s.id === skuId);
+    setSkuListOpen(false);
     if (target) {
       const ch = target.categoryGroup === "creative" ? "infra" : target.categoryGroup;
       setChannel(ch);
@@ -252,14 +257,14 @@ export function Workbench({
         onSelectChannel={handleSelectChannel}
         onToggleTheme={toggleTheme}
         onOpenSearch={() => setSearchOpen(true)}
+        onOpenFeedback={() => setFeedbackOpen(true)}
         merchantCount={summary.merchantCount}
-        verifiedMinutesAgo={summary.verifiedMinutesAgo}
+        syncedAgo={formatAge(summary.generatedAt, now)}
       />
 
       <CompactHero
         marquee={summary.marquee}
         onSelectMarqueeSku={jumpToSku}
-        onOpenResets={() => jumpToReset("codex")}
       />
 
       {/* Exact v3 Full-Width Product Workbench (1560px) */}
@@ -269,76 +274,102 @@ export function Workbench({
             {/* Left Sticky SKU Tree with SEO-crawlable <a> links + instant client switch */}
             <aside
               aria-label="当前品牌规格列表"
-              className="no-scrollbar rounded-xl border px-2.5 py-3 lg:sticky lg:top-[106px] lg:max-h-[calc(100vh-124px)] lg:overflow-y-auto"
+              className="no-scrollbar rounded-xl border p-1.5 lg:sticky lg:px-2.5 lg:py-3 lg:top-[106px] lg:max-h-[calc(100vh-124px)] lg:overflow-y-auto"
               style={{
                 backgroundColor: "var(--bg-surface-1)",
                 borderColor: "var(--border-subtle)",
               }}
             >
-              <div
-                className="mb-2 flex items-center justify-between border-b px-2.5 pb-2 text-xs font-medium text-[var(--ink-muted)]"
-                style={{ borderColor: "var(--border-subtle)" }}
+              <button
+                type="button"
+                onClick={() => setSkuListOpen((v) => !v)}
+                aria-expanded={skuListOpen}
+                aria-controls="sku-list"
+                className="flex min-h-11 w-full items-center gap-2 px-2.5 text-left text-sm lg:hidden"
               >
-                <span>
-                  {CHANNEL_SIDEBAR_TITLE[activeBrandChannel]} · {channelSkus.length}
+                <span className="min-w-0 flex-1 truncate font-medium text-[var(--ink-primary)]">
+                  {activeSku.shortName}
                 </span>
-                <span>底价</span>
-              </div>
+                <span className="shrink-0 text-xs text-[var(--ink-secondary)]">
+                  切换规格 · {channelSkus.length}
+                </span>
+                <ChevronDown
+                  className={`h-4 w-4 shrink-0 text-[var(--ink-muted)] transition-transform ${
+                    skuListOpen ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
 
-              <div className="space-y-1.5">
-                {groupedChannelSkus.map(([subGroup, items]) => (
-                  <div key={subGroup}>
-                    <div className="px-2.5 pt-2 pb-1 text-[11px] font-semibold tracking-wider text-[var(--ink-muted)]">
-                      {subGroup}
-                    </div>
-                    <div className="flex flex-col gap-0.5">
-                      {items.map((item) => {
-                        const selected = item.id === activeSku.id;
-                        return (
-                          <a
-                            key={item.id}
-                            href={`/price/${item.id}`}
-                            onClick={(e) => {
-                              e.preventDefault();
-                              handleSelectSku(item.id);
-                            }}
-                            className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-[7px] border px-2.5 py-2 text-left text-[13.5px] transition-colors"
-                            style={
-                              selected
-                                ? {
-                                    backgroundColor: "var(--bg-surface-2)",
-                                    borderColor: "var(--border-subtle)",
-                                    color: "var(--ink-primary)",
-                                    fontWeight: 500,
-                                  }
-                                : {
-                                    backgroundColor: "transparent",
-                                    borderColor: "transparent",
-                                    color: "var(--ink-secondary)",
-                                  }
-                            }
-                          >
-                            {selected ? (
-                              <span
-                                className="absolute top-1.5 bottom-1.5 left-0 w-[2px] rounded-r"
-                                style={{ backgroundColor: "var(--brand-primary)" }}
-                              />
-                            ) : null}
-                            <span className="truncate">{item.shortName}</span>
-                            <span
-                              className="font-mono-num shrink-0 text-xs"
-                              style={{
-                                color: selected ? "var(--brand-glow)" : "var(--ink-muted)",
+              <div id="sku-list" className={`${skuListOpen ? "" : "hidden"} lg:block`}>
+                <div
+                  className="mb-2 flex items-center justify-between border-b px-2.5 pb-2 text-xs font-medium text-[var(--ink-muted)]"
+                  style={{ borderColor: "var(--border-subtle)" }}
+                >
+                  <span>
+                    {CHANNEL_SIDEBAR_TITLE[activeBrandChannel]} · {channelSkus.length}
+                  </span>
+                  <span>稳妥底价</span>
+                </div>
+
+                <div className="space-y-1.5">
+                  {groupedChannelSkus.map(([subGroup, items]) => (
+                    <div key={subGroup}>
+                      <div className="px-2.5 pt-2 pb-1 text-[11px] font-semibold tracking-wider text-[var(--ink-muted)]">
+                        {subGroup}
+                      </div>
+                      <div className="flex flex-col gap-0.5">
+                        {items.map((item) => {
+                          const selected = item.id === activeSku.id;
+                          return (
+                            <a
+                              key={item.id}
+                              href={`/price/${item.id}`}
+                              onClick={(e) => {
+                                e.preventDefault();
+                                handleSelectSku(item.id);
                               }}
+                              className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-[7px] border px-2.5 py-2 text-left text-[13.5px] transition-colors"
+                              style={
+                                selected
+                                  ? {
+                                      backgroundColor: "var(--bg-surface-2)",
+                                      borderColor: "var(--border-subtle)",
+                                      color: "var(--ink-primary)",
+                                      fontWeight: 500,
+                                    }
+                                  : {
+                                      backgroundColor: "transparent",
+                                      borderColor: "transparent",
+                                      color: "var(--ink-secondary)",
+                                    }
+                              }
                             >
-                              {item.minLandedCny > 0 ? `¥${item.minLandedCny.toFixed(1)}` : "—"}
-                            </span>
-                          </a>
-                        );
-                      })}
+                              {selected ? (
+                                <span
+                                  className="absolute top-1.5 bottom-1.5 left-0 w-[2px] rounded-r"
+                                  style={{ backgroundColor: "var(--brand-primary)" }}
+                                />
+                              ) : null}
+                              <span className="truncate">{item.shortName}</span>
+                              <span
+                                className="font-mono-num shrink-0 text-xs"
+                                style={{
+                                  color: selected ? "var(--brand-glow)" : "var(--ink-muted)",
+                                }}
+                              >
+                                {item.quotesCount === 0
+                                ? "—"
+                                : item.inStockCount === 0
+                                  ? "缺货"
+                                  : `¥${item.minSafeLandedCny.toFixed(1)}`}
+                              </span>
+                            </a>
+                          );
+                        })}
+                      </div>
                     </div>
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
             </aside>
 
@@ -348,6 +379,8 @@ export function Workbench({
               allSkus={skus}
               regions={regions}
               fxUsdCny={summary.fxUsdCny}
+              generatedAt={summary.generatedAt}
+              now={now}
               currency={currency}
               onChangeCurrency={setCurrency}
               compareIds={compareIds}
@@ -385,7 +418,7 @@ export function Workbench({
       />
 
       <FeedbackWidget
-        offsetUp={compareItems.length > 0 && !drawerOpen}
+        hideTrigger
         externalOpen={feedbackOpen}
         onExternalClose={() => setFeedbackOpen(false)}
       />

@@ -123,6 +123,10 @@ export function SkuDecisionDeck({
       .sort((a, b) => a.cnyPrice - b.cnyPrice);
   }, [sku.id, regions]);
 
+  // History holds observed days only, so say how many there are instead of implying 30
+  const historyDays = sku.priceHistory30d?.length ?? 0;
+  const spanLabel = historyDays >= 30 ? "近 30 天" : `近 ${historyDays} 天`;
+
   const guide = BRAND_BUYING_GUIDES[sku.categoryGroup];
   const skuMap = useMemo(() => new Map(allSkus.map((s) => [s.id, s])), [allSkus]);
 
@@ -150,7 +154,7 @@ export function SkuDecisionDeck({
               <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5">
                   <span className="text-sm font-semibold text-[var(--ink-primary)]">
-                    近 30 天最低到手价
+                    {spanLabel}稳妥最低价
                   </span>
                   <span className="font-mono-num text-xs text-[var(--ink-muted)]">
                     {activePoint.date.slice(5)} ·{" "}
@@ -186,7 +190,7 @@ export function SkuDecisionDeck({
                 className="h-[148px] w-full overflow-visible"
                 onMouseLeave={() => setHoverIdx(null)}
                 role="img"
-                aria-label="30 天稳妥底价走势折线图"
+                aria-label={`${spanLabel}稳妥最低价走势折线图`}
               >
                 <defs>
                   <linearGradient id={`ferretArea-${sku.id}`} x1="0" y1="0" x2="0" y2="1">
@@ -272,7 +276,14 @@ export function SkuDecisionDeck({
                 </text>
 
                 {/* X-axis 4 date labels */}
-                {[0, Math.floor(chart.coords.length / 3), Math.floor((chart.coords.length * 2) / 3), chart.coords.length - 1].map(
+                {[
+                  ...new Set([
+                    0,
+                    Math.floor(chart.coords.length / 3),
+                    Math.floor((chart.coords.length * 2) / 3),
+                    chart.coords.length - 1,
+                  ]),
+                ].map(
                   (idx) => {
                     const c = chart.coords[idx];
                     if (!c) return null;
@@ -310,7 +321,7 @@ export function SkuDecisionDeck({
             <div className="flex flex-col justify-between gap-3.5 p-4 sm:px-5">
               <div className="flex items-center justify-between">
                 <span className="text-sm font-semibold text-[var(--ink-primary)]">
-                  30 天行情速览
+                  {spanLabel}行情
                 </span>
                 <span className="font-mono-num text-xs text-[var(--ink-muted)]">
                   {sku.quotesCount} 条在售报价
@@ -319,14 +330,14 @@ export function SkuDecisionDeck({
 
               <div className="grid grid-cols-2 gap-x-4 gap-y-3">
                 <div>
-                  <div className="text-xs text-[var(--ink-muted)]">近 30 天中位价</div>
+                  <div className="text-xs text-[var(--ink-muted)]">中位价</div>
                   <div className="font-mono-num mt-0.5 text-[16px] font-semibold text-[var(--ink-primary)]">
                     {symbol}
                     {chart.medianVal.toFixed(digits)}
                   </div>
                 </div>
                 <div>
-                  <div className="text-xs text-[var(--ink-muted)]">近 30 天变化</div>
+                  <div className="text-xs text-[var(--ink-muted)]">期间变化</div>
                   <div
                     className="font-mono-num mt-0.5 text-[16px] font-semibold"
                     style={{
@@ -340,14 +351,14 @@ export function SkuDecisionDeck({
                   </div>
                 </div>
                 <div>
-                  <div className="text-xs text-[var(--ink-muted)]">近 30 天最低</div>
+                  <div className="text-xs text-[var(--ink-muted)]">期间最低</div>
                   <div className="font-mono-num mt-0.5 text-[15px] font-medium text-[var(--ink-primary)]">
                     {symbol}
                     {chart.minVal.toFixed(digits)}
                   </div>
                 </div>
                 <div>
-                  <div className="text-xs text-[var(--ink-muted)]">近 30 天最高</div>
+                  <div className="text-xs text-[var(--ink-muted)]">期间最高</div>
                   <div className="font-mono-num mt-0.5 text-[15px] font-medium text-[var(--ink-primary)]">
                     {symbol}
                     {chart.maxVal.toFixed(digits)}
@@ -404,14 +415,14 @@ export function SkuDecisionDeck({
                     <th className="px-4 py-2 text-right font-medium">原币标价</th>
                     <th className="px-4 py-2 text-right font-medium">实时折合人民币</th>
                     <th className="px-4 py-2 text-right font-medium sm:px-5">
-                      较本站底价 (¥{sku.minLandedCny.toFixed(1)})
+                      较本站底价 (¥{sku.minSafeLandedCny.toFixed(1)})
                     </th>
                   </tr>
                 </thead>
                 <tbody className="divide-y text-[13px]" style={{ borderColor: "var(--border-subtle)" }}>
                   {matchingRegions.map((r) => {
-                    const diff = sku.minLandedCny - r.cnyPrice;
-                    const savePct = r.cnyPrice > 0 ? Math.round(((r.cnyPrice - sku.minLandedCny) / r.cnyPrice) * 100) : 0;
+                    const diff = sku.minSafeLandedCny - r.cnyPrice;
+                    const savePct = r.cnyPrice > 0 ? Math.round(((r.cnyPrice - sku.minSafeLandedCny) / r.cnyPrice) * 100) : 0;
                     return (
                       <tr
                         key={r.id}
@@ -501,7 +512,7 @@ export function SkuDecisionDeck({
                       <td className="px-4 py-2.5 text-[var(--ink-secondary)]">{row.delivery}</td>
                       <td className="font-mono-num px-4 py-2.5 whitespace-nowrap text-[var(--qt-accent-ink)]">
                         {targetSku
-                          ? `¥${targetSku.minLandedCny.toFixed(0)} ~ ¥${targetSku.maxLandedCny.toFixed(0)}`
+                          ? `¥${targetSku.minSafeLandedCny.toFixed(0)} ~ ¥${targetSku.maxLandedCny.toFixed(0)}`
                           : "—"}
                       </td>
                       <td className="px-4 py-2.5 text-[var(--ink-secondary)]">{row.audience}</td>

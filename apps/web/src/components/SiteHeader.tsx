@@ -1,6 +1,16 @@
 "use client";
 
-import { Activity, Github, Globe, Moon, Search, Server, Sun } from "lucide-react";
+import { useEffect, useState } from "react";
+import {
+  Activity,
+  Github,
+  Globe,
+  MessageSquarePlus,
+  Moon,
+  Search,
+  Server,
+  Sun,
+} from "lucide-react";
 import type { BrandId } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
 
@@ -21,8 +31,9 @@ interface SiteHeaderProps {
   onSelectChannel: (ch: TopChannelKey) => void;
   onToggleTheme: () => void;
   onOpenSearch: () => void;
+  onOpenFeedback: () => void;
   merchantCount: number;
-  verifiedMinutesAgo: number;
+  syncedAgo: string;
 }
 
 const BRAND_TABS: Array<{ key: TopChannelKey; slug: string; label: string; brand: BrandId }> = [
@@ -40,9 +51,15 @@ export function SiteHeader({
   onSelectChannel,
   onToggleTheme,
   onOpenSearch,
+  onOpenFeedback,
   merchantCount,
-  verifiedMinutesAgo,
+  syncedAgo,
 }: SiteHeaderProps) {
+  const [shortcut, setShortcut] = useState("Ctrl K");
+  useEffect(() => {
+    if (/Mac|iPhone|iPad/.test(navigator.platform)) setShortcut("⌘K");
+  }, []);
+
   return (
     <div className="sticky top-0 z-40">
       {/* Row 1: 58px Brand & Utility Bar */}
@@ -87,9 +104,9 @@ export function SiteHeader({
                 </strong>{" "}
                 家店铺 ·{" "}
                 <strong className="font-mono-num font-medium text-[var(--ink-secondary)]">
-                  {verifiedMinutesAgo}
+                  {syncedAgo}
                 </strong>{" "}
-                分钟前核验
+                同步
               </span>
             </div>
           </div>
@@ -118,7 +135,7 @@ export function SiteHeader({
                   color: "var(--ink-secondary)",
                 }}
               >
-                ⌘K
+                {shortcut}
               </kbd>
             </button>
 
@@ -135,6 +152,21 @@ export function SiteHeader({
               aria-label="切换主题"
             >
               {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            </button>
+
+            <button
+              type="button"
+              onClick={onOpenFeedback}
+              className="hidden h-8.5 w-8.5 items-center justify-center rounded-[7px] border transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] sm:flex"
+              style={{
+                borderColor: "var(--border-subtle)",
+                backgroundColor: "var(--bg-surface-2)",
+                color: "var(--ink-secondary)",
+              }}
+              title="反馈建议"
+              aria-label="反馈建议"
+            >
+              <MessageSquarePlus className="h-4 w-4" />
             </button>
 
             <a

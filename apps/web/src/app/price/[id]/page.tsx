@@ -24,8 +24,8 @@ export async function generateMetadata(context: {
   const sku = await loadSkuSlice(id);
   if (!sku) return {};
   return {
-    title: `${sku.name} 低至 ¥${sku.minLandedCny.toFixed(2)}｜雪貂 Ferret 实时比价`,
-    description: `${sku.subtitle}。当前共 ${sku.quotesCount} 条报价，最低到手价 ¥${sku.minLandedCny.toFixed(2)}，中位价 ¥${sku.medianLandedCny.toFixed(0)}，含 30 天价格走势与官方低价区对比。`,
+    title: `${sku.name} 低至 ¥${sku.minSafeLandedCny.toFixed(2)}｜雪貂 Ferret 实时比价`,
+    description: `${sku.subtitle}。当前共 ${sku.quotesCount} 条报价，稳妥最低价 ¥${sku.minSafeLandedCny.toFixed(2)}，中位价 ¥${sku.medianLandedCny.toFixed(0)}，含价格走势与官方低价区对比。`,
   };
 }
 

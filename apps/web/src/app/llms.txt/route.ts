@@ -5,7 +5,7 @@ export const revalidate = 300;
 export async function GET() {
   const summary = buildSummarySlice();
   const lines: string[] = [
-    "# 雪貂 · Ferret — AI 订阅与 API 中转开源比价雷达 (MIT)",
+    "# 雪貂 · Ferret — AI 订阅与 API 中转开源比价雷达 (AGPL-3.0)",
     "",
     "> Open-source AI subscription landed-price comparison, API relay benchmark (¥ / official $1 usage), official regional price index, and official quota reset monitor.",
     "",
