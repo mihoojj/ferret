@@ -13,99 +13,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-16688-16688-s570726-cursor-shared-G84363363",
-      "skuId": "cursor-shared",
-      "merchantId": "16688-s570726",
-      "merchantName": "SG AI 自动发卡",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 2500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G84363363",
-      "title": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
-      "rawPriceCny": 1.99,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 2.04,
-      "usdtPrice": 0.31,
-      "stock": 1000,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-aivora-cn-cursor-shared-136-151",
-      "skuId": "cursor-shared",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/cursor-pro-activator-packages",
-      "title": "Cursor Pro 激活器 [Standard | Daily Pass (100 credits/day) / 标准版-日卡（100额度/天） / 標準版-日卡（100額度/天）]",
-      "rawPriceCny": 3.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 3.98,
-      "usdtPrice": 0.6,
-      "stock": 24,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
-      "id": "live-dj-aivora-cn-cursor-shared-136-154",
-      "skuId": "cursor-shared",
-      "merchantId": "aivora-cn",
-      "merchantName": "Aivora 卡网",
-      "merchantPlatform": "独角数卡",
-      "merchantSales": 6200,
-      "merchantUrl": "https://aivora.cn/products/cursor-pro-activator-packages",
-      "title": "Cursor Pro 激活器 [Advanced | Daily Pass (200 credits/day) / 高级版-日卡（200额度/天） / 高級版-日卡（200額度/天）]",
-      "rawPriceCny": 5.9,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 6.02,
-      "usdtPrice": 0.9,
-      "stock": 25,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-cat-mengzeshop-liandong-cursor-shared-262",
       "skuId": "cursor-shared",
       "merchantId": "mengzeshop-liandong",
@@ -470,19 +377,19 @@
       "merchantGrade": "B"
     },
     {
-      "id": "live-16688-16688-shuishui-cursor-shared-G87402776",
+      "id": "live-dj-aivora-cn-cursor-shared-136-151",
       "skuId": "cursor-shared",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/goods/G87402776",
-      "title": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
-      "rawPriceCny": 1.56,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1.6,
-      "usdtPrice": 0.24,
-      "stock": 1000,
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/cursor-pro-activator-packages",
+      "title": "Cursor Pro 激活器 [Standard | Daily Pass (100 credits/day) / 标准版-日卡（100额度/天） / 標準版-日卡（100額度/天）]",
+      "rawPriceCny": 3.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3.98,
+      "usdtPrice": 0.6,
+      "stock": 24,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -493,7 +400,7 @@
       "tags": [
         {
           "code": "bait_filtered",
-          "label": "极低引流标价",
+          "label": "偏离中位价过低",
           "tone": "risk"
         },
         {
@@ -503,23 +410,23 @@
         }
       ],
       "isBait": true,
-      "baitReason": "极低引流标价",
+      "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-s186302-cursor-shared-G71014749",
+      "id": "live-dj-aivora-cn-cursor-shared-136-154",
       "skuId": "cursor-shared",
-      "merchantId": "16688-s186302",
-      "merchantName": "土豆 AI 批发",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 4500,
-      "merchantUrl": "https://www.16688.com.cn/goods/G71014749",
-      "title": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
-      "rawPriceCny": 1.58,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1.62,
-      "usdtPrice": 0.24,
-      "stock": 1000,
+      "merchantId": "aivora-cn",
+      "merchantName": "Aivora 卡网",
+      "merchantPlatform": "独角数卡",
+      "merchantSales": 6200,
+      "merchantUrl": "https://aivora.cn/products/cursor-pro-activator-packages",
+      "title": "Cursor Pro 激活器 [Advanced | Daily Pass (200 credits/day) / 高级版-日卡（200额度/天） / 高級版-日卡（200額度/天）]",
+      "rawPriceCny": 5.9,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 6.02,
+      "usdtPrice": 0.9,
+      "stock": 25,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -530,7 +437,7 @@
       "tags": [
         {
           "code": "bait_filtered",
-          "label": "极低引流标价",
+          "label": "偏离中位价过低",
           "tone": "risk"
         },
         {
@@ -540,98 +447,24 @@
         }
       ],
       "isBait": true,
-      "baitReason": "极低引流标价",
+      "baitReason": "偏离中位价过低",
       "merchantGrade": "A"
-    },
-    {
-      "id": "live-16688-16688-lccd-cursor-shared-G26109681",
-      "skuId": "cursor-shared",
-      "merchantId": "16688-lccd",
-      "merchantName": "奶小崽专卖小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 16000,
-      "merchantUrl": "https://www.16688.com.cn/goods/G26109681",
-      "title": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
-      "rawPriceCny": 1.6,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1.64,
-      "usdtPrice": 0.25,
-      "stock": 1000,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
-    },
-    {
-      "id": "live-16688-16688-pingtouge-cursor-shared-G11269630",
-      "skuId": "cursor-shared",
-      "merchantId": "16688-pingtouge",
-      "merchantName": "平头哥 AI 源头直供",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 22000,
-      "merchantUrl": "https://www.16688.com.cn/goods/G11269630",
-      "title": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
-      "rawPriceCny": 1.6,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 1.64,
-      "usdtPrice": 0.25,
-      "stock": 1000,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": true,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "bait_filtered",
-          "label": "极低引流标价",
-          "tone": "risk"
-        },
-        {
-          "code": "anomaly_low",
-          "label": "异常低价预警",
-          "tone": "risk"
-        }
-      ],
-      "isBait": true,
-      "baitReason": "极低引流标价",
-      "merchantGrade": "B"
     }
   ],
   "officialCny": 33.4,
-  "quotesCount": 18,
-  "inStockCount": 7,
+  "quotesCount": 13,
+  "inStockCount": 4,
   "outOfStockCount": 7,
-  "filteredBaitCount": 4,
-  "minLandedCny": 2.04,
-  "minRawLandedCny": 1.6,
-  "medianLandedCny": 32.61,
+  "filteredBaitCount": 2,
+  "minLandedCny": 11.33,
+  "minRawLandedCny": 3.98,
+  "medianLandedCny": 34.95,
   "maxLandedCny": 39.72,
   "minSafeLandedCny": 24.38,
-  "lowestMerchantId": "16688-s570726",
-  "lowestMerchantName": "SG AI 自动发卡",
+  "lowestMerchantId": "mengzeshop-liandong",
+  "lowestMerchantName": "梦泽AI",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【⭐高稳推荐】AI全系邮箱验证 50次卡｜OpenAI/Claude/Cursor通用",
+  "lowestQuoteTitle": "cursor日卡-不换号-插件 每天对话200-400次",
   "priceHistory30d": [
     {
       "date": "2026-12-01",
@@ -809,9 +642,9 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 2.04,
+      "minCny": 11.33,
       "safeMinCny": 24.38,
-      "medianCny": 32.61
+      "medianCny": 34.95
     }
   ]
 }

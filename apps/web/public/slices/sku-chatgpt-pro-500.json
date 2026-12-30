@@ -58,7 +58,7 @@
       "landedPriceCny": 2357.49,
       "usdtPrice": 352.92,
       "stock": 12,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "account_handover",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1045,7 +1045,7 @@
       "landedPriceCny": 3177.5,
       "usdtPrice": 475.67,
       "stock": 10,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1086,7 +1086,7 @@
       "landedPriceCny": 3177.5,
       "usdtPrice": 475.67,
       "stock": 10,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1401,7 +1401,32 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-catfk-catfk-yujia-chatgpt-pro-500-kh71us",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "catfk-yujia",
+      "merchantName": "哈哈哈的云小店",
+      "merchantPlatform": "云猫寄售",
+      "merchantSales": 13500,
+      "merchantUrl": "https://catfk.com/item/kh71us",
+      "title": "ChatGPT Pro 50×（500 美元档）月卡｜自助秒充",
+      "rawPriceCny": 3223.5,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 3304.09,
+      "usdtPrice": 494.62,
+      "stock": 100,
+      "verifiedMinutesAgo": 361,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-16688-chatgpt-pro-500-36",
@@ -1473,7 +1498,7 @@
       "landedPriceCny": 3336.37,
       "usdtPrice": 499.46,
       "stock": 5,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1600,7 +1625,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s396388-chatgpt-pro-500-G43966126",
@@ -1656,7 +1681,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-lccd-chatgpt-pro-500-G76403922",
@@ -2080,7 +2105,7 @@
       "landedPriceCny": 3772,
       "usdtPrice": 564.67,
       "stock": 138,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -3228,6 +3253,47 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-web3chirou-chatgpt-pro-500-482",
+      "skuId": "chatgpt-pro-500",
+      "merchantId": "web3chirou",
+      "merchantName": "吃肉 AI 卡网",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 7100,
+      "merchantUrl": "https://web3chirou.com/item/482",
+      "title": "PRO 50× 充值卡密 菲区质保订阅",
+      "rawPriceCny": 3200,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 3264,
+      "usdtPrice": 488.62,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "warranty_30d",
+          "label": "质保30天",
+          "tone": "safe"
+        },
+        {
+          "code": "reg_ph",
+          "label": "菲区",
+          "tone": "neutral"
+        },
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-s186302-chatgpt-pro-500-G96161320",
       "skuId": "chatgpt-pro-500",
       "merchantId": "16688-s186302",
@@ -3348,7 +3414,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s440585-chatgpt-pro-500-G15539468",
@@ -3915,9 +3981,9 @@
     }
   ],
   "officialCny": 3340,
-  "quotesCount": 89,
-  "inStockCount": 60,
-  "outOfStockCount": 29,
+  "quotesCount": 91,
+  "inStockCount": 61,
+  "outOfStockCount": 30,
   "filteredBaitCount": 0,
   "minLandedCny": 2142,
   "minRawLandedCny": 2142,

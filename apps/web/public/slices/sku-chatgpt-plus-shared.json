@@ -14,52 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-bgj-peipeiai-cc-chatgpt-plus-shared-s16-G55575274",
-      "skuId": "chatgpt-plus-shared",
-      "merchantId": "peipeiai-cc",
-      "merchantName": "佩佩 AI",
-      "merchantPlatform": "OpenFeed",
-      "merchantSales": 6200,
-      "merchantUrl": "https://peipeiai.cc/#product-s16-G55575274",
-      "title": "【质保Plus】Plus独享成品号｜质保 15 天（双质保）｜1人1号 | 非拼车可换自己邮箱 | 24H自动发货 ｜可直登codex｜账号+密码+2FA",
-      "rawPriceCny": 61.86,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 63.1,
-      "usdtPrice": 9.45,
-      "stock": 11,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "account_handover",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "shared",
-          "label": "拼车共享",
-          "tone": "warn"
-        },
-        {
-          "code": "dual_warranty",
-          "label": "满月全保",
-          "tone": "safe"
-        },
-        {
-          "code": "auto_deliver",
-          "label": "自动发货",
-          "tone": "neutral"
-        },
-        {
-          "code": "has_2fa",
-          "label": "含2FA",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-xai-chatgpt-plus-shared-G72561679",
       "skuId": "chatgpt-plus-shared",
       "merchantId": "16688-xai",
@@ -119,7 +73,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s401613-chatgpt-plus-shared-G90329009",
@@ -397,7 +351,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-xai-chatgpt-plus-shared-G32525248",
@@ -582,7 +536,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s440585-chatgpt-plus-shared-G12125623",
@@ -783,19 +737,19 @@
     }
   ],
   "officialCny": 40.1,
-  "quotesCount": 22,
-  "inStockCount": 1,
+  "quotesCount": 21,
+  "inStockCount": 0,
   "outOfStockCount": 21,
   "filteredBaitCount": 1,
-  "minLandedCny": 63.1,
-  "minRawLandedCny": 63.1,
+  "minLandedCny": 45.1,
+  "minRawLandedCny": 45.1,
   "medianLandedCny": 59.03,
   "maxLandedCny": 70.47,
-  "minSafeLandedCny": 63.1,
-  "lowestMerchantId": "peipeiai-cc",
-  "lowestMerchantName": "佩佩 AI",
+  "minSafeLandedCny": 45.1,
+  "lowestMerchantId": "16688-xai",
+  "lowestMerchantName": "XAI 全品类超市",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "【质保Plus】Plus独享成品号｜质保 15 天（双质保）｜1人1号 | 非拼车可换自己邮箱 | 24H自动发货 ｜可直登codex｜账号+密码+2FA",
+  "lowestQuoteTitle": "OpenAI Plus拼车（3人车，30天）",
   "priceHistory30d": [
     {
       "date": "2026-12-01",
@@ -973,8 +927,8 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 63.1,
-      "safeMinCny": 63.1,
+      "minCny": 45.1,
+      "safeMinCny": 45.1,
       "medianCny": 59.03
     }
   ]

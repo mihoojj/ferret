@@ -14,42 +14,6 @@
   "billingCycle": "月付",
   "quotes": [
     {
-      "id": "live-acg-aisou-pro-claude-max-20x-87",
-      "skuId": "claude-max-20x",
-      "merchantId": "aisou-pro",
-      "merchantName": "Aisou 智充",
-      "merchantPlatform": "异次元发卡",
-      "merchantSales": 5200,
-      "merchantUrl": "https://aisou.pro/item/87",
-      "title": "Claude Max 20X 充值月卡 (美区卡付)",
-      "rawPriceCny": 1460,
-      "paymentFeeRate": 0.02,
-      "landedPriceCny": 1489.2,
-      "usdtPrice": 222.93,
-      "stock": 11,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_us",
-          "label": "美区",
-          "tone": "neutral"
-        },
-        {
-          "code": "bank_card",
-          "label": "银行卡充",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "A"
-    },
-    {
       "id": "live-16688-16688-maidangxie-claude-max-20x-G83643404",
       "skuId": "claude-max-20x",
       "merchantId": "16688-maidangxie",
@@ -511,7 +475,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s186302-claude-max-20x-G89762159",
@@ -666,7 +630,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-s401613-claude-max-20x-G84547582",
@@ -764,7 +728,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-cat-mengzeshop-16688-claude-max-20x-122",
@@ -986,7 +950,7 @@
       "landedPriceCny": 1814.25,
       "usdtPrice": 271.59,
       "stock": 103,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1104,7 +1068,7 @@
       "landedPriceCny": 1860.37,
       "usdtPrice": 278.5,
       "stock": 10,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1201,7 +1165,7 @@
       "landedPriceCny": 1905.48,
       "usdtPrice": 285.25,
       "stock": 103,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1391,7 +1355,7 @@
       "landedPriceCny": 2255,
       "usdtPrice": 337.57,
       "stock": 129,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1463,7 +1427,7 @@
       "landedPriceCny": 859.92,
       "usdtPrice": 128.73,
       "stock": 0,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1535,7 +1499,7 @@
       "landedPriceCny": 1461.65,
       "usdtPrice": 218.81,
       "stock": 0,
-      "verifiedMinutesAgo": 301,
+      "verifiedMinutesAgo": 361,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
       "requiresPassword": false,
@@ -1795,7 +1759,7 @@
         }
       ],
       "isBait": false,
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     },
     {
       "id": "live-16688-16688-shuishui-claude-max-20x-G73173206",
@@ -2765,19 +2729,19 @@
     }
   ],
   "officialCny": 1336,
-  "quotesCount": 82,
-  "inStockCount": 44,
+  "quotesCount": 81,
+  "inStockCount": 43,
   "outOfStockCount": 38,
   "filteredBaitCount": 0,
-  "minLandedCny": 1489.2,
-  "minRawLandedCny": 1489.2,
+  "minLandedCny": 1492.2,
+  "minRawLandedCny": 1492.2,
   "medianLandedCny": 1770.18,
   "maxLandedCny": 2638.09,
-  "minSafeLandedCny": 1489.2,
-  "lowestMerchantId": "aisou-pro",
-  "lowestMerchantName": "Aisou 智充",
+  "minSafeLandedCny": 1492.2,
+  "lowestMerchantId": "16688-maidangxie",
+  "lowestMerchantName": "麦当蟹AI",
   "lowestMerchantGrade": "A",
-  "lowestQuoteTitle": "Claude Max 20X 充值月卡 (美区卡付)",
+  "lowestQuoteTitle": "【卡冲官方充值】Claude max20x",
   "priceHistory30d": [
     {
       "date": "2026-11-30",
@@ -2955,8 +2919,8 @@
     },
     {
       "date": "2026-12-30",
-      "minCny": 1489.2,
-      "safeMinCny": 1489.2,
+      "minCny": 1492.2,
+      "safeMinCny": 1492.2,
       "medianCny": 1770.18
     }
   ]

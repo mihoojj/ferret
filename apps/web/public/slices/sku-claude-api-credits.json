@@ -64,6 +64,37 @@
       "merchantGrade": "B"
     },
     {
+      "id": "live-acg-luxifa-cc-claude-api-credits-164",
+      "skuId": "claude-api-credits",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/164",
+      "title": "Claude Desktop 桌面版 20刀额度兑换码",
+      "rawPriceCny": 35,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 35.7,
+      "usdtPrice": 5.34,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "card_key",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "card_key",
+          "label": "卡密兑换",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-s692880-claude-api-credits-G33245778",
       "skuId": "claude-api-credits",
       "merchantId": "16688-s692880",
@@ -214,6 +245,31 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-luxifa-cc-claude-api-credits-138",
+      "skuId": "claude-api-credits",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/138",
+      "title": "Claude 桌面版30刀",
+      "rawPriceCny": 48,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 48.96,
+      "usdtPrice": 7.33,
+      "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-dj-aivora-cn-claude-api-credits-140-175",
       "skuId": "claude-api-credits",
       "merchantId": "aivora-cn",
@@ -227,6 +283,31 @@
       "landedPriceCny": 49.98,
       "usdtPrice": 7.48,
       "stock": 10,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-acg-luxifa-cc-claude-api-credits-139",
+      "skuId": "claude-api-credits",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/139",
+      "title": "Claude 桌面版50刀",
+      "rawPriceCny": 80,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 81.6,
+      "usdtPrice": 12.22,
+      "stock": 2,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
       "warrantyLabel": "按店规质保",
@@ -500,6 +581,43 @@
       "merchantGrade": "A"
     },
     {
+      "id": "live-acg-luxifa-cc-claude-api-credits-137",
+      "skuId": "claude-api-credits",
+      "merchantId": "luxifa-cc",
+      "merchantName": "路西法小铺",
+      "merchantPlatform": "异次元发卡",
+      "merchantSales": 4500,
+      "merchantUrl": "https://luxifa.cc/item/137",
+      "title": "Claude 桌面版10刀",
+      "rawPriceCny": 16,
+      "paymentFeeRate": 0.02,
+      "landedPriceCny": 16.32,
+      "usdtPrice": 2.44,
+      "stock": 5,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": true,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "bait_filtered",
+          "label": "异常低价卡密",
+          "tone": "risk"
+        },
+        {
+          "code": "anomaly_low",
+          "label": "异常低价预警",
+          "tone": "risk"
+        }
+      ],
+      "isBait": true,
+      "baitReason": "异常低价卡密",
+      "merchantGrade": "A"
+    },
+    {
       "id": "live-16688-16688-s692880-claude-api-credits-G39400161",
       "skuId": "claude-api-credits",
       "merchantId": "16688-s692880",
@@ -686,13 +804,13 @@
     }
   ],
   "officialCny": 133.6,
-  "quotesCount": 23,
-  "inStockCount": 15,
+  "quotesCount": 27,
+  "inStockCount": 18,
   "outOfStockCount": 0,
-  "filteredBaitCount": 8,
+  "filteredBaitCount": 9,
   "minLandedCny": 30.12,
   "minRawLandedCny": 10.1,
-  "medianLandedCny": 48.9,
+  "medianLandedCny": 48.96,
   "maxLandedCny": 131.24,
   "minSafeLandedCny": 30.12,
   "lowestMerchantId": "16688-s692880",
@@ -878,7 +996,7 @@
       "date": "2026-12-30",
       "minCny": 30.12,
       "safeMinCny": 30.12,
-      "medianCny": 48.9
+      "medianCny": 48.96
     }
   ]
 }
