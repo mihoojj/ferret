@@ -24,7 +24,7 @@
       "rawPriceCny": 66.2,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 67.52,
-      "usdtPrice": 10.09,
+      "usdtPrice": 10.11,
       "stock": 44,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -55,7 +55,7 @@
       "rawPriceCny": 112.5,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 114.75,
-      "usdtPrice": 17.15,
+      "usdtPrice": 17.18,
       "stock": 20,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -80,7 +80,7 @@
       "rawPriceCny": 127.4,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 129.95,
-      "usdtPrice": 19.42,
+      "usdtPrice": 19.45,
       "stock": 43,
       "verifiedMinutesAgo": 1,
       "deliveryType": "card_key",
@@ -116,7 +116,7 @@
       "rawPriceCny": 152.9,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 155.96,
-      "usdtPrice": 23.31,
+      "usdtPrice": 23.35,
       "stock": 45,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -147,7 +147,7 @@
       "rawPriceCny": 167.2,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 171.38,
-      "usdtPrice": 25.62,
+      "usdtPrice": 25.66,
       "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -178,7 +178,7 @@
       "rawPriceCny": 167.2,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 171.38,
-      "usdtPrice": 25.62,
+      "usdtPrice": 25.66,
       "stock": 1,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -209,7 +209,7 @@
       "rawPriceCny": 249.8,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 254.8,
-      "usdtPrice": 38.09,
+      "usdtPrice": 38.14,
       "stock": 46,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -229,42 +229,6 @@
       "merchantGrade": "A"
     },
     {
-      "id": "live-16688-16688-shuishui-apple-gift-card-G89457926",
-      "skuId": "apple-gift-card",
-      "merchantId": "16688-shuishui",
-      "merchantName": "水水 AI 小铺",
-      "merchantPlatform": "16688发卡",
-      "merchantSales": 9400,
-      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
-      "title": "【日本区】苹果App Store礼品卡 1000 日元",
-      "rawPriceCny": 54.59,
-      "paymentFeeRate": 0.025,
-      "landedPriceCny": 55.95,
-      "usdtPrice": 8.36,
-      "stock": 0,
-      "verifiedMinutesAgo": 1,
-      "deliveryType": "direct_topup",
-      "warrantyLabel": "按店规质保",
-      "requiresPassword": false,
-      "firstLoginOnly": false,
-      "isAnomalyLow": false,
-      "dataOrigin": "live",
-      "tags": [
-        {
-          "code": "reg_jp",
-          "label": "日区",
-          "tone": "neutral"
-        },
-        {
-          "code": "ios_iap",
-          "label": "iOS内购",
-          "tone": "neutral"
-        }
-      ],
-      "isBait": false,
-      "merchantGrade": "B"
-    },
-    {
       "id": "live-16688-16688-s814032-apple-gift-card-G26527306",
       "skuId": "apple-gift-card",
       "merchantId": "16688-s814032",
@@ -276,7 +240,7 @@
       "rawPriceCny": 54.6,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 55.97,
-      "usdtPrice": 8.37,
+      "usdtPrice": 8.38,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -312,7 +276,7 @@
       "rawPriceCny": 75.6,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 77.49,
-      "usdtPrice": 11.58,
+      "usdtPrice": 11.6,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -348,7 +312,7 @@
       "rawPriceCny": 78.75,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 80.72,
-      "usdtPrice": 12.07,
+      "usdtPrice": 12.08,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -384,7 +348,38 @@
       "rawPriceCny": 81.9,
       "paymentFeeRate": 0.025,
       "landedPriceCny": 83.95,
-      "usdtPrice": 12.55,
+      "usdtPrice": 12.57,
+      "stock": 0,
+      "verifiedMinutesAgo": 1,
+      "deliveryType": "direct_topup",
+      "warrantyLabel": "按店规质保",
+      "requiresPassword": false,
+      "firstLoginOnly": false,
+      "isAnomalyLow": false,
+      "dataOrigin": "live",
+      "tags": [
+        {
+          "code": "ios_iap",
+          "label": "iOS内购",
+          "tone": "neutral"
+        }
+      ],
+      "isBait": false,
+      "merchantGrade": "A"
+    },
+    {
+      "id": "live-16688-16688-shuishui-apple-gift-card-G88475692",
+      "skuId": "apple-gift-card",
+      "merchantId": "16688-shuishui",
+      "merchantName": "水水 AI 小铺",
+      "merchantPlatform": "16688发卡",
+      "merchantSales": 9400,
+      "merchantUrl": "https://www.16688.com.cn/shop/S226314",
+      "title": "【意大利区】苹果App Store礼品卡 10 欧元",
+      "rawPriceCny": 99,
+      "paymentFeeRate": 0.025,
+      "landedPriceCny": 101.48,
+      "usdtPrice": 15.19,
       "stock": 0,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -443,7 +438,7 @@
       ],
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-id99cc-apple-gift-card-9224",
@@ -457,7 +452,7 @@
       "rawPriceCny": 13.8,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 14.08,
-      "usdtPrice": 2.1,
+      "usdtPrice": 2.11,
       "stock": 3,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -480,7 +475,7 @@
       ],
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-id99cc-apple-gift-card-9225",
@@ -517,7 +512,7 @@
       ],
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-acg-id99cc-apple-gift-card-9219",
@@ -531,7 +526,7 @@
       "rawPriceCny": 24.15,
       "paymentFeeRate": 0.02,
       "landedPriceCny": 24.63,
-      "usdtPrice": 3.68,
+      "usdtPrice": 3.69,
       "stock": 99,
       "verifiedMinutesAgo": 1,
       "deliveryType": "direct_topup",
@@ -554,7 +549,7 @@
       ],
       "isBait": true,
       "baitReason": "偏离中位价过低",
-      "merchantGrade": "A"
+      "merchantGrade": "B"
     },
     {
       "id": "live-16688-16688-shuishui-apple-gift-card-G89534332",
@@ -601,10 +596,10 @@
       ],
       "isBait": true,
       "baitReason": "异常低价卡密",
-      "merchantGrade": "B"
+      "merchantGrade": "A"
     }
   ],
-  "officialCny": 133.8,
+  "officialCny": 133.6,
   "quotesCount": 17,
   "inStockCount": 7,
   "outOfStockCount": 6,
@@ -620,22 +615,16 @@
   "lowestQuoteTitle": "🇫🇷 Apple 礼品卡 5 欧元 | 法国区 | App Store、iTunes 与 Apple 账户数字代码",
   "priceHistory30d": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "minCny": 70.7,
       "safeMinCny": 69.9,
       "medianCny": 117.9
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "minCny": 71.7,
       "safeMinCny": 70.6,
       "medianCny": 118.8
-    },
-    {
-      "date": "2026-12-02",
-      "minCny": 72.3,
-      "safeMinCny": 71,
-      "medianCny": 119.3
     },
     {
       "date": "2026-12-03",
@@ -645,156 +634,162 @@
     },
     {
       "date": "2026-12-04",
+      "minCny": 72.3,
+      "safeMinCny": 71,
+      "medianCny": 119.3
+    },
+    {
+      "date": "2026-12-05",
       "minCny": 71.7,
       "safeMinCny": 70.6,
       "medianCny": 118.8
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "minCny": 70.7,
       "safeMinCny": 69.9,
       "medianCny": 117.9
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "minCny": 69.4,
       "safeMinCny": 69,
       "medianCny": 116.6
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "minCny": 68,
       "safeMinCny": 68,
       "medianCny": 115.3
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "minCny": 66.7,
       "safeMinCny": 67.1,
       "medianCny": 114.1
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "minCny": 65.7,
       "safeMinCny": 66.4,
       "medianCny": 113.2
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "minCny": 65.2,
       "safeMinCny": 66,
       "medianCny": 112.7
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "minCny": 65.3,
       "safeMinCny": 66.1,
       "medianCny": 112.8
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "minCny": 65.9,
       "safeMinCny": 66.5,
       "medianCny": 113.3
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "minCny": 66.9,
       "safeMinCny": 67.2,
       "medianCny": 114.3
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "minCny": 68.2,
       "safeMinCny": 68.1,
       "medianCny": 115.5
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "minCny": 69.5,
       "safeMinCny": 69,
       "medianCny": 116.7
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "minCny": 70.6,
       "safeMinCny": 69.7,
       "medianCny": 117.7
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "minCny": 71.3,
       "safeMinCny": 70.2,
       "medianCny": 118.4
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "minCny": 71.5,
       "safeMinCny": 70.4,
       "medianCny": 118.5
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "minCny": 71.1,
       "safeMinCny": 70.1,
       "medianCny": 118.2
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "minCny": 70.3,
       "safeMinCny": 69.5,
       "medianCny": 117.4
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "minCny": 69,
       "safeMinCny": 68.6,
       "medianCny": 116.2
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "minCny": 67.6,
       "safeMinCny": 67.6,
       "medianCny": 114.9
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "minCny": 66.3,
       "safeMinCny": 66.7,
       "medianCny": 113.6
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "minCny": 65.2,
       "safeMinCny": 65.9,
       "medianCny": 112.6
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "minCny": 64.5,
       "safeMinCny": 65.4,
       "medianCny": 112
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "minCny": 64.4,
       "safeMinCny": 65.4,
       "medianCny": 111.8
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "minCny": 64.8,
       "safeMinCny": 65.6,
       "medianCny": 112.2
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "minCny": 65.7,
       "safeMinCny": 66.3,
       "medianCny": 113.1
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "minCny": 67.52,
       "safeMinCny": 67.52,
       "medianCny": 114.75
