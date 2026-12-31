@@ -30,6 +30,7 @@ import { fetchAndValidateOpenFeedUrl, openFeedReportToQuotes } from "../adapters
 import { fetchPublicCatalogQuotes } from "../adapters/public-catalog.js";
 import { probeRelayEndpoint } from "../adapters/relay-probe.js";
 import { fetchShop16688Quotes } from "../adapters/shop16688.js";
+import { fetchWzypQuotes } from "../adapters/wzyp.js";
 import { FerretSqliteStore } from "../db/sqlite.js";
 import { appendAffParam } from "../security.js";
 
@@ -186,6 +187,11 @@ async function main() {
         note = res.note;
       } else if (entry.adapter === "catfk") {
         const res = await fetchCatfkQuotes(entry, { fxUsdCny: fx.usdCny });
+        quotes = res.quotes;
+        ok = res.ok && quotes.length > 0;
+        note = res.note;
+      } else if (entry.adapter === "wzyp") {
+        const res = await fetchWzypQuotes(entry, { fxUsdCny: fx.usdCny });
         quotes = res.quotes;
         ok = res.ok && quotes.length > 0;
         note = res.note;
