@@ -1,3 +1,6 @@
+/** Sells passing Google's Antigravity check on an account the buyer already has. */
+const ANTIGRAVITY_VERIFY_SERVICE = /反重力全自动验证|(?<!已)代过/;
+
 /**
  * Second pass over a title match: listings that mention a product but sell something else
  * (aged site accounts, one-off mail codes, relay credit, how-to guides) leave the SKU here,
@@ -47,9 +50,15 @@ const REFINERS: Record<string, (title: string) => string | null> = {
   "gemini-pro-short": (t) =>
     /18\s*个月(?:pro激活链接|直充)|\b3\s*个月/i.test(t) ? "gemini-pro-year" : "gemini-pro-short",
   "gemini-ai-ultra": (t) => {
+    if (ANTIGRAVITY_VERIFY_SERVICE.test(t)) return null;
     if (/名额/.test(t)) return "gemini-ultra-family";
     if (/ultra\s*5\s*倍/i.test(t)) return "gemini-ai-ultra-5x";
     return /gemini\s*pro/i.test(t) && !/ultra|ulrta|20x|250|200/i.test(t) ? null : "gemini-ai-ultra";
+  },
+  "gemini-ai-ultra-5x": (t) => {
+    // "正价代充/pro/ultra 5x [Free 开通 · Pro（iOS 渠道）]": the bracket is the variant being sold
+    const variant = t.match(/\[([^\]]+)\]\s*$/)?.[1] ?? "";
+    return /\bpro\b/i.test(variant) && !/ultra/i.test(variant) ? "gemini-ai-pro" : "gemini-ai-ultra-5x";
   },
   "muse-account": (t) => {
     if (/课程|教程|攻略/.test(t)) return null;
@@ -65,10 +74,11 @@ const REFINERS: Record<string, (title: string) => string | null> = {
     if (/邀请码/.test(t) && !/助力|词元|token|自助邀请|代邀请|一次|1次|\d+亿/i.test(t)) return null;
     return "muse-boost";
   },
-  "residential-ip": (t) => (/住宅|静态|isp|节点|socks|代理/i.test(t) ? "residential-ip" : null),
+  "residential-ip": (t) =>
+    !/facebook|instagram/i.test(t) && /住宅|静态|isp|节点|socks|代理/i.test(t) ? "residential-ip" : null,
   "overseas-email": (t) => {
     if (/开通的\s*free|可生图/i.test(t)) return "gpt-free-account";
-    return /短效|短期|临时|验证码|收码|接码|收信|使用时[间长]|\d+\s*分钟有效|\d+\s*小时(?:拥有|有效)|24h\s*[-–]\s*48h/i.test(t)
+    return /短效|短期|临时|租赁|出租|验证码|收码|接码|收信|使用时[间长]|\d+\s*分钟有效|\d+\s*小时(?:拥有|有效)|24h\s*[-–]\s*48h/i.test(t)
       ? null
       : "overseas-email";
   },
@@ -85,7 +95,7 @@ const REFINERS: Record<string, (title: string) => string | null> = {
   "cursor-shared": (t) => (/激活器/.test(t) ? null : "cursor-shared"),
   "gamma-ppt": (t) => (/\d\s*[–-]\s*\d\s*年/.test(t) ? null : "gamma-ppt"),
   "gemini-student": (t) => {
-    if (/这是虚拟卡/.test(t)) return "virtual-card";
+    if (/这是(?:虚拟|线上支付)卡/.test(t)) return "virtual-card";
     return /解读|教程|申请流程/.test(t) ? null : "gemini-student";
   },
   "codex-credits": (t) => {
@@ -97,6 +107,7 @@ const REFINERS: Record<string, (title: string) => string | null> = {
     return /[36]\s*个月/.test(t) ? "gemini-pro-year" : "google-ai-plus";
   },
   "gemini-ai-pro": (t) => {
+    if (/\bai\s*plus\b/i.test(t) && !/\bpro\b/i.test(t)) return "google-ai-plus";
     if (/年注册的账号|包谷歌云没封|盲盒/.test(t)) return null;
     if (/18\s*个月/.test(t)) return "gemini-pro-year";
     if (!/(?:3|6|12)\s+个月/.test(t)) return "gemini-ai-pro";
@@ -105,6 +116,8 @@ const REFINERS: Record<string, (title: string) => string | null> = {
   "gemini-ai-pro-account": (t) =>
     /(?:3|6|12)\s+个月/.test(t) ? "gemini-pro-year" : "gemini-ai-pro-account",
   "antigravity-pro": (t) => {
+    if (ANTIGRAVITY_VERIFY_SERVICE.test(t) || /中转\s*api/i.test(t)) return null;
+    if (/谷歌\s*ads/i.test(t) && !/\bpro\b/i.test(t)) return "antigravity-free";
     if (/(?:反重力|antigravity)已?封禁|不是反重力/i.test(t)) return "gemini-pro-short";
     if (/不包\s*gcp[,，、\s]*反重力|代过验证|实操指南/i.test(t)) return null;
     if (/过反重力的邮箱/.test(t)) return "antigravity-free";
