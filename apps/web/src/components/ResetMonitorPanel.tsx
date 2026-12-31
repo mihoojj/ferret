@@ -16,6 +16,7 @@ import {
   type ResetApiPayload,
   type ResetEvent,
   type ResetPlatformKey,
+  type ResetPlatformMeta,
   type ResetPost,
 } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
@@ -41,14 +42,106 @@ function toDateKey(year: number, monthIndex: number, day: number): string {
 
 export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPanelProps) {
   const [platform, setPlatform] = useState<ResetPlatformKey>(initialPlatform);
-  const [payloadMap, setPayloadMap] = useState<Record<ResetPlatformKey, ResetApiPayload>>(
-    FALLBACK_RESET_SNAPSHOTS,
-  );
+  const [payloads, setPayloads] = useState<Partial<Record<ResetPlatformKey, ResetApiPayload>>>({});
   const [loading, setLoading] = useState(false);
 
-  const meta = getPlatformMeta(platform);
-  const data = payloadMap[platform] ?? FALLBACK_RESET_SNAPSHOTS[platform];
+  const data = payloads[platform];
 
+  useEffect(() => {
+    setPlatform(initialPlatform);
+  }, [initialPlatform]);
+
+  const loadPlatform = async (key: ResetPlatformKey) => {
+    setLoading(true);
+    let fresh: ResetApiPayload | null = null;
+    try {
+      const res = await fetch(`/api/v1/resets/${key}`, { signal: AbortSignal.timeout(10_000) });
+      const json = res.ok ? ((await res.json()) as ResetApiPayload) : null;
+      if (Array.isArray(json?.events)) fresh = json;
+    } catch {
+      // Falls through to whatever is still available below
+    }
+    // The bundled snapshot is outdated, so it is a last resort and never shown while loading
+    setPayloads((prev) => ({ ...prev, [key]: fresh ?? prev[key] ?? FALLBACK_RESET_SNAPSHOTS[key] }));
+    setLoading(false);
+  };
+
+  useEffect(() => {
+    void loadPlatform(platform);
+  }, [platform]);
+
+  return (
+    <div className="space-y-4">
+      {/* Platform selector row */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          {RESET_PLATFORMS.map((p) => {
+            const active = p.key === platform;
+            return (
+              <button
+                key={p.key}
+                type="button"
+                onClick={() => setPlatform(p.key)}
+                className="inline-flex h-8 items-center gap-2 rounded-full border px-3.5 text-xs font-medium transition-colors"
+                style={
+                  active
+                    ? {
+                        borderColor: "var(--brand-border)",
+                        backgroundColor: "var(--brand-tint)",
+                        color: "var(--ink-primary)",
+                      }
+                    : {
+                        borderColor: "var(--border-subtle)",
+                        backgroundColor: "var(--bg-surface-1)",
+                        color: "var(--ink-secondary)",
+                      }
+                }
+              >
+                <BrandIcon brand={p.brand} className="h-3.5 w-3.5" />
+                <span>{p.name}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        <button
+          type="button"
+          onClick={() => void loadPlatform(platform)}
+          className="inline-flex h-8 items-center gap-1.5 rounded-full border px-3.5 text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+          style={{
+            borderColor: "var(--border-subtle)",
+            backgroundColor: "var(--bg-surface-1)",
+          }}
+        >
+          <RefreshCw className={`h-3 w-3 ${loading ? "animate-spin" : ""}`} />
+          <span>{data?.sourceMode === "live" ? "实时同步中" : "刷新数据"}</span>
+        </button>
+      </div>
+
+      {data ? (
+        <ResetDashboard key={platform} data={data} meta={getPlatformMeta(platform)} />
+      ) : (
+        <ResetSkeleton />
+      )}
+    </div>
+  );
+}
+
+/** Roughly the dashboard's blocks, so little moves when the records arrive. */
+function ResetSkeleton() {
+  return (
+    <div role="status" className="space-y-4">
+      <div className="surface-card flex h-[488px] items-center justify-center rounded-2xl text-[13px] text-[var(--ink-muted)] lg:h-[288px]">
+        <span className="animate-pulse">正在加载最新的重置记录…</span>
+      </div>
+      <div className="surface-card h-[143px] rounded-2xl sm:h-[71px]" />
+      {/* The gap is where the calendar heading goes */}
+      <div className="surface-card mt-[95px] h-[995px] rounded-2xl lg:h-[522px]" />
+    </div>
+  );
+}
+
+function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlatformMeta }) {
   // Index events by YYYY-MM-DD
   const eventsByDate = useMemo(() => {
     const map = new Map<string, ResetEvent[]>();
@@ -69,45 +162,6 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
   const [viewYear, setViewYear] = useState(initialYm.year);
   const [viewMonth, setViewMonth] = useState(initialYm.month);
   const [selectedDateKey, setSelectedDateKey] = useState(latestDateKey);
-
-  useEffect(() => {
-    setPlatform(initialPlatform);
-  }, [initialPlatform]);
-
-  const loadPlatform = async (key: ResetPlatformKey) => {
-    setLoading(true);
-    try {
-      const res = await fetch(`/api/v1/resets/${key}`);
-      if (res.ok) {
-        const json = (await res.json()) as ResetApiPayload;
-        if (json && Array.isArray(json.events)) {
-          setPayloadMap((prev) => ({ ...prev, [key]: json }));
-          const firstKey = (json.events[0] ? getEventDateKey(json.events[0]) : "") || json.today;
-          if (firstKey) {
-            const ym = parseYearMonth(firstKey);
-            setViewYear(ym.year);
-            setViewMonth(ym.month);
-            setSelectedDateKey(firstKey);
-          }
-        }
-      }
-    } catch {
-      // Keep cached snapshot gracefully
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  useEffect(() => {
-    const snap = payloadMap[platform] ?? FALLBACK_RESET_SNAPSHOTS[platform];
-    const firstKey = (snap.events[0] ? getEventDateKey(snap.events[0]) : "") || snap.today;
-    const ym = parseYearMonth(firstKey);
-    setViewYear(ym.year);
-    setViewMonth(ym.month);
-    setSelectedDateKey(firstKey);
-    void loadPlatform(platform);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [platform]);
 
   const stats = useMemo(
     () => computeResetStats(data.events, data.today),
@@ -183,52 +237,6 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
 
   return (
     <div className="space-y-4">
-      {/* Platform selector row */}
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-2">
-          {RESET_PLATFORMS.map((p) => {
-            const active = p.key === platform;
-            return (
-              <button
-                key={p.key}
-                type="button"
-                onClick={() => setPlatform(p.key)}
-                className="inline-flex h-8 items-center gap-2 rounded-full border px-3.5 text-xs font-medium transition-colors"
-                style={
-                  active
-                    ? {
-                        borderColor: "var(--brand-border)",
-                        backgroundColor: "var(--brand-tint)",
-                        color: "var(--ink-primary)",
-                      }
-                    : {
-                        borderColor: "var(--border-subtle)",
-                        backgroundColor: "var(--bg-surface-1)",
-                        color: "var(--ink-secondary)",
-                      }
-                }
-              >
-                <BrandIcon brand={p.brand} className="h-3.5 w-3.5" />
-                <span>{p.name}</span>
-              </button>
-            );
-          })}
-        </div>
-
-        <button
-          type="button"
-          onClick={() => void loadPlatform(platform)}
-          className="inline-flex h-8 items-center gap-1.5 rounded-full border px-3.5 text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
-          style={{
-            borderColor: "var(--border-subtle)",
-            backgroundColor: "var(--bg-surface-1)",
-          }}
-        >
-          <RefreshCw className={`h-3 w-3 ${loading ? "animate-spin" : ""}`} />
-          <span>{data.sourceMode === "live" ? "实时同步中" : "刷新数据"}</span>
-        </button>
-      </div>
-
       {/* Section 1: Exact Image #3 Top 2-Column Hero Card (Left Summary + Right Latest Official X Post) */}
       <div className="surface-card grid grid-cols-1 gap-6 rounded-2xl p-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:items-center lg:p-6">
         <div className="space-y-2.5">
