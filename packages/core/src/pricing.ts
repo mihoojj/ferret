@@ -479,7 +479,11 @@ export function inferQuoteMetadata(title: string): {
     deliveryType = "card_key";
   } else if (/席位|邀请|team|家庭组|车位/i.test(title)) {
     deliveryType = "team_invite";
-  } else if (/成品号|独享号|独立账号|新号/.test(title)) {
+  } else if (
+    /成品号|独享号|独立账号|新号/.test(title) ||
+    (/已开通/.test(title) &&
+      !/直充|代充|卡充|卡付|充值到自己|原号续费|自助充值|官方充值|官方代充|兑换码|激活码/i.test(title))
+  ) {
     deliveryType = "account_handover";
   }
 
