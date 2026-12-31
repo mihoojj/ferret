@@ -73,7 +73,11 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     /(?<!非|不是)成品号|(?<!非|不是)成品|独享号|白号|账密2fa|稳定老号/i.test(title) ||
     ((/plus\s*账号|pro\s*账号|plus\s*老号|pro\s*老号|(?:icloud|gmail|微软|谷歌)邮箱|已接[码马🐴]|未接[码马🐴]/i.test(
       title,
-    )) &&
+    ) ||
+      // "已开通" without a top-up signal means the subscription is already
+      // active on a merchant-owned account (ready account), e.g.
+      // "自营 Plus 巴西 Pix 已开通codex" — verified 2027-01-01.
+      /已开通/.test(title)) &&
       !isDirectTopupSignal);
   const cleanedShortCheck = title.replace(
     /不可超\d+天|囤卡[^\s，,。]*?\d+天|已养\d+天|非日抛/g,
@@ -428,7 +432,7 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     if (/(?<!非)拼车|(?<!非)合租|(?<!非)共享|车位/i.test(title) && /plus/i.test(text)) {
       return "chatgpt-plus-shared";
     }
-    if (/半价|限优惠|优惠账号|优惠号|50%/.test(title)) {
+    if (/半价|限优惠|优惠账号|优惠号|50%/.test(title) && !isAccount) {
       return "chatgpt-plus-half";
     }
     if (isShort || (price > 0 && price < 35 && /plus/i.test(text))) {
