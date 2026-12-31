@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import type {
   CatalogSummarySlice,
@@ -8,6 +8,7 @@ import type {
   RelayProvider,
   ResetPlatformKey,
   SkuItem,
+  SkuSummary,
   SubscriptionQuote,
 } from "@ferret/core";
 import { CommandSearch } from "./CommandSearch";
@@ -23,6 +24,7 @@ import { SiteFooter } from "./SiteFooter";
 import { SiteHeader, type TopChannelKey } from "./SiteHeader";
 import { formatAge, useNow } from "@/lib/freshness";
 import { formatCny } from "@/lib/price";
+import { useSkuQuotes } from "@/lib/use-sku-quotes";
 
 const CHANNEL_SIDEBAR_TITLE: Record<
   "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra",
@@ -36,11 +38,19 @@ const CHANNEL_SIDEBAR_TITLE: Record<
   infra: "创作与配套",
 };
 
-interface WorkbenchProps {
-  summary: CatalogSummarySlice;
-  skus: SkuItem[];
+/** Long enough to skip rows the pointer only passes over on its way down the list. */
+const HOVER_PREFETCH_MS = 100;
+
+export interface WorkbenchData {
+  summary: Omit<CatalogSummarySlice, "skus">;
+  skus: SkuSummary[];
+  /** The SKU the page opens on, with quotes. Null on pages that show no quote table. */
+  initialSku: SkuItem | null;
   relays: RelayProvider[];
   regions: OfficialRegionOffer[];
+}
+
+interface WorkbenchProps extends WorkbenchData {
   initialChannel?: TopChannelKey;
   initialSkuId?: string;
 }
@@ -90,6 +100,7 @@ function channelToPath(ch: TopChannelKey): string {
 export function Workbench({
   summary,
   skus,
+  initialSku,
   relays,
   regions,
   initialChannel = "gpt",
@@ -214,7 +225,7 @@ export function Workbench({
   }, [skus, channel]);
 
   const groupedChannelSkus = useMemo(() => {
-    const groups = new Map<string, SkuItem[]>();
+    const groups = new Map<string, SkuSummary[]>();
     for (const item of channelSkus) {
       const arr = groups.get(item.subGroup) ?? [];
       arr.push(item);
@@ -223,10 +234,25 @@ export function Workbench({
     return Array.from(groups.entries());
   }, [channelSkus]);
 
-  const activeSku = useMemo(
+  const activeMeta = useMemo(
     () => channelSkus.find((s) => s.id === activeSkuId) ?? channelSkus[0] ?? skus[0]!,
     [channelSkus, activeSkuId, skus],
   );
+  const {
+    activeSku,
+    state: skuState,
+    load: loadSku,
+  } = useSkuQuotes(initialSku, isBrandChannel(channel) ? activeMeta.id : null);
+  const shownSku = useMemo<SkuItem>(
+    () => activeSku ?? { ...activeMeta, quotes: [] },
+    [activeSku, activeMeta],
+  );
+
+  const hoverTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const prefetchSoon = (skuId: string) => {
+    clearTimeout(hoverTimer.current);
+    hoverTimer.current = setTimeout(() => void loadSku(skuId), HOVER_PREFETCH_MS);
+  };
 
   const compareIds = useMemo(() => compareItems.map((i) => i.quote.id), [compareItems]);
 
@@ -267,7 +293,7 @@ export function Workbench({
       />
 
       {startedAtHome && channel === "gpt" ? (
-        <CompactHero marquee={summary.marquee} skus={summary.skus} onSelectSku={jumpToSku} />
+        <CompactHero marquee={summary.marquee} skus={skus} onSelectSku={jumpToSku} />
       ) : null}
 
       {/* Exact v3 Full-Width Product Workbench (1560px) */}
@@ -291,7 +317,7 @@ export function Workbench({
                 className="flex min-h-11 w-full items-center gap-2 px-2.5 text-left text-sm lg:hidden"
               >
                 <span className="min-w-0 flex-1 truncate font-medium text-[var(--ink-primary)]">
-                  {activeSku.shortName}
+                  {activeMeta.shortName}
                 </span>
                 <span className="shrink-0 text-xs text-[var(--ink-secondary)]">
                   切换规格 · {channelSkus.length}
@@ -322,7 +348,7 @@ export function Workbench({
                       </div>
                       <div className="flex flex-col gap-0.5">
                         {items.map((item) => {
-                          const selected = item.id === activeSku.id;
+                          const selected = item.id === activeMeta.id;
                           return (
                             <a
                               key={item.id}
@@ -331,6 +357,8 @@ export function Workbench({
                                 e.preventDefault();
                                 handleSelectSku(item.id);
                               }}
+                              onMouseEnter={() => prefetchSoon(item.id)}
+                              onMouseLeave={() => clearTimeout(hoverTimer.current)}
                               className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-lg border px-2.5 py-2 text-left text-[13.5px] transition-colors"
                               style={
                                 selected
@@ -378,7 +406,9 @@ export function Workbench({
 
             {/* Right Quote Pane + Bottom Decision Deck */}
             <QuoteTable
-              sku={activeSku}
+              sku={shownSku}
+              loadState={skuState}
+              onRetry={() => void loadSku(activeMeta.id)}
               allSkus={skus}
               regions={regions}
               fxUsdCny={summary.fxUsdCny}

@@ -1,11 +1,6 @@
 import type { Metadata } from "next";
 import { Workbench } from "@/components/Workbench";
-import {
-  loadAllSkuSlices,
-  loadRegionsSlice,
-  loadRelaysSlice,
-  loadSummarySlice,
-} from "@/lib/slices";
+import { loadWorkbenchData } from "@/lib/workbench-data";
 
 export const revalidate = 300;
 
@@ -16,20 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default async function RegionsPage() {
-  const [summary, skus, relaysSlice, regionsSlice] = await Promise.all([
-    loadSummarySlice(),
-    loadAllSkuSlices(),
-    loadRelaysSlice(),
-    loadRegionsSlice(),
-  ]);
-
-  return (
-    <Workbench
-      summary={summary}
-      skus={skus}
-      relays={relaysSlice.items}
-      regions={regionsSlice.items}
-      initialChannel="regions"
-    />
-  );
+  return <Workbench {...await loadWorkbenchData("regions")} initialChannel="regions" />;
 }

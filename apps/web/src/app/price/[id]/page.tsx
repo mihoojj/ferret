@@ -3,13 +3,8 @@ import { notFound } from "next/navigation";
 import { SKUS } from "@ferret/core";
 import { Workbench } from "@/components/Workbench";
 import type { TopChannelKey } from "@/components/SiteHeader";
-import {
-  loadAllSkuSlices,
-  loadRegionsSlice,
-  loadRelaysSlice,
-  loadSkuSlice,
-  loadSummarySlice,
-} from "@/lib/slices";
+import { loadSkuSlice } from "@/lib/slices";
+import { loadWorkbenchData } from "@/lib/workbench-data";
 
 export const revalidate = 300;
 
@@ -33,27 +28,12 @@ export default async function PriceDetailPage(context: {
   params: Promise<{ id: string }>;
 }) {
   const { id } = await context.params;
-  const [summary, skus, relaysSlice, regionsSlice] = await Promise.all([
-    loadSummarySlice(),
-    loadAllSkuSlices(),
-    loadRelaysSlice(),
-    loadRegionsSlice(),
-  ]);
-
-  const target = skus.find((s) => s.id === id);
+  const data = await loadWorkbenchData("gpt", id);
+  const target = data.initialSku;
   if (!target) notFound();
 
   const initialChannel: TopChannelKey =
     target.categoryGroup === "creative" ? "infra" : target.categoryGroup;
 
-  return (
-    <Workbench
-      summary={summary}
-      skus={skus}
-      relays={relaysSlice.items}
-      regions={regionsSlice.items}
-      initialChannel={initialChannel}
-      initialSkuId={target.id}
-    />
-  );
+  return <Workbench {...data} initialChannel={initialChannel} initialSkuId={target.id} />;
 }

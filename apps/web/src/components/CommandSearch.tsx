@@ -2,14 +2,14 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { Search, X } from "lucide-react";
-import type { RelayProvider, SkuItem } from "@ferret/core";
+import type { RelayProvider, SkuSummary } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
 import { formatCny } from "@/lib/price";
 
 interface CommandSearchProps {
   open: boolean;
   onClose: () => void;
-  skus: SkuItem[];
+  skus: SkuSummary[];
   relays: RelayProvider[];
   onPickSku: (skuId: string) => void;
   onOpenRelays: () => void;
