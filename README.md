@@ -135,7 +135,7 @@ claude mcp add ferret -- npx -y ferret-price-mcp
 ferret/
 ├── apps/web/                 # Next.js 15 + Tailwind v4 前端工作台与 API 路由
 ├── packages/core/            # 领域类型、到手价与避坑分类引擎、Drizzle Schema、基础目录
-├── packages/adapters/        # OpenFeed / 独角数卡 / 中转探活 / 实时汇率适配器 + Node 22 SQLite
+├── packages/adapters/        # OpenFeed / 独角数卡 / 链动小铺 / 中转探活 / 实时汇率适配器 + Node 22 SQLite
 ├── packages/mcp/             # 免 Key MCP Server (ferret-price-mcp)
 ├── registry/                 # 社区 PR 商家与中转注册表（CI 自动校验）
 ├── .github/                  # Issue 模板、CI 与定时同步 Workflow
