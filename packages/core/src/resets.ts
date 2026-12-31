@@ -140,6 +140,11 @@ export function isResetCreditEvent(ev: ResetEvent): boolean {
   return ev.type === "reset_credit" || /卡|credit|banked/i.test(`${ev.label} ${ev.displayLabel || ""}`);
 }
 
+/** Announced for a time still ahead: nothing has been reset yet. */
+export function isPendingReset(ev: ResetEvent): boolean {
+  return ev.presentation?.phase === "announced" && !ev.presentation.expired;
+}
+
 export function formatMonthDayZh(dateKey: string | null | undefined): string {
   if (!dateKey) return "暂无记录";
   const m = dateKey.match(/^(\d{4})-(\d{2})-(\d{2})$/);
@@ -160,6 +165,7 @@ export function formatPostTimeZh(iso?: string | null): string {
 }
 
 export function getEventStatusLabel(ev: ResetEvent): string {
+  if (isPendingReset(ev)) return "等待生效";
   const p = String(ev.presentation?.status || ev.status || "").toLowerCase();
   if (p === "confirmed" || ev.confirmedAt) return "确认完成原帖";
   if (p === "likely_completed") return "已生效 · 按预计时间";
@@ -167,7 +173,9 @@ export function getEventStatusLabel(ev: ResetEvent): string {
   return "官方原帖";
 }
 
-export function computeResetStats(events: ResetEvent[], todayKey: string): ResetStatsSummary {
+/** Counts resets that happened; pending announcements are left out. */
+export function computeResetStats(allEvents: ResetEvent[], todayKey: string): ResetStatsSummary {
+  const events = allEvents.filter((ev) => !isPendingReset(ev));
   const todayMs = Date.parse(`${todayKey}T23:59:59+08:00`) || Date.now();
   const cutoffMs = todayMs - 90 * 24 * 3600 * 1000;
 

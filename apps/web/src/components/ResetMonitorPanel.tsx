@@ -12,6 +12,7 @@ import {
   getEventDateKey,
   getEventStatusLabel,
   getPlatformMeta,
+  isPendingReset,
   isResetCreditEvent,
   type ResetApiPayload,
   type ResetEvent,
@@ -155,18 +156,30 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
     return map;
   }, [data.events]);
 
-  const latestEvent = data.events[0] ?? null;
-  const latestDateKey = (latestEvent ? getEventDateKey(latestEvent) : "") || data.today;
+  const stats = useMemo(
+    () => computeResetStats(data.events, data.today),
+    [data.events, data.today],
+  );
+
+  // The feed is not in date order, so pick by date instead of taking the first event
+  const pendingEvent = data.events.find(isPendingReset) ?? null;
+  const lastResetEvent =
+    data.events.find(
+      (ev) =>
+        !isPendingReset(ev) &&
+        !isResetCreditEvent(ev) &&
+        getEventDateKey(ev) === stats.lastQuotaResetDate,
+    ) ?? null;
+  const headlineEvent = pendingEvent ?? lastResetEvent ?? data.events[0] ?? null;
+  const latestDateKey =
+    (pendingEvent && getEventDateKey(pendingEvent)) ||
+    Array.from(eventsByDate.keys()).sort().at(-1) ||
+    data.today;
 
   const initialYm = parseYearMonth(latestDateKey);
   const [viewYear, setViewYear] = useState(initialYm.year);
   const [viewMonth, setViewMonth] = useState(initialYm.month);
   const [selectedDateKey, setSelectedDateKey] = useState(latestDateKey);
-
-  const stats = useMemo(
-    () => computeResetStats(data.events, data.today),
-    [data.events, data.today],
-  );
 
   // Build Monday-first monthly calendar grid
   const calendarDays = useMemo(() => {
@@ -212,11 +225,14 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
 
   const monthResetCount = useMemo(() => {
     const prefix = `${viewYear}-${String(viewMonth + 1).padStart(2, "0")}`;
-    return data.events.filter((ev) => getEventDateKey(ev).startsWith(prefix)).length;
+    return data.events.filter(
+      (ev) => !isPendingReset(ev) && getEventDateKey(ev).startsWith(prefix),
+    ).length;
   }, [data.events, viewYear, viewMonth]);
 
   const selectedEvents = eventsByDate.get(selectedDateKey) ?? [];
   const primarySelectedEvent = selectedEvents[0] ?? null;
+  const selectedWording = primarySelectedEvent && getStageWording(primarySelectedEvent);
 
   const stepMonth = (delta: number) => {
     const next = new Date(viewYear, viewMonth + delta, 1);
@@ -231,9 +247,8 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
     setSelectedDateKey(data.today);
   };
 
-  const latestPost = latestEvent?.posts?.[0];
-  const latestScope =
-    latestEvent?.presentation?.audienceZh || latestEvent?.scope || `未说明适用范围 · ${meta.name}`;
+  const headlineScope =
+    headlineEvent?.presentation?.audienceZh || headlineEvent?.scope || `未说明适用范围 · ${meta.name}`;
 
   return (
     <div className="space-y-4">
@@ -243,31 +258,41 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
           <div className="inline-flex items-center gap-2 text-xs text-[var(--ink-secondary)]">
             <span
               className="h-2 w-2 rounded-full"
-              style={{ backgroundColor: "var(--status-ok)" }}
+              style={{ backgroundColor: pendingEvent ? "var(--status-warn)" : "var(--status-ok)" }}
             />
-            <span>暂无新的待生效预告</span>
+            <span>{pendingEvent ? "有新的待生效预告" : "暂无新的待生效预告"}</span>
           </div>
 
           <h2 className="text-lg font-semibold tracking-tight text-[var(--ink-primary)] sm:text-[21px]">
-            上一次额度重置：{formatMonthDayZh(stats.lastQuotaResetDate)}确认
+            {pendingEvent
+              ? `${isResetCreditEvent(pendingEvent) ? "重置卡发放" : "额度重置"}预告：${
+                  pendingEvent.estimate?.label ||
+                  pendingEvent.schedule?.label ||
+                  formatMonthDayZh(getEventDateKey(pendingEvent))
+                }`
+              : `上一次额度重置：${formatMonthDayZh(stats.lastQuotaResetDate)}${
+                  lastResetEvent?.status === "confirmed" ? "确认" : ""
+                }`}
           </h2>
 
-          <p className="text-xs text-[var(--ink-secondary)]">适用范围：{latestScope}</p>
+          <p className="text-xs text-[var(--ink-secondary)]">适用范围：{headlineScope}</p>
 
           <p className="max-w-xl text-xs leading-relaxed text-[var(--ink-muted)]">
-            确认时间不代表精确到账时间。不预测尚未宣布的下一次重置。{meta.accountsLabel} 宣布后，这里会第一时间更新预计时间与原帖。
+            {pendingEvent
+              ? `尚未确认生效。时间为预计，可能变动，以原帖为准。上一次额度重置：${formatMonthDayZh(stats.lastQuotaResetDate)}。`
+              : `确认时间不代表精确到账时间。不预测尚未宣布的下一次重置。${meta.accountsLabel} 宣布后，这里会第一时间更新预计时间与原帖。`}
           </p>
         </div>
 
         <div>
-          {latestEvent ? (
+          {headlineEvent ? (
             <OfficialXPostCard
-              post={latestPost}
+              post={headlineEvent.posts?.[0]}
               fallbackAuthor={`@${meta.handles[0]}`}
-              fallbackText={latestEvent.title || latestEvent.label}
-              fallbackUrl={latestEvent.url || meta.sourceUrl}
-              fallbackTime={latestEvent.confirmedAt || latestEvent.createdAt}
-              statusBadge={getEventStatusLabel(latestEvent)}
+              fallbackText={headlineEvent.title || headlineEvent.label}
+              fallbackUrl={headlineEvent.url || meta.sourceUrl}
+              fallbackTime={headlineEvent.confirmedAt || headlineEvent.createdAt}
+              statusBadge={getEventStatusLabel(headlineEvent)}
             />
           ) : null}
         </div>
@@ -357,6 +382,7 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
                 const hasEvents = cell.events.length > 0;
                 const isCreditOnly =
                   hasEvents && cell.events.every((ev) => isResetCreditEvent(ev));
+                const isPendingOnly = hasEvents && cell.events.every(isPendingReset);
 
                 return (
                   <button
@@ -372,6 +398,7 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
                             ? "rgba(245, 158, 11, 0.28)"
                             : "rgba(16, 185, 129, 0.28)"
                           : "var(--border-subtle)",
+                      borderStyle: isPendingOnly ? "dashed" : "solid",
                       backgroundColor: hasEvents
                         ? isCreditOnly
                           ? "rgba(245, 158, 11, 0.08)"
@@ -416,7 +443,7 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
                               }
                         }
                       >
-                        {isCreditOnly ? "重置卡" : "额度重置"}
+                        {isPendingOnly ? "预告" : isCreditOnly ? "重置卡" : "额度重置"}
                       </span>
                     ) : null}
                   </button>
@@ -446,13 +473,13 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
                     <div className="flex items-center gap-1.5 text-xs">
                       <span
                         className="h-1.5 w-1.5 rounded-full"
-                        style={{ backgroundColor: "var(--status-ok)" }}
+                        style={{ backgroundColor: selectedWording?.color }}
                       />
-                      <span style={{ color: "var(--status-ok)" }}>
+                      <span style={{ color: selectedWording?.color }}>
                         {getAuthorProfile(
                           primarySelectedEvent.posts?.[0]?.author || `@${meta.handles[0]}`,
                         ).displayName}{" "}
-                        已确认
+                        {selectedWording?.verb}
                       </span>
                     </div>
 
@@ -461,7 +488,7 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
                     </h4>
 
                     <p className="font-mono-num text-[11.5px] text-[var(--ink-muted)]">
-                      确认帖{" "}
+                      {selectedWording?.post}{" "}
                       {formatPostTimeZh(
                         primarySelectedEvent.posts?.[0]?.publishedAt ||
                           primarySelectedEvent.confirmedAt ||
@@ -484,7 +511,7 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
                       fallbackText={primarySelectedEvent.title || primarySelectedEvent.label}
                       fallbackUrl={primarySelectedEvent.url || meta.sourceUrl}
                       fallbackTime={primarySelectedEvent.confirmedAt || primarySelectedEvent.createdAt}
-                      statusBadge="确认完成"
+                      statusBadge={selectedWording?.badge ?? ""}
                     />
                   ) : (
                     <ReceiptVerifiedCard
@@ -576,6 +603,17 @@ function ResetDashboard({ data, meta }: { data: ResetApiPayload; meta: ResetPlat
       </div>
     </div>
   );
+}
+
+/** Only call a reset confirmed when the feed does. */
+function getStageWording(ev: ResetEvent) {
+  if (isPendingReset(ev)) {
+    return { verb: "已预告", post: "预告帖", badge: "等待生效", color: "var(--status-warn)" };
+  }
+  if (ev.status === "confirmed") {
+    return { verb: "已确认", post: "确认帖", badge: "确认完成", color: "var(--status-ok)" };
+  }
+  return { verb: "已公布", post: "官方帖", badge: "尚无完成确认", color: "var(--status-warn)" };
 }
 
 function StatCell({ label, value }: { label: string; value: string }) {

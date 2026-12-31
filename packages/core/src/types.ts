@@ -201,6 +201,9 @@ export interface ResetEventEstimate {
 
 export interface ResetEventPresentation {
   status?: string;
+  /** "announced" until the reset starts; `expired` is set once its expected window has passed. */
+  phase?: string;
+  expired?: boolean;
   reportedAt?: string;
   scopeKnown?: boolean;
   scopeLabel?: string | null;
