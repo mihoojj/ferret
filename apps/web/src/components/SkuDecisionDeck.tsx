@@ -6,12 +6,13 @@ import {
   SKU_TO_OFFICIAL_PRODUCT,
   type OfficialRegionOffer,
   type SkuItem,
+  type SkuSummary,
 } from "@ferret/core";
 import { formatCny } from "@/lib/price";
 
 interface SkuDecisionDeckProps {
   sku: SkuItem;
-  allSkus: SkuItem[];
+  allSkus: SkuSummary[];
   regions: OfficialRegionOffer[];
   currency: "CNY" | "USDT";
   fxUsdCny?: number;

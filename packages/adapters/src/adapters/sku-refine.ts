@@ -119,7 +119,17 @@ const REFINERS: Record<string, (title: string) => string | null> = {
   },
 };
 
+/** One subscription split between strangers ("三人车", "拼车", "4人共享"), but not "非拼车". */
+const SHARED_SEAT =
+  /(?<![非不])(?:拼车|合租)|[二两三四五六七八九十2-9]\s*人\s*(?:车|共享|拼|合租)/;
+/** Personal plans. A shared seat is a different product, and these brands have no SKU for it. */
+const PERSONAL_PLAN = /^(?:claude-(?:pro|max)|supergrok|grok-)/;
+
 export function refineSku(skuId: string, title: string): string | null {
+  if (SHARED_SEAT.test(title)) {
+    if (PERSONAL_PLAN.test(skuId)) return null;
+    if (skuId === "chatgpt-plus" || skuId === "chatgpt-plus-account") return "chatgpt-plus-shared";
+  }
   const refine = REFINERS[skuId];
   return refine ? refine(title) : skuId;
 }

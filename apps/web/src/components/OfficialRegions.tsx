@@ -2,13 +2,13 @@
 
 import { useMemo, useState } from "react";
 import { Check } from "lucide-react";
-import { SKU_TO_OFFICIAL_PRODUCT, type OfficialRegionOffer, type SkuItem } from "@ferret/core";
+import { SKU_TO_OFFICIAL_PRODUCT, type OfficialRegionOffer, type SkuSummary } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
 import { formatCny } from "@/lib/price";
 
 interface OfficialRegionsProps {
   regions: OfficialRegionOffer[];
-  skus?: SkuItem[];
+  skus?: SkuSummary[];
   onSelectSku?: (skuId: string) => void;
 }
 
@@ -23,7 +23,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
   );
 
   const skuByOfficialProduct = useMemo(() => {
-    const map = new Map<string, SkuItem>();
+    const map = new Map<string, SkuSummary>();
     for (const [skuId, prodName] of Object.entries(SKU_TO_OFFICIAL_PRODUCT)) {
       if (map.has(prodName)) continue;
       const found = skus.find((s) => s.id === skuId);

@@ -8,6 +8,7 @@ import {
   type OfficialRegionOffer,
   type ResetPlatformKey,
   type SkuItem,
+  type SkuSummary,
   type SubscriptionQuote,
 } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
@@ -16,10 +17,14 @@ import { SkuDecisionDeck } from "./SkuDecisionDeck";
 import { formatAge } from "@/lib/freshness";
 import { buildOutboundUrl } from "@/lib/outbound";
 import { formatCny } from "@/lib/price";
+import type { SkuLoadState } from "@/lib/use-sku-quotes";
 
 interface QuoteTableProps {
+  /** Has no quotes until loadState is "ready"; the summary fields are always filled in. */
   sku: SkuItem;
-  allSkus: SkuItem[];
+  loadState: SkuLoadState;
+  onRetry: () => void;
+  allSkus: SkuSummary[];
   regions: OfficialRegionOffer[];
   fxUsdCny: number;
   generatedAt: string;
@@ -58,6 +63,8 @@ function groupByMerchant(quotes: SubscriptionQuote[]): MerchantGroup[] {
 
 export function QuoteTable({
   sku,
+  loadState,
+  onRetry,
   allSkus,
   regions,
   fxUsdCny,
@@ -134,11 +141,12 @@ export function QuoteTable({
   };
 
   const headlineQuote = filteredQuotes[0];
-  const currentMin = headlineQuote
-    ? currency === "CNY"
-      ? headlineQuote.landedPriceCny
-      : headlineQuote.usdtPrice
-    : 0;
+  // The summary already knows the lowest price, so it can show before the quotes arrive
+  const headlineCny =
+    headlineQuote?.landedPriceCny ??
+    (loadState !== "ready" && sku.inStockCount > 0 ? sku.minLandedCny : 0);
+  const currentMin =
+    currency === "CNY" ? headlineCny : (headlineQuote?.usdtPrice ?? headlineCny / fxUsdCny);
   const formatKpi = (cny: number) => {
     if (currency === "USDT") return `$${(cny / fxUsdCny).toFixed(1)}`;
     return cny < 10 ? formatCny(cny) : `¥${cny.toFixed(0)}`;
@@ -178,8 +186,8 @@ export function QuoteTable({
     return () => clearTimeout(timer);
   }, [revealed]);
   const vsOfficialPct =
-    headlineQuote && sku.officialCny > 0
-      ? Math.round((1 - headlineQuote.landedPriceCny / sku.officialCny) * 100)
+    headlineCny > 0 && sku.officialCny > 0
+      ? Math.round((1 - headlineCny / sku.officialCny) * 100)
       : 0;
 
   const quotaRef = SKU_QUOTA_REFERENCES[sku.id];
@@ -252,7 +260,7 @@ export function QuoteTable({
               className="font-num -my-1 text-[44px] leading-none font-semibold tracking-[-0.03em]"
               style={{ color: "var(--qt-accent-ink)" }}
             >
-              {headlineQuote ? (
+              {headlineCny > 0 ? (
                 <>
                   <span className="mr-0.5 text-[26px] font-medium">
                     {currency === "CNY" ? "¥" : "$"}
@@ -281,7 +289,7 @@ export function QuoteTable({
                 <span className="text-[var(--status-warn)]">
                   比官方美区贵 {Math.abs(vsOfficialPct)}%
                 </span>
-              ) : headlineQuote && sku.officialCny > 0 ? (
+              ) : headlineCny > 0 && sku.officialCny > 0 ? (
                 <span>与官方美区接近</span>
               ) : null}
               {sku.lowRegionNote ? (
@@ -290,14 +298,19 @@ export function QuoteTable({
             </div>
           </div>
 
-          <PriceSpread
-            points={spreadPoints}
-            matchingIds={matchingIds}
-            medianCny={sku.medianLandedCny}
-            officialCny={sku.officialCny}
-            format={formatKpi}
-            onPick={revealQuote}
-          />
+          {loadState === "ready" ? (
+            <PriceSpread
+              points={spreadPoints}
+              matchingIds={matchingIds}
+              medianCny={sku.medianLandedCny}
+              officialCny={sku.officialCny}
+              format={formatKpi}
+              onPick={revealQuote}
+            />
+          ) : sku.inStockCount >= 3 ? (
+            // Same height as the axis, so the list below does not jump when it appears
+            <div className="h-[76px]" />
+          ) : null}
         </div>
 
         {/* Restrained 1-line Official Quota Reference (for key subscription tiers) */}
@@ -342,8 +355,11 @@ export function QuoteTable({
         <div className="flex flex-col gap-3 px-4 py-3.5 sm:px-6">
           <div className="flex flex-wrap items-center gap-1.5">
             <h2 className="mr-auto text-[15px] font-semibold text-[var(--ink-primary)]">
-              <span className="font-num">{filteredQuotes.length}</span> 条报价
-              {filteredQuotes.length < sku.quotesCount ? (
+              <span className="font-num">
+                {loadState === "ready" ? filteredQuotes.length : sku.quotesCount}
+              </span>{" "}
+              条报价
+              {loadState === "ready" && filteredQuotes.length < sku.quotesCount ? (
                 <span className="font-num ml-2 text-[13px] font-normal text-[var(--ink-muted)]">
                   共 {sku.quotesCount} 条
                 </span>
@@ -418,7 +434,20 @@ export function QuoteTable({
           <span className="text-right">对比 / 直达</span>
         </div>
 
-        {filteredQuotes.length === 0 ? (
+        {loadState === "loading" ? (
+          <QuoteSkeleton />
+        ) : loadState === "failed" ? (
+          <div className="flex flex-col items-center justify-center gap-3 px-6 py-12 text-center">
+            <p className="text-[13px] text-[var(--ink-secondary)]">报价没有加载出来，请检查网络后重试。</p>
+            <button
+              type="button"
+              onClick={onRetry}
+              className="cta-primary h-9 rounded-full px-4 text-[13px] font-medium"
+            >
+              重新加载
+            </button>
+          </div>
+        ) : filteredQuotes.length === 0 ? (
           <div className="flex flex-col items-center justify-center gap-2 px-6 py-12 text-center">
             <ShieldAlert className="h-5 w-5 text-[var(--ink-muted)]" />
             <p className="text-[13px] text-[var(--ink-secondary)]">
@@ -708,14 +737,35 @@ export function QuoteTable({
       </div>
 
       {/* 5. Bottom Decision Deck: 30d Chart + Snapshot + Embedded Official Regions + Spec Buying Guide */}
-      <SkuDecisionDeck
-        sku={sku}
-        allSkus={allSkus}
-        regions={regions}
-        currency={currency}
-        fxUsdCny={fxUsdCny}
-        onSelectSku={onSelectSku}
-      />
+      {loadState === "ready" ? (
+        <SkuDecisionDeck
+          sku={sku}
+          allSkus={allSkus}
+          regions={regions}
+          currency={currency}
+          fxUsdCny={fxUsdCny}
+          onSelectSku={onSelectSku}
+        />
+      ) : null}
+    </div>
+  );
+}
+
+/** Row-height placeholders, so the page keeps its length while quotes load. */
+function QuoteSkeleton() {
+  return (
+    <div role="status" aria-label="正在加载报价" className="divide-y">
+      {Array.from({ length: 8 }, (_, i) => (
+        <div
+          key={i}
+          className="flex h-[118px] animate-pulse items-center gap-6 px-4 sm:px-6 lg:h-[74px]"
+          style={{ borderColor: "var(--qt-border)" }}
+        >
+          <span className="h-3.5 w-24 rounded bg-[var(--bg-surface-3)] lg:w-32" />
+          <span className="h-3.5 flex-1 rounded bg-[var(--bg-surface-2)]" />
+          <span className="h-3.5 w-16 rounded bg-[var(--bg-surface-3)]" />
+        </div>
+      ))}
     </div>
   );
 }

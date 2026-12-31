@@ -1,12 +1,12 @@
 "use client";
 
-import type { CatalogSummarySlice } from "@ferret/core";
+import type { CatalogSummarySlice, SkuSummary } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
 import { formatCny } from "@/lib/price";
 
 interface CompactHeroProps {
   marquee: CatalogSummarySlice["marquee"];
-  skus: CatalogSummarySlice["skus"];
+  skus: SkuSummary[];
   onSelectSku: (skuId: string) => void;
 }
 

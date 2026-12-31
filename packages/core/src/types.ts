@@ -105,6 +105,9 @@ export interface SkuItem {
   quotes: SubscriptionQuote[];
 }
 
+/** A SKU without its quotes: enough for navigation, search and price labels. */
+export type SkuSummary = Omit<SkuItem, "quotes">;
+
 export interface RelayProvider {
   id: string;
   name: string;
@@ -328,5 +331,5 @@ export interface CatalogSummarySlice {
   totalQuotesCount?: number;
   filteredBaitTotal?: number;
   marquee: MarqueeProduct[];
-  skus: Array<Omit<SkuItem, "quotes">>;
+  skus: SkuSummary[];
 }
