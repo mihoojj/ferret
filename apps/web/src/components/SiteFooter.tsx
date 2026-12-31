@@ -37,7 +37,7 @@ export function SiteFooter({ onOpenFeedback }: { onOpenFeedback?: () => void }) 
       <div className="mx-auto max-w-[1560px] px-4 pt-8 pb-4 sm:px-6 lg:px-8">
         {/* Clean Business & Merchant Onboarding Strip */}
         <div
-          className="flex flex-col justify-between gap-4 rounded-xl border px-5 py-4 lg:flex-row lg:items-center"
+          className="flex flex-col justify-between gap-4 rounded-2xl border px-5 py-4 lg:flex-row lg:items-center"
           style={{
             borderColor: "var(--border-subtle)",
             backgroundColor: "var(--bg-surface-1)",
@@ -55,7 +55,7 @@ export function SiteFooter({ onOpenFeedback }: { onOpenFeedback?: () => void }) 
           <div className="flex flex-wrap items-center gap-2">
             <a
               href="/promote"
-              className="inline-flex h-8.5 items-center rounded-[7px] border px-3.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+              className="inline-flex h-8.5 items-center rounded-full border px-3.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
               style={{
                 borderColor: "var(--border-subtle)",
                 backgroundColor: "var(--bg-surface-2)",
@@ -65,7 +65,7 @@ export function SiteFooter({ onOpenFeedback }: { onOpenFeedback?: () => void }) 
             </a>
             <a
               href="/pro"
-              className="inline-flex h-8.5 items-center rounded-[7px] border px-3.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+              className="inline-flex h-8.5 items-center rounded-full border px-3.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
               style={{
                 borderColor: "var(--border-subtle)",
                 backgroundColor: "var(--bg-surface-2)",
@@ -75,7 +75,7 @@ export function SiteFooter({ onOpenFeedback }: { onOpenFeedback?: () => void }) 
             </a>
             <a
               href="/submit"
-              className="cta-primary inline-flex h-8.5 items-center rounded-[7px] px-3.5 text-xs font-semibold"
+              className="cta-primary inline-flex h-8.5 items-center rounded-full px-3.5 text-xs font-semibold"
             >
               商家免费收录
             </a>

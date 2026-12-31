@@ -20,7 +20,7 @@
 | 语义角色 | Dark（默认） | Light（切换） | 严格用途 |
 | :--- | :--- | :--- | :--- |
 | 页面主背景 `--bg-canvas` | `#09090B` (`zinc-950`) | `#FAFAFA` | 全站主画布 |
-| 深层底槽 `--bg-canvas-deep` | `#060608` | `#F4F4F5` | 跑马灯条、页脚深底 |
+| 深层底槽 `--bg-canvas-deep` | `#060608` | `#F4F4F5` | 页脚深底 |
 | 卡片与侧栏 `--bg-surface-1` | `#111113` (`zinc-900`) | `#FFFFFF` | 左侧 SKU 栏、KPI 摘要卡、报价表、重置监控卡 |
 | 次级表面 `--bg-surface-2` | `#18181B` | `#F4F4F5` | 搜索框、分段底槽、表头筛选条、X 原帖内卡 |
 | 极细边框 `--border-subtle` | `rgba(255,255,255,0.08)` | `rgba(9,9,11,0.085)` | 全站统一中性细线边框 |
@@ -37,20 +37,21 @@
 
 ## 3. 开源标准字体阶梯（Ant Design 5 × Vercel Geist `14px` 基础体系）
 
-- **无衬线正文字体**：`"Inter", "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif`
-- **等宽数字字体**：`"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`（所有价格、倍率、销量、延迟、时间强制 `tabular-nums`）
+- **无衬线正文字体**：`"Geist"（自托管 `public/fonts`，只含拉丁字母与数字）, "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif`
+- **数字**：与正文同字体，用 `.font-num` 开启 `tabular-nums` 对齐；不用等宽字体，否则 Windows 上夹在数字里的中文会变成点阵字
 - **核心字号与字重（中文克制用 `400/500`，避免微软雅黑粗体发肥）**：
   - 首屏 H1：`clamp(1.5rem, 2.2vw, 1.875rem)` / `600`，副标题 `14px`
-  - 顶栏品牌 `15px`，频道栏 / 跑马灯 / 搜索框 `13px`，左侧 SKU 项 `13.5px`
-  - SKU 摘要卡标题 `17px`，最低价 `21px`，中位/最高/库存 `16px`
-  - 报价表店铺名 `14px`（`font-medium 500`），商品原标题 `14px`（`font-normal 400`），标签 `12px`（高 `22px`），销量/时间/表头/标价明细严格守住 `12px` 底线，到手价 `16px`，行内边距 `py-3.5 px-5`
+  - 顶栏品牌 `15px`，频道栏 / 搜索框 `13px`，左侧 SKU 项 `13.5px`
+  - SKU 摘要卡标题 `19px`，最低价 `44px`，中位价 / 官方价标在价格分布条上（`12px`）
+  - 报价表店铺名 `14px`（`font-medium 500`），商品原标题 `14px`（`font-normal 400`），标签 `12px`（高 `22px`），销量/时间/表头/标价明细严格守住 `12px` 底线，到手价 `19px`，行内边距 `py-3.5 px-6`
+- **圆角**：卡片 `16px`，按钮与筛选项一律全圆角
 
 ---
 
 ## 4. 页面架构与性能铁律
 
 1. **双层吸顶顶栏（`58px` + `44px`）**：`GPT / Codex | Claude | Gemini / 反重力 | Cursor & 编程 | Grok | API 中转站 | 官方低价区 | 重置监控`；
-2. **紧凑中性雷达首屏 + `48px` 单行无框滚动跑马灯**（仅展示真实 AI 商品，`@lobehub/icons-static-svg` 原版图标，悬停即停，点击直达对应 SKU）；
-3. **全宽 `1560px` 工作台**：左 `232px` 按当前品牌分组 SKU 栏 + 右 5 列价格摘要卡 + 重置动态细条 + 商业赞助隔离条 + 报价表 + 右侧 PK 对比抽屉；
+2. **首页标语**：只在首页 GPT 频道出现，下接一行热门商品滚动条（悬停即停，点击直达）；其他页面直接进入内容；
+3. **全宽 `1560px` 工作台**：左 `232px` 按当前品牌分组 SKU 栏 + 右价格摘要卡（最低价 + 全部有货报价的分布条） + 重置动态细条 + 商业赞助隔离条 + 报价表（默认前 20 家，其余展开）+ 右侧 PK 对比抽屉；
 4. **重置监控**：顶部双栏（左最近重置摘要 + 右真实 X 头像原帖卡）→ 中间 4 联一体统计条 → 下方左侧交互月历 + 右侧当日详情与中英 1:1 镜像原帖卡（直接解析上游 `fullText / fullOriginalText / context[]`，无原帖回执事件显示「账户回执核实」卡）；
 5. **边缘极速与 Agent 原生**：首页静态预渲染（ISR 5 分钟）+ `/api/v1/slices/*.json` 静态切片 + `/llms.txt` + 免 Key `ferret-price-mcp` + 单容器 Docker。

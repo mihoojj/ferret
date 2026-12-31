@@ -4,6 +4,7 @@ import { ArrowUpRight, Check, Copy, Plus, Scale, Trash2, X } from "lucide-react"
 import { useEffect, useState } from "react";
 import type { SubscriptionQuote } from "@ferret/core";
 import { buildOutboundUrl } from "@/lib/outbound";
+import { formatCny } from "@/lib/price";
 
 export interface PinnedCompareItem {
   skuName: string;
@@ -56,7 +57,7 @@ export function CompareDrawer({
       ...items.map(
         ({ skuName, quote }, idx) =>
           `${idx + 1}. **${quote.merchantName}**（${skuName}）\n` +
-          `   - 真实到手价：¥${quote.landedPriceCny.toFixed(1)}（标价 ¥${quote.rawPriceCny} + 手续费 ${Math.round(quote.paymentFeeRate * 100)}%，约 $${quote.usdtPrice.toFixed(2)} USDT）\n` +
+          `   - 真实到手价：${formatCny(quote.landedPriceCny)}（标价 ¥${quote.rawPriceCny} + 手续费 ${Math.round(quote.paymentFeeRate * 100)}%，约 $${quote.usdtPrice.toFixed(2)} USDT）\n` +
           `   - 商品标题：${quote.title}\n` +
           `   - 质保：${quote.warrantyLabel}｜需交密码：${quote.requiresPassword ? "是" : "否"}｜库存：${quote.stock}｜标签：${quote.tags.map((t) => t.label).join("、") || "无"}`,
       ),
@@ -91,7 +92,7 @@ export function CompareDrawer({
                 已选 {items.length}/3
               </span>
               <span className="hidden text-[var(--ink-muted)] sm:inline">
-                低至 <strong className="font-mono-num font-semibold text-[var(--qt-accent-ink)]">¥{minLanded.toFixed(1)}</strong>
+                低至 <strong className="font-mono-num font-semibold text-[var(--qt-accent-ink)]">{formatCny(minLanded)}</strong>
               </span>
             </div>
             <button

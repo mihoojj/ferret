@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { Check } from "lucide-react";
 import { SKU_TO_OFFICIAL_PRODUCT, type OfficialRegionOffer, type SkuItem } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
+import { formatCny } from "@/lib/price";
 
 interface OfficialRegionsProps {
   regions: OfficialRegionOffer[];
@@ -58,7 +59,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
 
   return (
     <div className="space-y-3.5">
-      <div className="surface-card rounded-xl px-5 py-4.5">
+      <div className="surface-card rounded-2xl px-5 py-4.5">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <div className="flex flex-wrap items-center gap-2.5">
@@ -75,7 +76,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
           </div>
 
           <div
-            className="inline-flex rounded-[7px] border p-0.5"
+            className="inline-flex rounded-full border p-0.5"
             style={{
               backgroundColor: "var(--bg-surface-2)",
               borderColor: "var(--border-subtle)",
@@ -84,7 +85,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
             <button
               type="button"
               onClick={() => setViewMode("summary")}
-              className="rounded-[5px] px-3 py-1 text-xs font-semibold transition-colors"
+              className="rounded-full px-3 py-1 text-xs font-medium transition-colors"
               style={
                 viewMode === "summary"
                   ? { backgroundColor: "var(--cta-bg)", color: "var(--cta-ink)" }
@@ -96,7 +97,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
             <button
               type="button"
               onClick={() => setViewMode("all")}
-              className="rounded-[5px] px-3 py-1 text-xs font-semibold transition-colors"
+              className="rounded-full px-3 py-1 text-xs font-medium transition-colors"
               style={
                 viewMode === "all"
                   ? { backgroundColor: "var(--cta-bg)", color: "var(--cta-ink)" }
@@ -117,7 +118,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
               <button
                 type="button"
                 onClick={() => setProductFilter("all")}
-                className="rounded-md border px-2.5 py-1 text-xs font-medium transition-colors"
+                className="rounded-full border px-3 py-1 text-xs font-medium transition-colors"
                 style={
                   productFilter === "all"
                     ? {
@@ -138,7 +139,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
                   key={p}
                   type="button"
                   onClick={() => setProductFilter(p)}
-                  className="rounded-md border px-2.5 py-1 text-xs font-medium transition-colors hover:text-[var(--ink-primary)]"
+                  className="rounded-full border px-3 py-1 text-xs font-medium transition-colors hover:text-[var(--ink-primary)]"
                   style={
                     productFilter === p
                       ? {
@@ -160,7 +161,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
             <button
               type="button"
               onClick={() => setOnlyGiftCardFriendly((v) => !v)}
-              className="inline-flex h-7 items-center gap-1 rounded-md border px-2.5 text-xs font-medium transition-colors"
+              className="inline-flex h-7 items-center gap-1 rounded-full border px-3 text-xs font-medium transition-colors"
               style={
                 onlyGiftCardFriendly
                   ? {
@@ -183,7 +184,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
       </div>
 
       {viewMode === "summary" ? (
-        <div className="quote-table-scope overflow-hidden rounded-xl">
+        <div className="quote-table-scope overflow-hidden rounded-2xl">
           <div
             className="hidden grid-cols-[190px_210px_130px_130px_136px_minmax(0,1fr)] items-center gap-3 border-b px-5 py-2.5 text-xs font-medium text-[var(--ink-muted)] lg:grid"
             style={{
@@ -253,7 +254,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
                         onClick={() => onSelectSku(row.matchedSku!.id)}
                         className="hover:underline"
                       >
-                        ¥{row.matchedSku.minLandedCny.toFixed(1)} ›
+                        {formatCny(row.matchedSku.minLandedCny)} ›
                       </button>
                     ) : cardMin !== undefined ? (
                       `¥${cardMin.toFixed(1)}`
@@ -283,7 +284,7 @@ export function OfficialRegions({ regions, skus = [], onSelectSku }: OfficialReg
           </div>
         </div>
       ) : (
-        <div className="quote-table-scope overflow-hidden rounded-xl">
+        <div className="quote-table-scope overflow-hidden rounded-2xl">
           <div
             className="hidden grid-cols-[230px_136px_136px_118px_minmax(0,1fr)] items-center gap-3.5 border-b px-5 py-2.5 text-xs font-medium text-[var(--ink-muted)] md:grid"
             style={{

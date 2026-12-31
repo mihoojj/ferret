@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Search, X } from "lucide-react";
 import type { RelayProvider, SkuItem } from "@ferret/core";
 import { BrandIcon } from "./BrandIcons";
+import { formatCny } from "@/lib/price";
 
 interface CommandSearchProps {
   open: boolean;
@@ -116,7 +117,7 @@ export function CommandSearch({
                   <span className="font-medium">{sku.name}</span>
                 </span>
                 <span className="font-mono-num text-[var(--brand-glow)]">
-                  最低 ¥{sku.minLandedCny.toFixed(1)}
+                  最低 {formatCny(sku.minLandedCny)}
                 </span>
               </button>
             ))}

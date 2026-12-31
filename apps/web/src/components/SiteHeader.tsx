@@ -64,9 +64,8 @@ export function SiteHeader({
     <div className="sticky top-0 z-40">
       {/* Row 1: 58px Brand & Utility Bar */}
       <header
-        className="h-[58px] border-b backdrop-blur-md"
+        className="h-[58px] backdrop-blur-md"
         style={{
-          borderColor: "var(--border-subtle)",
           backgroundColor: "var(--header-bg)",
         }}
       >
@@ -88,7 +87,7 @@ export function SiteHeader({
                 className="h-7 w-7 rounded-[7px] object-cover ring-1 ring-white/10"
               />
               <span className="text-[15px] font-semibold text-[var(--ink-primary)]">雪貂</span>
-              <span className="-ml-1 text-[13px] font-medium text-[var(--ink-muted)]">
+              <span className="-ml-1 hidden text-[13px] font-medium text-[var(--ink-muted)] min-[380px]:inline">
                 Ferret
               </span>
             </a>
@@ -115,7 +114,7 @@ export function SiteHeader({
             <button
               type="button"
               onClick={onOpenSearch}
-              className="flex h-8.5 items-center gap-2 rounded-[7px] border px-3 text-[13px] transition-colors hover:border-[var(--border-strong)] sm:min-w-[228px] sm:justify-between"
+              className="flex h-8.5 w-8.5 items-center justify-center gap-2 rounded-full border text-[13px] transition-colors hover:border-[var(--border-strong)] sm:w-auto sm:min-w-[228px] sm:justify-between sm:px-3.5"
               style={{
                 borderColor: "var(--border-subtle)",
                 backgroundColor: "var(--bg-surface-2)",
@@ -124,7 +123,7 @@ export function SiteHeader({
               aria-label="快速搜索"
             >
               <span className="flex items-center gap-2">
-                <Search className="h-3.5 w-3.5" />
+                <Search className="h-4 w-4 sm:h-3.5 sm:w-3.5" />
                 <span className="hidden sm:inline">搜订阅、中转、重置...</span>
               </span>
               <kbd
@@ -142,7 +141,7 @@ export function SiteHeader({
             <button
               type="button"
               onClick={onToggleTheme}
-              className="flex h-8.5 w-8.5 items-center justify-center rounded-[7px] border transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+              className="flex h-8.5 w-8.5 items-center justify-center rounded-full border transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
               style={{
                 borderColor: "var(--border-subtle)",
                 backgroundColor: "var(--bg-surface-2)",
@@ -157,7 +156,7 @@ export function SiteHeader({
             <button
               type="button"
               onClick={onOpenFeedback}
-              className="hidden h-8.5 w-8.5 items-center justify-center rounded-[7px] border transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] sm:flex"
+              className="hidden h-8.5 w-8.5 items-center justify-center rounded-full border transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] sm:flex"
               style={{
                 borderColor: "var(--border-subtle)",
                 backgroundColor: "var(--bg-surface-2)",
@@ -173,19 +172,21 @@ export function SiteHeader({
               href="https://github.com/mihoojj/ferret"
               target="_blank"
               rel="noreferrer noopener"
-              className="hidden h-8.5 items-center gap-1.5 rounded-[7px] border px-3 text-[13px] font-medium transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] lg:inline-flex"
+              title="在 GitHub 查看源码"
+              aria-label="在 GitHub 查看源码"
+              className="flex h-8.5 w-8.5 items-center justify-center rounded-full border transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
               style={{
                 borderColor: "var(--border-subtle)",
+                backgroundColor: "var(--bg-surface-2)",
                 color: "var(--ink-secondary)",
               }}
             >
-              <Github className="h-3.5 w-3.5" />
-              <span>GitHub</span>
+              <Github className="h-4 w-4" />
             </a>
 
             <a
               href="/submit"
-              className="cta-primary inline-flex h-8.5 items-center rounded-[7px] px-3.5 text-[13px] font-semibold"
+              className="cta-primary inline-flex h-8.5 items-center rounded-full px-4 text-[13px] font-semibold"
             >
               申请收录
             </a>

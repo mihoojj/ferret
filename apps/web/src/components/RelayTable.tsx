@@ -218,7 +218,7 @@ export function RelayTable({
           </div>
 
           <div
-            className="inline-flex shrink-0 rounded-[7px] border p-0.5"
+            className="inline-flex shrink-0 rounded-full border p-0.5"
             style={{
               backgroundColor: "var(--bg-surface-2)",
               borderColor: "var(--border-subtle)",
@@ -235,7 +235,7 @@ export function RelayTable({
                 key={t.key}
                 type="button"
                 onClick={() => setSubTab(t.key)}
-                className="rounded-[5px] px-3 py-1 text-xs font-semibold transition-colors"
+                className="rounded-full px-3 py-1 text-xs font-medium transition-colors"
                 style={
                   subTab === t.key
                     ? { backgroundColor: "var(--cta-bg)", color: "var(--cta-ink)" }
@@ -329,7 +329,7 @@ export function RelayTable({
       {subTab === "relays" ? (
         <>
           {/* 2. Institutional High-Density Ranking Table */}
-          <div className="quote-table-scope overflow-hidden rounded-xl">
+          <div className="quote-table-scope overflow-hidden rounded-2xl">
             {/* Toolbar */}
             <div
               className="flex flex-wrap items-center justify-between gap-2.5 border-b px-4 py-3 text-xs sm:px-5"
@@ -356,7 +356,7 @@ export function RelayTable({
                     key={item.key}
                     type="button"
                     onClick={() => setFilterKey(item.key)}
-                    className="rounded-md border px-2.5 py-1 text-xs font-medium transition-colors"
+                    className="rounded-full border px-3 py-1 text-xs font-medium transition-colors"
                     style={
                       filterKey === item.key
                         ? {
@@ -389,7 +389,7 @@ export function RelayTable({
                     key={opt.key}
                     type="button"
                     onClick={() => setSortBy(opt.key)}
-                    className="rounded-md border px-2.5 py-1 text-xs transition-colors"
+                    className="rounded-full border px-3 py-1 text-xs transition-colors"
                     style={
                       sortBy === opt.key
                         ? {
@@ -509,7 +509,7 @@ export function RelayTable({
           {/* 3. Transparent Scoring Rule Strip */}
           <div
             id="relay-scoring"
-            className="rounded-xl border px-4 py-3.5 text-xs leading-relaxed text-[var(--ink-muted)] sm:px-5"
+            className="rounded-2xl border px-4 py-3.5 text-xs leading-relaxed text-[var(--ink-muted)] sm:px-5"
             style={{
               borderColor: "var(--border-subtle)",
               backgroundColor: "var(--bg-surface-1)",
@@ -529,7 +529,7 @@ export function RelayTable({
           </div>
         </>
       ) : subTab === "coding" ? (
-        <div className="quote-table-scope overflow-hidden rounded-xl">
+        <div className="quote-table-scope overflow-hidden rounded-2xl">
           <div className="grid grid-cols-1 gap-3.5 p-4 sm:p-5 md:grid-cols-2">
             {CODING_PLAN_BENCHMARKS.map((plan) => (
               <div
@@ -573,7 +573,7 @@ export function RelayTable({
           </div>
         </div>
       ) : (
-        <div className="quote-table-scope overflow-hidden rounded-xl">
+        <div className="quote-table-scope overflow-hidden rounded-2xl">
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-left">
               <thead>
@@ -841,7 +841,7 @@ function FragmentRow({
             href={buildOutboundUrl({ type: "relay", id: r.id, url: r.siteUrl })}
             target="_blank"
             rel="noreferrer noopener"
-            className="inline-flex h-7 items-center gap-1 rounded-[6px] border px-2.5 text-xs font-medium transition-colors hover:border-[var(--cta-bg)] hover:bg-[var(--cta-bg)] hover:text-[var(--cta-ink)]"
+            className="inline-flex h-7 items-center gap-1 rounded-full border px-3 text-xs font-medium transition-colors hover:border-[var(--cta-bg)] hover:bg-[var(--cta-bg)] hover:text-[var(--cta-ink)]"
             style={{
               borderColor: "var(--qt-border)",
               backgroundColor: "var(--bg-surface-2)",
