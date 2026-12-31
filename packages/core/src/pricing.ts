@@ -426,7 +426,7 @@ export type MerchantFeedPayload = z.infer<typeof MerchantFeedSchema>;
 export const MerchantRegistryEntrySchema = z.object({
   id: z.string().min(2).max(64).regex(/^[a-z0-9-]+$/),
   name: z.string().min(1).max(64),
-  adapter: z.enum(["openfeed", "dujiao", "acgfaka", "shop16688", "catfk", "bigejia", "public-catalog", "jsonld"]),
+  adapter: z.enum(["openfeed", "dujiao", "acgfaka", "shop16688", "catfk", "wzyp", "bigejia", "public-catalog", "jsonld"]),
   enabled: z.boolean().default(true),
   siteUrl: z.string().url(),
   feedUrl: z.string().url(),
