@@ -7,6 +7,7 @@ export * from "./adapters/dujiao.js";
 export * from "./adapters/acgfaka.js";
 export * from "./adapters/shop16688.js";
 export * from "./adapters/catfk.js";
+export * from "./adapters/wzyp.js";
 export * from "./adapters/jsonld.js";
 export * from "./adapters/relay-probe.js";
 export * from "./db/sqlite.js";
