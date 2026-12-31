@@ -40,7 +40,7 @@ const REFINERS: Record<string, (title: string) => string | null> = {
   },
   "grok-account": (t) => (/gpt\s*plus/i.test(t) ? "chatgpt-plus-account" : "grok-account"),
   "elevenlabs-creator": (t) =>
-    /免费版|starter|基础套餐|注册满|月龄/i.test(t) ? null : "elevenlabs-creator",
+    /免费版|入门版|starter|基础套餐|注册满|月龄/i.test(t) ? null : "elevenlabs-creator",
   "minimax-hailuo": (t) => (/中转|coding\s*plan/i.test(t) ? null : "minimax-hailuo"),
   "perplexity-pro": (t) => (/绿色软件/.test(t) ? null : "perplexity-pro"),
   "grok-plus": (t) => (/普号|可开通\s*plus/i.test(t) ? null : "grok-plus"),
