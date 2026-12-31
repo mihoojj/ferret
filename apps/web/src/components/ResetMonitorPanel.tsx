@@ -193,7 +193,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
                 key={p.key}
                 type="button"
                 onClick={() => setPlatform(p.key)}
-                className="inline-flex h-8 items-center gap-2 rounded-lg border px-3 text-xs font-medium transition-colors"
+                className="inline-flex h-8 items-center gap-2 rounded-full border px-3.5 text-xs font-medium transition-colors"
                 style={
                   active
                     ? {
@@ -218,7 +218,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
         <button
           type="button"
           onClick={() => void loadPlatform(platform)}
-          className="inline-flex h-8 items-center gap-1.5 rounded-lg border px-2.5 text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+          className="inline-flex h-8 items-center gap-1.5 rounded-full border px-3.5 text-xs text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
           style={{
             borderColor: "var(--border-subtle)",
             backgroundColor: "var(--bg-surface-1)",
@@ -268,7 +268,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
       {/* Section 2: Exact Image #3 Unified 4-Column Horizontal Stats Strip */}
       <div>
         <div
-          className="surface-card grid grid-cols-2 divide-y divide-[var(--border-subtle)] rounded-xl sm:grid-cols-4 sm:divide-x sm:divide-y-0"
+          className="surface-card grid grid-cols-2 divide-y divide-[var(--border-subtle)] rounded-2xl sm:grid-cols-4 sm:divide-x sm:divide-y-0"
           style={{ borderColor: "var(--border-subtle)" }}
         >
           <StatCell label="近 90 天额度重置" value={`${stats.quotaResets90d} 次`} />
@@ -311,7 +311,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
                 <button
                   type="button"
                   onClick={jumpToToday}
-                  className="rounded-md px-2.5 py-1 text-xs text-[var(--ink-secondary)] transition-colors hover:bg-[var(--bg-surface-2)] hover:text-[var(--ink-primary)]"
+                  className="rounded-full px-2.5 py-1 text-xs text-[var(--ink-secondary)] transition-colors hover:bg-[var(--bg-surface-2)] hover:text-[var(--ink-primary)]"
                 >
                   今天
                 </button>
@@ -319,7 +319,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
                   type="button"
                   onClick={() => stepMonth(-1)}
                   aria-label="上个月"
-                  className="flex h-7 w-7 items-center justify-center rounded-md text-[var(--ink-secondary)] hover:bg-[var(--bg-surface-2)] hover:text-[var(--ink-primary)]"
+                  className="flex h-7 w-7 items-center justify-center rounded-full text-[var(--ink-secondary)] hover:bg-[var(--bg-surface-2)] hover:text-[var(--ink-primary)]"
                 >
                   <ChevronLeft className="h-4 w-4" />
                 </button>
@@ -327,7 +327,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
                   type="button"
                   onClick={() => stepMonth(1)}
                   aria-label="下个月"
-                  className="flex h-7 w-7 items-center justify-center rounded-md text-[var(--ink-secondary)] hover:bg-[var(--bg-surface-2)] hover:text-[var(--ink-primary)]"
+                  className="flex h-7 w-7 items-center justify-center rounded-full text-[var(--ink-secondary)] hover:bg-[var(--bg-surface-2)] hover:text-[var(--ink-primary)]"
                 >
                   <ChevronRight className="h-4 w-4" />
                 </button>
@@ -551,7 +551,7 @@ export function ResetMonitorPanel({ initialPlatform = "codex" }: ResetMonitorPan
                         setViewMonth(ym.month);
                         setSelectedDateKey(latestDateKey);
                       }}
-                      className="rounded-lg border px-3 py-1.5 text-xs font-medium text-[var(--ink-primary)] transition-colors hover:border-[var(--border-strong)]"
+                      className="rounded-full border px-3.5 py-1.5 text-xs font-medium text-[var(--ink-primary)] transition-colors hover:border-[var(--border-strong)]"
                       style={{
                         borderColor: "var(--border-subtle)",
                         backgroundColor: "var(--bg-surface-2)",

@@ -58,7 +58,7 @@ export function SubpageHeader({ activePath }: { activePath: string }) {
         <div className="flex items-center gap-2">
           <a
             href="/"
-            className="inline-flex h-8 items-center gap-1.5 rounded-[7px] border px-3 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+            className="inline-flex h-8 items-center gap-1.5 rounded-full border px-3.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
             style={{ borderColor: "var(--border-subtle)" }}
           >
             <ArrowLeft className="h-3.5 w-3.5" />
@@ -68,11 +68,12 @@ export function SubpageHeader({ activePath }: { activePath: string }) {
             href="https://github.com/mihoojj/ferret"
             target="_blank"
             rel="noreferrer noopener"
-            className="hidden h-8 items-center gap-1.5 rounded-[7px] border px-3 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)] sm:inline-flex"
+            title="在 GitHub 查看源码"
+            aria-label="在 GitHub 查看源码"
+            className="flex h-8 w-8 items-center justify-center rounded-full border text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
             style={{ borderColor: "var(--border-subtle)" }}
           >
-            <Github className="h-3.5 w-3.5" />
-            <span>GitHub</span>
+            <Github className="h-4 w-4" />
           </a>
         </div>
       </div>

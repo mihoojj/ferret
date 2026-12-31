@@ -14,6 +14,7 @@ import { CommandSearch } from "./CommandSearch";
 import { CompactHero } from "./CompactHero";
 import { CompareDrawer, type PinnedCompareItem } from "./CompareDrawer";
 import { FeedbackWidget } from "./FeedbackWidget";
+import { FerretToTop } from "./FerretToTop";
 import { OfficialRegions } from "./OfficialRegions";
 import { QuoteTable } from "./QuoteTable";
 import { RelayTable } from "./RelayTable";
@@ -21,6 +22,7 @@ import { ResetMonitorPanel } from "./ResetMonitorPanel";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader, type TopChannelKey } from "./SiteHeader";
 import { formatAge, useNow } from "@/lib/freshness";
+import { formatCny } from "@/lib/price";
 
 const CHANNEL_SIDEBAR_TITLE: Record<
   "gpt" | "claude" | "gemini" | "coding" | "grok" | "infra",
@@ -111,6 +113,8 @@ export function Workbench({
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [skuListOpen, setSkuListOpen] = useState(false);
   const now = useNow();
+  // Decided by the landing page, not the live path: hiding it on a SKU click would shift the list under the cursor
+  const startedAtHome = initialChannel === "gpt" && !initialSkuId;
 
   const pushPath = (nextPath: string) => {
     if (typeof window !== "undefined" && window.location.pathname !== nextPath) {
@@ -262,10 +266,9 @@ export function Workbench({
         syncedAgo={formatAge(summary.generatedAt, now)}
       />
 
-      <CompactHero
-        marquee={summary.marquee}
-        onSelectMarqueeSku={jumpToSku}
-      />
+      {startedAtHome && channel === "gpt" ? (
+        <CompactHero marquee={summary.marquee} skus={summary.skus} onSelectSku={jumpToSku} />
+      ) : null}
 
       {/* Exact v3 Full-Width Product Workbench (1560px) */}
       <main id="workbench" className="mx-auto w-full max-w-[1560px] flex-1 px-4 pt-5 pb-10 sm:px-6 lg:px-8">
@@ -274,7 +277,7 @@ export function Workbench({
             {/* Left Sticky SKU Tree with SEO-crawlable <a> links + instant client switch */}
             <aside
               aria-label="当前品牌规格列表"
-              className="no-scrollbar rounded-xl border p-1.5 lg:sticky lg:px-2.5 lg:py-3 lg:top-[106px] lg:max-h-[calc(100vh-124px)] lg:overflow-y-auto"
+              className="no-scrollbar rounded-2xl border p-1.5 lg:sticky lg:px-2.5 lg:py-3 lg:top-[106px] lg:max-h-[calc(100vh-124px)] lg:overflow-y-auto"
               style={{
                 backgroundColor: "var(--bg-surface-1)",
                 borderColor: "var(--border-subtle)",
@@ -328,7 +331,7 @@ export function Workbench({
                                 e.preventDefault();
                                 handleSelectSku(item.id);
                               }}
-                              className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-[7px] border px-2.5 py-2 text-left text-[13.5px] transition-colors"
+                              className="relative flex w-full items-center justify-between gap-2 overflow-hidden rounded-lg border px-2.5 py-2 text-left text-[13.5px] transition-colors"
                               style={
                                 selected
                                   ? {
@@ -358,10 +361,10 @@ export function Workbench({
                                 }}
                               >
                                 {item.quotesCount === 0
-                                ? "—"
-                                : item.inStockCount === 0
-                                  ? "缺货"
-                                  : `¥${item.minLandedCny.toFixed(1)}`}
+                                  ? "—"
+                                  : item.inStockCount === 0
+                                    ? "缺货"
+                                    : formatCny(item.minLandedCny)}
                               </span>
                             </a>
                           );
@@ -402,6 +405,8 @@ export function Workbench({
       </main>
 
       <SiteFooter onOpenFeedback={() => setFeedbackOpen(true)} />
+
+      <FerretToTop />
 
       <CompareDrawer
         items={compareItems}

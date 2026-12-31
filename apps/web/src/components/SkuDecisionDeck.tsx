@@ -7,6 +7,7 @@ import {
   type OfficialRegionOffer,
   type SkuItem,
 } from "@ferret/core";
+import { formatCny } from "@/lib/price";
 
 interface SkuDecisionDeckProps {
   sku: SkuItem;
@@ -140,7 +141,7 @@ export function SkuDecisionDeck({
   return (
     <div className="flex flex-col gap-3.5">
       {/* 1. Large 30-Day Trend Chart + Market Snapshot Card + Inline Official Region Comparison */}
-      <div className="surface-card overflow-hidden rounded-xl">
+      <div className="surface-card overflow-hidden rounded-2xl">
         {chart && activePoint ? (
           <div
             className="grid grid-cols-1 border-b lg:grid-cols-[minmax(0,1.45fr)_minmax(260px,1fr)]"
@@ -148,7 +149,7 @@ export function SkuDecisionDeck({
           >
             {/* Left: 30d Area Chart with Official US Reference Line */}
             <div
-              className="border-b p-4 sm:px-5 lg:border-r lg:border-b-0"
+              className="border-b p-4 sm:px-6 lg:border-r lg:border-b-0"
               style={{ borderColor: "var(--border-subtle)" }}
             >
               <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
@@ -318,7 +319,7 @@ export function SkuDecisionDeck({
             </div>
 
             {/* Right: Market Snapshot Card */}
-            <div className="flex flex-col justify-between gap-3.5 p-4 sm:px-5">
+            <div className="flex flex-col justify-between gap-3.5 p-4 sm:px-6">
               <div className="flex items-center justify-between">
                 <span className="text-sm font-semibold text-[var(--ink-primary)]">
                   {spanLabel}行情
@@ -390,7 +391,7 @@ export function SkuDecisionDeck({
         {matchingRegions.length > 0 ? (
           <div>
             <div
-              className="flex items-center justify-between border-b px-4 py-3 sm:px-5"
+              className="flex items-center justify-between border-b px-4 py-3 sm:px-6"
               style={{ borderColor: "var(--border-subtle)" }}
             >
               <span className="text-sm font-semibold text-[var(--ink-primary)]">
@@ -411,11 +412,11 @@ export function SkuDecisionDeck({
                       backgroundColor: "var(--bg-surface-2)",
                     }}
                   >
-                    <th className="px-4 py-2 font-medium sm:px-5">官方渠道</th>
+                    <th className="px-4 py-2 font-medium sm:px-6">官方渠道</th>
                     <th className="px-4 py-2 text-right font-medium">原币标价</th>
                     <th className="px-4 py-2 text-right font-medium">实时折合人民币</th>
-                    <th className="px-4 py-2 text-right font-medium sm:px-5">
-                      较本站底价 (¥{sku.minLandedCny.toFixed(1)})
+                    <th className="px-4 py-2 text-right font-medium sm:px-6">
+                      较本站底价 ({formatCny(sku.minLandedCny)})
                     </th>
                   </tr>
                 </thead>
@@ -429,7 +430,7 @@ export function SkuDecisionDeck({
                         className="transition-colors hover:bg-[var(--qt-row-hover)]"
                         style={{ borderColor: "var(--border-subtle)" }}
                       >
-                        <td className="px-4 py-2.5 font-medium text-[var(--ink-primary)] sm:px-5">
+                        <td className="px-4 py-2.5 font-medium text-[var(--ink-primary)] sm:px-6">
                           {r.regionName}
                         </td>
                         <td className="font-mono-num px-4 py-2.5 text-right text-[var(--ink-secondary)]">
@@ -439,7 +440,7 @@ export function SkuDecisionDeck({
                           ¥{r.cnyPrice.toFixed(1)}
                         </td>
                         <td
-                          className="font-mono-num px-4 py-2.5 text-right sm:px-5"
+                          className="font-mono-num px-4 py-2.5 text-right sm:px-6"
                           style={{
                             color: diff <= 0 ? "var(--qt-accent-ink)" : "var(--ink-secondary)",
                           }}
@@ -462,9 +463,9 @@ export function SkuDecisionDeck({
 
       {/* 2. Brand Spec Buying Guide Table */}
       {guide ? (
-        <div className="surface-card overflow-hidden rounded-xl">
+        <div className="surface-card overflow-hidden rounded-2xl">
           <div
-            className="border-b px-4 py-3.5 sm:px-5"
+            className="border-b px-4 py-3.5 sm:px-6"
             style={{ borderColor: "var(--border-subtle)" }}
           >
             <h3 className="text-sm font-semibold text-[var(--ink-primary)]">{guide.title}</h3>
@@ -480,11 +481,11 @@ export function SkuDecisionDeck({
                     backgroundColor: "var(--bg-surface-2)",
                   }}
                 >
-                  <th className="px-4 py-2 font-medium sm:px-5">规格形态</th>
+                  <th className="px-4 py-2 font-medium sm:px-6">规格形态</th>
                   <th className="px-4 py-2 font-medium">交付与权益</th>
                   <th className="px-4 py-2 font-medium">实时价格带</th>
                   <th className="px-4 py-2 font-medium">适合人群</th>
-                  <th className="px-4 py-2 font-medium sm:px-5">避坑要点</th>
+                  <th className="px-4 py-2 font-medium sm:px-6">避坑要点</th>
                 </tr>
               </thead>
               <tbody className="divide-y text-[13px]" style={{ borderColor: "var(--border-subtle)" }}>
@@ -496,7 +497,7 @@ export function SkuDecisionDeck({
                       className="transition-colors hover:bg-[var(--qt-row-hover)]"
                       style={{ borderColor: "var(--border-subtle)" }}
                     >
-                      <td className="px-4 py-2.5 whitespace-nowrap sm:px-5">
+                      <td className="px-4 py-2.5 whitespace-nowrap sm:px-6">
                         {targetSku ? (
                           <button
                             type="button"
@@ -511,12 +512,12 @@ export function SkuDecisionDeck({
                       </td>
                       <td className="px-4 py-2.5 text-[var(--ink-secondary)]">{row.delivery}</td>
                       <td className="font-mono-num px-4 py-2.5 whitespace-nowrap text-[var(--qt-accent-ink)]">
-                        {targetSku
+                        {targetSku && targetSku.quotesCount > 0
                           ? `¥${targetSku.minLandedCny.toFixed(0)} ~ ¥${targetSku.maxLandedCny.toFixed(0)}`
                           : "—"}
                       </td>
                       <td className="px-4 py-2.5 text-[var(--ink-secondary)]">{row.audience}</td>
-                      <td className="px-4 py-2.5 text-xs text-[var(--ink-muted)] sm:px-5">
+                      <td className="px-4 py-2.5 text-xs text-[var(--ink-muted)] sm:px-6">
                         {row.risk}
                       </td>
                     </tr>
