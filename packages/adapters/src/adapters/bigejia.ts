@@ -77,7 +77,10 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
       // "已开通" without a top-up signal means the subscription is already
       // active on a merchant-owned account (ready account), e.g.
       // "自营 Plus 巴西 Pix 已开通codex" — verified 2027-01-01.
-      /已开通/.test(title)) &&
+      // Same for "实卡" (e.g. "Plus质保30天 美区实卡"): the card opened a
+      // merchant account that ships as email+password+token — verified
+      // 2027-01-01 against two 16688 listings.
+      /已开通|实卡/.test(title)) &&
       !isDirectTopupSignal);
   const cleanedShortCheck = title.replace(
     /不可超\d+天|囤卡[^\s，,。]*?\d+天|已养\d+天|非日抛/g,
