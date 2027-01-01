@@ -450,6 +450,13 @@ function matchByTitle(rawTitle: string, hints?: MatchHints): string | null {
     if (isAccount && /plus/i.test(text)) {
       return "chatgpt-plus-account";
     }
+    // Price plausibility: a Plus month far below the cheapest official
+    // region (~¥102) with no top-up signal is a ready account, not a
+    // direct top-up, e.g. "ChatGPT Plus1M Apple Pay" at ¥47 — verified
+    // 2027-01-01. Half-price and short-term buckets are matched above.
+    if (price > 0 && price < 70 && !isDirectTopupSignal && /plus/i.test(text)) {
+      return "chatgpt-plus-account";
+    }
     if (/plus/i.test(text)) {
       return "chatgpt-plus";
     }
